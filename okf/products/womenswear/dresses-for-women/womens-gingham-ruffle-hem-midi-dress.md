@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-11-18T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-18T03:00:05Z }
 ---
 
 # Women's Gingham Ruffle Hem Midi Dress in Cotton Poplin
@@ -30,7 +30,7 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Options
 
-- **Gingham Cotton Fabric:** Midnight Gingham. Total 9 options available: Admiral Gingham, Dear Sea Gingham, Emerald Gingham, Haze Gingham, Midnight Gingham, Scotch Gingham, Slate Gingham, Tiger Gingham, True Gingham
+- **Fabric:** Midnight Gingham. Total 9 options available: Admiral Gingham, Dear Sea Gingham, Emerald Gingham, Haze Gingham, Midnight Gingham, Scotch Gingham, Slate Gingham, Tiger Gingham, True Gingham
 
 ## Short Description
 

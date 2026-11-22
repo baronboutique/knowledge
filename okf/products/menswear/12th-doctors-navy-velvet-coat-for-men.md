@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-11-18T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-18T03:00:05Z }
 ---
 
 # 12th Doctor Navy Blue Velvet Coat Peter Capaldi Cosplay
@@ -30,8 +30,8 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Options
 
-- **Velvet:** Blue Velvet. Total 8 options available: Black Velvet, Blue Velvet, Burgundy Velvet, Green Velvet, Light Green Velvet, Maroon Velvet, Navy Velvet, Red Velvet
-- **Lining Fabric:** Red Satin. Total 26 options available: Aubergine Satin, Beige Satin, Black Satin, Blue Satin, Brown Satin, Burgundy Satin, Cornflower Blue Satin, Dark Grey Satin, Dusky Pink Satin, French Blue Satin, Gold Satin, Green Satin, Grey Satin, Maroon Satin, Navy Satin, Off White Satin, Olive Satin, Orange Satin, Plum Satin, Purple Satin, Red Satin, Sea Blue Satin, Smoke Grey Satin, Tan Satin, Teal Satin, White Satin
+- **Fabric:** Blue Velvet. Total 8 options available: Black Velvet, Blue Velvet, Burgundy Velvet, Green Velvet, Light Green Velvet, Maroon Velvet, Navy Velvet, Red Velvet
+- **Lining:** Red Satin. Total 26 options available: Aubergine Satin, Beige Satin, Black Satin, Blue Satin, Brown Satin, Burgundy Satin, Cornflower Blue Satin, Dark Grey Satin, Dusky Pink Satin, French Blue Satin, Gold Satin, Green Satin, Grey Satin, Maroon Satin, Navy Satin, Off White Satin, Olive Satin, Orange Satin, Plum Satin, Purple Satin, Red Satin, Sea Blue Satin, Smoke Grey Satin, Tan Satin, Teal Satin, White Satin
 
 ## Short Description
 
