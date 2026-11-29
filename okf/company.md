@@ -1,7 +1,7 @@
 ---
 type: Organization
 title: "Baron Boutique"
-description: "Independent bespoke tailoring house founded in Kathmandu, Nepal in 2000, specializing in custom garments, screen-inspired fashion, and handcrafted cashmere products for men and women worldwide."
+description: "Independent bespoke tailoring house founded in Lalitpur, Kathmandu, Nepal in 2000, specializing in custom garments, screen-inspired fashion, and handcrafted cashmere products for men and women worldwide."
 resource: https://baronboutique.com
 tags: [baron-boutique, bespoke-tailoring, kathmandu, nepal, dubai, luxury-fashion, cashmere, screen-inspired]
 sources:
@@ -18,9 +18,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-10-06T04:31:14Z }
-  - { by: process:baron-catalog-watch, at: 2026-09-27T03:00:10Z }
-generated: { by: baron-ai-knowledge-manager/1.15.4, at: 2026-08-05T16:57:10Z }
+  - { by: process:baron-catalog-watch, at: 2026-11-23T02:50:31Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-23T02:50:31Z }
 ---
 
 # Baron Boutique
@@ -33,7 +32,7 @@ Baron Boutique is an independently owned bespoke tailoring house. Founded in Kat
 |---|---|
 | Founder | Raj Bista |
 | Founded | 2000 |
-| Primary production | Kathmandu, Nepal |
+| Primary production | Lalitpur, Kathmandu, Nepal |
 | International operations | Dubai, UAE |
 | Clients served | 15,000+ |
 | Business type | Family-owned, independent tailoring house |

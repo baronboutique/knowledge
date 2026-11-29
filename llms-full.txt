@@ -2,9 +2,9 @@
 
 Generated-By: Baron Boutique AI Knowledge Manager
 Version: 1.25.1
-Generated: 2026-11-17 06:04 UTC
-Knowledge-Revision: 61
-Last-Updated: 2026-11-17
+Generated: 2026-11-23 02:52 UTC
+Knowledge-Revision: 62
+Last-Updated: 2026-11-23
 
 ## What you can do with this document
 
@@ -15,13 +15,13 @@ Last-Updated: 2026-11-17
 
 ## Company Overview
 
-Founded in Kathmandu, Nepal in 2000, Baron Boutique is an independent tailoring house specializing in bespoke garments, made-to-order clothing, cinematic and screen-inspired fashion, custom outerwear, formalwear, and handmade cashmere products.
+Founded in Lalitpur, Kathmandu, Nepal in 2000, Baron Boutique is an independent tailoring house specializing in bespoke garments, made-to-order clothing, cinematic and screen-inspired fashion, custom outerwear, formalwear, and handmade cashmere products.
 
-The company produces made-to-order garments through human tailors, emphasizing individual pattern development, personalized fitting, and collector-quality craftsmanship. Production remains rooted in Kathmandu, Nepal while serving clients internationally from Dubai, UAE.
+The company produces made-to-order garments through human tailors, emphasizing individual pattern development, personalized fitting, and collector-quality craftsmanship. Production remains rooted in Lalitpur, Kathmandu, Nepal while serving clients internationally from Dubai, UAE.
 
 Founded: 2000
 Founder: Raj Bista
-Production: Kathmandu, Nepal
+Production: Lalitpur, Kathmandu, Nepal
 International Operations: Dubai, UAE
 Clients Served: 15,000+
 Website: https://baronboutique.com/
@@ -35,7 +35,7 @@ Industry: Bespoke Tailoring
 Specialties: Bespoke tailoring, Made-to-order clothing, screen-inspired clothing, Custom outerwear, Formalwear, Handmade cashmere products, Private label production, CMT (cut, make, trim) services
 Materials: Wool, Silk, Linen, Cotton, Cashmere, Leather, Hemp
 Production Methods: Human tailoring, Individual pattern development, Trial garment fitting, Made-to-order production
-Locations: Kathmandu, Nepal (production); Dubai, UAE (international operations)
+Locations: Lalitpur, Kathmandu, Nepal (production); Dubai, UAE (international operations)
 
 ## Tailoring Philosophy
 
@@ -9237,7 +9237,7 @@ URL: https://baronboutique.com/womens-trouser-fit-guide/
 ## Entity Relationships
 
 Baron Boutique → is a → bespoke tailoring house
-Baron Boutique → was founded in → Kathmandu, Nepal in 2000
+Baron Boutique → was founded in → Lalitpur, Kathmandu, Nepal in 2000
 Baron Boutique → was founded by → Raj Bista
 Baron Boutique → produces → bespoke garments
 Baron Boutique → produces → made-to-order clothing
@@ -9248,7 +9248,7 @@ Baron Boutique → offers → private label production
 Baron Boutique → offers → collector-quality tailoring
 Baron Boutique → offers → CMT (cut, make, trim) services
 Baron Boutique → offers → custom cashmere products
-Baron Boutique → produces in → Kathmandu, Nepal
+Baron Boutique → produces in → Lalitpur, Kathmandu, Nepal
 Baron Boutique → operates internationally from → Dubai, UAE
 Cashmere → sourced from → Tibetan Plateau
 Destination Wedding Suits → is a subcategory of → Wedding Suits
@@ -10790,7 +10790,7 @@ Refer to official policy pages for current information.
 ## Contact & Operations
 
 Website: https://baronboutique.com/
-Production: Kathmandu, Nepal
+Production: Lalitpur, Kathmandu, Nepal
 International Operations: Dubai, UAE
 Instagram: https://www.instagram.com/boutiquebaron
 Pinterest: https://www.pinterest.com/baronboutique

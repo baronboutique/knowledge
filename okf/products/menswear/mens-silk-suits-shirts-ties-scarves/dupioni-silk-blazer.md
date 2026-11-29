@@ -9,14 +9,15 @@ sources:
     resource: https://baronboutique.com/dupioni-silk-blazer/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:55:53Z
+    last_modified: 2026-11-23T19:25:13Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-18T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-18T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-11-23T19:25:13Z }
+  - { by: process:baron-catalog-watch, at: 2026-11-24T03:00:01Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-24T03:00:01Z }
 ---
 
 # Mens Silk Blazer Dupioni Silk

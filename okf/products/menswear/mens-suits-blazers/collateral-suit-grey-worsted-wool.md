@@ -16,8 +16,8 @@ sources:
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-09-27T09:36:07Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-18T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-18T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-11-24T03:00:01Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-24T03:00:01Z }
 ---
 
 # The Collateral Suit, Single-Button Light Grey Worsted Wool
