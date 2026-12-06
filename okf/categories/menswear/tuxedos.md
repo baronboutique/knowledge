@@ -14,8 +14,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-14T17:40:43Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-14T17:40:43Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
 ---
 
 # Tuxedos
@@ -91,7 +91,7 @@ Your finished tuxedo ships from Dubai by trackable courier, Your test suit takes
 ## Products
 
 - [Black Mohair Tuxedo, Made to Your Measurements](../../products/menswear/tuxedos/essential-black-mohair-wool-tuxedo-2-button.md)
-- [Custom Dinner Jacket](../../products/menswear/tuxedos/stylish-dinner-jacket.md)
+- [Men's Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made](../../products/menswear/tuxedos/stylish-dinner-jacket.md)
 - [Men's Navy Herringbone Tuxedo with Black Satin Peak Lapels](../../products/menswear/tuxedos/mens-navy-herringbone-wool-tuxedo.md)
 - [Mens Burgundy Flannel Tuxedo](../../products/menswear/tuxedos/light-weight-all-season-wool-flannel-tuxedo-suit.md)
 - [One Button Notch Lapel Tuxedo](../../products/menswear/tuxedos/one-button-merino-wool-tuxedo.md)

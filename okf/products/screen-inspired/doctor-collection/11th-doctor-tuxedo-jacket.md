@@ -9,14 +9,14 @@ sources:
     resource: https://baronboutique.com/11th-doctor-tuxedo-jacket/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:56:37Z
+    last_modified: 2026-11-30T05:40:12Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-24T03:00:01Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-24T03:00:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
 ---
 
 # 11th Doctor Inspired White Pool Party Tuxedo Jacket

@@ -9,14 +9,14 @@ sources:
     resource: https://baronboutique.com/mens-cashmere-scarf-neck-wrap-extra-long-formal-urbanstyle/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:56:54Z
+    last_modified: 2026-11-30T05:40:13Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
 ---
 
 # Mens Cashmere Scarf Neck Wrap Extra Long Formal & Urban Style 80+ Colors

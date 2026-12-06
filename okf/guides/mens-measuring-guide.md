@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/mens-measuring-guide/
     title: "Men’s Measuring Guide"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-19T08:12:55Z
+    last_modified: 2026-11-30T05:40:15Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-10-19T08:12:55Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
 ---
 
 # Men’s Measuring Guide
@@ -132,8 +132,7 @@ Trousers, Dress Pants & Shorts
 
 - Lay a well-fitting pair of trousers flat on a table or smooth surface.
 - Smooth out the fabric so there are no wrinkles at the hem.
-- Measure straight across the bottom hem from one edge to the other (flat width).
-- Do not measure around the full opening, this measurement is taken flat across.
+- Measure straight across the bottom hem from one edge to the other, laid flat, and multiply by two.
 
 ### Rise Crotch to Crotch
 

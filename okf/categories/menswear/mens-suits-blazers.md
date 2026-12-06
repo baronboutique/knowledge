@@ -14,8 +14,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-14T17:40:43Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-14T17:40:43Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
 ---
 
 # Suits & Blazers
@@ -102,7 +102,6 @@ Your finished suit ships from Dubai by trackable courier, Your test suit takes 3
 - [Burgundy Velvet Dinner Jacket With Black Silk Satin Peak Lapels](../../products/menswear/dinner-jackets/slim-fit-burgundy-velvet-jacket.md)
 - [Cary Grant North By Northwest Inspired Suit](../../products/screen-inspired/cinema-classics/cary-grants-north-by-northwest-suit.md)
 - [Cotton Linen Blazer Mens Patch Pocket Jacket](../../products/menswear/grooms-linen-suits-for-wedding/linen-blazer-with-patch-pocket-details.md)
-- [Custom Dinner Jacket](../../products/menswear/tuxedos/stylish-dinner-jacket.md)
 - [Grey Tropical Wool Suit](../../products/menswear/mens-suits-blazers/mens-gray-tropical-wool-suit.md)
 - [James Bond Casino Royale Final Scene Inspired 3 Piece Suit](../../products/screen-inspired/james-bond-casino-royale-3pcs-pinstripe-suit.md)
 - [Linen Wedding Suit for Grooms, Custom Made](../../products/menswear/grooms-linen-suits-for-wedding/grooms-linen-suit-for-wedding.md)
@@ -111,6 +110,7 @@ Your finished suit ships from Dubai by trackable courier, Your test suit takes 3
 - [Men's Blue Velvet Dinner Jacket, Custom Made with Canvas Front](../../products/menswear/dinner-jackets/slim-fit-blue-velvet-jacket.md)
 - [Men's Chalk Stripe Suit, Custom Made in Super 120s Merino Wool-Cashmere](../../products/menswear/mens-suits-blazers/merino-wool-cashmere-three-season-chalk-stripes-suit.md)
 - [Men's Gray Pinstripe Suit in Merino Wool](../../products/menswear/mens-suits-blazers/gray-pinstripe-suit.md)
+- [Men's Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made](../../products/menswear/tuxedos/stylish-dinner-jacket.md)
 - [Men's Navy Herringbone Tuxedo with Black Satin Peak Lapels](../../products/menswear/tuxedos/mens-navy-herringbone-wool-tuxedo.md)
 - [Men's Navy Pinstripe Suit, Three-Piece in Worsted Wool](../../products/menswear/mens-suits-blazers/3pcs-navy-pinstripe-suit.md)
 - [Men's Pure New Wool Suit, Custom Made in Super 160s VBC Wool](../../products/menswear/mens-suits-blazers/pure-new-wool-suit-in-year-round-hues.md)

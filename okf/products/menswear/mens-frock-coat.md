@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/mens-frock-coat/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-12T19:58:52Z
+    last_modified: 2026-11-30T05:40:11Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-10-06T10:45:13Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-24T03:00:01Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-24T03:00:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
 ---
 
 # Western Frock Coat in Wool, Custom Made

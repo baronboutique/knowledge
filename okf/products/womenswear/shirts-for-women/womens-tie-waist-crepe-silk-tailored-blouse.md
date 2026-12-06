@@ -9,14 +9,14 @@ sources:
     resource: https://baronboutique.com/womens-tie-waist-crepe-silk-tailored-blouse/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-06T11:06:22Z
+    last_modified: 2026-12-01T07:28:24Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-24T03:00:01Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-24T03:00:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-02T03:00:03Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-02T03:00:03Z }
 ---
 
 # Women's Crepe Silk Shirt Dress With Tie Waist
@@ -31,6 +31,7 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 ## Options
 
 - **Fabric:** Black Crepe Silk. Total 16 options available: Aqua Crepe Silk, Beetroot Crepe Silk, Black Crepe Silk, Buttercup Crepe Silk, Dark Blue Crepe Silk, Dark Grey Crepe Silk, Lavender Crepe Silk, Light Grey Crepe Silk, Lime Crepe Silk, Mandarin Red Crepe Silk, Orange Crepe Silk, Red Crepe Silk, Rose Crepe Silk, Royal Blue Crepe Silk, Sage Crepe Silk, White Crepe Silk
+- **Length:** Knee length. Total 2 options available: Ankle length, flared, Knee length
 
 ## Short Description
 

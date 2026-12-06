@@ -14,8 +14,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-22T02:20:29Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-22T02:20:29Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
 ---
 
 # Dresses
@@ -83,7 +83,6 @@ Every adjustment is applied, then your dress is cut and hand-tailored in your ch
 - [Women's Silk Tunic Dress in Crepe Silk, Long Sleeves](../../products/womenswear/dresses-for-women/womens-crepe-silk-tunic-dress.md)
 - [Women's Sleeveless Linen Maxi Dress, Custom Made](../../products/womenswear/dresses-for-women/womens-linen-long-dress.md)
 - [Women's Tailored Mini Dress in Cobalt Blue Wool, Elbow Sleeves](../../products/womenswear/dresses-for-women/womens-mayalu-cobalt-dress.md)
-- [Women's Unlined Linen Duster Coat](../../products/womenswear/linen-dress-jacket-with-notch-collar.md)
 - [Women's V-Neck Sheath Dress in Wool Flannel, Tailored](../../products/womenswear/dresses-for-women/wool-flannel-sheath-dress.md)
 
 **Related terms:** custom made dresses, tailored work dresses, made to measure dress, silk dresses online, office dresses

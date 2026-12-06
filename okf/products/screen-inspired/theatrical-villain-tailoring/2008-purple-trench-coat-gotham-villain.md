@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/2008-purple-trench-coat-gotham-villain/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:55:44Z
+    last_modified: 2026-11-30T05:40:08Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-09-11T09:48:11Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-24T03:00:01Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-24T03:00:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
 ---
 
 # 2008 Purple Melton Overcoat, The Anarchist's Long Coat, The Joker Inspired

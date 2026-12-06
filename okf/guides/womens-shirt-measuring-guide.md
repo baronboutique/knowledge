@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/womens-shirt-measuring-guide/
     title: "Women’s Shirt Measuring Guide"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-09-20T13:05:41Z
+    last_modified: 2026-11-30T22:11:07Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-09-20T13:05:41Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-17T06:03:28Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-17T06:03:28Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
 ---
 
 # Women’s Shirt Measuring Guide

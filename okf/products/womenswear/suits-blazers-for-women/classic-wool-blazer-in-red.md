@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/classic-wool-blazer-in-red/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-22T03:06:38Z
+    last_modified: 2026-11-30T05:40:05Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-10-20T04:07:25Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-24T03:00:01Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-24T03:00:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
 ---
 
 # Women's Red Blazer in Fresco Wool Blend, Peak Lapels

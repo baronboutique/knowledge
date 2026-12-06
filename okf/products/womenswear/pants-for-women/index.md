@@ -36,19 +36,25 @@ Every adjustment is applied, then your trousers are cut and hand-tailored in you
 **A:** Yes. Every trouser is cut to your exact measurements in real cloth, with no standard sizing, so you get a true waist, a clean line through the hip, and the exact length you want. That removes the usual ready-made compromise, where trousers fit the waist but not the hip, or are always too long or too short.
 
 **Q:** Can I choose the leg shape?  
-**A:** Yes. Because each pair is made to order, you choose the leg, from a slim tapered leg to a straight leg, a bootcut, a flare, or a relaxed wide leg. Tell us your preference on the product page, and the test garment stage lets you confirm the leg shape and length on your body before the final cloth is cut.
+**A:** Yes. Because each pair is made to order, you choose the leg: a straight leg, as in our formal pants for women or light gray tailored trousers; a gentle opening from the knee, as in our tailored bootcut trousers; a wider flare, as in our tailored flare trousers; a slim, ankle-length line, as in our tapered dress pants; an easy fit, as in our tropical wool trousers; or a slim evening line, as in our velvet skinny trousers. Tell us your preference on the product page, and the test garment stage lets you confirm the leg shape and length on your body before the final cloth is cut.
 
 **Q:** Which fabrics can I choose?  
 **A:** Seasonless pure new wool, warm-weather and Fresco wool for hot climates, tropical wool, sharkskin, melange, linen for wide-leg and straight-leg styles, and cotton velvet for evening. Each product page lists the cloths available, and we can advise on the best choice for your climate and how you plan to wear the trousers.
 
+**Q:** Which trousers are best for hot weather, and which for year-round wear?  
+**A:** For hot weather, choose our straight leg linen trousers or wide leg linen pants. For year-round wear, choose our lined wool trousers or women’s dress pants with back pockets. Each product page lists the cloths available for that style.
+
 **Q:** Can I match my trousers to a jacket for a suit?  
 **A:** Yes. Most tailored jackets can be made in the same cloth as your trousers, so you can build a full pant suit. Browse the Women’s Suits & Blazers collection, choose the matching cloth, and note in your order that you want the pieces to coordinate.
+
+**Q:** Do you make screen-inspired trousers?  
+**A:** Yes. Our 13th Doctor pants are recreated from screen references in teal mohair wool and made to your measurements, like every pair we make.
 
 **Q:** How does the fit work, and is there a guarantee?  
 **A:** Each pair is made to your measurements with no standard sizes, and before we cut your final cloth we send a free test garment so the fit is confirmed on your body. You try them on at home, check the waist, rise, and length, and send any adjustments, which we apply before cutting the final trousers. The test garment is yours to keep.
 
 **Q:** How long does it take, and do you ship worldwide?  
-**A:** Your test garment takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final trousers takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. We ship worldwide by FedEx, DHL, or UPS with full tracking. For a dated event, order with a comfortable margin so there is time for the test garment and any adjustments.
+**A:** Your test garment takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final trousers take 3 to 4 weeks to make and arrive 5 to 10 days after dispatch. We ship worldwide by FedEx, DHL, or UPS with full tracking. For a dated event, order with a comfortable margin so there is time for the test garment and any adjustments.
 
 ## Products
 

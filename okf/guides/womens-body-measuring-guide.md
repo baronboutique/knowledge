@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/womens-body-measuring-guide/
     title: "Women’s Body Measuring Guide"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-19T08:15:36Z
+    last_modified: 2026-11-30T22:10:29Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-10-19T08:15:36Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-17T06:03:28Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-17T06:03:28Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
 ---
 
 # Women’s Body Measuring Guide
@@ -58,6 +58,10 @@ Wrap the measuring tape around your wrist bone, where a watch would sit. Keep th
 
 Measure from the highest point of the shoulder, next to the neck, over the fullest part of the bust, and straight down to your desired garment length. Continue to the desired hem for the garment you are ordering, whether it’s a shirt, jacket, blazer, coat, or full-length coat.
 
+### How to Measure Your Desired Dress Length
+
+Measure from the highest point of the shoulder, next to the neck, over the fullest part of the bust, and straight down to your desired dress hem. Continue measuring to the finished length of the dress you wish to order, whether it’s a mini, knee-length, midi, maxi, or floor-length dress.
+
 ### How to Measure Your Neck Circumference
 
 Measure around the base of your neck where a collar would sit, keeping the tape level with room for one finger.
@@ -84,7 +88,7 @@ Measure around the fullest part of your upper thigh, keeping the tape snug with 
 
 ### How to Measure Your Trouser Leg Opening – Hem Width
 
-Measure around your ankle or the width of the trouser hem on a well-fitting pair of pants (flat, across x2).
+Measure around your ankle as shown, keeping the tape level with room for one finger.
 
 ### How to Measure Your Desired Trouser Length
 
@@ -93,6 +97,10 @@ Measure from the top of your waistband down the outside of your leg to the point
 ### How to Measure Your Desired Trouser Inseam
 
 Measure from the highest point of the crotch down the inside of your leg to **the same hem point used for the trouser length measurement.**
+
+### How to Measure Your Desired Skirt Length
+
+Measure from your waist where you normally wear the waistband of your pants or skirts, down to your desired hem.
 
 ---
 

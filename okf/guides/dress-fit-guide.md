@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/dress-fit-guide/
     title: "Dress Fit Guide"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-09-27T13:07:55Z
+    last_modified: 2026-11-30T05:40:15Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-09-27T13:07:56Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-17T06:03:28Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-17T06:03:28Z }
+  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
 ---
 
 # Dress Fit Guide

@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/womens-skirt-fit-guide/
     title: "Skirt Fit Guide"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-09-20T13:37:52Z
+    last_modified: 2026-11-30T05:40:15Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-09-20T13:37:52Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-17T06:03:28Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-17T06:03:28Z }
+  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
 ---
 
 # Skirt Fit Guide

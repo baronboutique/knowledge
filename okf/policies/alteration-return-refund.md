@@ -9,14 +9,14 @@ sources:
     resource: https://baronboutique.com/alteration-return-refund/
     title: "Alteration, Return & Refund Policy"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-08-17T20:18:39Z
+    last_modified: 2026-11-30T06:34:48Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
 ---
 
 # Alteration, Return, and Refund
@@ -80,7 +80,7 @@ In these cases, you may choose either a full refund or a replacement garment at 
 
 We offer a complimentary try-on garment service to help perfect the fit and measurements of your final garment before it is made. Shipping for both the test garment and the final garment is included in the flat-rate shipping fee.
 
-You are not required to return the test garment. Please visit our [How It Works](https://baronboutique.com/staging/how-it-works/) page for a full explanation of the ordering process.
+You are not required to return the test garment. Please visit our [How It Works](https://baronboutique.com/how-it-works/) page for a full explanation of the ordering process.
 
 ## 6. Alterations
 
@@ -96,7 +96,7 @@ If your final garment requires minor fit adjustments, you are welcome to visit a
 | Shirt | USD $10 |
 | Vest | USD $10 |
 
-To claim reimbursement, please submit the completed [Alterations Form](https://baronboutique.com/staging/wp-content/uploads/2020/07/AlterationsForm.jpg) along with your tailor’s receipt to [customerservice@baronboutique.com](mailto:customerservice@baronboutique.com).
+To claim reimbursement, please submit the completed [Alterations Form](https://baronboutique.com/wp-content/uploads/2020/07/AlterationsForm.jpg) along with your tailor’s receipt to [customerservice@baronboutique.com](mailto:customerservice@baronboutique.com).
 
 Please note: garments that have been altered locally are exempt from the ‘unaltered condition’ requirement for alteration reimbursement claims, but are not eligible for return or refund.
 

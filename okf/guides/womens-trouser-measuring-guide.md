@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/womens-trouser-measuring-guide/
     title: "Women’s Trouser Measuring Guide"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-09-20T12:59:24Z
+    last_modified: 2026-11-30T05:40:16Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-09-20T12:59:25Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-17T06:03:28Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-17T06:03:28Z }
+  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
+generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
 ---
 
 # Women’s Trouser Measuring Guide
@@ -48,7 +48,7 @@ Measure around the fullest part of your upper thigh, keeping the tape snug with 
 
 ### How to Measure Your Trouser Leg Opening – Hem Width
 
-Measure around your ankle or the width of the trouser hem on a well-fitting pair of pants (flat, across x2).
+Measure around your ankle as shown, keeping the tape level with room for one finger.
 
 ### How to Measure Your Desired Trouser Length
 
