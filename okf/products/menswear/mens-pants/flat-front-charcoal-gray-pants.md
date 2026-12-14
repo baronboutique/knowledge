@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Men's Charcoal Gray Dress Pants in High-Twist Wool
@@ -282,7 +282,7 @@ Yes, the test trouser is free and yours to keep. It takes 3 to 4 weeks to make a
 
 - Men › Pants
 
-**Related terms:** charcoal dress trousers, gray office slacks, interview trousers, year round dress pants, custom formal pants, formal charcoal trousers
+**Related terms:** charcoal dress trousers, gray office slacks, interview trousers, year round dress pants, custom formal pants, formal charcoal trousers, charcoal trousers, charcoal grey pants
 
 ## Related
 

@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Neo Leather Trench Coat Matrix 2
@@ -88,7 +88,7 @@ Your purchase of a Matrix 2 Neo leather trench coat includes a complimentary tes
 
 - Screen Inspired › Cyberpunk Trench Coats
 
-**Related terms:** leather Neo coat, Matrix leather duster, full length leather trench, matrix leather trench coat, trinity matrix trench coat
+**Related terms:** leather Neo coat, Matrix leather duster, full length leather trench, matrix leather trench coat, trinity matrix trench coat, matrix trench coat
 
 ## Related
 

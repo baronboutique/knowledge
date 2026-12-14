@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-09T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-09T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Victorian Detective
@@ -80,7 +81,7 @@ Your finished piece ships by FedEx, DHL, or UPS with full tracking, Your test ga
 - [John Watson Black Shooting Jacket BBC Sherlock Holmes](../../products/screen-inspired/victorian-detective/bbc-sherlock-watson-shooting-jacket.md)
 - [Sherlock Holmes Coat (2009 film)](../../products/menswear/mens-coats-and-overcoats/sherlock-holmes-frock-coat.md)
 
-**Related terms:** Sherlock Holmes coat, Victorian detective costume, Watson jacket, Baker Street style, period detective coats
+**Related terms:** Sherlock Holmes coat, Victorian detective costume, Watson jacket, Baker Street style, period detective coats, detective jacket
 
 ## Related
 

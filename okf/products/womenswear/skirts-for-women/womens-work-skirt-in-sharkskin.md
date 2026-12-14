@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's High-Waisted Pencil Skirt in Sharkskin Wool, Custom Made
@@ -84,7 +84,7 @@ This is one of the most common corrections on a pencil skirt. Two women with the
 1
 
 **Choose your cloth and lining, then enter your measurements**  
- Pick the sharkskin color and the satin lining in the selector, then enter your measurements on the product page with the length you want. A taller waistband, pockets or any other change goes in the comment box of the measurement form.
+ Pick the sharkskin color and the satin lining in the selector, then enter your measurements, with the length you want, on the product page or after checkout. A taller waistband, pockets or any other change goes in the comment box of the measurement form.
 
 2
 
@@ -151,7 +151,7 @@ The Details
 | Hidden center back zipper | Keeps the front and sides clean and smooth. |
 | Center back vent | Lets you walk and climb stairs in a knee-length skirt without hitching it up. |
 | Fully lined in satin | The lining, chosen in the selector, lets the wool slide over tights and stops it clinging when you sit. |
-| No pockets | Pockets add bulk at the hip in a fitted skirt. If you want them, ask in the comment box, or see our **[pocketed pencil skirt](https://baronboutique.com/womens-mock-pocket-work-skirt/)**. |
+| No pockets | Pockets add bulk at the hip in a fitted skirt. If you want them, ask in the comment box, or see our **[pocketed pencil skirt](https://baronboutique.com/womens-knee-length-skirt-with-pockets/)**. |
 | Finishing | The button is hand-stitched and reinforced, with a hand-finished buttonhole; ample seam allowances leave room for future alterations. |
 
 For a pencil skirt with a pleat at the hem instead of a vent, see our **[kick pleat pencil skirt](https://baronboutique.com/womens-kick-pleat-smart-skirt/)**.

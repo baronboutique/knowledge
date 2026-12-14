@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Men's Pure New Wool Suit, Custom Made in Super 160s VBC Wool
@@ -143,7 +143,7 @@ Your finished suit ships by trackable courier. Delivery is 5 to 10 days after di
 | Sleeve cuff | 4 buttons, vented, kissing-button stance |
 | Buttons | Hand-stitched and reinforced |
 | Buttonholes | Hand-finished |
-| Measurements | Entered on this product page |
+| Measurements | Entered on this product page when you order, or sent after checkout |
 | Care | Dry clean only |
 
 ### The Trousers
@@ -202,7 +202,7 @@ The Super number refers to the fineness of the wool yarn. The higher the number,
 
 ### How does the free test suit work?
 
-When you place your order, you enter your measurements on this product page. We build a complete test suit – jacket and trousers – in an inexpensive cotton fabric to those measurements and ship it to you by trackable courier. You try it on at home, check the chest, shoulders, waist, seat, and trouser break, and tell us anything that needs adjusting. We update your pattern and then cut your final suit in the Super 160s VBC wool. The test suit is yours to keep at no extra charge. This is how we guarantee fit for customers ordering from the USA, UK, Australia, Germany, Singapore, or anywhere else in the world.
+You enter your measurements on this product page when you order, or send them after checkout. We build a complete test suit – jacket and trousers – in an inexpensive cotton fabric to those measurements and ship it to you by trackable courier. You try it on at home, check the chest, shoulders, waist, seat, and trouser break, and tell us anything that needs adjusting. We update your pattern and then cut your final suit in the Super 160s VBC wool. The test suit is yours to keep at no extra charge. This is how we guarantee fit for customers ordering from the USA, UK, Australia, Germany, Singapore, or anywhere else in the world.
 
 ### What colors are available and which should I choose?
 

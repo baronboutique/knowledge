@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # James Bond Skyfall Grey Suit
@@ -114,7 +114,7 @@ Dry-clean.
 
 - Screen Inspired › Spy Tailoring
 
-**Related terms:** Bond Skyfall gray suit, Daniel Craig sharkskin suit, 007 arrival suit, Skyfall suit
+**Related terms:** Bond Skyfall gray suit, Daniel Craig sharkskin suit, 007 arrival suit, Skyfall suit, james bond grey suit
 
 ## Related
 

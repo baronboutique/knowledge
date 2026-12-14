@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-21T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-21T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Wedding Suits
@@ -86,7 +87,7 @@ Every adjustment is applied, then your piece is hand-tailored in your chosen clo
 - [Women's White Pinstripe Double-Breasted Suit in Cream Merino Wool](../../products/womenswear/womens-off-white-pinstripe-double-breasted-suit.md)
 - [Women's Wool and Silk Blend Suit, Three-Button Jacket](../../products/womenswear/wedding-suits-for-women/boutique-tailored-silk-and-wool-suit.md)
 
-**Related terms:** bridal pant suit, women's wedding suits, modern bride suit, courthouse wedding outfit, tailored bridal separates, womens bridal suits, women's evening suits for weddings
+**Related terms:** bridal pant suit, women's wedding suits, modern bride suit, courthouse wedding outfit, tailored bridal separates, womens bridal suits, women's evening suits for weddings, wedding suits for women, bridal suit
 
 ## Related
 

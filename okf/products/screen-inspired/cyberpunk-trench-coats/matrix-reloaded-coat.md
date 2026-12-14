@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Matrix Reloaded Inspired Neo Coat in Black Wool, Custom Made
@@ -359,7 +359,7 @@ There’s no other word to use except, the “ One” This coat is tailored perf
 - Screen Inspired › Cyberpunk Trench Coats
 - Men › Wedding Suits › Destination Wedding Suits
 
-**Related terms:** Neo trench coat, Matrix priest coat, Keanu Reeves coat, cyberpunk long coat, duster coat, Matrix jacket, matrix coat, neo jacket, neo outfit
+**Related terms:** Neo trench coat, Matrix priest coat, Keanu Reeves coat, cyberpunk long coat, duster coat, Matrix jacket, matrix coat, neo jacket, neo outfit, matrix neo outfit, neo costume, neo outfit matrix, neo matrix coat, neo cosplay, neo matrix jacket
 
 ## Related
 

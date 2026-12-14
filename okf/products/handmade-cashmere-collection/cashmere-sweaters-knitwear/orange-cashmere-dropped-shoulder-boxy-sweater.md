@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-10-20T08:10:03Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Orange Cashmere Dropped Shoulder Sweater
@@ -252,7 +252,7 @@ Yes, because it is made in standard sizes, you can return it within 30 days of d
 - Handcrafted Cashmere › Cashmere Sweaters & Knitwear
 - Women › Sweaters
 
-**Related terms:** oversized orange jumper, slouchy cashmere pullover, relaxed fit knit sweater, ember orange knitwear, orange cashmere sweater, orange sweater women
+**Related terms:** oversized orange jumper, slouchy cashmere pullover, relaxed fit knit sweater, ember orange knitwear, orange cashmere sweater, orange sweater women, womens orange sweater
 
 ## Related
 

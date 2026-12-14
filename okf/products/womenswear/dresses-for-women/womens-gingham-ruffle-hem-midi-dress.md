@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's Gingham Ruffle Hem Midi Dress in Cotton Poplin
@@ -230,7 +230,7 @@ Yes, the tie belt is removable. Tied, it marks the waist; without it, the dress 
 
 ### Can I add sleeves or pockets?
 
-Yes. Add the request to the comment box of the measurement form as you order, or send it by email with your order number. Short sleeves, cap sleeves and side seam pockets can all be added to this pattern.
+Yes. Add the request to the comment box of the measurement form, or send it by email with your order number. Short sleeves, cap sleeves and side seam pockets can all be added to this pattern.
 
 ### Can I see the gingham before I order?
 

@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Cary Grant North By Northwest Inspired Suit
@@ -103,7 +103,7 @@ How It Works
 
 2
 
-**Enter your measurements at checkout.** Everything is done on the product page. A guide walks you through each measurement. If you are ordering as a gift using an existing suit as reference, submit those measurements marked as ready.
+**Enter your measurements on the product page, or send them after checkout.** Everything is done on the product page. A guide walks you through each measurement. If you are ordering as a gift using an existing suit as reference, submit those measurements marked as ready.
 
 3
 
@@ -216,7 +216,7 @@ Yes. Submit the measurements marked as ready — for example, chest 42″ (ready
 
 ### I’m allergic to wool. Is there anything you can do?
 
-Yes. We can extend the lining to the full length of the trouser leg, front and back, at no extra charge. Note it in the comment box on the measurement page at checkout, or email us with your order number.
+Yes. We can extend the lining to the full length of the trouser leg, front and back, at no extra charge. Note it in the comment box of the measurement form, or email us with your order number.
 
 ### How long will this take?
 

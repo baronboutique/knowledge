@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # 12th Doctor Maroon Red Velvet Coat
@@ -47,7 +47,7 @@ Experience superior craftsmanship with a full hand-basted canvas front, ensuring
 
 #### Color Choices & Styling
 
-Available in 6 rich colors including signature maroon, black, blue, green, light green, and navy. This maroon velvet coat layers nicely over a [silk blazer](https://baronboutique.com/dupioni-silk-blazer).
+Available in 6 rich colors including signature maroon, black, blue, green, light green, and navy. This maroon velvet coat layers nicely over a [silk blazer](https://baronboutique.com/dupioni-silk-blazer/).
 
 #### Free Twelfth Doctor Red Velvet Style Test Coat
 

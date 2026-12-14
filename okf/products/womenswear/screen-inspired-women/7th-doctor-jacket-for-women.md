@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's 7th Doctor Inspired Utility Jacket in Stone Wool Gabardine
@@ -74,7 +74,7 @@ Pockets change how a jacket hangs. Four flap pockets with something in them pull
 1
 
 **Choose the gabardine and the lining, then enter your measurements**  
- Pick the cloth and the satin lining in the selector and enter your measurements on the product page. Any change, such as a second front button or no chest pockets, goes in the comment box of the measurement form.
+ Pick the cloth and the satin lining in the selector and enter your measurements on the product page, or send them after checkout. Any change, such as a second front button or no chest pockets, goes in the comment box of the measurement form.
 
 2
 

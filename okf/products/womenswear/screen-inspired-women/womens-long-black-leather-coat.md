@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's Long Black Leather Coat, Fitted Princess-Seam Full-Grain Cow Nappa
@@ -66,7 +66,7 @@ Women most often ask us to adjust the bust and the waist position, and to set th
 1
 
 **Choose the leather and lining, then enter your measurements**  
- Pick cow nappa or lambskin and a lining in the selector, then enter your measurements and height on the product page, with the length you want. Any style change goes in the comment box of the measurement form.
+ Pick cow nappa or lambskin and a lining in the selector, then enter your measurements, height and the length you want on the product page or after checkout. Any style change goes in the comment box of the measurement form.
 
 2
 

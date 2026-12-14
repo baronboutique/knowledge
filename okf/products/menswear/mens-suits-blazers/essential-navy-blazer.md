@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # The Essential Navy Blazer
@@ -41,7 +41,7 @@ The essential navy blazer is the most indispensable garment in a gentleman’s w
 
 #### The Architecture of the Mens Navy Blue Blazer
 
-The blazer is built upon a full, hand-basted canvas front, an unseen architecture that ensures a flawless silhouette. Its character can be defined by the choice of buttons—from the quiet, natural integrity of hand-carved horn to the classic, declarative statement of gilt. It is the definitive anchor for a pair of classic [grey trousers](https://baronboutique.com/mens-pure-new-wool-gray-suit-pants).
+The blazer is built upon a full, hand-basted canvas front, an unseen architecture that ensures a flawless silhouette. Its character can be defined by the choice of buttons—from the quiet, natural integrity of hand-carved horn to the classic, declarative statement of gilt. It is the definitive anchor for a pair of classic [grey trousers](https://baronboutique.com/mens-pure-new-wool-gray-suit-pants/).
 
 #### A Personal Commission
 

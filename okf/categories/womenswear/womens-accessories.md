@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-09T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-09T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
 ---
 
 # Accessories
@@ -29,7 +30,7 @@ A scarf is the fastest way to transform an outfit, and a real cashmere scarf is 
 
 Find your accessory
 - Handwoven Cashmere Scarves & Shawls: Pure color, handwoven. The [Emerald Green](https://baronboutique.com/emerald-green-handwoven-cashmere-scarf-shawl/), [Indigo Blue](https://baronboutique.com/indigo-blue-handwoven-cashmere-scarf-shawl/),…
-- Printed & Patterned Cashmere: Pattern that gets noticed. The [Sunflower Embroidered](https://baronboutique.com/baby-blue-sunflower-embroidered-cashmere-scarf/), [Leopard Print](https://baronboutique.com/leopard-print-cashmere-scarf/),…
+- Printed & Patterned Cashmere: Pattern that gets noticed. The [Sunflower Embroidered](https://baronboutique.com/baby-blue-sunflower-embroidered-cashmere-shawl/), [Leopard Print](https://baronboutique.com/leopard-print-cashmere-scarf/),…
 - Hand-Felted Cashmere Wraps: Dense, warm, and luxurious. The hand-felted cashmere scarf-wraps in [red](https://baronboutique.com/hand-knitted-red-cashmere-scarf-wrap/), [grey](https://baronboutique.com/hand-knitted-grey-cashmere-scarf-wrap/),…
 - Featherlight & Wedding Wraps: Weightless warmth for travel and occasion. The [Featherlight Cashmere Scarf](https://baronboutique.com/womens-featherlight-cashmere-scarf/) and the…
 - Silk Neck Scarves & Ties: Pure silk, hand-finished. The [Silk Neck & Head Scarf](https://baronboutique.com/womens-silk-neck-scarf-head-shoulders-wrap/), plus handmade [silk neckties](https://baronboutique.com/two-face-silk-neckties-handmade/),…

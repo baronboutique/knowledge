@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Keanu Reeves Trench Coat The Matrix Revolutions
@@ -45,7 +45,7 @@ This is the uniform of The One. A faithful recreation of Neo’s iconic trench c
 
 #### Iconic Design & Fluid Movement
 
-A hand-basted full canvas front provides flawless structure. The dramatic, pleated hem isn’t just for style—it allows for the fluid, unrestricted movement worthy of Neo himself. Sleek hacking pockets maintain the coat’s clean, formidable lines. Available in 7 colors, it layers perfectly over a [sharp, dark suit](https://baronboutique.com/never-the-sinner-suit).
+A hand-basted full canvas front provides flawless structure. The dramatic, pleated hem isn’t just for style—it allows for the fluid, unrestricted movement worthy of Neo himself. Sleek hacking pockets maintain the coat’s clean, formidable lines. Available in 7 colors, it layers perfectly over a [sharp, dark suit](https://baronboutique.com/never-the-sinner-suit/).
 
 #### A Fit of Digital Precision
 

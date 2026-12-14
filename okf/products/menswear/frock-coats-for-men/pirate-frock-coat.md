@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-10-06T10:47:50Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Pirate Frock Coat in Velvet, Custom Made
@@ -169,7 +169,7 @@ Full Construction Detail
 | Lining | Fully lined in acetate, 35 color options |
 | Velvet colors | 9 options: black, navy, burgundy, blue, green, light green, maroon, red, black crushed velvet |
 | Care | Dry clean |
-| Measurements | Entered on the product page at time of order |
+| Measurements | Entered on the product page when you order, or sent after checkout |
 | Price | $739, does not vary by color |
 
 ---
@@ -243,7 +243,7 @@ Every coat is made to your measurements. There are no standard sizes, no S/M/L s
 
 ### How do I measure myself for a frock coat, and which measurement matters most?
 
-The chest measurement is the most important for a frock coat: the princess seam back and fitted silhouette of this coat are built around the chest, and a coat that is even slightly off in the chest will pull or gap across the front. You enter all measurements directly on the product page at time of order, with a guide field for each. The free test coat then confirms the fit in person before the velvet is cut — if the chest or shoulder needs adjustment, we correct it in the pattern before making the final coat.
+The chest measurement is the most important for a frock coat: the princess seam back and fitted silhouette of this coat are built around the chest, and a coat that is even slightly off in the chest will pull or gap across the front. You enter all measurements on the product page when you order, or after checkout through the link we email you, with a guide field for each. The free test coat then confirms the fit in person before the velvet is cut — if the chest or shoulder needs adjustment, we correct it in the pattern before making the final coat.
 
 ### Can a velvet pirate frock coat be worn to a formal wedding, or does it only work for themed events?
 

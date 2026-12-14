@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-13T21:24:41Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-13T21:24:41Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Spy Tailoring
@@ -91,7 +92,7 @@ Try on the test garment and note anything that needs adjusting — jacket length
 - [Mens Fitted Peacoat Black Quantum Of Solace Ending](../../products/menswear/quantum-of-solace-peacoat.md)
 - [Silk Nehru Jacket James Bond Dr. No](../../products/screen-inspired/spy-tailoring/dr-no-silk-jacket.md)
 
-**Related terms:** James Bond suits, 007 style clothing, Daniel Craig suit replica, Bond coat, spy movie outfits, james bond linen suit
+**Related terms:** James Bond suits, 007 style clothing, Daniel Craig suit replica, Bond coat, spy movie outfits, james bond linen suit, james bond suit, james bond outfits, james bond replica clothing, james bond replica jacket
 
 ## Related
 

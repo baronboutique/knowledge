@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Men's Sharkskin Dress Pants in Worsted Wool
@@ -248,7 +248,7 @@ A white or light blue shirt, with dark brown shoes in daytime or black shoes in 
 
 ### Can I have pleats?
 
-Yes, front pleats are available on request. They add a little room at the hip and a softer drape. Write it in the comment box on the measurement form when you order.
+Yes, front pleats are available on request. They add a little room at the hip and a softer drape. Write it in the comment box on the measurement form.
 
 ### How do I care for sharkskin trousers?
 

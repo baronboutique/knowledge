@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-09-27T09:28:03Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # How It Works — Ordering Process
@@ -50,7 +50,7 @@ Rush service is available upon request at no additional cost, subject to product
 ## Questions & Answers
 
 **Q:** Do I need to visit a tailor or attend a fitting?  
-**A:** No. The whole process is done remotely. You take your own measurements at home, enter them on the product page, and the fitting stage happens through the test garment and the photographs you send us. There is no appointment, no showroom visit, and no travel. This is how we tailor for customers in countries we have never set foot in.
+**A:** No. The whole process is done remotely. You take your own measurements at home, enter them on the product page or after checkout, and the fitting stage happens through the test garment and the photographs you send us. There is no appointment, no showroom visit, and no travel. This is how we tailor for customers in countries we have never set foot in.
 
 **Q:** Is the test garment free?  
 **A:** Yes. The test garment is included with every bespoke tailored order at no extra charge. It is made in plain cotton, shipped to you, and it is yours to keep. You do not send it back, and your flat shipping fee already covers both its delivery and the delivery of your final garment.

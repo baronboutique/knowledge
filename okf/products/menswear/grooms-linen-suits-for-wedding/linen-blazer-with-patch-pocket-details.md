@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Cotton Linen Blazer Mens Patch Pocket Jacket
@@ -41,7 +41,7 @@ The cotton and linen blazer is an exercise in sartorial engineering, a garment d
 
 #### The Architecture of the Cotton Linen Blazer Mens
 
-The blazer’s character is defined by its relaxed, yet considered details. Classic patch pockets lend it a touch of sporting heritage, while a full, hand-basted canvas front ensures a flawless silhouette. Hand-carved horn buttons provide a point of quiet, natural integrity. It is the definitive sartorial anchor, pairing with fine [dress pants](https://baronboutique.com/menswear/mens-pants) or casual chinos with equal authority.
+The blazer’s character is defined by its relaxed, yet considered details. Classic patch pockets lend it a touch of sporting heritage, while a full, hand-basted canvas front ensures a flawless silhouette. Hand-carved horn buttons provide a point of quiet, natural integrity. It is the definitive sartorial anchor, pairing with fine [dress pants](https://baronboutique.com/menswear/mens-pants/) or casual chinos with equal authority.
 
 #### A Personal Commission
 

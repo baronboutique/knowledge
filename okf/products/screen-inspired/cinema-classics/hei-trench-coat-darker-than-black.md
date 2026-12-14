@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Hei Trench Coat from Darker Than Black, Custom Made in Wool
@@ -73,7 +73,7 @@ Available in 14 colors. The default and most screen-accurate choice is black. Al
 | Buttons | Hand-made cloth-covered buttons, stitched and reinforced by hand |
 | Buttonholes | Hand-finished |
 | Fit options | Slim, Standard, Relaxed, or Athletic – specified in the measurement form |
-| Measurements | Entered on this product page |
+| Measurements | Entered on this product page when you order, or sent after checkout |
 | Care | Dry clean only |
 
 ## Who This Coat Is For
@@ -179,7 +179,7 @@ Three options: slim fit (close to the body, contemporary), standard fit (classic
 
 ### How does the free test coat work?
 
-When you place your order, you enter your measurements on this product page. We build a complete test coat in an inexpensive cotton fabric to those measurements and ship it to you by trackable courier. You try it on, check the fit across the shoulders, chest, and length, and tell us anything that needs adjusting. We update your pattern and then cut your final coat in the Super 140s wool. The test coat is yours to keep at no extra charge. This is how we guarantee fit for customers ordering from anywhere in the world.
+You enter your measurements on this product page when you order, or send them after checkout. We build a complete test coat in an inexpensive cotton fabric to those measurements and ship it to you by trackable courier. You try it on, check the fit across the shoulders, chest, and length, and tell us anything that needs adjusting. We update your pattern and then cut your final coat in the Super 140s wool. The test coat is yours to keep at no extra charge. This is how we guarantee fit for customers ordering from anywhere in the world.
 
 ### Is this coat good for everyday wear, not just cosplay?
 

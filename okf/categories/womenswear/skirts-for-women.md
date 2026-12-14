@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-02T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-11-02T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Skirts
@@ -28,7 +29,7 @@ Tailored Work Skirts and Pencil Skirts, Cut to Your Waist
 A pencil skirt lives or dies on three measurements: the waist, the hip, and the length. Off-the-rack gets at most one of them right, which is why every skirt here is made to your exact measurements in real cloth. The collection is built for real working wardrobes, sharp black pencil skirts for the office, pinstripe and stripe skirts, midi lengths, and performance wool skirts that keep their shape from the first meeting to the last. Choose your cloth, color, length, and details, and pair any skirt with a matching blazer to build a skirt suit. Made to your measurements, from $229.
 
 Find your skirt
-- Black Work Skirts: The office staple, done properly. The [Essential Black Work Skirt](https://baronboutique.com/womens-essential-black-skirt/), the [Pocketed Pencil Skirt](https://baronboutique.com/womens-mock-pocket-work-skirt/), and the …
+- Black Work Skirts: The office staple, done properly. The [Essential Black Work Skirt](https://baronboutique.com/womens-essential-black-skirt/), the [Pocketed Pencil Skirt](https://baronboutique.com/womens-knee-length-skirt-with-pockets/), …
 - Pinstripe & Stripe Skirts: Quiet pattern with real authority. The [Pinstripe Pencil Skirt](https://baronboutique.com/womens-essential-stripe-skirt/) and the [Piped-Trim Pencil Skirt](https://baronboutique.com/womens-white-trim-pencil-skirt/), made…
 - Seasonless & Performance Skirts: Built to hold their line all day. The [Seasonless Midi Pencil Skirt](https://baronboutique.com/womens-seasonless-pure-new-wool-skirt/), the…
 - Detail-Led Skirts: A little movement, still tailored. The [Kick Pleat Pencil Skirt](https://baronboutique.com/womens-kick-pleat-smart-skirt/), made to your measurements for ease of walking without losing the line. From $229.
@@ -82,7 +83,7 @@ Every adjustment is applied, then your skirt is cut and hand-tailored in your ch
 - [Women's Navy Pinstripe Pencil Skirt in Merino and Cashmere](../../products/womenswear/skirts-for-women/womens-essential-stripe-skirt.md)
 - [Women's Office Pencil Skirt in Vitale Barberis Canonico Wool](../../products/womenswear/skirts-for-women/womens-wool-breeze-skirt.md)
 
-**Related terms:** tailored pencil skirts, custom skirts online, office skirts, made to measure skirt, wool skirts for work
+**Related terms:** tailored pencil skirts, custom skirts online, office skirts, made to measure skirt, wool skirts for work, tailored skirt
 
 ## Related
 

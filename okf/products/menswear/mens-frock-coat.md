@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-10-06T10:45:13Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Western Frock Coat in Wool, Custom Made
@@ -170,7 +170,7 @@ Full Construction Detail
 | Lining | Fully lined in acetate, 30+ lining colors |
 | Wool colors | 10 options: dark grey, charcoal, black, burgundy, camel, blue, chocolate brown, red, grey, light grey |
 | Care | Dry clean |
-| Measurements | Entered on the product page at time of order |
+| Measurements | Entered on the product page when you order, or sent after checkout |
 | Price | $699, does not vary by color |
 
 ---
@@ -236,7 +236,7 @@ A frock coat is a knee-length tailored coat with a waist seam that creates a two
 
 ### Is this coat made to my measurements or does it come in standard sizes?
 
-Every western frock coat is made to your measurements. There are no standard sizes, no S/M/L stock, and no pre-made coats waiting to ship. The pattern is cut from your numbers, which matters for a frock coat more than most garments because the coat length, waist seam position, and skirt flare are all set at the cutting stage and cannot be adjusted afterward. You enter your measurements on the product page at time of order, and a free test coat confirms fit before the final wool is cut.
+Every western frock coat is made to your measurements. There are no standard sizes, no S/M/L stock, and no pre-made coats waiting to ship. The pattern is cut from your numbers, which matters for a frock coat more than most garments because the coat length, waist seam position, and skirt flare are all set at the cutting stage and cannot be adjusted afterward. You enter your measurements on the product page when you order, or send them after checkout, and a free test coat confirms fit before the final wool is cut.
 
 ### What colors are available?
 
@@ -252,7 +252,7 @@ Your test coat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatc
 - Men › Coats & Overcoats
 - Men › Frock Coats
 
-**Related terms:** classic frock coat, Victorian gentleman coat, wool dress coat, wedding frock coat, western frock coat
+**Related terms:** classic frock coat, Victorian gentleman coat, wool dress coat, wedding frock coat, western frock coat, frock coat
 
 ## Related
 

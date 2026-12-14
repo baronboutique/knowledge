@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
 ---
 
 # Mens Aviator Silk Neck Scarf 75 Inches Long 100% Satin Silk 60+ Colors
@@ -40,7 +40,7 @@ The silk neck scarf is an artifact of pure, nonchalant elegance. It is a deliber
 
 ## A Study in Versatility
 
-The generous 75-inch length is the key to its versatility. Worn looped once inside the collar of a fine shirt, it offers a touch of rakish charm. Tucked into the neck of a leather jacket, it provides a functional barrier against the elements. Draped artfully with a tailored [suit or blazer](https://baronboutique.com/menswear/mens-suits-blazers), it serves as a sophisticated alternative to a traditional tie.
+The generous 75-inch length is the key to its versatility. Worn looped once inside the collar of a fine shirt, it offers a touch of rakish charm. Tucked into the neck of a leather jacket, it provides a functional barrier against the elements. Draped artfully with a tailored [suit or blazer](https://baronboutique.com/menswear/mens-suits-blazers/), it serves as a sophisticated alternative to a traditional tie.
 
 ## A Personal Palette
 

@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Men's Long Black Leather Coat, Wide Peak Lapel Full-Grain Cow Nappa
@@ -104,7 +104,7 @@ How It Works
 
 2
 
-**Enter your measurements at checkout.** All measurements go directly into the product page. A guide walks you through each one. Note your preferred coat length if you want it adjusted from the standard mid-calf.
+**Enter your measurements on the product page, or send them after checkout.** All measurements go directly into the product page, or into the private link we email you after checkout. A guide walks you through each one. Note your preferred coat length if you want it adjusted from the standard mid-calf.
 
 3
 
@@ -143,7 +143,7 @@ Full Spec
 | Lining | Black acetate (default); 33 lining colors available |
 | Seam allowances | Ample, for future alteration |
 | Care | Dry clean only |
-| Measurements | Entered at checkout on the product page |
+| Measurements | Entered on the product page when you order, or sent after checkout |
 | Test coat | Included; cotton; ships before final coat; yours to keep |
 
 ---
@@ -199,7 +199,7 @@ Yes. Dark Brown Lambskin and Black Lambskin are available as alternatives to the
 
 ### Can I specify a custom coat length?
 
-Yes. Note your preferred coat length in the measurement section at checkout. The test coat process gives you the opportunity to check the length on your body before any leather is cut. If it needs adjusting, we correct it before final production.
+Yes. Note your preferred coat length in the measurement form, on the product page or after checkout. The test coat process gives you the opportunity to check the length on your body before any leather is cut. If it needs adjusting, we correct it before final production.
 
 ### How long does production take?
 

@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-09-22T18:48:54Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Women's Pinstripe Suit, Custom Made in Merino-Cashmere Blend
@@ -255,7 +255,7 @@ Brush it after wearing, hang it on a shaped hanger and dry clean rarely. Pressin
 
 - Women › Suits & Blazers
 
-**Related terms:** pinstripe trouser suit for women, banker stripe pantsuit, power suit with stripes, boardroom suit for her, custom striped suit ladies, pinstripe suit women, women's pinstripe suit, womens pinstripe suit, pinstripe suit for women
+**Related terms:** pinstripe trouser suit for women, banker stripe pantsuit, power suit with stripes, boardroom suit for her, custom striped suit ladies, pinstripe suit women, women's pinstripe suit, womens pinstripe suit, pinstripe suit for women, pinstripe suit womens
 
 ## Related
 

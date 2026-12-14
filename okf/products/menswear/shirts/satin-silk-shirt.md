@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Men's Satin Silk Shirt in 100% Natural Silk, Custom Made
@@ -141,7 +141,7 @@ Back
 
 Box pleat from the yoke to the hem. Design preview sent to the client.
 
-Customizations are ordered the usual way: write the changes in the comment box on the measurement page when you order. We confirm the details, and any extra charge, by email. French cuffs, a different collar or a single chest pocket are requested the same way, and the box pleat gives extra room across the back, which suits a relaxed fit.
+Customizations are ordered the usual way: write the changes in the comment box on the measurement page. We confirm the details, and any extra charge, by email. French cuffs, a different collar or a single chest pocket are requested the same way, and the box pleat gives extra room across the back, which suits a relaxed fit.
 
 ---
 

@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-09-11T09:46:43Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Joker Inspired 2019 Staircase Villain Burgundy Melton Wool Three-Piece Suit
@@ -106,7 +106,7 @@ How It Works
 1
 
 **Enter your measurements**  
- You fill in your measurements directly on the product page, chest, waist, seat, shoulders, sleeve length, trouser inseam. No emails, no back-and-forth. Just the numbers.
+ You fill in your measurements, chest, waist, seat, shoulders, sleeve length, trouser inseam, on the product page or after checkout. No emails, no back-and-forth. Just the numbers.
 
 2
 

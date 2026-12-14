@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-14T17:40:43Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-14T17:40:43Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Linen Wedding Suits
@@ -104,7 +105,7 @@ Every adjustment is applied, then your suit is cut in your chosen linen and colo
 - [The Linen Ceremonial Suit](../../../products/menswear/grooms-linen-suits-for-wedding/wedding-party-linen-suit.md)
 - [White Linen Suit With Vest, Custom Made Three-Piece in 18 Colors](../../../products/menswear/grooms-linen-suits-for-wedding/white-linen-suit-with-vest.md)
 
-**Related terms:** linen wedding suit for groom, beach wedding suit, summer groom linen suit, linen frock coat wedding, mens linen suits for weddings, mens linen suit wedding, linen suit wedding
+**Related terms:** linen wedding suit for groom, beach wedding suit, summer groom linen suit, linen frock coat wedding, mens linen suits for weddings, mens linen suit wedding, linen suit wedding, groom linen suit wedding
 
 ## Related
 

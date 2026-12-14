@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's Black Pencil Skirt for Work in Fresco Wool
@@ -210,7 +210,7 @@ So the line from waist to hip stays smooth under a tucked top, with no band or b
 
 ### Can I change the length, add pockets or close the vent?
 
-Yes. Write the change in the comment box on the measurement form when you order, or email us with your order number, and we include it in the pattern. The test skirt shows the change before the final skirt is made.
+Yes. Write the change in the comment box on the measurement form, or email us with your order number, and we include it in the pattern. The test skirt shows the change before the final skirt is made.
 
 ### Is the test skirt really free?
 
@@ -236,7 +236,7 @@ Being between sizes is the usual reason clients come to us. There is no size cha
 
 - Women › Skirts
 
-**Related terms:** essential black skirt, capsule wardrobe skirt, black office skirt, black work skirts, black skirt for work
+**Related terms:** essential black skirt, capsule wardrobe skirt, black office skirt, black work skirts, black skirt for work, black work skirt
 
 ## Related
 

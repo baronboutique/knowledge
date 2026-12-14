@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Men's Navy Herringbone Tuxedo with Black Satin Peak Lapels
@@ -219,7 +219,7 @@ A fused front tuxedo uses adhesive to bond the facing to the outer fabric. It ho
 
 ### How does the free test suit work for a tuxedo order?
 
-You enter your measurements on the product page when you order. We build a complete test suit in cotton to your measurements, jacket and trousers in the full tuxedo pattern, and ship it to you via trackable courier. You try it on and check the shoulder line, lapel roll, chest fit, jacket length, and trouser break. You send us your adjustment notes. We correct every note in the final pattern before cutting the Super 130s herringbone wool. The test suit is yours to keep. For a peak lapel tuxedo, the lapel fit is the critical check. Note anything that does not lie perfectly flat and we will correct it before cutting the final cloth.
+You enter your measurements on the product page when you order, or send them after checkout through the link we email you. We build a complete test suit in cotton to your measurements, jacket and trousers in the full tuxedo pattern, and ship it to you via trackable courier. You try it on and check the shoulder line, lapel roll, chest fit, jacket length, and trouser break. You send us your adjustment notes. We correct every note in the final pattern before cutting the Super 130s herringbone wool. The test suit is yours to keep. For a peak lapel tuxedo, the lapel fit is the critical check. Note anything that does not lie perfectly flat and we will correct it before cutting the final cloth.
 
 ### Can I wear this tuxedo to a black tie event or is it only for weddings?
 

@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-11-23T19:25:13Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Mens Silk Blazer Dupioni Silk
@@ -42,7 +42,7 @@ The Dupioni silk blazer is a statement of pure, unapologetic elegance. It is a g
 
 #### The Architecture of the Men’s Silk Blazer
 
-The blazer is built upon a full, hand-basted canvas front, an unseen architecture that ensures a flawless silhouette. Its classic two-button stance and notched lapel create a timeless frame. The armholes are set by hand, a hallmark of bespoke tailoring that provides superior comfort and movement. It is the perfect finishing element over a pair of matching [silk trousers](https://baronboutique.com/mens-dupioni-silk-dress-pants) or provides a point of luxurious contrast to fine woolens.
+The blazer is built upon a full, hand-basted canvas front, an unseen architecture that ensures a flawless silhouette. Its classic two-button stance and notched lapel create a timeless frame. The armholes are set by hand, a hallmark of bespoke tailoring that provides superior comfort and movement. It is the perfect finishing element over a pair of matching [silk trousers](https://baronboutique.com/mens-dupioni-silk-trousers/) or provides a point of luxurious contrast to fine woolens.
 
 #### A Personal Commission
 

@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Count Dooku Cape and Tunic Star Wars
@@ -68,7 +68,7 @@ A floor-length cape and a fitted tunic only look right if the length, shoulders 
 1
 
 **Choose your colors and enter your measurements**  
- Pick the cape fabric, the cape lining, the tunic fabric and the tunic lining, then enter your measurements on the product page, including the cape length you want.
+ Pick the cape fabric, the cape lining, the tunic fabric and the tunic lining, then enter your measurements, including the cape length you want, on the product page or after checkout.
 
 2
 

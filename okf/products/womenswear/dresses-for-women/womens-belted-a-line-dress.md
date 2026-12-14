@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's Belted V-Neck Shift Dress in Cotton Twill, With Pockets
@@ -218,7 +218,7 @@ Yes. Enter the length you want on the measurement form; it is shown above the kn
 
 ### Can I change the pockets or add sleeves?
 
-Yes. Write it in the comment box on the measurement form when you order, or email us with your order number. Patch pockets without flaps, no pockets, or cap sleeves are all possible, and the belt can be left off.
+Yes. Write it in the comment box on the measurement form, or email us with your order number. Patch pockets without flaps, no pockets, or cap sleeves are all possible, and the belt can be left off.
 
 ### Why does a cotton dress cost $399?
 

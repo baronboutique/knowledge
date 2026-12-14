@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # The Dark Grey Three-Piece Suit
@@ -41,7 +41,7 @@ The dark grey three-piece suit is the great anchor of the masculine wardrobe, a 
 
 #### The Architecture of a Men’s dark grey notch lapel suit
 
-The architecture of this three-piece suit is a study in classic, understated form. The jacket is built upon a full, hand-basted canvas front, while the five-button waistcoat provides a layer of formal structure. The trousers are designed for a clean, uninterrupted line. It is an ensemble that transitions with effortless authority from the boardroom to a formal evening affair, serving as the definitive foundation for a range of fine [men’s shirts](https://baronboutique.com/menswear/shirts).
+The architecture of this three-piece suit is a study in classic, understated form. The jacket is built upon a full, hand-basted canvas front, while the five-button waistcoat provides a layer of formal structure. The trousers are designed for a clean, uninterrupted line. It is an ensemble that transitions with effortless authority from the boardroom to a formal evening affair, serving as the definitive foundation for a range of fine [men’s shirts](https://baronboutique.com/menswear/shirts/).
 
 #### A Personal Commission
 

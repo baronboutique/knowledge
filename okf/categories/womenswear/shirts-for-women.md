@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-06T11:13:39Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-11-06T11:13:39Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Shirts & Blouses
@@ -83,7 +84,7 @@ Every adjustment is applied, then your shirt is cut and hand-tailored in your ch
 - [Women's White Ruffle Collar Shirt in Egyptian Cotton](../../products/womenswear/shirts-for-women/womens-ruffle-egyptian-cotton-dress-shirt.md)
 - [Women's White Shirt With Pockets in Egyptian Cotton](../../products/womenswear/shirts-for-women/womens-egyptian-cotton-shirt.md)
 
-**Related terms:** women's tailored shirts, custom blouses, fitted dress shirt women, silk work blouse, button down shirts for women
+**Related terms:** women's tailored shirts, custom blouses, fitted dress shirt women, silk work blouse, button down shirts for women, designer dress shirts women
 
 ## Related
 

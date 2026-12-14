@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Green Velvet Frock Coat
@@ -47,7 +47,7 @@ Tailored from plush velvet with a full hand-basted canvas front and hand-stitche
 
 #### Color & Style Options
 
-Available in 8 luxurious colors: black, blue, burgundy, green, light green, navy, maroon, and red. Pairs effortlessly with [tailored pants](https://baronboutique.com/menswear/mens-pants) for both formal and creative expressions of style.
+Available in 8 luxurious colors: black, blue, burgundy, green, light green, navy, maroon, and red. Pairs effortlessly with [tailored pants](https://baronboutique.com/menswear/mens-pants/) for both formal and creative expressions of style.
 
 #### Tailored Fit, Timeless Appeal
 

@@ -14,8 +14,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-13T21:24:41Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-13T21:24:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Cashmere Sweaters & Knitwear
@@ -56,7 +56,7 @@ Which cut suits how you wear it
 - [Orange Cashmere Dropped Shoulder Sweater](../../products/handmade-cashmere-collection/cashmere-sweaters-knitwear/orange-cashmere-dropped-shoulder-boxy-sweater.md)
 - [Women's Rust Cashmere Turtleneck Sweater](../../products/handmade-cashmere-collection/cashmere-sweaters-knitwear/women-rust-cashmere-turtleneck-sweater.md)
 
-**Related terms:** hand knitted cashmere sweater, custom cashmere jumper, Nepal cashmere knitwear, made to order cashmere sweater
+**Related terms:** hand knitted cashmere sweater, custom cashmere jumper, Nepal cashmere knitwear, made to order cashmere sweater, cashmere sweater nepal
 
 ## Related
 

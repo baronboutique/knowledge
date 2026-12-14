@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # 4th Doctor Beige Frock Coat Tom Baker Inspired
@@ -101,7 +101,7 @@ How It Works
 
 2
 
-**Enter your measurements at checkout.** Everything is done on the product page. A step-by-step guide walks you through each measurement. Boutique, tailor, or relaxed fit options are available to note during checkout.
+**Enter your measurements on the product page, or send them after checkout.** Everything is done on the product page. A step-by-step guide walks you through each measurement. Boutique, tailor, or relaxed fit options are available to note during checkout.
 
 3
 
@@ -141,7 +141,7 @@ Full Spec
 | Armholes | Hand-stitched |
 | Seam allowances | Ample, for future alteration |
 | Care | Dry-clean |
-| Measurements | Entered at checkout on the product page |
+| Measurements | Entered on the product page when you order, or sent after checkout |
 | Test coat | Included; ships before final coat; yours to keep |
 
 ---

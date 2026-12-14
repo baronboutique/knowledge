@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/1989-gotham-villain-purple-tailcoat/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:16Z
+    last_modified: 2026-12-08T11:38:07Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-09-11T09:43:58Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # 1989 Purple Evening Tailcoat, The Showman's Tails, The Joker Inspired
@@ -33,7 +33,7 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Most purple coats on the market are the long overcoat. This is not that. This is the formal evening tailcoat—featuring a double-breasted profile, wide peak lapels, theatrical tails, and tuxedo-inspired construction—inspired by the iconic formal evening attire worn by the legendary 1989 cinematic villain. This specialized 1989 tailcoat is hand-tailored from a premium purple wool blend to your exact measurements, featuring a canvas front, lustrous purple satin lining, and fabric-covered sleeve buttons. To guarantee a flawless fit, your investment includes tracked worldwide shipping and a complimentary cotton test tailcoat before we cut the final luxury cloth.
+Most purple coats on the market are the long overcoat. This is not that. This is the formal evening tailcoat—featuring a double-breasted profile, wide peak lapels, theatrical tails, and tuxedo-inspired construction—inspired by the iconic formal evening attire worn by the legendary 1989 cinematic villain. This specialized 1989 tailcoat is hand-tailored from a premium purple wool blend to your exact measurements, featuring a canvas front, lustrous purple satin lining, and fabric-covered sleeve buttons. To guarantee a flawless fit, your investment includes a complimentary cotton test tailcoat before we cut the final luxury cloth.
 
 ## Summary
 
@@ -132,7 +132,7 @@ How Your Order Works
 
 Choose and submit
 
-Select your lining color and any customization notes, enter your measurements on the product page, and complete your order. Secure checkout through PayPal. No account required — any major card is accepted through PayPal’s guest checkout.
+Select your lining color and any customization notes, enter your measurements on the product page or choose to send them after checkout, and complete your order. Secure checkout through PayPal. No account required — any major card is accepted through PayPal’s guest checkout.
 
 2
 

@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # 12th Doctor Who Series 9 Coat
@@ -99,7 +99,7 @@ While perfect for conventions and cosplay events, your 12th Doctor coat transcen
 
 The coat’s versatility means you’ll find yourself reaching for it long after convention season ends. It’s an investment piece that brings a touch of the Doctor’s timeless style to your everyday life.
 
-The series 9 wool coat layers nicely over a [dress shirt](https://baronboutique.com/menswear/shirts) and a [tailored suit](https://baronboutique.com/menswear/mens-suits-blazers).
+The series 9 wool coat layers nicely over a [dress shirt](https://baronboutique.com/menswear/shirts/) and a [tailored suit](https://baronboutique.com/menswear/mens-suits-blazers/).
 
 #### 13 Distinctive Color Options
 

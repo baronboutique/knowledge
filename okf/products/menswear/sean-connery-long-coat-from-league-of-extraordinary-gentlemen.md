@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Allan Quatermain Long Coat League of Extraordinary Gentlemen
@@ -42,7 +42,7 @@ This is not merely a coat; it is the essential field garment of the gentleman ad
 
 #### Form & Utility
 
-The defining touch is the velvet collar—a mark of quiet distinction against the utilitarian twill. A six-button front provides a secure and commanding closure. Slanted hip pockets maintain a clean line while offering easy access, and a deep center-back vent ensures unrestricted movement. Its unstructured body and lined sleeves provide effortless layering over [tailored shirts](https://baronboutique.com/menswear/shirts), making it a trans-seasonal essential. Available for commission in a broad palette of 14 colors.
+The defining touch is the velvet collar—a mark of quiet distinction against the utilitarian twill. A six-button front provides a secure and commanding closure. Slanted hip pockets maintain a clean line while offering easy access, and a deep center-back vent ensures unrestricted movement. Its unstructured body and lined sleeves provide effortless layering over [tailored shirts](https://baronboutique.com/menswear/shirts/), making it a trans-seasonal essential. Available for commission in a broad palette of 14 colors.
 
 #### The Bespoke Promise: Your Fitting Canvas
 

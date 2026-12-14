@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's Collared Crossover Sheath Dress, Faux Wrap in Wool
@@ -209,7 +209,7 @@ No. The wrap has been worn since the 1970s and keeps coming back because it flat
 
 ### Can I make the V higher for the office?
 
-Yes. Write the depth you want in the comment box on the measurement form when you order, or email us with your order number; we set it on the test dress, where you can see it before the wool is cut. Lowering the collar is also possible.
+Yes. Write the depth you want in the comment box on the measurement form, or email us with your order number; we set it on the test dress, where you can see it before the wool is cut. Lowering the collar is also possible.
 
 ### How does the free test dress work?
 

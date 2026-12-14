@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Silver Dupioni Silk Suit - Bespoke Single-Breasted Tailored Menswear
@@ -223,7 +223,7 @@ How to Order
 1
 
 **Choose and submit**  
-Select your dupioni silk color (22 options) and acetate lining (34 options). Enter your measurements and any custom requests in the order notes. Checkout through PayPal – no PayPal account required, any major card accepted through guest checkout.
+Select your dupioni silk color (22 options) and acetate lining (34 options). Enter your measurements and any custom requests in the measurement form, on the product page or after checkout. Checkout through PayPal – no PayPal account required, any major card accepted through guest checkout.
 
 2
 

@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
 ---
 
 # Hand Finished Silk Pocket Squares
@@ -47,7 +47,7 @@ Hand-finished from 100% satin silk, this square is defined by its subtle luster 
 
 ## A Library of Hues
 
-Offered in a curated library of over twenty solid colors, the choice of a silk pocket square is an exercise in personal expression. It can serve as a quiet, tonal complement to a tie or a bold, chromatic counterpoint that commands attention. The selection is a personal signature, the final touch that completes the narrative of an ensemble worn in the service of a [man’s](https://baronboutique.com/menswear/mens-suits-blazers) or a [woman’s](https://baronboutique.com/womenswear/suits-blazers-for-women) suit.
+Offered in a curated library of over twenty solid colors, the choice of a silk pocket square is an exercise in personal expression. It can serve as a quiet, tonal complement to a tie or a bold, chromatic counterpoint that commands attention. The selection is a personal signature, the final touch that completes the narrative of an ensemble worn in the service of a [man’s](https://baronboutique.com/menswear/mens-suits-blazers/) or a [woman’s](https://baronboutique.com/womenswear/suits-blazers-for-women/) suit.
 
 ## The Bespoke Service
 

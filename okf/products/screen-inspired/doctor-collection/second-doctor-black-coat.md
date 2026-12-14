@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Second Doctor Coat Black
@@ -49,7 +49,7 @@ Second Doctor coat replica in black offers a timeless appeal with the classic Wh
 
 #### Cosplay Coat in Six Classic Colors
 
-Available in six distinct colors—black, stone, dark brown, dark grey, grey, and khaki—this Second Doctor cosplay coat layers effortlessly over [tailored shirts](https://baronboutique.com/menswear/shirts), making it a must-have for any fan looking to capture the Doctor’s essence.
+Available in six distinct colors—black, stone, dark brown, dark grey, grey, and khaki—this Second Doctor cosplay coat layers effortlessly over [tailored shirts](https://baronboutique.com/menswear/shirts/), making it a must-have for any fan looking to capture the Doctor’s essence.
 
 ---
 

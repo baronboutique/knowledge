@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
 ---
 
 # Mens 100% Cashmere Scarf 22×72 Inches Long Soft Non-Irritating 80+ Colors
@@ -44,11 +44,11 @@ Hand-woven from the finest cashmere yarns, this scarf is defined by its extraord
 
 #### A Personal Palette
 
-Offered in a library of over eighty meticulously curated colors, our mens 100% cashmere scarf provides the essential chromatic counterpoint to a dark wool overcoat or serves as a quiet, tonal complement to a [fine silk suit](https://baronboutique.com/mens-fashion-suit-tailored-fit-single-breasted-pure-silver-silk). The choice of color is a personal signature.
+Offered in a library of over eighty meticulously curated colors, our mens 100% cashmere scarf provides the essential chromatic counterpoint to a dark wool overcoat or serves as a quiet, tonal complement to a [fine silk suit](https://baronboutique.com/silver-dupioni-silk-suit/). The choice of color is a personal signature.
 
 #### Care & Provenance
 
-Finished with a delicate eyelash fringe, each scarf is a testament to fine artisanship. Proper care—a gentle [hand wash](https://baronboutique.com/mens-cashmere-pashmina-shawl-for-travel-meditation-camping#wash-cashmere) or professional dry cleaning—will preserve its character for years to come, allowing it to develop the subtle patina of a cherished possession.
+Finished with a delicate eyelash fringe, each scarf is a testament to fine artisanship. Proper care—a gentle [hand wash](https://baronboutique.com/mens-pashmina-shawl-handwoven/#wash-cashmere) or professional dry cleaning—will preserve its character for years to come, allowing it to develop the subtle patina of a cherished possession.
 
 #### Mens 100% Cashmere Scarf 72 Inches Long Features
 
@@ -61,7 +61,7 @@ Finished with a delicate eyelash fringe, each scarf is a testament to fine artis
 - custom color available upon request
 - smooth non-irritating finish, and slippery skin feeling
 - great for covering your eyes on the plane to block out the light
-- to [store the cashmere scarves](https://baronboutique.com/mens-cashmere-pashmina-shawl-for-travel-meditation-camping#store-cashmere), gently fold and place them in a breathable cotton garment bag
+- to [store the cashmere scarves](https://baronboutique.com/mens-pashmina-shawl-handwoven/#store-cashmere), gently fold and place them in a breathable cotton garment bag
 - during the season, gently fold the cashmere scarf for storage in a clean drawer or closet
 
 ## Categories

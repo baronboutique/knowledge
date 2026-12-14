@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
 ---
 
 # Mens Cashmere Scarf Neck Wrap Extra Long Formal & Urban Style 80+ Colors
@@ -48,7 +48,7 @@ Baron Boutique exclusively offers the finest selection of mens cashmere pashmina
 - **Weight:** An exceptionally light 70 grams (2.4 ounces), ideal for all-season wear.
 - **Provenance:** Meticulously handwoven on a traditional loom over the course of five days.
 
-Dry-clean or [hand wash](https://baronboutique.com/mens-cashmere-pashmina-shawl-for-travel-meditation-camping#wash-cashmere) in cold to lukewarm water with wool & cashmere shampoo.
+Dry-clean or [hand wash](https://baronboutique.com/mens-pashmina-shawl-handwoven/#wash-cashmere) in cold to lukewarm water with wool & cashmere shampoo.
 
 #### Mens Cashmere Scarf Features
 

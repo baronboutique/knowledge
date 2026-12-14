@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Shawl Collar Dinner Jacket White
@@ -41,7 +41,7 @@ The shawl collar dinner jacket represents the apex of warm-weather formalwear, a
 
 #### The Architecture of a Shawl Collar Dinner Jacket White
 
-The jacket’s soft, continuous line is its signature. Built upon a full, hand-basted canvas front—an essential architectural foundation—it drapes with flawless precision. The shawl lapel’s form is preserved and defined by meticulous hand-pick stitching, while buttons covered in the jacket’s own cloth serve as a final, quiet testament to its bespoke nature. It finds its essential counterpoint in the sharp line of classic [midnight blue or black formal trousers](https://baronboutique.com/mens-navy-wool-tuxedo-pants).
+The jacket’s soft, continuous line is its signature. Built upon a full, hand-basted canvas front—an essential architectural foundation—it drapes with flawless precision. The shawl lapel’s form is preserved and defined by meticulous hand-pick stitching, while buttons covered in the jacket’s own cloth serve as a final, quiet testament to its bespoke nature. It finds its essential counterpoint in the sharp line of classic [midnight blue or black formal trousers](https://baronboutique.com/mens-navy-wool-tuxedo-pants/).
 
 #### A Personal Commission
 

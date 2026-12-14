@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/2008-purple-trench-coat-gotham-villain/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:08Z
+    last_modified: 2026-12-08T11:38:06Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-09-11T09:48:11Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # 2008 Purple Melton Overcoat, The Anarchist's Long Coat, The Joker Inspired
@@ -38,7 +38,7 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Most options on the market for a 2008 purple trench coat are flimsy, mass-produced synthetic approximations that read as a cheap party costume the moment they are photographed. Baron Boutique builds this investment-grade winter overcoat from premium 100% Melton wool directly to your measurements, using authentic canvas front construction, traditional triple rear vents, and the five-button flared cuffs that match the screen silhouette of that legendary cinematic masterpiece. The striking orange acetate lining is hidden inside, flashing dramatically only when the coat is in motion. To guarantee a flawless fit, your purchase includes tracked worldwide shipping and a complimentary cotton test coat sent ahead to confirm your proportions before we cut your final luxury wool.
+Most options on the market for a 2008 purple trench coat are flimsy, mass-produced synthetic approximations that read as a cheap party costume the moment they are photographed. Baron Boutique builds this investment-grade winter overcoat from premium 100% Melton wool directly to your measurements, using authentic canvas front construction, traditional triple rear vents, and the five-button flared cuffs that match the screen silhouette of that legendary cinematic masterpiece. The striking orange acetate lining is hidden inside, flashing dramatically only when the coat is in motion. To guarantee a flawless fit, your purchase includes a complimentary cotton test coat sent ahead to confirm your proportions before we cut your final luxury wool.
 
 ## Summary
 
@@ -114,7 +114,7 @@ How It Works
 1
 
 **Select your Melton wool color and enter measurements**  
- Select from 15 premium Melton wool color variants (deep purple serves as the screen-accurate default) and 33 acetate lining choices. Submit your primary body measurements straight on the product checkout portal without back-and-forth emails.
+ Select from 15 premium Melton wool color variants (deep purple serves as the screen-accurate default) and 33 acetate lining choices. Submit your body measurements on the product page, or after checkout through a private link, without back-and-forth emails.
 
 2
 

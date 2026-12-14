@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Fantastic Beasts Percival Graves Black Coat
@@ -103,7 +103,7 @@ How It Works
 
 2
 
-**Enter your measurements.** All measurements are entered directly on this product page. A simple guide walks you through each one. No emails, no back-and-forth before you order.
+**Enter your measurements.** All measurements are entered on this product page, or after checkout through the link we email you. A simple guide walks you through each one. No emails, no back-and-forth before you order.
 
 3
 
@@ -140,7 +140,7 @@ Full Spec
 | Interior pockets | Two |
 | Seam allowances | Ample, for future alteration |
 | Care | Dry-clean |
-| Measurements | Entered on this product page |
+| Measurements | Entered on this product page when you order, or sent after checkout |
 | Test coat | Included; ships before final coat; yours to keep |
 
 ---
@@ -201,7 +201,7 @@ Yes. We ship worldwide by trackable courier. Both the test coat and the final co
 
 ### I’ve never done bespoke tailoring before. Is the measurement process complicated?
 
-No. You enter your measurements on this product page. A guide walks you through each measurement with clear instructions, you just need a flexible measuring tape. If the measurements you provide are off, the test coat will show exactly where, and we correct it before cutting the final coat. That is the whole point of the test garment process.
+No. You enter your measurements on this product page, or send them after checkout. A guide walks you through each measurement with clear instructions, you just need a flexible measuring tape. If the measurements you provide are off, the test coat will show exactly where, and we correct it before cutting the final coat. That is the whole point of the test garment process.
 
 ### Is this coat wearable outside of cosplay or conventions?
 

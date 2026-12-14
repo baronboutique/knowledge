@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Black Mohair Tuxedo, Made to Your Measurements
@@ -175,7 +175,7 @@ Full Construction Detail
 | Trouser silhouette | Flat front, leg-lengthening |
 | Mohair colors | 6 options: black, dark grey, medium grey, light grey, navy, teal |
 | Care | Dry clean |
-| Measurements | Entered on the product page at time of order |
+| Measurements | Entered on the product page when you order, or sent after checkout |
 | Price | $719, does not vary by color |
 
 ---
@@ -218,7 +218,7 @@ A mohair tuxedo built on a canvas front and made to measure will hold its struct
 
 ### What is the most important measurement for a made-to-measure tuxedo?
 
-The chest is the most critical measurement for a tuxedo jacket — more specifically, the relationship between the chest and the shoulder width determines whether the jacket sits correctly. A tuxedo jacket that is even slightly wide in the chest or wrong at the shoulder reads immediately because the silk satin lapel is a flat, reflective surface that makes imprecise fits more visible than a textured fabric would. You enter all measurements on the product page at time of order. Before we cut the mohair, we build a cotton test suit to those measurements so the fit is confirmed at home first.
+The chest is the most critical measurement for a tuxedo jacket — more specifically, the relationship between the chest and the shoulder width determines whether the jacket sits correctly. A tuxedo jacket that is even slightly wide in the chest or wrong at the shoulder reads immediately because the silk satin lapel is a flat, reflective surface that makes imprecise fits more visible than a textured fabric would. You enter all measurements on the product page when you order, or send them after checkout. Before we cut the mohair, we build a cotton test suit to those measurements so the fit is confirmed at home first.
 
 ### Is this tuxedo made to my measurements or does it come in standard sizes?
 

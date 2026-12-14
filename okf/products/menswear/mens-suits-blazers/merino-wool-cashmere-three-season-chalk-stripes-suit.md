@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Men's Chalk Stripe Suit, Custom Made in Super 120s Merino Wool-Cashmere
@@ -78,7 +78,7 @@ Available in five chalk stripe colorways: Light Grey, Grey, Dark Grey, Navy, and
 | Hem | Rounded bottom |
 | Sleeve cuff | 4 buttons, vented, kissing-button stance |
 | Buttons | Hand-stitched and reinforced |
-| Measurements | Entered on this product page at checkout |
+| Measurements | Entered on this product page when you order, or sent after checkout |
 | Care | Dry clean only |
 
 ### The Trousers
@@ -196,7 +196,7 @@ A canvas front is a layer of woven interfacing inside the jacket front that is a
 
 ### How does the free test suit work?
 
-When you place your order, you enter your measurements on this product page. We build a complete test suit – jacket and trousers – in an inexpensive fabric and ship it to you by trackable courier. You try it on at home, assess the fit across the chest, shoulders, waist, seat, and trouser break, and tell us anything that needs adjusting. We update your pattern and then build your final suit in the Super 120s wool-cashmere. The test suit is yours to keep at no extra charge. This process is what makes our fit guarantee possible for customers ordering from the USA, UK, Australia, or anywhere else worldwide.
+You enter your measurements on this product page when you order, or send them after checkout. We build a complete test suit – jacket and trousers – in an inexpensive fabric and ship it to you by trackable courier. You try it on at home, assess the fit across the chest, shoulders, waist, seat, and trouser break, and tell us anything that needs adjusting. We update your pattern and then build your final suit in the Super 120s wool-cashmere. The test suit is yours to keep at no extra charge. This process is what makes our fit guarantee possible for customers ordering from the USA, UK, Australia, or anywhere else worldwide.
 
 ### What chalk stripe colors are available?
 

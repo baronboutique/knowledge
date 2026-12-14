@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's Silk Tunic Dress in Crepe Silk, Long Sleeves
@@ -216,7 +216,7 @@ It is made in solid crepe silk colors, shown in the selector, from black and nav
 
 ### Can I change the collar, sleeves or add a slit?
 
-Yes. Write the change in the comment box on the measurement form when you order, or email us with your order number. A round neck without the collar, three-quarter sleeves, plain cuffs or side slits are all possible.
+Yes. Write the change in the comment box on the measurement form, or email us with your order number. A round neck without the collar, three-quarter sleeves, plain cuffs or side slits are all possible.
 
 ### Why does a silk tunic dress cost $399?
 
@@ -234,7 +234,7 @@ The cotton test dress takes 3 to 4 weeks to make and arrives 5 to 10 days after 
 
 - Women › Dresses
 
-**Related terms:** silk gown, occasion dress, shift dress, day-to-evening dress, custom silk dress
+**Related terms:** silk gown, occasion dress, shift dress, day-to-evening dress, custom silk dress, silk tunic dress
 
 ## Related
 

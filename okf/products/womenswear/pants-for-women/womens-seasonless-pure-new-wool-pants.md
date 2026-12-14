@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's Lined Wool Trousers in Super 160s Wool
@@ -84,7 +84,7 @@ That is what a test pair usually looks like when the measurements are taken care
 1
 
 **Choose the cloth and the lining, then enter your measurements**  
- Pick a color and a satin lining in the selector and enter your measurements on the product page. Write where you want the waist, how far down the lining should go and the leg shape in the comment box of the measurement form.
+ Pick a color and a satin lining in the selector and enter your measurements on the product page, or send them after checkout. Write where you want the waist, how far down the lining should go and the leg shape in the comment box of the measurement form.
 
 2
 

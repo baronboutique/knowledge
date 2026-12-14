@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-14T17:40:43Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-14T17:40:43Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
 ---
 
 # Coats & Overcoats
@@ -32,7 +33,7 @@ Find your coat
 - Velvet Statement Coats: Rich, theatrical, and cut to fit. The Twelfth Doctor velvet coats in [burgundy](https://baronboutique.com/12th-doctor-burgundy-velvet-coat-for-women/) and…
 - Tailored Topcoats & Overcoats: The everyday luxury pieces. The [Navy Wool-Cashmere Topcoat](https://baronboutique.com/womens-classic-navy-topcoat/), the…
 - Statement Color & Oversized: Coats that lead with color and cut. The [Cobalt Blue Statement Coat](https://baronboutique.com/womens-cobalt-blue-wool-coat/) and the…
-- Peacoats: Structured double-breasted warmth. The [Quantum of Solace Peacoat](https://baronboutique.com/womens-quantum-of-solace-peacoat/) and the…
+- Peacoats: Structured double-breasted warmth. The [Quantum of Solace Peacoat](https://baronboutique.com/womens-quantum-of-solace-peacoat/) and the [Double-Breasted Wool Peacoat](https://baronboutique.com/womens-pea-coat/), made to …
 - Screen-Inspired Coats: Cinematic outerwear cut for a woman. The [Matrix long black trench](https://baronboutique.com/the-matrix-revolutions-coat-for-women/), the [Spectre navy coat](https://baronboutique.com/womens-mid-thigh-coat-spectre/), th…
 
 Choose the coat, cloth, and length

@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Dinner Jackets
@@ -99,7 +100,7 @@ Every adjustment is applied, then your jacket is cut on a canvas front with sati
 - [One Button Notch Lapel Tuxedo](../../products/menswear/tuxedos/one-button-merino-wool-tuxedo.md)
 - [Shawl Collar Dinner Jacket White](../../products/menswear/dinner-jackets/iconic-wool-dinner-jacket-with-shawl-collar.md)
 
-**Related terms:** men's dinner jackets, custom smoking jacket, white dinner jacket, velvet evening jacket, black tie jackets
+**Related terms:** men's dinner jackets, custom smoking jacket, white dinner jacket, velvet evening jacket, black tie jackets, bespoke dinner jacket, mens evening jacket
 
 ## Related
 

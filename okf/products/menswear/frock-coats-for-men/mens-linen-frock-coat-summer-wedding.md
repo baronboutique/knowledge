@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Men's Linen Frock Coat Summer Wedding Tailored Dress Coat
@@ -119,7 +119,7 @@ How It Works
 1
 
 **Choose your linen color, lining, and collar trim**  
-Select from 18 linen colors, 34 lining options, and 16 collar trim fabrics. Enter your measurements on the product page. Standard and custom options are all in the same place.
+Select from 18 linen colors, 34 lining options, and 16 collar trim fabrics. Enter your measurements on the product page, or send them after checkout. Standard and custom options are all in the same place.
 
 2
 
@@ -210,7 +210,7 @@ A linen frock coat worn two to four times a year with proper dry-cleaning will h
 
 ### What is the most important measurement for a men’s linen frock coat?
 
-The chest measurement is the most critical dimension for a frock coat — more so than for a standard suit jacket because the frock coat’s silhouette is built around the chest-to-waist relationship, and linen has less stretch than wool to accommodate variation. A chest that is half an inch off in a wool jacket can be disguised; in a structured linen coat, it shows in how the front panels hang. You enter all measurements directly on the product page, and before we cut the linen, we build a cotton test coat in those measurements so you can verify the fit on your body before the final garment is made.
+The chest measurement is the most critical dimension for a frock coat — more so than for a standard suit jacket because the frock coat’s silhouette is built around the chest-to-waist relationship, and linen has less stretch than wool to accommodate variation. A chest that is half an inch off in a wool jacket can be disguised; in a structured linen coat, it shows in how the front panels hang. You enter all measurements on the product page or after checkout, and before we cut the linen, we build a cotton test coat in those measurements so you can verify the fit on your body before the final garment is made.
 
 ### Is this frock coat made to my measurements or does it come in standard sizes?
 

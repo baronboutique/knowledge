@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # James Bond Casino Royale Final Scene Inspired 3 Piece Suit
@@ -43,7 +43,7 @@ This is more than a suit; it’s a statement. The suit of Bond’s rebirth from 
 
 #### A Suit of Lethal Precision
 
-A hand-basted full canvas front and structured, padded shoulders create a powerful silhouette. The jacket features a classic 3-button front and 4-button working cuffs, while the 6-button waistcoat and cuffed, flat-front trousers complete the authentic look. Available in 13 colors, it layers perfectly under a [sharp peacoat](https://baronboutique.com/quantum-of-solace-peacoat).
+A hand-basted full canvas front and structured, padded shoulders create a powerful silhouette. The jacket features a classic 3-button front and 4-button working cuffs, while the 6-button waistcoat and cuffed, flat-front trousers complete the authentic look. Available in 13 colors, it layers perfectly under a [sharp peacoat](https://baronboutique.com/quantum-of-solace-peacoat/).
 
 #### A Fit as Precise as the Man Himself
 
@@ -152,7 +152,7 @@ Great suit with great fit Bought this 3pcs suit in navy and it fits perfectly an
 - Men › Suits & Blazers
 - Screen Inspired › Spy Tailoring
 
-**Related terms:** Bond Casino Royale suit, Daniel Craig pinstripe three piece, 007 poker scene suit, James Bond 3 piece Casino Royale suit
+**Related terms:** Bond Casino Royale suit, Daniel Craig pinstripe three piece, 007 poker scene suit, James Bond 3 piece Casino Royale suit, james bond costume, james bond suit
 
 ## Related
 

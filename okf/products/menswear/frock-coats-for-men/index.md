@@ -1,6 +1,6 @@
 # Frock Coats
 
-Made-to-order frock coats in wool and velvet with a true waist seam and full skirt, for weddings, stage, historical dress, and collectors.
+Made-to-order frock coats in wool, velvet and linen with a true waist seam and full skirt, for weddings, stage, historical dress and screen-inspired replicas.
 
 All 5 products made to order. Bespoke orders include a complimentary cotton test garment.
 

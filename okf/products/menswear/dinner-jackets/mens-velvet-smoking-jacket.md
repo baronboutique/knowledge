@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Mens Velvet Smoking Jacket Burgundy Frogging Button
@@ -41,7 +41,7 @@ The smoking jacket is not merely an article of clothing; it is a ritual. A garme
 
 #### The Art of Occasion
 
-Its identity is signaled by the traditional braided frogging closure and the soft, continuous line of a shawl collar. The jacket’s versatility is its true genius. For a black-tie affair, it serves as a confident and sophisticated alternative to the dinner jacket, its natural counterpart being formal evening trousers and a bow tie. For a jauntier expression, it pairs with grey [flannel trousers](https://baronboutique.com/light-weight-all-season-wool-flannel-pants-slim-fit). For private leisure, it finds its complement in a fine [cashmere scarf](https://baronboutique.com/mens-100-cashmere-scarf-soft-non-irritating) or a silk [cravat](https://baronboutique.com/mens-aviator-silk-neck-scarf).
+Its identity is signaled by the traditional braided frogging closure and the soft, continuous line of a shawl collar. The jacket’s versatility is its true genius. For a black-tie affair, it serves as a confident and sophisticated alternative to the dinner jacket, its natural counterpart being formal evening trousers and a bow tie. For a jauntier expression, it pairs with grey [flannel trousers](https://baronboutique.com/light-weight-all-season-wool-flannel-pants-slim-fit/). For private leisure, it finds its complement in a fine [cashmere scarf](https://baronboutique.com/mens-100-cashmere-scarf-soft-non-irritating/) or a silk [cravat](https://baronboutique.com/mens-aviator-silk-neck-scarf/).
 
 #### The Velvet Smoking Jacket, Realized
 

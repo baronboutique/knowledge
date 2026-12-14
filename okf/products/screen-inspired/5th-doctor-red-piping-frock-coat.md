@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # 5th Doctor Cosplay Beige Frock Coat
@@ -45,7 +45,7 @@ Channel the classic English charm of the Fifth Doctor. This isn’t just a costu
 
 #### Iconic Piping & Dashing Design
 
-Defined by its crisp, razor-sharp red piping, this beige frock coat is instantly recognizable. A hand-basted full canvas front ensures a perfect drape and classic structure, while the single-breasted, two-button front maintains a clean, gentlemanly silhouette. It pairs perfectly with classic [dress pants](https://baronboutique.com/menswear/mens-pants) to complete the iconic look.
+Defined by its crisp, razor-sharp red piping, this beige frock coat is instantly recognizable. A hand-basted full canvas front ensures a perfect drape and classic structure, while the single-breasted, two-button front maintains a clean, gentlemanly silhouette. It pairs perfectly with classic [dress pants](https://baronboutique.com/menswear/mens-pants/) to complete the iconic look.
 
 #### A Fit for Any Adventure
 

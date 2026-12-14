@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-09T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-09T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Sweaters
@@ -68,7 +69,7 @@ Your finished sweater ships by FedEx, DHL, or UPS with full tracking. Made-to-or
 - [Orange Cashmere Dropped Shoulder Sweater](../../products/handmade-cashmere-collection/cashmere-sweaters-knitwear/orange-cashmere-dropped-shoulder-boxy-sweater.md)
 - [Women's Rust Cashmere Turtleneck Sweater](../../products/handmade-cashmere-collection/cashmere-sweaters-knitwear/women-rust-cashmere-turtleneck-sweater.md)
 
-**Related terms:** hand knitted cashmere sweaters, custom cashmere jumper, pure cashmere knitwear, women's turtleneck sweater
+**Related terms:** hand knitted cashmere sweaters, custom cashmere jumper, pure cashmere knitwear, women's turtleneck sweater, rust cashmere sweater
 
 ## Related
 

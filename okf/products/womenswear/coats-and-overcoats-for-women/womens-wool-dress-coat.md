@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-10-14T10:09:18Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's Winter Dress Coat in Melton Wool
@@ -65,7 +65,7 @@ A dress coat has to fit over a dress, not over a T-shirt in a fitting room. Wear
 1
 
 **Choose your cloth and lining, then enter your measurements**  
- Pick your cloth color and satin lining in the selector, then enter your measurements on the product page, with the length you want. Any style change goes in the comment box on the measurement form.
+ Pick your cloth color and satin lining in the selector, then enter your measurements, with the length you want, on the product page or after checkout. Any style change goes in the comment box on the measurement form.
 
 2
 
@@ -208,7 +208,7 @@ Dry clean only, and not often. Brush the Melton after wearing and hang it on a s
 
 - Women › Coats & Overcoats
 
-**Related terms:** women's wool overcoat, long winter dress coat, fitted wool coat women, custom winter coat
+**Related terms:** women's wool overcoat, long winter dress coat, fitted wool coat women, custom winter coat, women's dress coats winter
 
 ## Related
 

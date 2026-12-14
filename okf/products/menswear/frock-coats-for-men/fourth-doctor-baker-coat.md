@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Fourth Doctor Horror Of Fang Baker Coat
@@ -46,7 +46,7 @@ Its identity is forged in the contrast between the hard-wearing Melton wool and 
 
 #### A Personal Commission
 
-The creation of your coat is a collaborative process. While light grey is the screen-accurate choice, we can commission this piece from a curated palette of thirteen colors. You will define the final length and silhouette, assured that the fundamental principles of its bespoke construction are held to the highest standard, including hand-set armholes and hand-carved horn buttons. It stands as a singular piece, or as the anchor to a complete [Fourth Doctor](https://baronboutique.com/fourth-doctor-12th-season-corduroy-coat) wardrobe.
+The creation of your coat is a collaborative process. While light grey is the screen-accurate choice, we can commission this piece from a curated palette of thirteen colors. You will define the final length and silhouette, assured that the fundamental principles of its bespoke construction are held to the highest standard, including hand-set armholes and hand-carved horn buttons. It stands as a singular piece, or as the anchor to a complete [Fourth Doctor](https://baronboutique.com/fourth-doctor-12th-season-corduroy-coat/) wardrobe.
 
 #### The Bespoke Promise: Your Fourth Doctor Baker Coat
 

@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # The Pink Wool Blazer
@@ -41,7 +41,7 @@ To select a pink blazer is an act of pure sartorial confidence. It is a choice f
 
 #### The Architecture of the Men’s Pink Blazer
 
-The blazer is built upon a full, hand-basted canvas front, an unseen architecture that ensures a flawless silhouette. The armholes are set by hand, a hallmark of bespoke tailoring that provides superior comfort and movement. Hand-carved horn buttons provide a point of quiet, natural integrity. It is the perfect finishing element over a crisp [tailored shirt](https://baronboutique.com/menswear/shirts), creating a look of deliberate, intelligent style.
+The blazer is built upon a full, hand-basted canvas front, an unseen architecture that ensures a flawless silhouette. The armholes are set by hand, a hallmark of bespoke tailoring that provides superior comfort and movement. Hand-carved horn buttons provide a point of quiet, natural integrity. It is the perfect finishing element over a crisp [tailored shirt](https://baronboutique.com/menswear/shirts/), creating a look of deliberate, intelligent style.
 
 #### A Personal Commission
 

@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-09-20T12:59:25Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Women’s Trouser Measuring Guide
@@ -184,7 +184,7 @@ That is exactly why we send a free test garment. Give us your best measurements,
 
 **Measurements taken?** Browse [women’s pants](https://baronboutique.com/womenswear/pants-for-women/), or [message us](https://baronboutique.com/contact-baron/) with your numbers and any questions. We build the free test garment first to confirm the fit on your body, and it is yours to keep.
 
-**Related terms:** how to measure for women's trousers, trouser measurement guide, pants measuring instructions
+**Related terms:** how to measure for women's trousers, trouser measurement guide, pants measuring instructions, how to measure waist and inseam for trousers
 
 ## Related
 

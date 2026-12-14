@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # 12th Doctor Navy Blue Velvet Coat Peter Capaldi Cosplay
@@ -47,7 +47,7 @@ This coat is 100% hand-made from a premium poly-cotton blend velvet. It features
 
 #### Color Options & Styling
 
-Available in 8 rich colors, including signature navy, black, burgundy, and red. It pairs nicely with [tailored dress pants](https://baronboutique.com/menswear/mens-pants) for a complete, screen-accurate look.
+Available in 8 rich colors, including signature navy, black, burgundy, and red. It pairs nicely with [tailored dress pants](https://baronboutique.com/menswear/mens-pants/) for a complete, screen-accurate look.
 
 #### Free 12th Doctor Inspired Blue Velvet Test Coat
 

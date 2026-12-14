@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-21T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-21T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
 ---
 
 # Women
@@ -44,9 +45,9 @@ Everything here is made to order and cut to your exact measurements, from tailor
 - Pants: Tailored trousers in seasonless wool, warm-weather wool, linen, and velvet, made to your measurements for a clean line and a true waist. Browse [Women’s Pants](https://baronboutique.com/womenswear/pants-for-women/).
 - Shirts: Tailored and fitted dress shirts in Egyptian cotton, oxford, twill, and crepe silk, cut to your measurements. Browse [Women’s Shirts](https://baronboutique.com/womenswear/shirts-for-women/).
 - Dresses: Tailored dresses and suit dresses in wool flannel, crepe silk, and more, made to your measurements for work, evening, and occasion. Browse [Women’s Dresses](https://baronboutique.com/womenswear/dresses-for-women/).
-- Wedding Suits & Tuxedos: Bridal suits and black-tie tailoring drafted for a woman’s figure. Browse [Women’s Wedding Suits](https://baronboutique.com/womenswear/wedding-suits-for-women/) and [Women’s Tuxedos](https://baronboutique.com/womenswear/tuxedos-for-women/).
+- Wedding Suits & Tuxedos: Bridal suits and black-tie tailoring drafted for a woman’s figure. Browse [Women’s Wedding Suits](https://baronboutique.com/womenswear/wedding-suits-for-women/) and…
 - Accessories & Cashmere: Handloomed cashmere scarves, silk head and neck wraps, and cashmere sweaters. Browse [Women’s Accessories](https://baronboutique.com/womenswear/womens-accessories/) and…
-- Screen Inspired: Cinematic tailoring for women, from Doctor-inspired velvet coats to Matrix and Bond silhouettes, each made to your measurements. Browse [Screen Inspired for Women](https://baronboutique.com/womenswear/screen-inspired-women/).
+- Screen Inspired: Cinematic tailoring for women, from Doctor-inspired velvet coats to Matrix and Bond silhouettes, each made to your measurements.
 
 Choose the piece, cloth, and details
 Pick your garment from any collection, then choose the cloth, color, and details on the product page.

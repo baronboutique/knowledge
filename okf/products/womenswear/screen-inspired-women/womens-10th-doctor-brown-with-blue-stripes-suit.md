@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's 10th Doctor Brown Pinstripe Suit, Custom Made
@@ -64,7 +64,7 @@ Stripes are unforgiving. On a pinstripe suit every seam has to meet the stripe b
 1
 
 **Choose the stripe and the lining, then enter your measurements**  
- Pick brown with blue or blue with red stripes and a satin lining in the selector, then enter your measurements on the product page. Any change goes in the comment box of the measurement form.
+ Pick brown with blue or blue with red stripes and a satin lining in the selector, then enter your measurements on the product page, or send them after checkout. Any change goes in the comment box of the measurement form.
 
 2
 

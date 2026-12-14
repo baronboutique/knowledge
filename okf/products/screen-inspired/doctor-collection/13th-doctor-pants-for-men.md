@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # 13th Doctor Pants Men Jodie Whittaker Cosplay
@@ -47,7 +47,7 @@ Featuring a modern fit with a cropped leg and a high-split waistband for authent
 
 #### Color Options & Styling
 
-Available in 6 distinct colors including teal, black, grey, light grey, medium grey, and navy. Pairs nicely with a [12th Doctor navy blue velvet coat](https://baronboutique.com/12th-doctors-navy-velvet-coat-for-men).
+Available in 6 distinct colors including teal, black, grey, light grey, medium grey, and navy. Pairs nicely with a [12th Doctor navy blue velvet coat](https://baronboutique.com/12th-doctors-navy-velvet-coat-for-men/).
 
 #### Free Thirteenth Doctor Test Pants
 

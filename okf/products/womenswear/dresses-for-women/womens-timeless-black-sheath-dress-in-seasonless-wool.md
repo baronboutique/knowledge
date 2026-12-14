@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's Classic Black Sheath Dress in Super 160s Wool
@@ -230,7 +230,7 @@ Yes. Our **[swatch service](https://baronboutique.com/swatch-service/)** sends u
 
 ### Can I add sleeves or change the neckline?
 
-Yes. Write it in the comment box on the measurement form when you order, or email us with your order number. Cap sleeves, a boat neck or a V-neck can all be made on this pattern.
+Yes. Write it in the comment box on the measurement form, or email us with your order number. Cap sleeves, a boat neck or a V-neck can all be made on this pattern.
 
 ### How long does the dress take?
 

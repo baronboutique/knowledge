@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-09-27T18:20:25Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Women's Custom Skirt Suit in Pinstripe Wool
@@ -264,7 +264,7 @@ Dry clean rarely, because cleaning wears wool more than wearing does. Hang the s
 
 - Women › Suits & Blazers
 
-**Related terms:** striped skirt suit, women's skirt and blazer set, office skirt suit, two piece skirt outfit for work, custom ladies skirt suit, skirtsuit
+**Related terms:** striped skirt suit, women's skirt and blazer set, office skirt suit, two piece skirt outfit for work, custom ladies skirt suit, skirtsuit, skirt suit
 
 ## Related
 

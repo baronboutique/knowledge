@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Men's Unlined Linen Jacket, Unstructured 2-Button in 18 Colors
@@ -151,7 +151,7 @@ Linen Jacket Construction Detail
 | Armholes | Hand-stitched |
 | Jacket buttons | Hand-stitched and reinforced |
 | Pricing | Same price regardless of color |
-| Measurements | Entered on this product page |
+| Measurements | Entered on this product page when you order, or sent after checkout |
 | Care | Dry clean |
 
 ---
@@ -204,7 +204,7 @@ A structured blazer has an internal chest piece, shoulder padding, and stiffener
 
 ### How does the free test jacket work?
 
-When you place your order, you enter your measurements on the product page. We build a test jacket in a plain fabric and ship it to you by trackable courier. You try it on at home — no changing room, no salesperson, no time pressure. You check the chest, shoulders, sleeves, and length, and tell us anything that needs adjusting. We apply every change to your final pattern before cutting your linen. The test jacket is yours to keep. This is how we can guarantee fit for customers ordering from overseas who cannot come in for an in-person fitting.
+You enter your measurements on the product page when you order, or send them after checkout. We build a test jacket in a plain fabric and ship it to you by trackable courier. You try it on at home — no changing room, no salesperson, no time pressure. You check the chest, shoulders, sleeves, and length, and tell us anything that needs adjusting. We apply every change to your final pattern before cutting your linen. The test jacket is yours to keep. This is how we can guarantee fit for customers ordering from overseas who cannot come in for an in-person fitting.
 
 ### Can this jacket be made as part of a full linen suit?
 

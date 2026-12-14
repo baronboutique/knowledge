@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Raw Silk Blazer, Made to Your Measurements
@@ -212,7 +212,7 @@ Full Construction Detail
 | Jacket hem | Rounded front hem |
 | Sleeve cuffs | 3-button working cuff, kissing stance |
 | Care | Dry clean |
-| Measurements | Entered on the product page at time of order |
+| Measurements | Entered on the product page when you order, or sent after checkout |
 | Price | $619, does not vary by color |
 
 ---
@@ -275,7 +275,7 @@ A raw silk blazer built on a canvas front and made to measure will hold its shap
 
 ### Which measurement matters most for a raw silk blazer?
 
-The chest is the most critical, because raw silk’s stiffer hand shows an imprecise fit more readily than a soft or draping cloth would. A chest that runs even slightly wide creates visible pulling across the slub rather than smoothing out the way a fluid fabric might. You enter all measurements on the product page at time of order, and before we cut the silk we send a cotton test blazer built to those numbers so the fit is confirmed on your body first.
+The chest is the most critical, because raw silk’s stiffer hand shows an imprecise fit more readily than a soft or draping cloth would. A chest that runs even slightly wide creates visible pulling across the slub rather than smoothing out the way a fluid fabric might. You enter all measurements on the product page when you order, or send them after checkout, and before we cut the silk we send a cotton test blazer built to those numbers so the fit is confirmed on your body first.
 
 ### Is this made to my measurements or does it come in standard sizes?
 

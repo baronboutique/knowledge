@@ -14,8 +14,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-13T21:24:41Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-13T21:24:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Patterned Cashmere Scarves
@@ -68,7 +68,7 @@ Three weave structures and one print method
 - [Solar and Lunar Print Cashmere Loom Scarf](../../products/handmade-cashmere-collection/solar-lunar-print-cashmere-loom-scarf.md)
 - [The Sunflower-Embroidered Baby Blue Cashmere Wrap](../../products/handmade-cashmere-collection/baby-blue-sunflower-embroidered-cashmere-shawl.md)
 
-**Related terms:** plaid cashmere scarf, printed cashmere shawl, leopard print pashmina, tartan cashmere wrap
+**Related terms:** plaid cashmere scarf, printed cashmere shawl, leopard print pashmina, tartan cashmere wrap, patterned cashmere scarf
 
 ## Related
 

@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Blue Linen Suit for Men, Made to Your Measurements
@@ -184,7 +184,7 @@ Full Construction Detail
 | Trouser hem | Hand-stitched |
 | Trouser silhouette | Flat front, leg-lengthening |
 | Care | Dry clean |
-| Measurements | Entered on the product page at time of order |
+| Measurements | Entered on the product page when you order, or sent after checkout |
 | Price | $679, does not vary by color |
 
 ---
@@ -226,7 +226,7 @@ A linen suit built on a canvas front and made to measure will hold its shape and
 
 ### Which measurements matter most for a blue linen suit?
 
-The chest is the most critical measurement — linen has no stretch to compensate for a chest that is even slightly wide, and in a half-lined jacket the fit shows directly through the fabric rather than being absorbed by a lining. The shoulder width is the second most important: a shoulder that sits even a quarter inch forward or too wide changes the way the collar lies and how the lapels roll. You enter all measurements on the product page, and before we cut the linen we send a cotton test suit so the fit of both the jacket and trousers is confirmed on your body first.
+The chest is the most critical measurement — linen has no stretch to compensate for a chest that is even slightly wide, and in a half-lined jacket the fit shows directly through the fabric rather than being absorbed by a lining. The shoulder width is the second most important: a shoulder that sits even a quarter inch forward or too wide changes the way the collar lies and how the lapels roll. You enter all measurements on the product page or after checkout, and before we cut the linen we send a cotton test suit so the fit of both the jacket and trousers is confirmed on your body first.
 
 ### Is this linen suit made to my measurements or does it come in standard sizes?
 
@@ -246,7 +246,7 @@ A blue linen suit in powder blue, light blue, or mid-blue is appropriate for bea
 
 ### Can I order this suit for a wedding abroad from home?
 
-Yes — the entire process is remote. You enter your measurements on the product page, we build a cotton test suit and ship it to your address, you try it on and send notes, we correct the pattern, then cut and ship the final suit. Both the test suit and the final suit can go to any international address. For a destination wedding with a fixed date, contact us before ordering so we can confirm the timeline.
+Yes — the entire process is remote. You enter your measurements on the product page or after checkout, we build a cotton test suit and ship it to your address, you try it on and send notes, we correct the pattern, then cut and ship the final suit. Both the test suit and the final suit can go to any international address. For a destination wedding with a fixed date, contact us before ordering so we can confirm the timeline.
 
 ### What is the difference between a 100% linen suit and a linen blend for hot weather?
 

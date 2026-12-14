@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's Black Dress With Leather Trim, Sleeveless Sheath in Wool
@@ -226,7 +226,7 @@ Black is the quiet choice and never shows at the vent. A colored satin, such as 
 
 ### Can I have the dress without the trim, or add sleeves?
 
-Yes. Write it in the comment box on the measurement form when you order, or email us with your order number. Without the trim it becomes a plain black sheath; cap sleeves or side seam pockets are also possible.
+Yes. Write it in the comment box on the measurement form, or email us with your order number. Without the trim it becomes a plain black sheath; cap sleeves or side seam pockets are also possible.
 
 ### How long does it take?
 

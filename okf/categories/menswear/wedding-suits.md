@@ -1,7 +1,7 @@
 ---
 type: Product Category
 title: "Wedding Suits"
-description: "Made-to-order wedding suits for grooms, cut from an individual pattern, including three-piece, linen, and destination-wedding tailoring."
+description: "Made-to-order wedding suits for grooms and groomsmen, each cut from an individual pattern, including cape suits in fresco wool, linen suits, tuxedos and frock coats."
 resource: https://baronboutique.com/menswear/wedding-suits/
 tags: [men, wedding-suit, groom-suit, groomsmen, linen-suit, silk-suit, summer-wedding, destination-wedding, cape, made-to-measure, bespoke, made-to-order]
 sources:
@@ -14,13 +14,14 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-14T17:40:43Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-14T17:40:43Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T18:23:09Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T18:23:09Z }
 ---
 
 # Wedding Suits
 
-Made-to-order wedding suits for grooms, cut from an individual pattern, including three-piece, linen, and destination-wedding tailoring.
+Made-to-order wedding suits for grooms and groomsmen, each cut from an individual pattern, including cape suits in fresco wool, linen suits, tuxedos and frock coats.
 
 All garments are made to order by [Baron Boutique](../../company.md). Every bespoke order includes a complimentary cotton test garment shipped before the final fabric is cut.
 
@@ -54,7 +55,7 @@ Before any final cloth is cut, we build a test suit in a low-cost fabric to your
 **A:** A groom should wear something made to his measurements that suits the setting and stands one step apart from the guests. For a summer or beach ceremony that means a breathable linen suit, for a formal evening a tuxedo, and for a groom who wants to be unmistakable a cape suit or a statement piece. The single most important thing is fit, which is why every wedding suit here is made to your measurements and confirmed with a free test suit before the final cloth is cut.
 
 **Q:** What is a wedding suit with a cape?  
-**A:** A wedding suit with a cape pairs a tailored suit or mandarin-collar tunic with a floor-length cape, usually lined in satin silk, worn over the shoulders and fastened at the chest. It is one of the most dramatic looks a groom can wear, because the cape photographs like architecture against sky, sea, or an open venue and sweeps when he walks. Baron’s cape wedding suit is made to your measurements in Super 130s Fresco wool, and it is the look grooms search for here more than any other.
+**A:** A wedding suit with a cape pairs a tailored suit or mandarin-collar tunic with a floor-length cape, usually lined in satin silk, worn over the shoulders and fastened at the chest. It is one of the most dramatic looks a groom can wear, because the cape photographs like architecture against sky, sea, or an open venue and sweeps when he walks. Baron’s cape wedding suit is made to your measurements in Super 130s Fresco wool, and it is the look grooms search for here more than any other. For an evening ceremony, the same cape can be worn over a tuxedo.
 
 **Q:** Are linen suits good for a summer or beach wedding?  
 **A:** Linen is the best fabric for a summer or beach wedding because it breathes, photographs with a natural texture, and reads as chosen for the occasion rather than borrowed from the office. The one requirement is fit, since linen has no structure to hide an approximate cut, which is exactly why a made-to-your-measurements linen suit looks so much sharper than an off-the-rack one. Baron’s linen wedding suits come in 18 colors from powder blue and stone to white and navy.
@@ -102,7 +103,7 @@ Before any final cloth is cut, we build a test suit in a low-cost fabric to your
 - [Velvet Groomsmen Blazer – Handmade for Weddings](../../products/menswear/velvet-groomsmen-blazer-handmade-weddings.md)
 - [Western Frock Coat in Wool, Custom Made](../../products/menswear/mens-frock-coat.md)
 
-**Related terms:** groom suits online, custom wedding suit for men, beach wedding attire men, tailored groom outfit, made to measure wedding suit, wedding suit with cape, mens wedding cape, wedding tuxedo with cape, mens wedding suit with cape, wedding cape men, tailored wedding suits, suits with capes, wedding costume for men, mens suit with cape, suit cape, tuxedo with cape, suits with capes for men, wedding suits for groom, custom wedding suits for groom, groom suit with cape
+**Related terms:** custom wedding suit for men, made to measure wedding suit, wedding suit with cape, mens wedding cape, wedding tuxedo with cape, mens wedding suit with cape, wedding cape men, tailored wedding suits, suits with capes, wedding costume for men, mens suit with cape, suit cape, tuxedo with cape, suits with capes for men, groom suit with cape, suit with cape, suit with a cape, suit with cape men, groomsmen suits, custom wedding suits
 
 ## Related
 

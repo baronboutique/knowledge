@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-23T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-23T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Accessories
@@ -85,7 +86,7 @@ Your accessories ship from Dubai by trackable courier. Every piece, including pe
 - [Mens Silk Tie & Pocket Square Set Handmade](../../products/menswear/mens-silk-tie-pocket-square-set.md)
 - [Two Face Silk Neckties Handmade](../../products/menswear/two-face-silk-neckties-handmade.md)
 
-**Related terms:** men's silk ties handmade, pocket square sets, men's cashmere scarves, pashmina for men, groomsmen gifts
+**Related terms:** men's silk ties handmade, pocket square sets, men's cashmere scarves, pashmina for men, groomsmen gifts, men's cashmere accessories
 
 ## Related
 

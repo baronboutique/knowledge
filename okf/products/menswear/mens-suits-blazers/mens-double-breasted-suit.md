@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # 6 Button Double Breasted Suit, Custom Made in Super 120s Wool
@@ -207,7 +207,7 @@ Charcoal, Dark Grey, Light Grey, Black, Navy, Blue, Dark Brown, and Lightest Bro
 
 ### How does the free test suit process work?
 
-You enter your measurements on the product page when you order. We build a complete test suit, jacket and trousers, in cotton to your measurements and ship it via trackable courier. You try it on, check the 6×2 stance, shoulder line, lapel position, and trouser break, and send us your notes. We apply every adjustment to the final pattern before cutting your Super 120s worsted wool. The test suit is yours to keep. No return required. The whole point is to remove any anxiety about ordering a double-breasted suit online, where the fit is harder to estimate than with a single-breasted jacket.
+You enter your measurements on the product page when you order, or send them after checkout through the link we email you. We build a complete test suit, jacket and trousers, in cotton to your measurements and ship it via trackable courier. You try it on, check the 6×2 stance, shoulder line, lapel position, and trouser break, and send us your notes. We apply every adjustment to the final pattern before cutting your Super 120s worsted wool. The test suit is yours to keep. No return required. The whole point is to remove any anxiety about ordering a double-breasted suit online, where the fit is harder to estimate than with a single-breasted jacket.
 
 ### Can I add a ticket pocket or other customizations?
 
@@ -239,7 +239,7 @@ Yes. Both the test suit and your final suit ship worldwide via trackable courier
 **A:** Charcoal, Dark Grey, Light Grey, Black, Navy, Blue, Dark Brown, and Lightest Brown. Charcoal is the most versatile and the most used for the double-breasted silhouette. Black is the most formal. Navy reads as slightly more modern and works well in creative industries or business casual environments. The price is the same for all eight colors.
 
 **Q:** How does the free test suit process work?  
-**A:** You enter your measurements on the product page when you order. We build a complete test suit, jacket and trousers, in cotton to your measurements and ship it via trackable courier. You try it on, check the 6x2 stance, shoulder line, lapel position, and trouser break, and send us your notes. We apply every adjustment to the final pattern before cutting your Super 120s worsted wool. The test suit is yours to keep. No return required. The whole point is to remove any anxiety about ordering a double-breasted suit online, where the fit is harder to estimate than with a single-breasted jacket.
+**A:** You enter your measurements on the product page when you order, or send them after checkout through the link we email you. We build a complete test suit, jacket and trousers, in cotton to your measurements and ship it via trackable courier. You try it on, check the 6x2 stance, shoulder line, lapel position, and trouser break, and send us your notes. We apply every adjustment to the final pattern before cutting your Super 120s worsted wool. The test suit is yours to keep. No return required. The whole point is to remove any anxiety about ordering a double-breasted suit online, where the fit is harder to estimate than with a single-breasted jacket.
 
 **Q:** Can I add a ticket pocket or other customizations?  
 **A:** Yes. The free customizer on the product page lets you add a ticket pocket to the jacket, select extended lining if you have wool sensitivity, add suspender buttons to the trousers, and choose from three fit styles: slim, standard, and relaxed. All customizations are included at no extra charge.

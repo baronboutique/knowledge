@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # James West Wild Wild West Suit
@@ -62,7 +62,7 @@ One of our customers wore this exact replica to his wedding — bringing Wild We
 
 #### 16 Color Options, Limitless Expression
 
-This Robert Conrad-inspired suit is available in 16 color options, including classic shades like blue, cobalt, chocolate brown, teal, black, olive, charcoal, navy, tan, and more. Whether you want to stay true to the screen-worn palette or create your own signature look, there’s a shade for every personality. It even layers seamlessly under [Percival Graves’s black coat](https://baronboutique.com/percival-graves-black-coat) for powerful crossover cosplay.
+This Robert Conrad-inspired suit is available in 16 color options, including classic shades like blue, cobalt, chocolate brown, teal, black, olive, charcoal, navy, tan, and more. Whether you want to stay true to the screen-worn palette or create your own signature look, there’s a shade for every personality. It even layers seamlessly under [Percival Graves’s black coat](https://baronboutique.com/percival-graves-black-coat/) for powerful crossover cosplay.
 
 #### Custom Made, Made to Fit
 

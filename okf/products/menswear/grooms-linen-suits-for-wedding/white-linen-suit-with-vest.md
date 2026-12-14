@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-10-14T05:17:19Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # White Linen Suit With Vest, Custom Made Three-Piece in 18 Colors
@@ -181,7 +181,7 @@ White Linen Suit Construction Detail
 
 | Pricing | Same price regardless of color |
 | --- | --- |
-| Measurements | Entered on this product page |
+| Measurements | Entered on this product page when you order, or sent after checkout |
 | Care | Dry clean |
 
 ---
@@ -226,7 +226,7 @@ Because white shows every flaw, linen has no structure to hide a poor cut, and a
 
 ### How does the free test suit work for a three-piece?
 
-We build a full three-piece test suit in plain fabric, you try it on at home, and only then do we cut your linen. When you place your order, you enter your measurements on the product page. We build a complete three-piece test suit — jacket, vest, and trousers — in a plain fabric and ship it by trackable courier. You try on all three pieces at home. You check each one: jacket chest and shoulders, vest button stance and back fit, trouser waist and break. You tell us anything that needs adjusting — even small details like a quarter-inch on the trouser hem or a centimeter on the vest length. We apply every change before cutting your linen. The test suit is yours to keep once your commission is complete.
+We build a full three-piece test suit in plain fabric, you try it on at home, and only then do we cut your linen. You enter your measurements on the product page when you order, or send them after checkout. We build a complete three-piece test suit — jacket, vest, and trousers — in a plain fabric and ship it by trackable courier. You try on all three pieces at home. You check each one: jacket chest and shoulders, vest button stance and back fit, trouser waist and break. You tell us anything that needs adjusting — even small details like a quarter-inch on the trouser hem or a centimeter on the vest length. We apply every change before cutting your linen. The test suit is yours to keep once your commission is complete.
 
 ### Is this suit available in colors other than white?
 

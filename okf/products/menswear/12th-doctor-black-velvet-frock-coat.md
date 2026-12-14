@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # 12th Doctor Black Velvet Frock Coat Peter Capaldi Cosplay
@@ -45,7 +45,7 @@ The soul of this coat lies in its deep, light-absorbing velvet. Its authority is
 
 #### A Personal Interpretation
 
-While black is the archetype, the coat is available for commission in a curated palette of eight colors, from a deep burgundy to a commanding navy. It provides the definitive structure over precisely [tailored pants](https://baronboutique.com/menswear/mens-pants), completing a look of deliberate, understated power.
+While black is the archetype, the coat is available for commission in a curated palette of eight colors, from a deep burgundy to a commanding navy. It provides the definitive structure over precisely [tailored pants](https://baronboutique.com/menswear/mens-pants/), completing a look of deliberate, understated power.
 
 #### The Bespoke Promise: Your Fitting Canvas
 

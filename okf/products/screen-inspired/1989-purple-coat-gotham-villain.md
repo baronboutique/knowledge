@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-09-27T04:43:12Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # 1989 Gotham Villain Double-Breasted Purple Melton Wool Coat, Joker Inspired
@@ -103,7 +103,7 @@ How It Works
 1
 
 **Select options and submit measurements**  
- Deep purple is the screen-accurate default, but 15 premium melton wool colors are fully available to suit your personal style. Input your measurements straight onto our product page to begin. Any custom configuration notes can be left at checkout.
+ Deep purple is the screen-accurate default, but 15 premium melton wool colors are fully available to suit your personal style. Enter your measurements on the product page, or send them after checkout, to begin. Any custom configuration notes can be left at checkout.
 
 2
 

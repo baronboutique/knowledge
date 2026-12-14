@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-09-27T17:10:38Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Women's Kick Pleat Pencil Skirt in Italian Wool
@@ -260,7 +260,7 @@ Your test skirt takes 3 to 4 weeks to make and arrives 5 to 10 days after dispat
 
 - Women › Skirts
 
-**Related terms:** kick pleat skirt, walkable pencil skirt, smart office skirt
+**Related terms:** kick pleat skirt, walkable pencil skirt, smart office skirt, kick skirt
 
 ## Related
 

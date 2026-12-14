@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Linen Wedding Suit for Grooms, Custom Made
@@ -188,7 +188,7 @@ Full Construction Detail
 | Trouser hem | Hand-stitched |
 | Trouser silhouette | Flat front, leg-lengthening |
 | Care | Dry clean |
-| Measurements | Entered on the product page at time of order |
+| Measurements | Entered on the product page when you order, or sent after checkout |
 | Price | $839, does not vary by color |
 
 ---
@@ -230,7 +230,7 @@ A linen wedding suit built on a canvas front and custom made will last 15 to 20 
 
 ### What measurements matter most for a linen groom suit?
 
-The chest measurement is the most critical for the jacket — linen has significantly less give than wool, so a chest that is even a quarter inch off reads immediately in how the front panels hang. The vest waist measurement is the second most important: a vest that is too wide at the waist gapes open at the bottom, which photographs poorly at every angle. You enter all measurements on the product page at time of order, and before we cut the linen we send a complete three-piece cotton test suit so the fit of every piece is confirmed on your body first.
+The chest measurement is the most critical for the jacket — linen has significantly less give than wool, so a chest that is even a quarter inch off reads immediately in how the front panels hang. The vest waist measurement is the second most important: a vest that is too wide at the waist gapes open at the bottom, which photographs poorly at every angle. You enter all measurements on the product page when you order, or send them after checkout, and before we cut the linen we send a complete three-piece cotton test suit so the fit of every piece is confirmed on your body first.
 
 ### Is this linen wedding suit made to my measurements or does it come in standard sizes?
 
@@ -254,7 +254,7 @@ A well-made three-piece linen suit in a natural or off-white color reads as deli
 
 ### Can I order this suit for a wedding abroad without visiting Baron Boutique?
 
-Yes — the entire process is remote. You enter your measurements on the product page when you order. We build and ship a cotton test suit to your home address. You try it on, send your adjustment notes, and we correct the pattern before cutting the linen. The final suit ships to whatever address you specify — home, venue, or any international address. For a destination wedding, order early and let us know your wedding date at the time of order so we can confirm the timeline honestly.
+Yes — the entire process is remote. You enter your measurements on the product page when you order, or send them after checkout through the link we email you. We build and ship a cotton test suit to your home address. You try it on, send your adjustment notes, and we correct the pattern before cutting the linen. The final suit ships to whatever address you specify — home, venue, or any international address. For a destination wedding, order early and let us know your wedding date at the time of order so we can confirm the timeline honestly.
 
 ### How long does it take to receive a made-to-measure linen wedding suit?
 

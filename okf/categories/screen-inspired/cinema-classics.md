@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-09T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-09T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
 ---
 
 # Cinema Classics
@@ -32,11 +33,11 @@ Some garments outlive the films that made them. Cary Grant’s grey suit in Nort
 Browse by film
 - North by Northwest — Cary Grant’s Grey Suit: The most iconic suit in cinema history: the [Cary Grant grey suit from North by Northwest](https://baronboutique.com/cary-grants-north-by-northwest-suit/), cut in fine suiting cloth to the clean mid-century silhouette an…
 - Star Wars — Count Dooku & Dryden Vos: The [Count Dooku cape and tunic](https://baronboutique.com/count-dooku-cape-and-tunic-from-star-wars/) in Fresco and Gabardine wool with a silk-satin lining, and the…
-- Ocean’s 11 — Rusty Ryan’s Suit: The heist-cool look: the [rusty-tan suit worn by Brad Pitt as Rusty Ryan](https://baronboutique.com/rustys-suit-from-oceans-11/), made to your measurements in the relaxed, modern cut that defines it.
+- Ocean’s 11 — Rusty Ryan’s Suit: The heist-cool look: the [rusty-tan suit worn by Brad Pitt as Rusty Ryan](https://baronboutique.com/grey-sharkskin-heist-suit/), made to your measurements in the relaxed, modern cut that defines it.
 - Fantastic Beasts — Graves & Newt: The wizarding-world tailoring: the sharp [Percival Graves black coat](https://baronboutique.com/percival-graves-black-coat/) and the…
 - Gothic & Period Cinema — Dracula: The [Gary Oldman Dracula London suit](https://baronboutique.com/vlad-dracula-london-suit/), the grey three-piece done to the details most replicas miss: 140s worsted wool, inset dupioni silk peak lapels, a double-breaste…
 - Fantasy & Adventure — Stardust, League & Wild West: The [Tristan Thorn Stardust coat](https://baronboutique.com/tristan-thorn-stardust-coat-replica/), the…
-- Music & Modern Screen — Beatles & Good Omens: The [A Hard Day’s Night jacket](https://baronboutique.com/beatles-hard-days-night-jacket-replica/) for the mod-era look, and the…
+- Music & Modern Screen — Beatles & Good Omens: The [A Hard Day’s Night jacket](https://baronboutique.com/1960s-mod-suit-jacket-velvet-collar/) for the mod-era look, and the…
 - Screen Villains: The collection’s villain tailoring, including the Joker overcoats, the leather trench, the evening tailcoat, and The Shadow’s coat, lives in a dedicated collection.
 
 Choose the film piece, or send a reference

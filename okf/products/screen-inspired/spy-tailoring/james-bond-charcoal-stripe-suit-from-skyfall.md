@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Charcoal Grey Pinstripe Suit James Bond Skyfall
@@ -43,7 +43,7 @@ Step into the lethal elegance of Skyfall. This is more than a suit; itâ€™s Bondâ
 
 #### A Silhouette of Lethal Precision
 
-The genius of this suit lies in its cut. A hand-basted full canvas front, narrow shoulders, and a low 3-button stance are engineered to broaden the chest and create a formidable silhouette. The trousers are equally precise, featuring a clean flat front, classic cuffed hem, and buckle side-adjusters for a sharp, beltless line. Available in 4 iconic pinstripe colors, it pairs perfectly with [tailored dress shirts](https://baronboutique.com/menswear/shirts).
+The genius of this suit lies in its cut. A hand-basted full canvas front, narrow shoulders, and a low 3-button stance are engineered to broaden the chest and create a formidable silhouette. The trousers are equally precise, featuring a clean flat front, classic cuffed hem, and buckle side-adjusters for a sharp, beltless line. Available in 4 iconic pinstripe colors, it pairs perfectly with [tailored dress shirts](https://baronboutique.com/menswear/shirts/).
 
 #### A Fit of MI6 Precision
 

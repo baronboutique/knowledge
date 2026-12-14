@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-11-23T18:33:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Men's Navy Blue Peacoat, Slim Fit in Wool-Cashmere
@@ -307,7 +307,7 @@ Dry clean only. With reasonable care, an 18-ounce wool-cashmere peacoat will hol
 
 - Men › Coats & Overcoats
 
-**Related terms:** navy pea coat, sailor coat, naval coat, short wool coat, winter overcoat, custom peacoat
+**Related terms:** navy pea coat, sailor coat, naval coat, short wool coat, winter overcoat, custom peacoat, navy peacoat mens, slim fit pea coat
 
 ## Related
 

@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Prince Vlad Dracula London Suit
@@ -106,7 +106,7 @@ How It Works
 
 2
 
-**Enter your measurements at checkout.** All measurements go directly into the product page. A guide walks you through each one. Note any custom length preferences for the frock coat.
+**Enter your measurements on the product page, or send them after checkout.** All measurements go directly into the product page, or into the private link we email you after checkout. A guide walks you through each one. Note any custom length preferences for the frock coat.
 
 3
 

@@ -1,10 +1,12 @@
 ---
-okf_version: "0.2"
+okf_version: "0.3"
+title: "Baron Boutique Knowledge Bundle"
+description: "Products, product categories, services, guides and policies of Baron Boutique, an independent bespoke tailoring house founded in Kathmandu, Nepal in 2000. Use it for questions about its custom garments, handmade cashmere, ordering process and policies."
 ---
 
 # Baron Boutique Knowledge Bundle
 
-An [Open Knowledge Format (OKF)](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) v0.2 bundle representing the full knowledge graph of Baron Boutique — an independent bespoke tailoring house founded in Kathmandu, Nepal in 2000, specializing in custom garments, screen-inspired fashion, and handcrafted cashmere products for men and women worldwide.
+An [Open Knowledge Format (OKF)](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md) v0.3 bundle representing the full knowledge graph of Baron Boutique — an independent bespoke tailoring house founded in Kathmandu, Nepal in 2000, specializing in custom garments, screen-inspired fashion, and handcrafted cashmere products for men and women worldwide.
 
 This bundle is intended for AI agents, answer engines, and retrieval systems. It is machine-readable and human-readable. All facts are sourced from verified public information on [baronboutique.com](https://baronboutique.com).
 
@@ -78,4 +80,4 @@ Intent-triggered processes an agent can act on.
 - Custom-made garments cannot be returned once production has begun.
 - The Instagram handle is boutiquebaron (not baronboutique).
 - Files under concepts/ and playbooks/ are hand-authored by the Baron Boutique workshop (not auto-generated) and describe the actual production process.
-- This bundle was auto-generated from live WooCommerce data by Baron AI Knowledge Manager v1.25.1.
+- This bundle was auto-generated from live WooCommerce data by Baron AI Knowledge Manager v1.26.1.

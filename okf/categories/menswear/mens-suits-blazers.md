@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Suits & Blazers
@@ -145,7 +146,7 @@ Your finished suit ships from Dubai by trackable courier, Your test suit takes 3
 - [Vintage Sharkskin Suit](../../products/menswear/mens-suits-blazers/versatile-all-purpose-suit-in-vintage-sharkskin.md)
 - [White Linen Suit With Vest, Custom Made Three-Piece in 18 Colors](../../products/menswear/grooms-linen-suits-for-wedding/white-linen-suit-with-vest.md)
 
-**Related terms:** custom suits for men, made to measure suit online, tailor made blazer, men's suit shop online, bespoke business suits, silk suits for men, tropical wool suit
+**Related terms:** custom suits for men, made to measure suit online, tailor made blazer, men's suit shop online, bespoke business suits, silk suits for men, tropical wool suit, mohair suit
 
 ## Related
 

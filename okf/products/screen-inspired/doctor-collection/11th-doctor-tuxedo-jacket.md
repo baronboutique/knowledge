@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # 11th Doctor Inspired White Pool Party Tuxedo Jacket
@@ -47,7 +47,7 @@ The jacket is built upon a full, hand-basted canvas front, ensuring a flawless d
 
 #### A Personal Commission
 
-While iconic in white, this double-breasted dinner jacket can be commissioned from a curated palette of ten vibrant hues. It forms the essential structure over precisely [tailored dress shirts](https://baronboutique.com/menswear/shirts) and [tailored dress pants](https://baronboutique.com/menswear/mens-pants), completing a look of deliberate, intelligent style.
+While iconic in white, this double-breasted dinner jacket can be commissioned from a curated palette of ten vibrant hues. It forms the essential structure over precisely [tailored dress shirts](https://baronboutique.com/menswear/shirts/) and [tailored dress pants](https://baronboutique.com/menswear/mens-pants/), completing a look of deliberate, intelligent style.
 
 #### The Fitting Canvas: Your 11th Doctor Who White Pool Party Tuxedo Jacket
 

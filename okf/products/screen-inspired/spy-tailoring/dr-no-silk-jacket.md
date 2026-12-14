@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Silk Nehru Jacket James Bond Dr. No
@@ -43,7 +43,7 @@ The Nehru jacket is an artifact of quiet, global sophistication, a garment that 
 
 #### Form & Fabric
 
-The soul of the garment resides in its unique Noil silk cloth, a fabric prized for its characterful, nubby texture and its sophisticated, low lustre. The jacket’s minimalist authority is established by its mandarin collar and clean, five-button front. The construction is meticulous, built upon a full, hand-basted canvas front and finished with hand-carved horn buttons. It forms the essential structure over precisely [tailored trousers](https://baronboutique.com/menswear/mens-pants).
+The soul of the garment resides in its unique Noil silk cloth, a fabric prized for its characterful, nubby texture and its sophisticated, low lustre. The jacket’s minimalist authority is established by its mandarin collar and clean, five-button front. The construction is meticulous, built upon a full, hand-basted canvas front and finished with hand-carved horn buttons. It forms the essential structure over precisely [tailored trousers](https://baronboutique.com/menswear/mens-pants/).
 
 #### A Personal Commission
 

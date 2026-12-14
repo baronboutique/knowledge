@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-10-27T03:23:10Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Men's Glen Plaid Cashmere Scarf – Tan & White Houndstooth
@@ -99,7 +99,7 @@ Dry Clean:
 - Handcrafted Cashmere › Men's Cashmere & Pashmina
 - Men › Accessories
 
-**Related terms:** prince of wales check scarf, men's plaid muffler, camel check cashmere wrap, business scarf for suits, neutral houndstooth stole, cashmere plaid
+**Related terms:** prince of wales check scarf, men's plaid muffler, camel check cashmere wrap, business scarf for suits, neutral houndstooth stole, cashmere plaid, cashmere scarf men, mens cashmere scarf, mens plaid scarf
 
 ## Related
 

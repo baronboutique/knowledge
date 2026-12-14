@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Mens Burgundy Flannel Tuxedo
@@ -174,7 +174,7 @@ Full Construction Detail
 | Fabric colors | 10 options including burgundy, camel, grey, dark grey, charcoal, blue, black, chocolate brown, red, light grey |
 | Lining colors | 30+ lining options |
 | Care | Dry clean |
-| Measurements | Entered on the product page at time of order |
+| Measurements | Entered on the product page when you order, or sent after checkout |
 | Price | $789, does not vary by color |
 
 ---
@@ -216,7 +216,7 @@ A wool flannel tuxedo worn four to six times a year for formal occasions will la
 
 ### Which measurements matter most when ordering a bespoke flannel tuxedo?
 
-The chest measurement is the most critical: flannel is a heavier, denser fabric than worsted wool, and a chest that is even a half-inch off shows immediately in the way the jacket sits across the shoulders and at the front button. You enter all measurements directly on the product page at time of order, with a guide field for each measurement. If the chest is accurate, the rest of the jacket adjusts well. The free test tuxedo confirms everything before the flannel is cut. If any measurement is slightly off, it is corrected before the final garment is made.
+The chest measurement is the most critical: flannel is a heavier, denser fabric than worsted wool, and a chest that is even a half-inch off shows immediately in the way the jacket sits across the shoulders and at the front button. You enter all measurements on the product page when you order, or after checkout through the link we email you, with a guide field for each measurement. If the chest is accurate, the rest of the jacket adjusts well. The free test tuxedo confirms everything before the flannel is cut. If any measurement is slightly off, it is corrected before the final garment is made.
 
 ### Is this tuxedo made to my specific measurements or does it come in standard sizes?
 

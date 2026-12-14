@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
 ---
 
 # Mens Silk Tie & Pocket Square Set Handmade
@@ -45,7 +45,7 @@ Both the tie and the pocket square are hand-finished from the same bolt of satin
 
 #### A Personal Commission
 
-This set serves as the essential punctuation for our [custom suits and blazers](https://baronboutique.com/menswear/mens-suits-blazers). While our standard dimensions are designed for a classic proportion, we welcome personal commissions. Should your vision require a specific dimension, width, or a unique color not found in our library, our atelier is at your service to create a set that is, in every sense, uniquely yours.
+This set serves as the essential punctuation for our [custom suits and blazers](https://baronboutique.com/menswear/mens-suits-blazers/). While our standard dimensions are designed for a classic proportion, we welcome personal commissions. Should your vision require a specific dimension, width, or a unique color not found in our library, our atelier is at your service to create a set that is, in every sense, uniquely yours.
 
 Dry-clean.
 

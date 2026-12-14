@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # James Bond Linen Suit The World Is Not Enough
@@ -43,7 +43,7 @@ Embody the unflappable cool of Pierce Brosnan’s 007 from The World Is Not Enou
 
 #### A Silhouette of Effortless Precision
 
-Engineered to keep you cool under pressure, this suit features a hand-basted full canvas front, ensuring it drapes with a relaxed yet precise silhouette. Hand-carved horn buttons provide a touch of classic craftsmanship. Available in 18 colors, it pairs perfectly with a crisp [linen-cotton blend shirt](https://baronboutique.com/mens-dark-blue-linen-cotton-shirt) for that iconic, no-tie look.
+Engineered to keep you cool under pressure, this suit features a hand-basted full canvas front, ensuring it drapes with a relaxed yet precise silhouette. Hand-carved horn buttons provide a touch of classic craftsmanship. Available in 18 colors, it pairs perfectly with a crisp [linen-cotton blend shirt](https://baronboutique.com/mens-dark-blue-linen-cotton-shirt/) for that iconic, no-tie look.
 
 #### A Fit as Suave as the Man Himself
 

@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's V-Neck Sheath Dress in Wool Flannel, Tailored
@@ -226,7 +226,7 @@ Not comfortably in real heat. Flannel is brushed and holds warmth, so it is a dr
 
 ### Can I change the neckline or add sleeves?
 
-Yes. Note it in the comment box on the measurement form when you order, or email us with your order number. A round neck, a higher V, cap sleeves or three-quarter sleeves are all possible.
+Yes. Note it in the comment box on the measurement form, or email us with your order number. A round neck, a higher V, cap sleeves or three-quarter sleeves are all possible.
 
 ### How long will my dress take?
 

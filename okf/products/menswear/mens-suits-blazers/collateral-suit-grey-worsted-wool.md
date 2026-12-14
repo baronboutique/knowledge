@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-09-27T09:36:07Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # The Collateral Suit, Single-Button Light Grey Worsted Wool
@@ -101,7 +101,7 @@ How It Works
 1
 
 **Choose your color and enter your measurements**  
- Light grey is the screen-inspired default. Twelve worsted wool colors are available at the same price. Enter your measurements directly on the product page. No emails, no back-and-forth.
+ Light grey is the screen-inspired default. Twelve worsted wool colors are available at the same price. Enter your measurements directly on the product page, or send them after checkout. No emails, no back-and-forth.
 
 2
 
@@ -211,7 +211,7 @@ Yes, and this is increasingly the reason people order it. The Collateral suit is
 
 ### How does the free test suit process work?
 
-You enter your measurements on the product page when you order. We build a complete test suit in cotton to your measurements, jacket and trousers, and ship it to you via trackable courier. You try it on and check the shoulder line, chest fit, jacket length, and trouser break. You send us your adjustment notes. We correct every note in the final pattern before cutting the Super 140s worsted wool. The test suit is yours to keep. For a suit like this, where the silhouette depends entirely on fit with no decorative detail to draw the eye away from any issue, this step is not optional. It is the reason the final suit looks right.
+You enter your measurements on the product page when you order, or send them after checkout through the link we email you. We build a complete test suit in cotton to your measurements, jacket and trousers, and ship it to you via trackable courier. You try it on and check the shoulder line, chest fit, jacket length, and trouser break. You send us your adjustment notes. We correct every note in the final pattern before cutting the Super 140s worsted wool. The test suit is yours to keep. For a suit like this, where the silhouette depends entirely on fit with no decorative detail to draw the eye away from any issue, this step is not optional. It is the reason the final suit looks right.
 
 ### What colors are available?
 

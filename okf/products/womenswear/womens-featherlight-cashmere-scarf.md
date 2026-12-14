@@ -15,7 +15,7 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-10-07T07:24:46Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
   - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
 generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
 ---

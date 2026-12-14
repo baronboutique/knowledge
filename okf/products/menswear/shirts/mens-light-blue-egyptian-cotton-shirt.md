@@ -15,9 +15,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-10-26T04:49:36Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Men's Egyptian Cotton Dress Shirt, 220 Thread Count, Custom Made
@@ -254,7 +254,7 @@ Yes, the test shirt is free and yours to keep. It takes 3 to 4 weeks to make and
 
 - Men › Shirts
 
-**Related terms:** Giza cotton shirt, high thread count shirt, light blue office shirt, custom fitted formal shirt, breathable fine cotton shirt, Egyptian cotton dress shirt, Egyptian cotton shirts for men, 220 thread Egyptian cotton shirt, egyptian cotton shirt
+**Related terms:** Giza cotton shirt, high thread count shirt, light blue office shirt, custom fitted formal shirt, breathable fine cotton shirt, Egyptian cotton dress shirt, Egyptian cotton shirts for men, 220 thread Egyptian cotton shirt, egyptian cotton shirt, egyptian cotton dress shirts, cotton dress shirts
 
 ## Related
 

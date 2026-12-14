@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # The Black Dupioni Silk Suit for Men - 3 Button Roll to 2
@@ -62,7 +62,7 @@ Silk with zero stretch and zero give is exactly why fit must be confirmed before
 
 ### What the Test Suit Process Looks Like
 
-You enter your measurements on the product page. We cut a full test suit in cotton to those exact measurements — jacket, trousers, same 3-roll-2 construction — and make it in 3 to 4 weeks, then it reaches you 5 to 10 days after dispatch. You try it on. You check the shoulder width, the chest break point where the lapel rolls, the trouser seat and break at the shoe. You send us photos and notes. We make every correction you ask for. Then we cut the black dupioni silk to those confirmed measurements. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a fixed event date, tell us when you order.
+You enter your measurements on the product page, or send them after checkout. We cut a full test suit in cotton to those exact measurements — jacket, trousers, same 3-roll-2 construction — and make it in 3 to 4 weeks, then it reaches you 5 to 10 days after dispatch. You try it on. You check the shoulder width, the chest break point where the lapel rolls, the trouser seat and break at the shoe. You send us photos and notes. We make every correction you ask for. Then we cut the black dupioni silk to those confirmed measurements. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a fixed event date, tell us when you order.
 
 The test suit costs you nothing extra. It is included in the $699 price.
 
@@ -204,7 +204,7 @@ Every black dupioni silk suit follows the same four-step process. The silk is no
 
 ### Place Your Order and Enter Your Measurements
 
-Select your dupioni silk color and acetate lining at checkout. Enter your measurements directly on the product page using our measuring guide — no need to visit a tailor first. We work from the numbers you provide.
+Select your dupioni silk color and acetate lining at checkout. Enter your measurements on the product page using our measuring guide, or send them after checkout; no need to visit a tailor first. We work from the numbers you provide.
 
 2
 

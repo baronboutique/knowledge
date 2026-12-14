@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
 ---
 
 # Mens Satin Silk Neckties Solid Color Handmade
@@ -45,7 +45,7 @@ The solid silk necktie is the cornerstone of a gentleman’s wardrobe—the cent
 
 #### The Art of the Knot
 
-Constructed with a pure silk lining and a concealed, hand-sewn slip stitch, this necktie is designed to tie a perfect, enduring knot and to recover its shape after a day’s wear. The subtle luster of the satin silk provides a touch of quiet luxury, serving as the essential finishing element for your [custom-made suits](https://baronboutique.com/menswear/mens-suits-blazers).
+Constructed with a pure silk lining and a concealed, hand-sewn slip stitch, this necktie is designed to tie a perfect, enduring knot and to recover its shape after a day’s wear. The subtle luster of the satin silk provides a touch of quiet luxury, serving as the essential finishing element for your [custom-made suits](https://baronboutique.com/menswear/mens-suits-blazers/).
 
 #### A Personal Commission
 

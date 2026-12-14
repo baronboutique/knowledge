@@ -14,8 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-11T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-11-11T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Shirts
@@ -100,7 +101,7 @@ Your finished shirt ships from Dubai by trackable courier. If anything about the
 - [Men's Tailored Linen Shirt for Weddings and Summer, Custom Made](../../products/menswear/shirts/tailored-linen-shirts.md)
 - [Men's Twill Dress Shirt in Light Blue Cotton Twill](../../products/menswear/shirts/mens-light-blue-twill-cotton-shirt.md)
 
-**Related terms:** custom dress shirts, tailored shirts online, men's silk shirts, made to measure shirt, fitted formal shirts, dress shirts for men, luxury mens dress shirts, high end dress shirts, 220 thread egyptian cotton shirt
+**Related terms:** custom dress shirts, tailored shirts online, men's silk shirts, made to measure shirt, fitted formal shirts, dress shirts for men, luxury mens dress shirts, high end dress shirts, 220 thread egyptian cotton shirt, high quality dress shirt
 
 ## Related
 

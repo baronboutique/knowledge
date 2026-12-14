@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Women's Black Wizard Robe, Percival Graves Inspired
@@ -64,7 +64,7 @@ On a robe that reaches the ankle, two centimeters decide everything: too long an
 1
 
 **Choose your cloth and lining, then enter your measurements**  
- Pick your cloth color and satin lining in the selector, then enter your measurements on the product page, with the length you want. Any style change goes in the comment box on the measurement form.
+ Pick your cloth color and satin lining in the selector, then enter your measurements, with the length you want, on the product page or after checkout. Any style change goes in the comment box on the measurement form.
 
 2
 

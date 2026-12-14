@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Mens Fitted Peacoat Black Quantum Of Solace Ending
@@ -45,7 +45,7 @@ Experience elite craftsmanship with a hand-basted full canvas front that shapes 
 
 #### Versatile Style & Color Palette
 
-Choose from 6 classic colors, including signature black, charcoal, and navy, to match any mission. This peacoat pairs perfectly with [flannel dress pants](https://baronboutique.com/light-weight-all-season-wool-flannel-pants-slim-fit) for a look of effortless intelligence.
+Choose from 6 classic colors, including signature black, charcoal, and navy, to match any mission. This peacoat pairs perfectly with [flannel dress pants](https://baronboutique.com/light-weight-all-season-wool-flannel-pants-slim-fit/) for a look of effortless intelligence.
 
 #### Free Fitted Test Peacoat
 

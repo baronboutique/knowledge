@@ -1,7 +1,7 @@
 ---
 type: Product Category
 title: "Frock Coats"
-description: "Made-to-order frock coats in wool and velvet with a true waist seam and full skirt, for weddings, stage, historical dress, and collectors."
+description: "Made-to-order frock coats in wool, velvet and linen with a true waist seam and full skirt, for weddings, stage, historical dress and screen-inspired replicas."
 resource: https://baronboutique.com/menswear/frock-coats-for-men/
 tags: [men, frock-coat, victorian-style, dress-coat, tailcoat, morning-coat, steampunk, wedding, cosplay, made-to-measure, bespoke, made-to-order]
 sources:
@@ -14,13 +14,14 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-13T21:24:41Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-13T21:24:41Z }
+  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T18:23:09Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T18:23:09Z }
 ---
 
 # Frock Coats
 
-Made-to-order frock coats in wool and velvet with a true waist seam and full skirt, for weddings, stage, historical dress, and collectors.
+Made-to-order frock coats in wool, velvet and linen with a true waist seam and full skirt, for weddings, stage, historical dress and screen-inspired replicas.
 
 All garments are made to order by [Baron Boutique](../../company.md). Every bespoke order includes a complimentary cotton test garment shipped before the final fabric is cut.
 
@@ -103,7 +104,7 @@ Your finished frock coat ships from Dubai by trackable courier, Your test coat t
 - [Time Lord Frock Coat (Oxford Blue)](../../products/menswear/time-lord-frock-coat-oxford-blue.md)
 - [Western Frock Coat in Wool, Custom Made](../../products/menswear/mens-frock-coat.md)
 
-**Related terms:** Victorian frock coat, men's long dress coat, steampunk coat, gothic wedding coat, custom frock coat, mens frock coat, modern frock coat, modern frock coat mens, mens frock coat uk, frock coat suit
+**Related terms:** Victorian frock coat, men's long dress coat, steampunk coat, gothic wedding coat, custom frock coat, mens frock coat, modern frock coat, modern frock coat mens, mens frock coat uk, frock coat suit, frock coat, frock coat mens, frock coats, mens frock jacket
 
 ## Related
 

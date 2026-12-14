@@ -9,14 +9,14 @@ sources:
     resource: https://baronboutique.com/destination-wedding-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:12Z
+    last_modified: 2026-12-08T12:49:55Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 ---
 
 # Destination Wedding Suit with Cape, Custom Made in Fresco Wool
@@ -37,7 +37,7 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Most grooms at destination weddings wear the same suit they could have worn at any church ceremony in their hometown. This three-piece ensemble is different in a way that requires no explanation. A mandarin-collar tunic in Super 130s Fresco wool, tailored trousers, and a floor-length cape lined in pure satin silk, built to your measurements in 13 colors. We send a free test suit first. You board the plane knowing the fit is right.
+Most grooms at destination weddings wear the same suit they could have worn at any church ceremony in their hometown. This three-piece ensemble is different in a way that requires no explanation. A mandarin-collar tunic in Super 130s Fresco wool, tailored trousers, and a floor-length cape lined in pure satin silk, built to your measurements in 13 colors. We send a free test suit first. You board the plane knowing the fit is right. The cape can also be made on its own, to wear over a suit you already own. Ask us for a price using the form above.
 
 ## The Destination Wedding Suit with Cape: Because You Flew There to Be Remembered
 
@@ -127,7 +127,7 @@ A navy herringbone wool tuxedo for groomsmen and guests who want to complement t
 1
 
 **Choose your colors and enter your measurements**  
- Select your Fresco wool color for the tunic and trousers, your cape fabric color, and your satin silk lining. Enter your measurements directly on the product page. No emails, no back-and-forth.
+ Select your Fresco wool color for the tunic and trousers, your cape fabric color, and your satin silk lining. Enter your measurements directly on the product page, or send them after checkout. No emails, no back-and-forth.
 
 2
 
@@ -230,7 +230,7 @@ The cape is secured at the chest by a hand-made silver metallic brooch and chain
 
 ### What does the free test suit process involve for a wedding order?
 
-You enter your measurements on the product page when you order. We build a complete test version, tunic, trousers, and cape, in cotton, to your initial measurements and ship it via trackable courier. You try it on, check every element, and send us your adjustment notes. We apply every correction to the final pattern before cutting the Fresco wool. The test suit is yours to keep. For a wedding order, we strongly recommend allowing enough time for the full process. If you have a wedding date, tell us when you order and we will confirm the timeline honestly.
+You can send your measurements in either of two ways: enter them on the product page when you order, or choose to send them after checkout, and we email you a link right after your order (about 10 minutes with a tape measure). Once we have your measurements, we build a complete test version, tunic, trousers, and cape, in cotton, and ship it via trackable courier. You try it on, check every element, and send us your adjustment notes. We apply every correction to the final pattern before cutting the Fresco wool. The test suit is yours to keep. For a wedding order, we strongly recommend allowing enough time for the full process: the timeline starts when we receive your measurements, so send them as soon as you can. If you have a wedding date, tell us when you order and we will confirm the timeline honestly.
 
 ### How long does the full process take?
 

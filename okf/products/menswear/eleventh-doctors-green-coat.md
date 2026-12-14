@@ -15,8 +15,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
+generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
 ---
 
 # Eleventh Doctor Inspired Green Frock Coat
@@ -47,7 +47,7 @@ Built with a classic double-breasted front and a hand-basted full canvas constru
 
 ## A Universe of Options
 
-Choose from 14 vibrant colors—from the signature green to classic black, navy, and bold red. It pairs perfectly with a [tailored shirt](https://baronboutique.com/menswear/shirts) to complete your quintessential Matt Smith look.
+Choose from 14 vibrant colors—from the signature green to classic black, navy, and bold red. It pairs perfectly with a [tailored shirt](https://baronboutique.com/menswear/shirts/) to complete your quintessential Matt Smith look.
 
 ## Free 11th Doctor Test Coat
 

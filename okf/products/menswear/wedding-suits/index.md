@@ -1,6 +1,6 @@
 # Wedding Suits
 
-Made-to-order wedding suits for grooms, cut from an individual pattern, including three-piece, linen, and destination-wedding tailoring.
+Made-to-order wedding suits for grooms and groomsmen, each cut from an individual pattern, including cape suits in fresco wool, linen suits, tuxedos and frock coats.
 
 All 1 products made to order. Bespoke orders include a complimentary cotton test garment.
 
@@ -29,7 +29,7 @@ Before any final cloth is cut, we build a test suit in a low-cost fabric to your
 **A:** A groom should wear something made to his measurements that suits the setting and stands one step apart from the guests. For a summer or beach ceremony that means a breathable linen suit, for a formal evening a tuxedo, and for a groom who wants to be unmistakable a cape suit or a statement piece. The single most important thing is fit, which is why every wedding suit here is made to your measurements and confirmed with a free test suit before the final cloth is cut.
 
 **Q:** What is a wedding suit with a cape?  
-**A:** A wedding suit with a cape pairs a tailored suit or mandarin-collar tunic with a floor-length cape, usually lined in satin silk, worn over the shoulders and fastened at the chest. It is one of the most dramatic looks a groom can wear, because the cape photographs like architecture against sky, sea, or an open venue and sweeps when he walks. Baron’s cape wedding suit is made to your measurements in Super 130s Fresco wool, and it is the look grooms search for here more than any other.
+**A:** A wedding suit with a cape pairs a tailored suit or mandarin-collar tunic with a floor-length cape, usually lined in satin silk, worn over the shoulders and fastened at the chest. It is one of the most dramatic looks a groom can wear, because the cape photographs like architecture against sky, sea, or an open venue and sweeps when he walks. Baron’s cape wedding suit is made to your measurements in Super 130s Fresco wool, and it is the look grooms search for here more than any other. For an evening ceremony, the same cape can be worn over a tuxedo.
 
 **Q:** Are linen suits good for a summer or beach wedding?  
 **A:** Linen is the best fabric for a summer or beach wedding because it breathes, photographs with a natural texture, and reads as chosen for the occasion rather than borrowed from the office. The one requirement is fit, since linen has no structure to hide an approximate cut, which is exactly why a made-to-your-measurements linen suit looks so much sharper than an off-the-rack one. Baron’s linen wedding suits come in 18 colors from powder blue and stone to white and navy.
