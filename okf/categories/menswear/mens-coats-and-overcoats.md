@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-06T11:13:39Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-11-06T11:13:39Z }
+  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
 ---
 
 # Coats & Overcoats
@@ -118,7 +118,7 @@ Your finished coat ships from Dubai by trackable courier, Your test coat takes 3
 - [Men's Debonair Coat](../../products/menswear/mens-coats-and-overcoats/mens-debonair-coat.md)
 - [Men's Herringbone Car Coat in Wool Blend Tweed](../../products/menswear/mens-coats-and-overcoats/mens-herringbone-wool-car-coat.md)
 - [Men's Linen Frock Coat Summer Wedding Tailored Dress Coat](../../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
-- [Men's Long Black Leather Coat, Wide Peak Lapel Full-Grain Cow Nappa](../../products/screen-inspired/theatrical-villain-tailoring/mens-long-black-leather-coat.md)
+- [Men's Long Black Leather Coat in Full-Grain Nappa, 2008 Joker Inspired Cut](../../products/screen-inspired/theatrical-villain-tailoring/mens-long-black-leather-coat.md)
 - [Men's Navy Blue Peacoat, Slim Fit in Wool-Cashmere](../../products/menswear/mens-navy-peacoat.md)
 - [Men's Navy Topcoat With Velvet Collar](../../products/menswear/velvet/mens-navy-flannel-topcoat.md)
 - [Men's Wool Flared Zip Tailcoat](../../products/menswear/frock-coats-for-men/mens-wool-flared-zip-tailcoat.md)
@@ -127,7 +127,7 @@ Your finished coat ships from Dubai by trackable courier, Your test coat takes 3
 - [Newt Inspired British Herringbone Tweed Coat](../../products/screen-inspired/newt-inspired-herringbone-tweed-coat.md)
 - [Pirate Frock Coat in Velvet, Custom Made](../../products/menswear/frock-coats-for-men/pirate-frock-coat.md)
 - [Sacha Dhawan Master Coat Doctor Series 12](../../products/screen-inspired/doctor-collection/sacha-dhawan-master-coat.md)
-- [Sherlock Holmes Coat (2009 film)](../../products/menswear/mens-coats-and-overcoats/sherlock-holmes-frock-coat.md)
+- [Sherlock Holmes Coat, 2009 Film Inspired Black Corduroy Frock Coat](../../products/menswear/mens-coats-and-overcoats/sherlock-holmes-frock-coat.md)
 - [The Matrix 4 Resurrections Keanu Reeves Neo Coat](../../products/screen-inspired/cyberpunk-trench-coats/matrix-4-resurrections-neo-coat.md)
 - [Time Lord Frock Coat (Oxford Blue)](../../products/menswear/time-lord-frock-coat-oxford-blue.md)
 - [Western Frock Coat in Wool, Custom Made](../../products/menswear/mens-frock-coat.md)

@@ -2,27 +2,27 @@
 type: Product
 title: "Women's Mohair Suit in Mohair and Wool, Two-Button"
 description: "A mohair suit for women: a two-button jacket and straight-leg trousers in a Super 140s mohair and wool blend that resists creases, breathes and has a soft natural luster."
-resource: https://baronboutique.com/womens-mohair-wool-suit/
+resource: https://baronboutique.com/womens-mohair-suit/
 tags: [women, suit, pant-suit, mohair-wool, wool, workwear, formalwear, bespoke, made-to-order]
 sources:
   - id: canonical-page
-    resource: https://baronboutique.com/womens-mohair-wool-suit/
+    resource: https://baronboutique.com/womens-mohair-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:06Z
+    last_modified: 2026-12-20T03:52:13Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
+generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:52:13Z }
 ---
 
 # Women's Mohair Suit in Mohair and Wool, Two-Button
 
 **SKU:** 2600012  
-**URL:** https://baronboutique.com/womens-mohair-wool-suit/  
+**URL:** https://baronboutique.com/womens-mohair-suit/  
 **Type:** bespoke (made to order)  
 **Price:** USD 699.00 (verify current price on product page)  
 
@@ -39,11 +39,11 @@ A mohair suit for women: a two-button jacket and straight-leg trousers in a Supe
 
 The Suit
 
-## A Mohair Suit for Women, Cut to Your Measurements
+## A Women’s Mohair Suit, Cut to Your Measurements
 
 Ask what a mohair suit is and every answer describes a man’s suit. Women hear the same promises, crease resistance, a cool hand and a quiet sheen, and then find almost nothing cut for them. This is a mohair suit for women: a two-button jacket and straight-leg trousers in a Super 140s blend of mohair and wool, made to your measurements.
 
-Mohair comes from the Angora goat. Its fibers are long, smooth and springy, so a cloth with mohair in it bounces back from creases, breathes well and catches the light with a soft luster. Blended with wool it keeps that crispness while staying comfortable to wear all day, and you try the whole suit first as a free cotton test suit.
+[Mohair](https://en.wikipedia.org/wiki/Mohair) comes from the Angora goat. Its fibers are long, smooth and springy, so a cloth with mohair in it bounces back from creases, breathes well and catches the light with a soft luster. Blended with wool it keeps that crispness while staying comfortable to wear all day, and you try the whole suit first as a free cotton test suit.
 
 Mohair and wool  
  Super 140s  
@@ -61,10 +61,32 @@ Free Test Suit
 
 Mohair holds its shape, which is its strength and also its demand: a crisp cloth does not settle into a body the way a soft flannel does. Any tension across the shoulders or back stays visible, so the shoulders, back and bust position are the points we look at hardest on the test suit, along with buttons placed so the front never gapes.
 
+**Photos sent to us by the client.** This is a client’s test suit in cotton, made from her measurements before her mohair was cut. A test suit carries chalk marks and an unfinished collar; its only job is the fit.
+
+Front
+
+Buttoned, the jacket should follow the waist without gaping or pulling. Hers sat a little loose at the waist, so it was taken in for the final suit.
+
+Back
+
+The back shows whether the jacket hangs straight from the shoulders and how the trousers sit over the hips.
+
+Side
+
+From the side, sitting comfort shows in the seat and thigh. She asked for more room there, so the hips and thighs were let out.
+
+Other side
+
+The second side confirms the new jacket waist line and the trouser fit before the mohair is cut.
+
+This client measured herself, tried the test suit at home and sent us her own list of changes. The trousers felt snug when she sat down, so she asked for 0.5 inch more at the waist, 1 inch more around each thigh and 1.5 inches more at the hips. The jacket sat a little loose at the waist, so she asked us to take it in by 1 inch at the top button and blend the change down to the bottom button.
+
+We put every change into her pattern and cut her final suit from it. Sitting is the test most people skip, and it matters more in mohair: a crisp mohair blend does not soften into extra room with wear, so if the trousers pull across the hips or thighs when you sit, tell us and we add the room before the cloth is cut.
+
 1
 
 **Choose the cloth and lining**  
- Pick the mohair shade and lining in the selector, then your fit and measurements.
+ Pick the mohair shade, lining and fit in the selector and check out; after checkout we guide you through your measurements.
 
 2
 
@@ -91,7 +113,7 @@ What Is Mohair
 | --- | --- |
 | Breathability | Mohair blends wear cool for their weight, which is why they were long a warm-climate favorite. |
 | Sheen | A soft luster rather than a shine; a black mohair suit in particular looks dressy in the evening. |
-| Hand | Crisper and slightly drier than pure merino. If your skin is sensitive, the trouser lining can run to the hem. |
+| Hand | Crisper and slightly drier than pure merino. If your skin is sensitive, ask for complete trouser lining, at no additional cost. |
 
 Mohair suits are linked in many minds with the 1960s and the mohair suit women wore in the 70s, but the reason they lasted is practical: they keep their shape. When we see cheaper suits after a few years of wear, the story is usually the same: the cloth has not stood up to the weather, and the construction has let the shoulders and front slip out of place.
 
@@ -158,8 +180,8 @@ Full Spec
 | Pockets | Chest welt pocket, two piped hip pockets with flaps, two interior pockets |
 | Back | Center vent |
 | Cuffs | Three-button working cuffs, kissing buttons |
-| Buttons | Black horn, hand-stitched and reinforced |
-| Lining | Jacket fully lined; trouser fronts lined to the knee, extended to the hem on request for sensitive skin |
+| Buttons | Hand-stitched and reinforced |
+| Lining | Jacket fully lined; trousers lined to the front knee, with complete lining on request at no additional cost |
 | Trousers | Flat front, straight leg, zip fly, hook closure, slanted front pockets, two back pockets, 1.75 inch belt loops, grip waistband lined in cotton, 3 inch hand-stitched blind hem |
 | Fit | Slim, standard or relaxed, then refined on the test suit |
 | Test suit | Free, in cotton, jacket and trousers, yours to keep |
@@ -175,7 +197,7 @@ About Baron
 
 Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years creating bespoke garments with a focus on artisanal craftsmanship, dramatic design, and collector-quality tailoring. From cinematic-inspired coats and formalwear to handcrafted cashmere pieces, every garment is made with precision, individuality, and attention to detail.
 
-Today, Baron Boutique operates internationally from Dubai while all bespoke tailoring and garment production remains rooted in the Kathmandu workshop where the brand began.
+Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
 Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
@@ -187,7 +209,7 @@ Questions & Answers
 
 ### What is a mohair suit?
 
-A suit woven from mohair, the hair of the Angora goat, blended with wool. Pure mohair would be too stiff to tailor, so it is always blended. The result is crisp, cool to wear, resists creases and has a soft natural luster.
+A mohair suit is a suit made from cloth that blends mohair, the hair of the Angora goat, with wool. Mohair on its own is too stiff and springy to tailor well, so suiting cloth blends it with wool, as ours does in a Super 140s weave. The result is crisp, cool to wear, resists creases and has a soft natural luster rather than a shine.
 
 ### Is mohair better than wool for a suit?
 
@@ -195,15 +217,15 @@ Different, rather than better. A mohair blend is crisper, cooler and more crease
 
 ### Is mohair itchy?
 
-A mohair and wool suiting is smooth, but it feels crisper than pure merino. The jacket is fully lined, and if you are sensitive, ask for the trouser lining to run to the hem instead of the knee.
+A mohair and wool suiting is smooth, but it feels crisper than pure merino. The jacket is fully lined, and the trousers are lined to the front knee; if you are sensitive, ask for complete lining, at no additional cost.
 
 ### Are mohair suits expensive?
 
 Mohair is a scarcer fiber than wool, so mohair cloth usually costs more. This suit is $699 for jacket and trousers cut to your measurements, including the free cotton test suit.
 
-### Does it wrinkle?
+### Does it wrinkle, and is it good for travel?
 
-Very little. The springy fiber recovers after sitting or travel; hang it overnight and most creases drop out.
+Very little, which is why a mohair suit travels well. The springy fiber recovers after sitting, packing and long hours on the move, so the suit looks fresh on arrival; hang it overnight and most creases drop out.
 
 ### Is it a summer suit?
 
@@ -219,7 +241,7 @@ Yes. This one is cut for a woman’s body from your own measurements, and the bu
 
 ### Can I change the trouser leg or length?
 
-Yes. Enter the length on the measurement form and write changes such as a wider or tapered leg in its comment box, or email us with your order number.
+Yes. Give the length when you send your measurements after checkout and write changes such as a wider or tapered leg in the comment box, or email us with your order number.
 
 ### Can I order only the jacket?
 
@@ -229,30 +251,38 @@ Ask through the Ask a question about this piece form below Add to Cart. We will 
 
 Yes. Our **[swatch service](https://baronboutique.com/swatch-service/)** sends up to four samples of about 2 by 4 inches. They usually arrive within 4 to 6 business days. Quote product number 2600012 and the colors you want to compare; the courier fee is credited toward your first order.
 
+### What if the trousers feel tight when I sit?
+
+Tell us when you try the test suit. Sitting is where snug trousers show first, and we can add room at the waist, hips and thighs. One client asked for 0.5 inch more at the waist, 1.5 inches at the hips and 1 inch at each thigh, and the change went into her pattern before the mohair was cut.
+
 ### How long will the mohair suit take?
 
-The cotton test suit is made in 3 to 4 weeks and arrives 5 to 10 days after dispatch. After your approval, the mohair suit takes 3 to 4 weeks and arrives 5 to 10 days after it ships.
+Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a date to meet, ask us before you order.
 
 ### How do I care for it?
 
 Dry clean the jacket rarely and brush it after wearing. Let it rest on a shaped hanger between wears.
 
+### Can I have a 70s-style mohair suit?
+
+The cut here is a classic two-button jacket with straight-leg trousers. For a 1970s feel, ask for a wider or flared leg in the comment box when you send your measurements, and choose a warm or rich shade. Write any other change you have in mind, and we will confirm what is possible before we start.
+
 ## Questions & Answers
 
 **Q:** What is a mohair suit?  
-**A:** A suit woven from mohair, the hair of the Angora goat, blended with wool. Pure mohair would be too stiff to tailor, so it is always blended. The result is crisp, cool to wear, resists creases and has a soft natural luster.
+**A:** A mohair suit is a suit made from cloth that blends mohair, the hair of the Angora goat, with wool. Mohair on its own is too stiff and springy to tailor well, so suiting cloth blends it with wool, as ours does in a Super 140s weave. The result is crisp, cool to wear, resists creases and has a soft natural luster rather than a shine.
 
 **Q:** Is mohair better than wool for a suit?  
 **A:** Different, rather than better. A mohair blend is crisper, cooler and more crease resistant than pure wool, and it has a sheen; pure merino is softer and more forgiving. For warm weather and evenings, mohair is the stronger choice.
 
 **Q:** Is mohair itchy?  
-**A:** A mohair and wool suiting is smooth, but it feels crisper than pure merino. The jacket is fully lined, and if you are sensitive, ask for the trouser lining to run to the hem instead of the knee.
+**A:** A mohair and wool suiting is smooth, but it feels crisper than pure merino. The jacket is fully lined, and the trousers are lined to the front knee; if you are sensitive, ask for complete lining, at no additional cost.
 
 **Q:** Are mohair suits expensive?  
 **A:** Mohair is a scarcer fiber than wool, so mohair cloth usually costs more. This suit is $699 for jacket and trousers cut to your measurements, including the free cotton test suit.
 
-**Q:** Does it wrinkle?  
-**A:** Very little. The springy fiber recovers after sitting or travel; hang it overnight and most creases drop out.
+**Q:** Does it wrinkle, and is it good for travel?  
+**A:** Very little, which is why a mohair suit travels well. The springy fiber recovers after sitting, packing and long hours on the move, so the suit looks fresh on arrival; hang it overnight and most creases drop out.
 
 **Q:** Is it a summer suit?  
 **A:** It wears cooler than most wool suits and works from spring to fall. In winter, layer a fine knit underneath.
@@ -264,7 +294,7 @@ Dry clean the jacket rarely and brush it after wearing. Let it rest on a shaped 
 **A:** Yes. This one is cut for a woman's body from your own measurements, and the bust, waist and hips are fitted on the test suit.
 
 **Q:** Can I change the trouser leg or length?  
-**A:** Yes. Enter the length on the measurement form and write changes such as a wider or tapered leg in its comment box, or email us with your order number.
+**A:** Yes. Give the length when you send your measurements after checkout and write changes such as a wider or tapered leg in the comment box, or email us with your order number.
 
 **Q:** Can I order only the jacket?  
 **A:** Ask through the Ask a question about this piece form below Add to Cart. We will tell you what is possible for the color you want.
@@ -272,11 +302,17 @@ Dry clean the jacket rarely and brush it after wearing. Let it rest on a shaped 
 **Q:** Can I see the mohair cloth before ordering?  
 **A:** Yes. Our swatch service sends up to four samples of about 2 by 4 inches. They usually arrive within 4 to 6 business days. Quote product number 2600012 and the colors you want to compare; the courier fee is credited toward your first order.
 
+**Q:** What if the trousers feel tight when I sit?  
+**A:** Tell us when you try the test suit. Sitting is where snug trousers show first, and we can add room at the waist, hips and thighs. One client asked for 0.5 inch more at the waist, 1.5 inches at the hips and 1 inch at each thigh, and the change went into her pattern before the mohair was cut.
+
 **Q:** How long will the mohair suit take?  
-**A:** The cotton test suit is made in 3 to 4 weeks and arrives 5 to 10 days after dispatch. After your approval, the mohair suit takes 3 to 4 weeks and arrives 5 to 10 days after it ships.
+**A:** Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a date to meet, ask us before you order.
 
 **Q:** How do I care for it?  
 **A:** Dry clean the jacket rarely and brush it after wearing. Let it rest on a shaped hanger between wears.
+
+**Q:** Can I have a 70s-style mohair suit?  
+**A:** The cut here is a classic two-button jacket with straight-leg trousers. For a 1970s feel, ask for a wider or flared leg in the comment box when you send your measurements, and choose a warm or rich shade. Write any other change you have in mind, and we will confirm what is possible before we start.
 
 ## Categories
 

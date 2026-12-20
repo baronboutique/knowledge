@@ -1,7 +1,7 @@
 ---
 type: Product
-title: "Sherlock Holmes Coat (2009 film)"
-description: "Sherlock Holmes coat replica from the 2009 film starring Robert Downey Jr. The key to a great Sherlock cosplay is confidence—and the right outfit."
+title: "Sherlock Holmes Coat, 2009 Film Inspired Black Corduroy Frock Coat"
+description: "Baron Boutique's own Sherlock Holmes coat, inspired by the 2009 film: a black, knee-length frock coat in wide-wale cotton corduroy with wide peak lapels, lined in your choice of lining."
 resource: https://baronboutique.com/sherlock-holmes-frock-coat/
 tags: [men, frock-coat, corduroy, peak-lapel, victorian-style, sherlock-holmes, detective-coat, screen-inspired, replica, cosplay, bespoke, made-to-order]
 sources:
@@ -9,17 +9,17 @@ sources:
     resource: https://baronboutique.com/sherlock-holmes-frock-coat/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:55:44Z
+    last_modified: 2026-12-20T03:51:52Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
+generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:51:52Z }
 ---
 
-# Sherlock Holmes Coat (2009 film)
+# Sherlock Holmes Coat, 2009 Film Inspired Black Corduroy Frock Coat
 
 **SKU:** 5003004  
 **URL:** https://baronboutique.com/sherlock-holmes-frock-coat/  
@@ -35,47 +35,188 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Sherlock Holmes coat replica from the 2009 film starring Robert Downey Jr. The key to a great Sherlock cosplay is confidence—and the right outfit. That’s where Baron Boutique’s Sherlock coat comes in. Crafted with impeccable tailoring and 100% screen accuracy, it features wide peak lapels and off-center shoulder seams to help you embody the iconic detective.
+Baron Boutique's own Sherlock Holmes coat, inspired by the 2009 film: a black, knee-length frock coat in wide-wale cotton corduroy with wide peak lapels, lined in your choice of lining. It is cut from your measurements, and you try a free cotton test coat at home before your corduroy is cut.
 
-This is the frock coat of the modern consulting detective—a study in texture and silhouette inspired by the 2009 film’s portrayal of Sherlock Holmes. It is an artifact of restless intellect, tailored from rugged, wide-wale corduroy.
+The Coat
 
-#### Form & Structure
+## The Sherlock Holmes Coat from the 2009 Film, Custom Made
 
-The coat’s character is defined by its tactile, big-wale corduroy. A full, hand-basted canvas front provides the necessary structure, while the signature frock-style back creates its unmistakable silhouette. The single-breasted, three-button closure maintains a clean, utilitarian line.
+At a Glance
 
-#### A Personal Commission
+| Cloth | 100% cotton corduroy; black wide wale as in the film, black and other colors in narrow wale in the fabric selector |
+| --- | --- |
+| Cut | Knee-length single-breasted frock coat with wide peak lapels |
+| Front | Three buttons, straight front hem, canvas front |
+| Back | Shaped seams, two buttons at the waist, pleated skirt with a center vent |
+| Inside | Lined in your choice from the lining selector; three interior pockets |
+| First step | A free test coat in cotton to settle the fit before your corduroy is cut |
 
-While black is the definitive choice, this piece can be commissioned in a curated palette of eleven corduroys, ranging from rich oxblood to deep greens and classic tans. The choice of wale—wide or thin—further refines its character, making the final garment a truly personal statement.
+This is the coat Sherlock Holmes wears in the 2009 film: a black, knee-length frock coat in wide-wale corduroy, with wide peak lapels and a skirt that swings when he moves. Ours is Baron Boutique’s own version, made from screen references and cut from your measurements, so the coat follows your shoulders and stops at your knee.
 
-#### The Bespoke Promise: Your Fitting Canvas
+Most Sherlock Holmes coats sold online come ready-made in standard sizes. Ours is made one at a time in real cotton corduroy. Before your corduroy is cut, you try a free test coat in cotton at home, and you keep it.
 
-A garment of such specific character requires absolute precision. Your commission, therefore, begins with a preliminary fitting coat—a toile—crafted to your initial measurements. This essential step allows for the meticulous refinement of the coat’s distinctive silhouette, ensuring the final corduroy piece is perfectly realized. The fitting canvas is, naturally, yours to retain, with our compliments.
+Black wide-wale corduroy  
+ Knee-length frock coat  
+ Wide peak lapels  
+ Lining of your choice  
+ Free test coat
 
-Dry-clean.
+This is Baron Boutique’s own coat, inspired by Sherlock Holmes in the 2009 film. It is not official, licensed or studio-authorized.
 
-#### Sherlock Holmes Coat Features
+---
 
-- tailored from 100% cotton corduroy wide wale in black
-- hand-made by Baron Boutique
-- screen-accurate design
-- hand basted canvas front construction
-- single-breasted style
-- 3 buttons coat front fastening
-- hand made buttonholes
-- wing width peak lapels
-- coat interior lined in black acetate
-- four internal pockets
-- no exterior pockets
-- princess seam back for a bespoke look
-- hand stitched armholes
-- frock coat back with center vent
-- straight coat front hem
-- 3 button vented sleeves cuff
-- kissing sleeve buttons stance
-- 28 mm hand made black horn buttons
-- stitched and reinforced coat buttons by hand for everyday use
-- ample coat seam allowances for future alteration
-- knee length
+Free Test Coat
+
+## A Free Test Coat Before Your Corduroy Is Cut
+
+Your order starts with a test coat made in cotton from your measurements. It is free and yours to keep. On a frock coat the test settles three things a size chart cannot: where the shoulder ends, where the sleeve stops, and where the skirt falls against your knee.
+
+**Photos sent to us by the client.** This is a client’s test coat in cotton, made from his measurements before his corduroy was cut. A test coat is unlined; the lining you choose goes into the final coat.
+
+Front
+
+The lapels, the three buttons and the waist seam sit where they should. The shoulders sat wider than his own, so we trimmed them.
+
+Left side
+
+Side views show the length most clearly. His sleeves had more length than he needed, and he asked for a shorter body.
+
+Right side
+
+The skirt should hang straight from the waist button to the hem, with no pull toward the front.
+
+Back
+
+The two waist buttons and the skirt pleats line up, and the center vent closes flat when he stands still.
+
+When his test coat arrived, he wrote that he was “happy overall with the fit.” He asked us to take about 1.5 inches off the body and a little off the sleeves. Looking at his photos, we shortened the sleeves by 1 inch and trimmed the shoulders, which ran past his own. His final corduroy coat was cut from that corrected pattern.
+
+1
+
+**Order and measure.** Choose your corduroy and lining, then send your measurements after checkout.
+
+2
+
+**Test coat in cotton.** Your test coat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
+
+3
+
+**Your Sherlock Holmes coat.** Once you confirm the fit, your final coat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
+
+---
+
+Which Sherlock Coat
+
+## Which Sherlock Holmes Coat Is This?
+
+Search for a Sherlock Holmes coat and three very different coats come up. This page is the one from the 2009 film, often called the Robert Downey Jr. Sherlock Holmes coat. It is easy to confuse with the other two, so here is how to tell them apart.
+
+| 2009 film | Black wide-wale corduroy frock coat, knee length, single-breasted, wide peak lapels, no cape. This is our coat. |
+| --- | --- |
+| The stories | A caped Inverness overcoat in tweed, from the illustrations of the original books, usually worn with a deerstalker. |
+| The TV series | A long dark wool overcoat with a high collar, worn with a scarf. For Watson’s look from the series, see our [John Watson jacket](https://baronboutique.com/john-watson-jacket/). |
+
+The 2009 coat reads differently from the other two because of its cloth. Corduroy gives a soft, ribbed surface that looks lived in, which suits a detective who sleeps in his clothes, and the frock cut keeps it sharp at the waist.
+
+---
+
+The Corduroy
+
+## Wide or Narrow Wale for Your Corduroy Frock Coat
+
+The coat is made in 100% cotton [corduroy](https://en.wikipedia.org/wiki/Corduroy). The wale is the width of the ribs. Wide wale has fewer, broader ribs and a bolder texture, and it is the black wide wale that matches the coat in the film. Narrow wale has fine ribs and a flatter, dressier look.
+
+The fabric selector has black in both wales and other colors in narrow wale, from oxblood and green to tan and navy, so you can keep it true to the film or make a corduroy frock coat of your own. Price is the same for every color.
+
+---
+
+How to Wear It
+
+## Wearing the Detective Coat as a Sherlock Holmes Costume or Every Day
+
+| For the character | Over a waistcoat and a loose white shirt with dark trousers and boots, worn open |
+| --- | --- |
+| Everyday | Over a knit or a plain shirt with dark jeans; narrow wale reads quieter than wide |
+| Cooler days | A heavier knit underneath; corduroy is a cotton cloth, so it suits spring, autumn and mild winters |
+
+---
+
+How to Order
+
+## Ordering Your Coat
+
+Choose your corduroy and lining, then send your measurements after checkout. If you want any change to the standard style, such as pockets outside or a different length, write it in the order note at checkout or in the comment box when you send your measurements. If you need it for an event date, ask us first with the form below the Add to Cart button and order as early as you can.
+
+Full Spec
+
+## Specification
+
+| Name | Sherlock Holmes Coat, 2009 Film Inspired Black Corduroy Frock Coat |
+| --- | --- |
+| Cloth | 100% cotton corduroy; black wide wale, black and other colors in narrow wale in the fabric selector |
+| Front | Single-breasted, three buttons, straight front hem, knee length |
+| Lapels | Wide peak lapels |
+| Construction | Canvas front, hand-stitched armholes |
+| Back | Shaped seams, two waist buttons, pleated frock skirt with a center vent |
+| Sleeves | Three buttons, vented, buttons set kissing |
+| Pockets | Three interior pockets; no outside pockets |
+| Lining | Your choice in the lining selector |
+| Buttons | Hand-stitched and reinforced; hand-finished buttonholes |
+| Seams | Ample seam allowances for future alteration |
+| Test coat | In cotton, made to your measurements, free and yours to keep |
+| Production time | 3 to 4 weeks for the test coat, 3 to 4 weeks for the final coat; delivery 5 to 10 days after dispatch; 6 to 8 weeks in total |
+| Care | Dry clean |
+| Price | $659 |
+
+---
+
+About Baron
+
+## About Baron Boutique
+
+Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years creating bespoke garments with a focus on artisanal craftsmanship, dramatic design, and collector-quality tailoring. From cinematic-inspired coats and formalwear to handcrafted cashmere pieces, every garment is made with precision, individuality, and attention to detail.
+
+Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
+
+Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+
+---
+
+Questions & Answers
+
+## Sherlock Holmes Jacket or Coat: Questions Answered
+
+### What coat does Sherlock Holmes wear in the 2009 film?
+
+A black, knee-length frock coat in wide-wale cotton corduroy. It is single-breasted with three buttons, wide peak lapels and a fitted waist, with a skirt that swings when he moves. Ours is our own version of that coat, made from screen references and our clients’ input and cut from your measurements.
+
+### What is the Sherlock Holmes coat called?
+
+It depends on which Holmes you mean. In the illustrations of the original stories he wears an Inverness, a caped overcoat usually shown in tweed with a deerstalker. In the 2009 film it is a corduroy frock coat, and in the TV series a long dark wool overcoat. This page is the 2009 frock coat.
+
+### What material is the Sherlock Holmes coat made of?
+
+Ours is 100% cotton corduroy, the ribbed cotton cloth the film coat is known for. Black wide wale, with broad ribs, gives the look of the film; narrow wale has finer ribs and is the wale for every other color in the selector. The coat has a canvas front and is lined in the lining you choose.
+
+### Is this an official or original Sherlock Holmes coat?
+
+No. It is Baron Boutique’s own coat, inspired by Sherlock Holmes in the 2009 film and made from screen references and our clients’ input. It is not official, licensed or studio-authorized, and it is not the coat worn on screen.
+
+### Should I choose wide or narrow wale corduroy?
+
+Choose black wide wale if you want the coat as it looks in the film; the broad ribs catch the light and read clearly in photos. Narrow wale is flatter and a little dressier, so it suits a coat you will wear every day. Price is the same for every color and wale.
+
+### Is it a Sherlock Holmes costume or a real coat?
+
+A real coat. It is cut from your measurements in cotton corduroy, with a canvas front, hand-stitched buttons, three interior pockets and a full lining. It works for a Sherlock Holmes costume and as an everyday coat in cooler months.
+
+### Is this a Sherlock Holmes jacket or a coat?
+
+A coat. Many people search for a Sherlock Holmes jacket, but in the 2009 film he wears a knee-length frock coat, and that is what we make. It is long enough to wear over a waistcoat or a short jacket.
+
+### Will it arrive in time for Halloween or a convention?
+
+Plan on 6 to 8 weeks in total: your test coat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch, and the final coat takes the same once you confirm the fit. If you have a date, ask us first with the form below the Add to Cart button and order as early as you can.
 
 ## Categories
 

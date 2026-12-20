@@ -78,7 +78,7 @@ Your finished coat ships from Dubai by trackable courier, Your test coat takes 3
 - [Men's Custom Made Overcoat in Gray Herringbone British Tweed](mens-light-gray-wool-herringbone-topcoat.md)
 - [Men's Debonair Coat](mens-debonair-coat.md)
 - [Men's Herringbone Car Coat in Wool Blend Tweed](mens-herringbone-wool-car-coat.md)
-- [Sherlock Holmes Coat (2009 film)](sherlock-holmes-frock-coat.md)
+- [Sherlock Holmes Coat, 2009 Film Inspired Black Corduroy Frock Coat](sherlock-holmes-frock-coat.md)
 
 ## Related
 

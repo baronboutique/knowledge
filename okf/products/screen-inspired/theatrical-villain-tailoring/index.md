@@ -63,10 +63,10 @@ Both the test garment and the final piece ship by FedEx, DHL, or UPS with full t
 
 ## Products
 
-- [1989 Purple Evening Tailcoat, The Showman's Tails, The Joker Inspired](1989-gotham-villain-purple-tailcoat.md)
-- [2008 Purple Melton Overcoat, The Anarchist's Long Coat, The Joker Inspired](2008-purple-trench-coat-gotham-villain.md)
-- [Joker Inspired 2019 Staircase Villain Burgundy Melton Wool Three-Piece Suit](2019-staircase-villain-burgundy-suit.md)
-- [Men's Long Black Leather Coat, Wide Peak Lapel Full-Grain Cow Nappa](mens-long-black-leather-coat.md)
+- [1989 Joker Inspired Purple Tailcoat, Evening Cut with Tails](1989-joker-purple-tailcoat.md)
+- [2008 Joker Inspired Purple Trench Coat in Melton Wool](2008-joker-trench-coat.md)
+- [2019 Joker Inspired Burgundy Suit, Three-Piece with Gold Waistcoat](2019-joker-burgundy-suit.md)
+- [Men's Long Black Leather Coat in Full-Grain Nappa, 2008 Joker Inspired Cut](mens-long-black-leather-coat.md)
 
 ## Related
 

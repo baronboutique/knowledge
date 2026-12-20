@@ -1,7 +1,7 @@
 ---
 type: Product
 title: "Men's 100% Dupioni Silk Suit, Custom Made to Your Measurements"
-description: "Men's silk suits off the rack almost never fit, and cheap ones don't even look like silk. We fix both."
+description: "Men's silk suits off the rack rarely fit, and cheap ones don't look like silk. Every suit on this page is made to your measurements in 100% dupioni silk, with a wide range of colors and 30+ lining opt…"
 resource: https://baronboutique.com/mens-silk-suit-in-dupioni-silk/
 tags: [men, suit, silk-suit, dupioni-silk, silk, wedding, formalwear, bespoke, made-to-order]
 sources:
@@ -9,14 +9,14 @@ sources:
     resource: https://baronboutique.com/mens-silk-suit-in-dupioni-silk/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:11Z
+    last_modified: 2026-12-20T03:52:10Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
+generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:52:10Z }
 ---
 
 # Men's 100% Dupioni Silk Suit, Custom Made to Your Measurements
@@ -35,11 +35,11 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Men's silk suits off the rack almost never fit, and cheap ones don't even look like silk. We fix both. Every suit on this page is made to your measurements in 100% dupioni silk, and before we cut the real thing, we send you a free test suit to try on at home. You confirm the fit, we adjust if needed, then we make your silk suit. 22 colors. Hand-finished by our skilled tailors. Trackable worldwide shipping. Secure checkout. From $699. Test suit made in 3 to 4 weeks, final suit 3 to 4 weeks after you confirm the fit.
+Men's silk suits off the rack rarely fit, and cheap ones don't look like silk. Every suit on this page is made to your measurements in 100% dupioni silk, with a wide range of colors and 30+ lining options. Before we cut the silk, we send you a free test suit to try on at home; you confirm the fit, we adjust if needed, then we make your silk suit. Questions about customizing it or about a wedding date? Ask us before you order. From $699. Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch; once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
 
 Made to Your Measurements
 
-## A silk suit that actually fits you
+## Men’s Silk Suit in 100% Dupioni, Cut to Your Measurements
 
 Off-the-rack silk suits come in a handful of sizes, and none of them are your body. Close-enough in the shoulders usually means wrong everywhere else. Cheaper silk suits are worse, because a silk suit that doesn’t drape right looks worse than a wool one that doesn’t drape right.
 
@@ -47,43 +47,48 @@ Every suit on this page is made to your measurements. Not small, medium, large. 
 
 ---
 
-Real Customer Order
+Real Client Order
 
-## From one of our customers
+## From One of Our Clients
 
-**Photos sent to us by the customer.** He chose a magenta dupioni silk, sent us his measurements, and these are the pictures he shared after the suit arrived.
+**Photos sent to us by the client.** He chose a magenta dupioni silk, sent us his measurements, and these are the pictures he shared after the suit arrived.
 
 ---
 
-The Fit Guarantee
+Free Test Suit
 
 ## The test suit: our answer to “what if it doesn’t fit when it arrives”
 
-This is the part most tailors don’t do, and most customers don’t believe until it arrives.
+This is the part most tailors don’t do, and most clients don’t believe until it arrives.
 
 Before we cut into silk, we make you a cotton version of your suit to the measurements you send us, and we ship it to your door. You try it on at home. If anything needs adjusting, you tell us. Once the fit is right, we make your silk suit to the corrected pattern. The test suit is yours to keep.
 
-Most silk suits sold online skip this step. It is a big part of why our international customers come back.
+Most silk suits sold online skip this step. It is a big part of why our clients abroad come back.
 
 ### His test suit, before we cut the silk
 
-**Same customer.** We shipped him a cotton version of his suit first. He tried it on, confirmed the fit, then we cut the silk.
+**Same client.** We shipped him a cotton version of his suit first. He tried it on, confirmed the fit, then we cut the silk.
 
 ---
 
 The Fabric
 
-## 100% pure dupioni silk in 22 colors
+## 100% Dupioni Silk: Is Silk Good for a Suit?
 
 100% Pure Silk  
  Natural Luster  
- 22 Colors  
  Wedding-Grade  
  Photographs Well
 
 The fabric is 100% dupioni silk. It has a soft natural luster rather than a shiny polyester sheen, which is how you can tell a real silk suit from a cheap one across a room.
 
-Available in 22 colors including black, ivory, navy, burgundy, bottle green, royal gold and silver. Lining is acetate, available in 30+ colors, so you can go as bold as you like inside.
+Colors include black, ivory, navy, burgundy, bottle green, royal gold and silver; the full range is in the fabric selector, at the same price. The lining comes in 30+ options, so you can go as bold as you like inside.
+
+Is silk good for a suit? For the right occasions, yes, with honest trade-offs. Dupioni is woven from uneven threads, so it has small slubs and a crisp hand that holds the shape of a jacket well. It wears cool, catches light at an evening event and photographs well.
+
+Silk also creases at the elbows and the back of the knees after a long day, it marks with water, and it needs dry cleaning rather than washing. For a wedding, a gala or a summer evening it is hard to beat; for daily office wear, a wool suit will serve you better.
+
+[Dupioni](https://en.wikipedia.org/wiki/Dupioni) is not the same as raw silk. Raw silk, often called silk noil, is matte and soft with a more rustic texture; dupioni is crisper and has a natural luster. If you prefer the matte look, see our [**raw silk blazer**](https://baronboutique.com/raw-silk-blazer/).
 
 ---
 
@@ -99,8 +104,8 @@ Construction
 | Buttonholes | Functional, on lapel and sleeves |
 | Pockets | Three internal pockets |
 | Vent | Single back vent |
-| Lining | Acetate, 30+ colors available |
-| Buttons | Hand-finished horn buttons, stitched and reinforced by hand |
+| Lining | 30+ lining options |
+| Buttons | Hand-stitched and reinforced |
 
 ### The Trousers
 
@@ -108,13 +113,13 @@ Construction
 | --- | --- |
 | Pockets | Slanted front pockets, two piped back pockets with button closure |
 | Waistband | Extended square-tab closure, grip-lined to hold your shirt in place |
-| Lining | Acetate-lined to the front knee |
+| Lining | Lined to the front knee; complete lining on request at no additional cost |
 | Hem | Hand-stitched |
 | Buttonholes | Hand-finished |
 | Belt loops | 1.75 inch |
 | Extras | Suspender buttons available on request |
 
-Want a ticket pocket, double vent, peak lapel, or a different button count? Want to add a vest (waistcoat) with an additional charge to make it a three-piece? Write it in the comment box on the measurement form and we will confirm before we start.
+Most questions we receive about this suit are about customizing it. Want a ticket pocket, double vent, peak or shawl lapel, or a different button count? Want to add a vest (waistcoat) at an additional charge to make it a three-piece? Write it in the comment box when you send your measurements, or ask us first with the form below the Add to Cart button, and we will confirm before we start.
 
 ---
 
@@ -142,13 +147,13 @@ And are ready for the thing wool cannot do. Silk drapes differently, catches lig
 
 How Your Order Works
 
-## Six steps from order to final silk suit
+## Six Steps from Order to Your Dupioni Silk Suit
 
 1
 
 Choose and submit
 
-Choose your silk color and lining, add measurements, and write any special notes in the comment box on this page. Secure checkout through PayPal. Pay with your PayPal balance or any major credit or debit card through PayPal’s guest checkout, no PayPal account required.
+Choose your silk color and lining and check out; after checkout we guide you through your measurements step by step, with a comment box for any special notes. Secure checkout through PayPal. Pay with your PayPal balance or any major credit or debit card through PayPal’s guest checkout, no PayPal account required.
 
 2
 
@@ -186,18 +191,18 @@ DHL, UPS or FedEx with full tracking. Delivery is 5 to 10 days after dispatch.
 
 Where We Fit
 
-## How this compares to other ways of buying a silk suit
+## Silk Suits for Men: How Ours Compares
 
 Three realistic options for someone shopping for a silk suit online. Here is how they actually differ.
 
-| | Off-the-rack silk suit | Baron Boutique | Local bespoke tailor |
-| --- | --- | --- | --- |
-| Fit | Standard sizes, rarely right | Made to your measurements | Made to your measurements |
-| Test suit before silk is cut | No | Yes, free, yours to keep | Usually at extra cost |
-| Silk quality | Often blended or polyester | 100% dupioni silk | 100% silk |
-| Price range (two-piece) | $200 to $500 | From $699 | $2,000 to $5,000+ |
-| Worldwide delivery | Varies | DHL, UPS, FedEx tracked | Only if you can travel to them |
-| Color choices | 5 to 10 typical | 22 dupioni colors | Depends on stock |
+| | Off-the-rack silk suit | Baron Boutique |
+| --- | --- | --- |
+| Fit | Standard sizes, rarely right | Made to your measurements |
+| Test suit before silk is cut | No | Yes, free, yours to keep |
+| Silk quality | Often blended or polyester | 100% dupioni silk |
+| Price range (two-piece) | $200 to $500 | From $699 |
+| Worldwide delivery | Varies | DHL, UPS, FedEx tracked |
+| Color choices | 5 to 10 typical | A wide range of dupioni colors |
 
 ---
 
@@ -207,7 +212,7 @@ About Baron
 
 Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years creating bespoke garments with a focus on artisanal craftsmanship, dramatic design, and collector-quality tailoring. From cinematic-inspired coats and formalwear to handcrafted cashmere pieces, every garment is made with precision, individuality, and attention to detail.
 
-Today, Baron Boutique operates internationally from Dubai while all bespoke tailoring and garment production remains rooted in the Kathmandu workshop where the brand began.
+Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
 Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
@@ -219,89 +224,63 @@ Questions & Answers
 
 ### How much does a custom silk suit cost?
 
-Our dupioni silk suits are $699 for a two-piece and $898 for a three-piece with waistcoat. The free test suit is included, with no separate fitting fee.
+Our dupioni silk suit is $699 for jacket and trousers, and $898 as a three-piece with a waistcoat. The free cotton test suit is included, with no separate fitting fee.
 
-### Is this a real 100% silk suit?
+### Is this 100% silk or a silk blend?
 
-Yes. The fabric is 100% dupioni silk, not silk-blend, not polyester with a silk finish. The lining is acetate.
+It is 100% dupioni silk: not a wool-silk or linen-silk blend, and not polyester with a silk finish. Blends crease less and hold their shape better for everyday wear; pure dupioni gives the texture and luster that make it an occasion suit.
 
-### What if I want to return the suit?
+### Silk or wool: which is better for a suit?
 
-Custom-made garments are not eligible for return or refund once production has begun. Fit concerns are resolved through our alteration services, as explained in our [alteration, return and refund policy](https://baronboutique.com/alteration-return-refund/).
+They do different jobs. Silk wears cool, has a natural luster and photographs beautifully, which makes it the stronger choice for weddings, evening events and warm weather. Wool creases less, forgives more and suits everyday wear; silk creases at the elbows and knees and needs dry cleaning.
 
-### Do I need a tailor to take my measurements?
+### What is dupioni silk, and how is it different from raw silk?
 
-No. Every measurement field on this page has instructions, and most customers finish in about 15 minutes with a soft tape measure and a second person to help. Small errors are normal, and that is what the free test suit is for. Nothing is cut in silk until you confirm the fit.
+Dupioni is woven from uneven double silk threads, which gives it small slubs, a crisp hand and a soft luster that shifts in the light. Raw silk, often called silk noil, is matte and softer with a more rustic surface. This suit is 100% dupioni.
 
-### How far in advance should I order a silk suit for a wedding?
+### Is a silk suit good for a wedding?
 
-Order as early as you can before the wedding. Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If your date is closer, contact us before ordering. Rush production is sometimes possible, and we will tell you honestly whether your date is achievable.
+Yes. Dupioni is one of the most used silks in formal menswear: its texture and luster read well in daylight and evening photos, and it wears cool through a long day. Black, white and cream are classic wedding choices, and the full range is in the fabric selector.
 
-### How long does a custom silk suit usually take to make and deliver?
+### Is a silk suit too hot for a summer wedding?
 
-Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. The test suit step adds a little time at the start but prevents far bigger delays at the end from fit corrections.
+Silk breathes and wears cooler than most wool suits, so it is a good choice for warm weather. The jacket lining adds a little warmth; lighter colors such as cream, white or light blue stay cooler in strong sun than black.
 
-### What if the fit is not right?
+### Does the suit have a silk lining?
 
-That is exactly what the test suit is for. We ship you a cotton version of your suit first, and we only cut the silk after you have confirmed the fit. If the test suit needs adjusting, we adjust the pattern and make the silk suit to the corrected pattern.
-
-### Do you ship internationally?
-
-Yes. We ship worldwide by DHL, UPS or FedEx with full tracking. Delivery is 5 to 10 days after dispatch.
-
-### How do I pay?
-
-Secure checkout through PayPal. You can pay with your PayPal balance or with any major credit or debit card through PayPal’s guest checkout, no PayPal account required.
+The jacket is fully lined in your choice from 30+ linings in the lining selector, and the trousers are lined to the front knee, with complete lining on request at no additional cost. The suit cloth itself is 100% silk.
 
 ### What colors of dupioni silk are available?
 
-22 colors including black, ivory, cream, navy, royal blue, burgundy, crimson, bottle green, sea green, orange, royal gold and silver. The full list is in the color selector on this page.
+The fabric selector shows every color we offer, from black, white and cream to blue, red, royal gold, silver, purple and several greens, all at the same price. If you want a color that is not in the selector, ask us with the form below the Add to Cart button, and we will tell you what is possible.
 
-### Is dupioni silk good for a wedding?
+### Do I need a tailor to take my measurements?
 
-Yes, it is one of the most common silks used for formal menswear. It has a subtle natural texture and a soft luster that photographs well indoors and outdoors. Black, ivory, navy and burgundy are the most common wedding choices among our customers.
+No. After checkout we guide you through each measurement with instructions, and most clients finish in about 15 minutes with a soft tape measure and a second person to help. Small errors are normal, and that is what the free test suit is for. Nothing is cut in silk until the fit is right.
 
-### Can I add a vest or ticket pocket?
+### How far in advance should I order a silk suit for a wedding?
 
-Yes. Write any customizations (ticket pocket, peak lapels, double vent, three-piece with waistcoat at additional charge, suspender buttons, and so on) in the comment box on the measurement form, or email us after the order, and we will confirm before production.
+Allow 6 to 8 weeks in total. Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch; once you confirm the fit, your final suit takes the same again. If your date is close, ask us first with the form below the Add to Cart button.
 
-## Questions & Answers
+### What if the fit is not right?
 
-**Q:** How much does a custom silk suit cost?  
-**A:** Our dupioni silk suits are $699 for a two-piece and $898 for a three-piece with waistcoat. The free test suit is included, with no separate fitting fee.
+That is what the test suit is for. We send you a cotton version of your suit first and cut the silk only after you confirm the fit. If the test suit needs changes, we correct the pattern and make the silk suit from the corrected pattern.
 
-**Q:** Is this a real 100% silk suit?  
-**A:** Yes. The fabric is 100% dupioni silk, not silk-blend, not polyester with a silk finish. The lining is acetate.
+### Can I return the suit?
 
-**Q:** What if I want to return the suit?  
-**A:** Custom-made garments are not eligible for return or refund once production has begun. Fit concerns are resolved through our alteration services, as explained in our alteration, return and refund policy.
+Custom-made garments are not eligible for return or refund once production has begun. Fit concerns are resolved through our alteration service, as explained in our alteration, return and refund policy.
 
-**Q:** Do I need a tailor to take my measurements?  
-**A:** No. Every measurement field on this page has instructions, and most customers finish in about 15 minutes with a soft tape measure and a second person to help. Small errors are normal, and that is what the free test suit is for. Nothing is cut in silk until you confirm the fit.
+### Do you ship internationally, and how do I pay?
 
-**Q:** How far in advance should I order a silk suit for a wedding?  
-**A:** Order as early as you can before the wedding. Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If your date is closer, contact us before ordering. Rush production is sometimes possible, and we will tell you honestly whether your date is achievable.
+Yes. We ship worldwide by DHL, UPS or FedEx with full tracking, and delivery is 5 to 10 days after dispatch. Checkout is through PayPal, using your PayPal balance or any major credit or debit card as a guest, with no PayPal account needed.
 
-**Q:** How long does a custom silk suit usually take to make and deliver?  
-**A:** Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. The test suit step adds a little time at the start but prevents far bigger delays at the end from fit corrections.
+### Can I add a waistcoat or change the details?
 
-**Q:** What if the fit is not right?  
-**A:** That is exactly what the test suit is for. We ship you a cotton version of your suit first, and we only cut the silk after you have confirmed the fit. If the test suit needs adjusting, we adjust the pattern and make the silk suit to the corrected pattern.
+Yes. Write any change, such as a ticket pocket, peak lapels, a double vent, suspender buttons or a three-piece with waistcoat at additional charge, in the comment box when you send your measurements, or email us after the order, and we will confirm before cutting.
 
-**Q:** Do you ship internationally?  
-**A:** Yes. We ship worldwide by DHL, UPS or FedEx with full tracking. Delivery is 5 to 10 days after dispatch.
+### How do I care for a silk suit?
 
-**Q:** How do I pay?  
-**A:** Secure checkout through PayPal. You can pay with your PayPal balance or with any major credit or debit card through PayPal's guest checkout, no PayPal account required.
-
-**Q:** What colors of dupioni silk are available?  
-**A:** 22 colors including black, ivory, cream, navy, royal blue, burgundy, crimson, bottle green, sea green, orange, royal gold and silver. The full list is in the color selector on this page.
-
-**Q:** Is dupioni silk good for a wedding?  
-**A:** Yes, it is one of the most common silks used for formal menswear. It has a subtle natural texture and a soft luster that photographs well indoors and outdoors. Black, ivory, navy and burgundy are the most common wedding choices among our customers.
-
-**Q:** Can I add a vest or ticket pocket?  
-**A:** Yes. Write any customizations (ticket pocket, peak lapels, double vent, three-piece with waistcoat at additional charge, suspender buttons, and so on) in the comment box on the measurement form, or email us after the order, and we will confirm before production.
+Dry clean only, and only when it needs it. Hang it on a shaped hanger, let it air for a day after wearing, and use steam rather than a hot iron for creases. Keep it away from water, which can mark silk.
 
 ## Customer Reviews
 

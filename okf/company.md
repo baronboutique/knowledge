@@ -18,8 +18,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-23T02:50:31Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-23T02:50:31Z }
+  - { by: human:baron-boutique, at: 2026-12-20T07:04:33Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
+generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T07:03:27Z }
 ---
 
 # Baron Boutique
@@ -32,7 +33,8 @@ Baron Boutique is an independently owned bespoke tailoring house. Founded in Kat
 |---|---|
 | Founder | Raj Bista |
 | Founded | 2000 |
-| Primary production | Lalitpur, Kathmandu, Nepal |
+| Founded in | Lalitpur, Kathmandu, Nepal |
+| Made in | Kathmandu, Nepal and Dubai, UAE |
 | International operations | Dubai, UAE |
 | Clients served | 15,000+ |
 | Business type | Family-owned, independent tailoring house |

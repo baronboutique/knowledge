@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
 ---
 
 # Doctor Collection
@@ -115,8 +115,8 @@ Your finished garment ships by FedEx, DHL, or UPS with full tracking, Your test 
 - [Sacha Dhawan Master Coat Doctor Series 12](../../products/screen-inspired/doctor-collection/sacha-dhawan-master-coat.md)
 - [Second Doctor Coat Black](../../products/screen-inspired/doctor-collection/second-doctor-black-coat.md)
 - [Smith Shetland Tweed Blazer,  W. Bill 100% Pure New Wool](../../products/screen-inspired/smith-shetland-tweed-blazer-jacket.md)
-- [Tennant Blue and Red Stripe Suit](../../products/screen-inspired/doctor-collection/tennant-blue-red-stripe-suit.md)
-- [Tennant Brown and Blue Stripe Suit](../../products/screen-inspired/doctor-collection/doctor-brown-with-blue-stripe-suit.md)
+- [Tenth Doctor Inspired Blue and Red Pinstripe Suit, Custom Made](../../products/screen-inspired/doctor-collection/10th-doctor-blue-suit.md)
+- [Tenth Doctor Inspired Brown and Blue Pinstripe Suit, Custom Made](../../products/screen-inspired/doctor-collection/10th-doctor-suit-brown-blue-pinstripes.md)
 
 **Related terms:** Doctor Who coats, Time Lord costume, Capaldi coat, Tennant suit, 4th Doctor coat, Doctor Who cosplay clothing, doctor who jacket, dr who jacket, Doctor Who suit, doctor suit, doctor who coat, dr who coat
 

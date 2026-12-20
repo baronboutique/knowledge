@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-10-09T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-09T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
 ---
 
 # Screen Inspired
@@ -102,7 +102,7 @@ Your finished garment ships by FedEx, DHL, or UPS with full tracking, Your test 
 
 ## Products
 
-- [1989 Gotham Villain Double-Breasted Purple Melton Wool Coat, Joker Inspired](../products/screen-inspired/1989-purple-coat-gotham-villain.md)
+- [1989 Joker Inspired Purple Overcoat, Double-Breasted Melton Wool](../products/screen-inspired/1989-joker-purple-overcoat.md)
 - [5th Doctor Cosplay Beige Frock Coat](../products/screen-inspired/5th-doctor-red-piping-frock-coat.md)
 - [Eleventh Doctor's "Snowmen" Frock Coat](../products/screen-inspired/eleventh-doctor-snowmen-frock-coat-replica.md)
 - [Fourth Doctor Tom Baker's Wine Velvet Frock Coat](../products/screen-inspired/4th-doctor-tom-baker-wine-velvet-frockcoat.md)

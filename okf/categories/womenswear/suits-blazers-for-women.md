@@ -88,7 +88,7 @@ Every adjustment is applied, then your suit is cut and hand-tailored in your cho
 - [Women's Fresco Performance Suit, Wool Blend, Single Button](../../products/womenswear/suits-blazers-for-women/womens-fresco-wool-suit.md)
 - [Women's Leather-Trimmed Sharkskin Blazer, Custom Made](../../products/womenswear/suits-blazers-for-women/womens-sharkskin-jacket.md)
 - [Women's Merino Wool Blazer, Fitted With Peak Lapels](../../products/womenswear/suits-blazers-for-women/womens-merino-wool-blazer.md)
-- [Women's Mohair Suit in Mohair and Wool, Two-Button](../../products/womenswear/suits-blazers-for-women/womens-mohair-wool-suit.md)
+- [Women's Mohair Suit in Mohair and Wool, Two-Button](../../products/womenswear/suits-blazers-for-women/womens-mohair-suit.md)
 - [Women's Performance Tropical Wool Suit, Lightweight Pantsuit](../../products/womenswear/suits-blazers-for-women/womens-performance-tropical-wool-pantsuit.md)
 - [Women's Pinstripe Suit, Custom Made in Merino-Cashmere Blend](../../products/womenswear/suits-blazers-for-women/womens-pinstripe-pant-suit.md)
 - [Women's Red Blazer in Fresco Wool Blend, Peak Lapels](../../products/womenswear/suits-blazers-for-women/classic-wool-blazer-in-red.md)

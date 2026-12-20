@@ -5,7 +5,7 @@ All products are made to order by human tailors after an order is confirmed. No 
 ## [Screen Inspired](screen-inspired/index.md)
 
 - [Doctor Collection](screen-inspired/doctor-collection/index.md) — 9 products
-- [1989 Gotham Villain Double-Breasted Purple Melton Wool Coat, Joker Inspired](screen-inspired/1989-purple-coat-gotham-villain.md)
+- [1989 Joker Inspired Purple Overcoat, Double-Breasted Melton Wool](screen-inspired/1989-joker-purple-overcoat.md)
 - [5th Doctor Cosplay Beige Frock Coat](screen-inspired/5th-doctor-red-piping-frock-coat.md)
 - [Eleventh Doctor's "Snowmen" Frock Coat](screen-inspired/eleventh-doctor-snowmen-frock-coat-replica.md)
 - [Fourth Doctor Tom Baker's Wine Velvet Frock Coat](screen-inspired/4th-doctor-tom-baker-wine-velvet-frockcoat.md)

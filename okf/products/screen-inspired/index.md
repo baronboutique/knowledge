@@ -5,7 +5,7 @@ Garments recreated from film and television references and cut to each wearer's 
 All products made to order. Every bespoke order includes a complimentary cotton test garment.
 
 - [Doctor Collection](doctor-collection/index.md) — 9 products
-- [1989 Gotham Villain Double-Breasted Purple Melton Wool Coat, Joker Inspired](1989-purple-coat-gotham-villain.md)
+- [1989 Joker Inspired Purple Overcoat, Double-Breasted Melton Wool](1989-joker-purple-overcoat.md)
 - [5th Doctor Cosplay Beige Frock Coat](5th-doctor-red-piping-frock-coat.md)
 - [Eleventh Doctor's "Snowmen" Frock Coat](eleventh-doctor-snowmen-frock-coat-replica.md)
 - [Fourth Doctor Tom Baker's Wine Velvet Frock Coat](4th-doctor-tom-baker-wine-velvet-frockcoat.md)

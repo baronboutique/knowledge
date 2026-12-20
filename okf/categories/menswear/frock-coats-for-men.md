@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T18:23:09Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T18:23:09Z }
+  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
 ---
 
 # Frock Coats
@@ -100,7 +100,7 @@ Your finished frock coat ships from Dubai by trackable courier, Your test coat t
 - [Men's Linen Frock Coat Summer Wedding Tailored Dress Coat](../../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
 - [Men's Wool Flared Zip Tailcoat](../../products/menswear/frock-coats-for-men/mens-wool-flared-zip-tailcoat.md)
 - [Pirate Frock Coat in Velvet, Custom Made](../../products/menswear/frock-coats-for-men/pirate-frock-coat.md)
-- [Sherlock Holmes Coat (2009 film)](../../products/menswear/mens-coats-and-overcoats/sherlock-holmes-frock-coat.md)
+- [Sherlock Holmes Coat, 2009 Film Inspired Black Corduroy Frock Coat](../../products/menswear/mens-coats-and-overcoats/sherlock-holmes-frock-coat.md)
 - [Time Lord Frock Coat (Oxford Blue)](../../products/menswear/time-lord-frock-coat-oxford-blue.md)
 - [Western Frock Coat in Wool, Custom Made](../../products/menswear/mens-frock-coat.md)
 

@@ -151,6 +151,6 @@ Links below point to plain markdown wherever a markdown version exists, and to t
 
 - [Alterations, Returns & Refunds](https://baronboutique.com/alteration-return-refund/index.md): made-to-order policy — free test garment before final production, 30-day return window, local alteration reimbursement
 
-## Optional
+## Site Index
 
 - [XML Sitemap](https://baronboutique.com/sitemap_index.xml): complete machine-readable index of every page, product, and category on the site

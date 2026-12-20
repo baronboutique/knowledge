@@ -1,30 +1,30 @@
 ---
 type: Product
-title: "Tennant Brown and Blue Stripe Suit"
-description: "Our uncontested tenth Doctor brown and blue stripe suit is a favorite among cosplayers who strive for the Tennant look."
-resource: https://baronboutique.com/doctor-brown-with-blue-stripe-suit/
+title: "Tenth Doctor Inspired Brown and Blue Pinstripe Suit, Custom Made"
+description: "Our own Tenth Doctor inspired suit: brown with fine blue pinstripes, a comfortable four-button jacket and straight-leg trousers, cut from your measurements in pre-shrunk cotton."
+resource: https://baronboutique.com/10th-doctor-suit-brown-blue-pinstripes/
 tags: [men, suit, pinstripe, brown, doctor-who, tenth-doctor, tennant, screen-inspired, replica, cosplay, bespoke, made-to-order]
 sources:
   - id: canonical-page
-    resource: https://baronboutique.com/doctor-brown-with-blue-stripe-suit/
+    resource: https://baronboutique.com/10th-doctor-suit-brown-blue-pinstripes/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:55:33Z
+    last_modified: 2026-12-20T03:52:18Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
+generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:52:18Z }
 ---
 
-# Tennant Brown and Blue Stripe Suit
+# Tenth Doctor Inspired Brown and Blue Pinstripe Suit, Custom Made
 
 **SKU:** 5000001  
-**URL:** https://baronboutique.com/doctor-brown-with-blue-stripe-suit/  
+**URL:** https://baronboutique.com/10th-doctor-suit-brown-blue-pinstripes/  
 **Type:** bespoke (made to order)  
-**Price:** USD 419 (verify current price on product page)  
+**Price:** USD 439 (verify current price on product page)  
 
 Every garment is made to order after the order is confirmed. No pre-made stock.
 
@@ -37,94 +37,235 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Our uncontested tenth Doctor brown and blue stripe suit is a favorite among cosplayers who strive for the Tennant look. A hand-tailored tenth Doctor brown and blue stripe suit is a crisp, clean, and undisputed option to incorporate cosplay colors in your outfits.
+Our own Tenth Doctor inspired suit: brown with fine blue pinstripes, a comfortable four-button jacket and straight-leg trousers, cut from your measurements in pre-shrunk cotton. Also made in blue with red pinstripes. You start with a free test suit in cotton, yours to keep, so the fit is settled before your suit is cut.
 
-## Tennant Test Suit-Fit and Style Evaluation
+The Suit
 
-### A Cosplayer’s Dream
+## Tenth Doctor Inspired Brown Suit with Blue Pinstripes, Custom Made
 
-> *Every year thousands of cosplayers travel to comic con events and conventions to show the world their creativity, passion, and fandom. A custom-made Tennant brown and blue stripe suit adds a finishing touch to your character. A brown and blue stripe Doctor suit gives you that extra edge while adding a unique perception of style to your look.*
+At a Glance
 
----
+| Cloth | Pre-shrunk woven cotton, brown with fine blue pinstripes |
+| --- | --- |
+| Jacket | Single-breasted, four buttons, notch lapels, flap pockets, center vent |
+| Trousers | Straight leg, flat front, lined to the front knee |
+| Also in | Blue with red pinstripes, in the fabric selector |
+| Care | Dry clean |
+| First step | A free test suit in cotton to settle the fit before your suit is cut |
 
-#### Handcrafted for the Ultimate Tenth Doctor Look
+The brown suit with blue pinstripes is the look most people picture when they think of the Tenth Doctor: a comfortable, single-breasted jacket with four buttons, straight-leg trousers, and a cloth that reads brown from across the room and shows its blue stripe up close. This is our own version of that 10th Doctor suit, made from your measurements and inspired by the character in Doctor Who.
 
-**Comfort and Precision**
+Most Tenth Doctor suits sold online are ready-made costumes in standard sizes. Ours is cut for one person. Before your cloth is cut, you try a free test suit in cotton at home, and you keep it. It is the suit our clients order most.
 
-Custom tailored to perfection, Baron Boutique’s brown and blue stripe suit captures the essence of Tennant’s iconic style. Crafted in a lightweight canvas front, this suit embodies meticulous craftsmanship.
+Brown with blue pinstripes  
+ Four-button jacket  
+ Pre-shrunk cotton  
+ Canvas front  
+ Free test suit
 
-**Versatile Use Cases:**
-
-- Cosplay
-- Conventions and special events
-- Statement piece for fans
-
----
-
-#### The Tenth Doctor’s Iconic Custom Fit Suit in 8 Colors
-
-Undoubtedly, it is the trendsetting brown and blue stripe suit well known for its unique pocket style. Available in 8 different colors including brown with blue stripes, blue with red stripes, black, blue, brown, burgundy, navy, and tan. Other colors are available upon request.
-
----
-
-#### Exceptional Customer Experience
-
-- Buying a Tennant brown with blue stripe suit online qualifies you for a free test suit in cotton at no extra cost.
-- The free test suit allows you to make fit, style, and measurement adjustments before finalizing your blue stripe suit.
-- Baron Boutique provides this free test garment service to help customers overcome alteration and fitting anxiety.
-
-The test suit is for you to keep. You do not need to return the test garment. Baron Boutique keeps a copy of the test suit.
-
-Dry-clean.
+This is Baron Boutique’s own suit, inspired by the Tenth Doctor’s brown suit in Doctor Who, custom made to your measurements with a free test suit to make sure of the fit.
 
 ---
 
-#### Tennant Brown and Blue Stripe Suit Features
+Free Test Suit
 
-- hand-made by Baron Boutique
-- screen inspired design
-- tailored from pre-shrunk cotton satin
-- canvas front construction
-- single-breasted style
-- four-button jacket fastening
-- handmade buttonholes
-- notch lapel medium width (2.75 inches to 3.25 inches)
-- brown acetate lined jacket interior
-- three internal pockets
-- horizontal hip pockets with flap
-- chest patch pocket with flap
-- darted front for a bespoke look
-- hand stitched armholes
-- center back vent
-- rounded jacket hem
-- 3 button sleeves cuff
-- kissing sleeve buttons stance
-- matching plastic buttons
-- stitched and reinforced jacket buttons by hand
-- ample jacket seam allowances for future alteration
+## A Free Test Suit Before Your Cloth Is Cut
 
-#### Tennant Brown and Blue Stripe Suit Pants Feature
+Your order starts with a test suit made in cotton from your measurements. It comes to you free and it is yours to keep. A test suit may not carry every style detail of the final one, because its job is the fit.
 
-- hand-made by Baron Boutique
-- screen inspired design
-- tailored from pre-shrunk cotton satin
-- slim-cut pants leg
-- zipper fly front with hook closure waistband
-- seven 2 inches tall belt loops on 1.5 inches tall waistband
-- slanted front pockets
-- flat front styling
-- two back pockets with piped pocket opening
-- button and loop closure in the back pockets
-- handmade buttonholes
-- brown acetate lined pants front till knee
-- a grip enforced waistband interior for better tuck-ins
-- skirt waistband lining
-- stitched and reinforced pants buttons by hand
-- ample seam allowances for easy alteration
+**Photos sent to us by the client.** This is the test suit of the same client whose finished suit is in the photos above, made in cotton from his measurements before his cloth was cut. A test suit carries chalk marks and an unfinished collar; its only job is the fit.
+
+Front
+
+Buttoned, the front should lie flat. His pulled a little across the chest, so the chest and stomach were let out for the final suit.
+
+Back
+
+The back shows how the jacket moves with you. He felt it pull here when he reached forward; the extra room at the chest took the strain away.
+
+Side
+
+From the side you judge lengths: his sleeves went 1.5 inches longer and the trousers 1.5 inches shorter.
+
+Close-up
+
+The chalk lines mark where we can adjust, and the collar is left unfinished, so it can look uneven. Both are normal on a test suit.
+
+When his test suit arrived, he liked the jacket length and the waistband fit straight away. He also wrote that it felt tight across the chest and pulled at the back when he moved, that the sleeves might need more length, that the collar looked uneven, and that the trousers were a little long. He asked whether the suit could be less fitted.
+
+From his photos we let out the chest and stomach by 1.5 inches and the hips by 1 inch, which also gave him the looser, more comfortable fit he asked for. We lengthened the sleeves by 1.5 inches and shortened the trousers by 1.5 inches. The collar on a test suit is left unfinished; on his final suit it was cut full size and finished. When the final suit arrived, he wrote: “The fit is incredibly comfortable.”
+
+When your test suit arrives, do what he did: button the jacket, reach forward, sit down, and send us photos from the front, back and side. Tell us anything that feels tight, loose or long, and we adjust the pattern before your suit is cut.
+
+1
+
+**Choose and measure.** Pick the brown or the blue pinstripe and a lining, then send your measurements after checkout.
+
+2
+
+**Test suit in cotton.** Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
+
+3
+
+**Your suit.** Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
+
+---
+
+The Look
+
+## What Makes a 10th Doctor Suit Look Right
+
+The suit is recognized by its proportions more than by any single detail. A 10th Doctor brown suit, like the Tenth Doctor brown suit people remember, is close to the body: a jacket with a short, clean line and four buttons set close together, notch lapels of medium width, and trousers with a straight leg that sits just above the shoe. Get those right and the suit reads as the character’s even before anyone sees the stripe.
+
+| Jacket front | Four buttons, single-breasted, darted front for a close shape |
+| --- | --- |
+| Pockets | Flap hip pockets and a flap chest pocket |
+| Back | Center vent, rounded jacket hem |
+| Trousers | Straight leg, flat front, slanted pockets |
+
+---
+
+The Cloth
+
+## Brown Cotton with a Blue Pinstripe
+
+The cloth is pre-shrunk woven cotton: smooth, with a soft sheen, and cooler to wear than wool at a crowded convention or under stage lights. The stripe is a fine blue line on brown, so from a distance the suit reads as a warm brown and up close the [pinstripe](https://en.wikipedia.org/wiki/Pinstripe) shows. Pre-shrinking means the suit keeps its size after cleaning.
+
+The same suit is also made in blue with red pinstripes, the second suit the character wore; choose it in the fabric selector, or see our [**blue and red pinstripe suit**](https://baronboutique.com/10th-doctor-blue-suit/) for its own page. The lining is your choice from the lining selector.
+
+---
+
+How to Wear It
+
+## Wearing the Brown Pinstripe Suit
+
+| For the character | A light blue shirt, a patterned brown or rust tie, and white canvas sneakers |
+| --- | --- |
+| Open collar | A dark tee or an open-collar shirt under the jacket, the way the suit was often worn on screen |
+| Off duty | The jacket on its own with jeans, or the suit with brown leather shoes and a blue tie for an evening out |
+
+Because it is a well-made brown suit rather than a costume, many clients wear it well beyond conventions. A brown suit with a blue shirt or a blue tie is a classic pairing in its own right. For a version cut for women, see our [**women’s Tenth Doctor pinstripe suit**](https://baronboutique.com/womens-10th-doctor-brown-with-blue-stripes-suit/), and for the rest of the collection, the [**Doctor collection**](https://baronboutique.com/screen-inspired/doctor-collection/).
+
+---
+
+How to Order
+
+## How to Order Your Tenth Doctor Suit
+
+Choose the pinstripe and the lining and add the suit to your cart; after checkout we guide you through your measurements, step by step. Any change to the style, such as three buttons instead of four, a different pocket or no vent, goes in the comment box when you send your measurements, or by email with your order number. If you need the suit for a convention or an event date, ask us first with the form below the Add to Cart button, and order as early as you can.
+
+Full Spec
+
+## Specification
+
+| Name | Tenth Doctor Inspired Brown and Blue Pinstripe Suit |
+| --- | --- |
+| Cloth | Pre-shrunk woven cotton, brown with blue pinstripes, or blue with red pinstripes |
+| Construction | Canvas front, hand-stitched armholes, generous seam allowances for later alterations |
+| Jacket | Single-breasted, four buttons, notch lapels of medium width, darted front, rounded hem |
+| Jacket pockets | Flap hip pockets, flap chest pocket, three interior pockets |
+| Sleeves and back | Three kissing buttons at each cuff; center vent |
+| Trousers | Straight leg, flat front, zip fly with hook closure, slanted front pockets, two piped back pockets with button and loop |
+| Waistband | 1.5 inch waistband with seven belt loops and a grip lining that keeps a shirt tucked |
+| Lining | Jacket fully lined in the color you choose; trousers lined to the front knee, complete lining on request at no additional cost |
+| Buttons | Hand-stitched and reinforced; hand-finished buttonholes |
+| Test suit | In cotton, made to your measurements, free and yours to keep |
+| Production time | 3 to 4 weeks for the test suit, 3 to 4 weeks for the final suit; delivery 5 to 10 days after dispatch |
+| Care | Dry clean |
+| Price | $439, jacket and trousers |
+
+---
+
+Compared
+
+## Costume Suit or Custom Suit
+
+Doctor Who suits sold online fall into two groups. Ready-made cosplay suits cost about $100 to $250, come in standard sizes and are often polyester. Custom-tailored versions from specialist makers cost more and can take several months. Ours sits between them: cut from your measurements in cotton, with a fit check on a test suit before the cloth is cut.
+
+| | Off the rack | Baron Boutique |
+| --- | --- | --- |
+| Cut | Standard sizes | Cut from your measurements |
+| Fitting before cutting | No | Free test suit in cotton |
+| Cloth | Often polyester | Pre-shrunk woven cotton |
+| Details | Fixed | Buttons, pockets, vent and lining can be changed |
+| Price | About $100 to $250 | $439, jacket and trousers |
+
+---
+
+About Baron
+
+## About Baron Boutique
+
+Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years creating bespoke garments with a focus on artisanal craftsmanship, dramatic design, and collector-quality tailoring. From cinematic-inspired coats and formalwear to handcrafted cashmere pieces, every garment is made with precision, individuality, and attention to detail.
+
+Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
+
+Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+
+---
+
+Questions & Answers
+
+## Questions About the Tenth Doctor Suit
+
+### What color is the Tenth Doctor’s suit?
+
+The most familiar one is brown with thin blue pinstripes. The character also wore a blue suit with red pinstripes, often called the 10th Doctor blue suit. We make both: choose the color in the fabric selector.
+
+### How many buttons does the 10th Doctor suit jacket have?
+
+Four, on a single-breasted jacket with notch lapels of medium width. If you prefer three, write it in the comment box when you send your measurements.
+
+### Is the suit cotton or wool?
+
+Cotton. The suits in the series are widely described as lightweight cotton rather than wool, and ours is a pre-shrunk woven cotton. It is lighter and cooler than wool for long days at conventions and events, and it keeps its size after cleaning.
+
+### Is this an official Doctor Who suit?
+
+No. It is our own suit, inspired by the Tenth Doctor’s brown suit in Doctor Who, and it is not the garment worn on screen. It is not official, licensed or studio-authorized.
+
+### What do I wear with a Tenth Doctor brown suit?
+
+For the character, a light blue shirt, a patterned tie and white canvas sneakers. For everyday wear, a blue shirt or a blue tie with brown leather shoes picks up the stripe.
+
+### Can I wear it as an everyday brown pinstripe suit?
+
+Yes. Without the costume pieces it is a brown pinstripe suit in cotton with a canvas front and a lined jacket, and it suits smart casual events and warm days.
+
+### Is it a costume or a real suit?
+
+A real suit, cut from your measurements, with a canvas front, hand-stitched armholes, a lined jacket and seam allowances for later alterations. It works for a 10th Doctor costume and as a suit you wear again.
+
+### Can I get it in time for a convention?
+
+Allow 6 to 8 weeks in total: your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch, and your final suit takes the same again once you confirm the fit. If you have a date, ask us first with the form below the Add to Cart button and order as early as you can.
+
+### Can I change the details?
+
+Yes. Buttons, pockets, the vent and the lining can all be changed. Write the change in the comment box when you send your measurements, or email us with your order number.
+
+### Do you make a women’s version?
+
+Yes, cut for a woman’s body and made the same way. See our [women’s 10th Doctor brown pinstripe suit](https://baronboutique.com/womens-10th-doctor-brown-with-blue-stripes-suit/).
+
+### If I order the blue suit later, do I need new measurements?
+
+No. We keep your measurements and the pattern settled on your test suit, so a second suit, such as the [blue suit with red pinstripes](https://baronboutique.com/10th-doctor-blue-suit/), can be cut from them. Email or WhatsApp us with the product name and any change, and tell us if your fit has changed.
+
+### Is the test suit free?
+
+Yes. It is made in cotton from your measurements, sent to you free and yours to keep. Its job is the fit, so it may not carry every style detail of your final suit.
+
+### How do I care for it?
+
+Dry clean it when it needs it, hang it on a shaped hanger and give it a light steam before an event. Cotton creases a little with wear; the steam takes it out.
 
 ## Customer Reviews
 
-**Rating:** 4.95 out of 5, from 22 review(s)
+**Rating:** 4.96 out of 5, from 23 review(s)
+
+**ml.for.sales** (5/5) — 2026-12-14  
+i got the dr. who suit for a cosplay at a comicon-like event and it was amazing. Craftsmanship and material quality are top notch. Service (going over the measurements I sent, sending a demo suit, etc) and delivery logistics were excellent. Highly recommend!
 
 **Paul Draycott** (5/5) — 2025-10-03  
 Just wanted to let you know I received the 10th jacket, and it fits perfectly. Thanks for making the jacket and for your quick responses. Very happy with everything.

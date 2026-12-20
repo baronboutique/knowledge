@@ -57,7 +57,7 @@ Your finished piece ships by FedEx, DHL, or UPS with full tracking, Your test ga
 
 ## Products
 
-- [John Watson Black Shooting Jacket BBC Sherlock Holmes](bbc-sherlock-watson-shooting-jacket.md)
+- [John Watson Inspired Black Shooting Jacket, Custom Made](john-watson-jacket.md)
 
 ## Related
 

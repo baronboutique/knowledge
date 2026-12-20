@@ -80,8 +80,8 @@ Your finished garment ships by FedEx, DHL, or UPS with full tracking, Your test 
 - [7th Doctor Who Jacket](7th-doctor-who-jacket.md)
 - [Sacha Dhawan Master Coat Doctor Series 12](sacha-dhawan-master-coat.md)
 - [Second Doctor Coat Black](second-doctor-black-coat.md)
-- [Tennant Blue and Red Stripe Suit](tennant-blue-red-stripe-suit.md)
-- [Tennant Brown and Blue Stripe Suit](doctor-brown-with-blue-stripe-suit.md)
+- [Tenth Doctor Inspired Blue and Red Pinstripe Suit, Custom Made](10th-doctor-blue-suit.md)
+- [Tenth Doctor Inspired Brown and Blue Pinstripe Suit, Custom Made](10th-doctor-suit-brown-blue-pinstripes.md)
 
 ## Related
 

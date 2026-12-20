@@ -9,14 +9,14 @@ sources:
     resource: https://baronboutique.com/hei-trench-coat-darker-than-black/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:56:40Z
+    last_modified: 2026-12-15T07:54:44Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-16T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-15T07:54:44Z }
 ---
 
 # Hei Trench Coat from Darker Than Black, Custom Made in Wool

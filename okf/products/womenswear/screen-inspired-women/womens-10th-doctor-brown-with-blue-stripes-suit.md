@@ -9,14 +9,14 @@ sources:
     resource: https://baronboutique.com/womens-10th-doctor-brown-with-blue-stripes-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:11Z
+    last_modified: 2026-12-19T18:09:20Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-19T18:09:20Z }
 ---
 
 # Women's 10th Doctor Brown Pinstripe Suit, Custom Made
@@ -24,7 +24,7 @@ generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
 **SKU:** 7000001  
 **URL:** https://baronboutique.com/womens-10th-doctor-brown-with-blue-stripes-suit/  
 **Type:** bespoke (made to order)  
-**Price:** USD 419.00 (verify current price on product page)  
+**Price:** USD 439.00 (verify current price on product page)  
 
 Every garment is made to order after the order is confirmed. No pre-made stock.
 
@@ -51,7 +51,7 @@ Brown with blue pinstripes
  Cut on a women’s pattern  
  Free test suit
 
-**Price:** $419 for jacket and trousers **Cloth:** cotton and polyester blend, woven, pre-shrunk, digitally printed stripes **Colors:** brown with blue stripes, or blue with red stripes **Lining:** satin, chosen in the selector **Test suit:** free, in cotton, yours to keep **Care:** dry clean only
+**Price:** $439 for jacket and trousers **Cloth:** cotton and polyester blend, woven, pre-shrunk, digitally printed stripes **Colors:** brown with blue stripes, or blue with red stripes **Lining:** satin, chosen in the selector **Test suit:** free, in cotton, yours to keep **Care:** dry clean only
 
 ---
 
@@ -135,7 +135,7 @@ Blue with red stripes
 
 The 10th Doctor blue suit, also called the Tenth Doctor blue suit, with thin red stripes.
 
-Our men’s versions are cut on a men’s pattern: see the **[men’s brown with blue stripe suit](https://baronboutique.com/doctor-brown-with-blue-stripe-suit/)** and the **[men’s blue and red stripe suit](https://baronboutique.com/tennant-blue-red-stripe-suit/)**.
+Our men’s versions are cut on a men’s pattern: see the **[men’s brown with blue stripe suit](https://baronboutique.com/10th-doctor-suit-brown-blue-pinstripes/)** and the **[men’s blue and red stripe suit](https://baronboutique.com/10th-doctor-blue-suit/)**.
 
 ---
 
@@ -162,7 +162,7 @@ Full Spec
 | Production | 3 to 4 weeks for the test suit, 3 to 4 weeks for the final suit |
 | Delivery | 5 to 10 days after each dispatch, by trackable courier |
 | Care | Dry clean only |
-| Price | $419 for jacket and trousers |
+| Price | $439 for jacket and trousers |
 
 ---
 
@@ -172,7 +172,7 @@ About Baron
 
 Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years creating bespoke garments with a focus on artisanal craftsmanship, dramatic design, and collector-quality tailoring. From cinematic-inspired coats and formalwear to handcrafted cashmere pieces, every garment is made with precision, individuality, and attention to detail.
 
-Today, Baron Boutique operates internationally from Dubai while all bespoke tailoring and garment production remains rooted in the Kathmandu workshop where the brand began.
+Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
 Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 

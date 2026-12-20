@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-10T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-11-10T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
 ---
 
 # Destination Wedding Suits
@@ -86,16 +86,16 @@ Before we cut your final fabric, we build a test version in a low-cost cloth to 
 
 ## Products
 
-- [1989 Purple Evening Tailcoat, The Showman's Tails, The Joker Inspired](../../../products/screen-inspired/theatrical-villain-tailoring/1989-gotham-villain-purple-tailcoat.md)
-- [2008 Purple Melton Overcoat, The Anarchist's Long Coat, The Joker Inspired](../../../products/screen-inspired/theatrical-villain-tailoring/2008-purple-trench-coat-gotham-villain.md)
+- [1989 Joker Inspired Purple Tailcoat, Evening Cut with Tails](../../../products/screen-inspired/theatrical-villain-tailoring/1989-joker-purple-tailcoat.md)
+- [2008 Joker Inspired Purple Trench Coat in Melton Wool](../../../products/screen-inspired/theatrical-villain-tailoring/2008-joker-trench-coat.md)
+- [2019 Joker Inspired Burgundy Suit, Three-Piece with Gold Waistcoat](../../../products/screen-inspired/theatrical-villain-tailoring/2019-joker-burgundy-suit.md)
 - [Charcoal Grey Pinstripe Suit James Bond Skyfall](../../../products/screen-inspired/spy-tailoring/james-bond-charcoal-stripe-suit-from-skyfall.md)
 - [Destination Wedding Suit with Cape, Custom Made in Fresco Wool](../../../products/menswear/destination-wedding-suits/destination-wedding-suit.md)
 - [Fantastic Beasts Percival Graves Black Coat](../../../products/screen-inspired/cinema-classics/percival-graves-black-coat.md)
 - [James Bond No Time To Die Beige Corduroy Suit](../../../products/screen-inspired/spy-tailoring/no-time-to-die-beige-corduroy-suit-james-bond.md)
 - [James West Wild Wild West Suit](../../../products/screen-inspired/cinema-classics/james-west-wild-wild-west-suit.md)
-- [Joker Inspired 2019 Staircase Villain Burgundy Melton Wool Three-Piece Suit](../../../products/screen-inspired/theatrical-villain-tailoring/2019-staircase-villain-burgundy-suit.md)
 - [Matrix Reloaded Inspired Neo Coat in Black Wool, Custom Made](../../../products/screen-inspired/cyberpunk-trench-coats/matrix-reloaded-coat.md)
-- [Men's Long Black Leather Coat, Wide Peak Lapel Full-Grain Cow Nappa](../../../products/screen-inspired/theatrical-villain-tailoring/mens-long-black-leather-coat.md)
+- [Men's Long Black Leather Coat in Full-Grain Nappa, 2008 Joker Inspired Cut](../../../products/screen-inspired/theatrical-villain-tailoring/mens-long-black-leather-coat.md)
 
 **Related terms:** destination wedding groom suit, cape suit for wedding, statement wedding coat, cinematic wedding suit
 
