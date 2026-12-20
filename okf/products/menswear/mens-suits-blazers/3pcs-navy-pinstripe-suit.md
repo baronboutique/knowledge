@@ -14,9 +14,84 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/08/mens-3pcs-navy-pinstripe-suit.jpg"
+    alt: "Man wearing a men's navy pinstripe three-piece suit with a single-breasted two-button jacket, five-button waistcoat and flat-front trousers, full-length front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/mens-3pcs-navy-pinstripe-suit-jacket-full-view.jpg"
+      alt: "Close front view of a navy pinstripe suit jacket with notch lapels, flap pockets and a pocket square, worn over the matching waistcoat"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/mens-3pcs-navy-pinstripe-suit-jacket-full-back-view.jpg"
+      alt: "Back view of a men's navy pinstripe suit jacket showing the vertical stripe running cleanly across the back"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/mens-3pcs-navy-pinstripe-suit-vest-full-front-view.jpg"
+      alt: "Man wearing a navy pinstripe five-button waistcoat over a white dress shirt and tie, with the waistcoat covering the trouser waistband"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/mens-3pcs-navy-pinstripe-suit-pants-full-view.jpg"
+      alt: "Front view of navy pinstripe flat-front suit trousers with belt loops, slanted pockets and a straight leg"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/mens-3pcs-navy-pinstripe-suit-pants-full-back-view.jpg"
+      alt: "Back view of navy pinstripe suit trousers showing two single-welt back pockets with buttons and belt loops"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/79107-4.jpg"
+      alt: "Close-up of navy worsted wool suit cloth with fine light blue chalk stripes"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/606130-blue-grey-stripes.jpg"
+      alt: "Close-up of medium blue worsted wool suit cloth with faint gray pinstripes"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/606142-dusk-blue-bold-stripes.jpg"
+      alt: "Close-up of powder blue worsted wool suit cloth with bold, widely spaced white stripes"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/606143-navy-red-white-dotted-stripes.jpg"
+      alt: "Close-up of dark navy worsted wool suit cloth with alternating red and white pinstripes"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/8302-2.jpg"
+      alt: "Close-up of navy brushed worsted wool suit cloth with fine dotted stripes"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/9502-4.jpg"
+      alt: "Close-up of navy brushed worsted wool suit cloth with narrow, closely spaced chalk stripes"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/FLGV-5-5.jpg"
+      alt: "Close-up of dark navy worsted wool suit cloth with fine white pinstripes"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/FLGV-9-2.jpg"
+      alt: "Close-up of dark navy worsted wool suit cloth with faint dotted pinstripes"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/lsr-8310-5.jpg"
+      alt: "Close-up of powder blue worsted wool suit cloth in a plaid with a gray overcheck"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2022/11/Stripe-D6106-3-Navy-1.jpg"
+      alt: "Close-up of navy worsted wool suit cloth with bold white chalk stripes"
+      width: 400
+      height: 400
+  swatches:
+    pa_navy-stripes-fabric:
+      ref: "../../../swatches/pa_navy-stripes-fabric.md"
+      terms: ["606059-navy-with-blue-chalk-stripes", "606130-blue-with-grey-stripes", "606142-powder-blue-bold-stripes", "606143-navy-with-red-white-dotted-stripes", "8302-2-navy-with-dotted-stripes", "9502-4-navy-with-narrow-chalk-stripes-brushed", "flgv-5-5-dark-navy-with-chalk-stripes", "flgv-9-2-dark-navy-with-dotted-stripes", "lsr8310-5-powder-blue-plaid-with-grey-over-check", "stripe-d6106-4-dark-navy-with-bold-stripes"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Navy Pinstripe Suit, Three-Piece in Worsted Wool

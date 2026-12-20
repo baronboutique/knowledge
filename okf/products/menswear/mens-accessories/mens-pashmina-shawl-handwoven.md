@@ -14,10 +14,70 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-cashmere-pashmina-shawl-black-formal-wear.jpg"
+    alt: "Men's black 100% pashmina shawl draped as formal evening wear over tailored vest and white dress shirt, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-pashmina-wrap-coral-casual-styling.jpg"
+      alt: "Men's coral 100% pashmina shawl styled as casual neck scarf with cream cardigan and beige trousers, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-cashmere-pashmina-shawl-aquamarine-blue-drape.jpg"
+      alt: "Men's aquamarine blue 100% pashmina shawl draped elegantly over shoulders, handwoven Himalayan fiber, relaxed styling, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-cashmere-pashmina-shawl-cream-meditation.jpg"
+      alt: "Men's cream 100% pashmina shawl draped over shoulders during mindful practice, handwoven Himalayan wrap, shoulder drape view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-cashmere-pashmina-shawl-aquamarine-blue-lifestyle.jpg"
+      alt: "Man styling sky-blue 100% pashmina shawl with white suit: featuring handwoven Himalayan pashmina wrap showing artisanal craftsmanship, softness, and elegant drape."
+      width: 1248
+      height: 1248
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/handwoven-pashmina-shawl-mens-mindful-moment.jpg"
+      alt: "Man wearing coral pashmina shawl draped over cream cardigan, sitting peacefully at café table with coffee: embodying intentional living and heritage craftsmanship."
+      width: 832
+      height: 994
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/how-to-hand-wash-cashmere-pashmina-item-step-2.jpg"
+      alt: "To handwash cashmere pashmina item step 2, add two capfuls or a squirt of wool and cashmere shampoo in the container."
+      width: 600
+      height: 399
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/how-to-hand-wash-cashmere-pashmina-item-step-3.jpg"
+      alt: "To handwash cashmere pashmina item step 3, submerge and agitate the item."
+      width: 600
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/how-to-hand-wash-cashmere-pashmina-item-step-4.jpg"
+      alt: "To handwash cashmere pashmina item step 4, soak the item for up to 30 minutes."
+      width: 600
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/how-to-hand-wash-cashmere-pashmina-item-step-5.jpg"
+      alt: "To handwash cashmere pashmina item step 5, rinse with cool water."
+      width: 600
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/how-to-hand-wash-cashmere-pashmina-item-step-6.jpg"
+      alt: "To handwash cashmere pashmina item step 6, lay the item flat or hang to dry in shade."
+      width: 600
+      height: 568
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/how-to-hand-wash-cashmere-pashmina-item-step-7.jpg"
+      alt: "To handwash cashmere pashmina item step 7, iron in low heat or quick steam for wrinkle-free."
+      width: 600
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/cashmere-pashmina-item-storage-bag.jpg"
+      alt: "After washing cashmere pashmina items and letting them dry completely, fold them nicely and place them in a breathable cotton garment bag."
+      width: 600
+      height: 445
+  swatches:
+    pa_available-colors:
+      ref: "../../../swatches/pa_available-colors.md"
+      terms: ["bright-pink-colno203", "brown-sugar-colno-177", "emerald-green-colno395", "grey-colno32", "indigo-blue-colno-70dd", "light-salmon-pink-colno-82", "raspberry-colno-195", "rustic-brick-colno-180d", "salmon-pink-colno-83", "tyrian-deep-purple-colno-47d", "coral-colno-292", "sea-green-colno93-anna", "black-color-option", "off-white-color-option", "baby-yellow-colno-2", "yellow-colno-5", "chartreuse-colno-7", "pastel-green-colno-8", "eucalyptus-colno-11d", "hunter-green-colno-13", "patina-green-colno-16", "forest-green-colno-17d", "baby-pink-colno-18l", "pastel-pink-colno-19", "hot-pink-colno-22", "red-colno-24", "burgundy-colno-27", "lilac-colno-28", "light-purple-colno-31", "purple-colno-31d", "light-silver-colno-32l", "silver-colno-34", "rhino-colno-36", "lavender-colno-38", "aubergine-colno-41", "royal-purple-colno-42d", "persian-pink-colno-44", "tyrian-purple-colno-47", "baby-blue-colno-48", "blue-colno-50", "persian-blue-colno-53", "dark-blue-colno-54d", "shea-butter-colno-57", "honey-colno-60", "carrot-colno-61", "vibrant-orange-colno-62d", "teal-blue-colno-66", "slate-blue-colno-69", "navy-colno-70d", "celeste-colno-71l", "turquoise-colno-72", "wheat-colno-73", "ginger-colno-76", "pumpkin-colno-78", "peppermint-orange-colno-81", "tan-hide-colno-83", "petrol-blue-colno-90l", "algae-colno-95", "fuchsia-colno-98", "dark-fuchsia-colno-100d", "walnut-colno-108", "beaver-colno-110", "chocolate-colno-113", "rose-brown-colno-116", "dark-rose-brown-colno-120", "indigo-carmine-colno-122", "aniline-blue-colno-123", "shadow-colno-134d", "ivory-colno-136", "golden-brown-colno-138", "nugget-gold-colno-142", "carrot-orange-colno-144", "mauve-colno-145", "wine-berry-colno-147d", "basil-colno-152", "fiery-orange-colno-154", "pistachio-colno-161", "butterscotch-colno-165", "olive-colno-168", "sacramento-colno-174", "blue-teal-colno-187", "pink-colno-201", "royal-pink-colno-203", "scarlet-colno-242", "garnet-colno-242d", "plum-colno-245", "deep-navy-colno-266", "deep-purple-colno-323", "green-teal-colno-395", "orange-brick-colno-403", "dark-olive-colno-405", "dark-burgundy-colno-406"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Pashmina Shawl, 100% Himalayan Pashmina, Handwoven

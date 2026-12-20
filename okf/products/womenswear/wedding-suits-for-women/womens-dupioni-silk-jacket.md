@@ -14,9 +14,61 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-silk-blazer-in-dupioni-silk.jpg"
+    alt: "Woman in a women's silver dupioni silk blazer with inset peak lapels and one button at the waist, front view"
+    width: 859
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-silk-blazer-in-dupioni-silk-full-back-view.jpg"
+      alt: "Back of a women's dupioni silk blazer showing the center vent and fitted waist, center vent blazer back view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/01/womens-dupioni-silk-blazer-try-on-garment-front-view.jpg"
+      alt: "Custom-fitted women's dupioni silk test jacket front view displaying inset peak lapels and single-button waist closure"
+      width: 1512
+      height: 1512
+    - url: "https://baronboutique.com/wp-content/uploads/2026/01/womens-dupioni-silk-blazer-try-on-garment-back-view.jpg"
+      alt: "Women's dupioni silk blazer test garment back view showing center vent and tailored fit across shoulders"
+      width: 1512
+      height: 1512
+    - url: "https://baronboutique.com/wp-content/uploads/2026/01/womens-dupioni-silk-blazer-try-on-garment-right-view.jpg"
+      alt: "Side profile of women's silk blazer test garment showing sculpted waist and sleeve length in dupioni silk"
+      width: 1512
+      height: 1512
+    - url: "https://baronboutique.com/wp-content/uploads/2026/01/womens-dupioni-silk-blazer-try-on-garment-left-view.jpg"
+      alt: "Left side view of custom women's dupioni silk jacket test garment demonstrating tailored silhouette and arm fit"
+      width: 1512
+      height: 1512
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/silver-dupioni-silk.jpg"
+      alt: "Close-up of silver dupioni silk cloth used for the women's dupioni silk blazer in the photos, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/black-dupioni-silk.jpg"
+      alt: "Close-up of black dupioni silk cloth for a women's black silk jacket for evening wear, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/royal-gold-dupioni-silk.jpg"
+      alt: "Close-up of royal gold dupioni silk cloth for a women's silk blazer for weddings, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/blood-red-dupioni-silk.jpg"
+      alt: "Close-up of blood red dupioni silk cloth for a women's red silk jacket for evening, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_dupioni-silk-fabric:
+      ref: "../../../swatches/pa_dupioni-silk-fabric.md"
+      terms: ["aqua-dupioni-silk", "black-dupioni-silk", "blood-red-dupioni-silk", "blue-dupioni-silk", "chocolate-dupioni-silk", "cream-dupioni-silk", "cream-turquoise-dupioni-silk", "crimson-pink-dupioni-silk", "english-khaki-dupioni-silk", "green-dupioni-silk", "light-blue-dupioni-silk", "lime-green-dupioni-silk", "orange-dupioni-silk", "purple-dupioni-silk", "red-dupioni-silk", "royal-gold-dupioni-silk", "royal-pink-dupioni-silk", "sea-green-dupioni-silk", "silver-dupioni-silk", "turquoise-dupioni-silk", "white-dupioni-silk", "yellow-dupioni-silk"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Dupioni Silk Blazer, Inset Peak Lapels

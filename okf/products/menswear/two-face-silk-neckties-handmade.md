@@ -14,9 +14,31 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/05/two-face-silk-neckties.jpg"
+    alt: "Two face silk neckties handmade in solid black and grey color satin silk."
+    width: 860
+    height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/rolled-silk-necktie-storage-container.jpg"
+      alt: "Rolled silk necktie storage container that fits in the drawer or the closet."
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/silk-necktie-hanging-rack.jpg"
+      alt: "Solid silk necktie hanging rack that fits in the closet."
+      width: 600
+      height: 600
+  swatches:
+    pa_face1-left-satin-silk-color:
+      ref: "../../swatches/pa_face1-left-satin-silk-color.md"
+      terms: ["aqua-satin-silk-two-face-neckties", "baby-blue-satin-silk-two-face-neckties", "beige-satin-silk-two-face-neckties", "black-satin-silk-two-face-neckties", "bloodred-satin-silk-two-face-neckties", "charcoal-satin-silk-two-face-neckties", "chocolate-satin-silk-two-face-neckties", "french-blue-satin-silk-two-face-neckties", "green-satin-silk-two-face-neckties", "hot-pink-satin-silk-two-face-neckties", "navy-satin-silk-two-face-neckties", "off-white-satin-silk-two-face-neckties", "olive-green-satin-silk-two-face-neckties", "orange-brick-satin-silk-two-face-neckties", "orange-satin-silk-two-face-neckties", "pink-satin-silk-two-face-neckties", "red-satin-silk-two-face-neckties", "royal-purple-satin-silk-two-face-neckties", "sage-green-satin-silk-two-face-neckties", "silver-satin-silk-two-face-neckties", "yellow-satin-silk-two-face-neckties"]
+    pa_face2-right-satin-silk-col:
+      ref: "../../swatches/pa_face2-right-satin-silk-col.md"
+      terms: ["aqua-satin-silk-two-face-neckties-right", "baby-blue-satin-silk-two-face-neckties-right", "beige-satin-silk-two-face-neckties-right", "black-satin-silk-two-face-neckties-right", "bloodred-satin-silk-two-face-neckties-right", "charcoal-satin-silk-two-face-neckties-right", "chocolate-satin-silk-two-face-neckties-right", "french-blue-satin-silk-two-face-neckties-right", "green-satin-silk-two-face-neckties-right", "hot-pink-satin-silk-two-face-neckties-right", "navy-satin-silk-two-face-neckties-right", "off-white-satin-silk-two-face-neckties-right", "olive-green-satin-silk-two-face-neckties-right", "orange-brick-satin-silk-two-face-neckties-right", "orange-satin-silk-two-face-neckties-right", "pink-satin-silk-two-face-neckties-right", "red-satin-silk-two-face-neckties-right", "royal-purple-satin-silk-two-face-neckties-right", "sage-green-satin-silk-two-face-neckties-right", "silver-satin-silk-two-face-neckties-right", "yellow-satin-silk-two-face-neckties-right"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Two Face Silk Neckties Handmade

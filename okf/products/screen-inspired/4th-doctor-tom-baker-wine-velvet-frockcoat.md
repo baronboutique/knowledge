@@ -14,9 +14,85 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/08/4th-doctor-who-tom-baker-wine-velvet-frock-coat.jpg"
+    alt: "Fourth Doctor Tom Baker Wine Velvet Frock Coat – Authentic screen inspired coat, a full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/4th-doctor-who-tom-baker-wine-velvet-frock-coat-side-view.jpg"
+      alt: "Fourth Doctor Tom Baker Wine Velvet Frock Coat side view shows the 6\" lapel width, button positions, and buttonholes."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/4th-doctor-who-tom-baker-wine-velvet-frock-coat-sleeve-view.jpg"
+      alt: "Fourth Doctor Tom Baker Wine Velvet Frock Coat sleeve detail shows the sleeve cuffs fabric covered buttons and sleeve cuff piping."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/4th-doctor-who-tom-baker-wine-velvet-frock-coat-back-view.jpg"
+      alt: "Fourth Doctor Tom Baker Wine Velvet Frock Coat back view shows the princess seam details, off-centered vent, and buttons."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/4th-doctor-who-tom-baker-wine-velvet-frock-coat-hip-pocket-view.jpg"
+      alt: "Fourth Doctor Tom Baker Wine Velvet Frock Coat hip pocket view shows the position and style of the pocket."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/4th-doctor-who-tom-baker-wine-velvet-frock-coat-right-view.jpg"
+      alt: "Fourth Doctor Tom Baker Wine Velvet Frock Coat right side view to show sleeves details and skirt pockets."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/4th-doctor-who-tom-baker-wine-velvet-frock-coat-side-panel-view.jpg"
+      alt: "Fourth Doctor Tom Baker Wine Velvet Frock Coat side panel view shows the waist seam position and front dart size."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/4th-doctor-who-tom-baker-wine-velvet-frock-coat-interior-lining-view.jpg"
+      alt: "Fourth Doctor Tom Baker Wine Velvet Frock Coat interior lining view shows the handcrafted details and picks stitching."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/4th-doctor-wine-velvet-frock-coat-prototype-front-view.jpg"
+      alt: "4th Doctor Who wine velvet frock coat prototype in cotton displaying the full front view verifying the style accuracy and the wing lapel width."
+      width: 600
+      height: 1100
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/4th-doctor-wine-velvet-frock-coat-prototype-back-view.jpg"
+      alt: "4th Doctor Who wine velvet frock coat prototype in cotton displaying the full back view verifying the style accuracy of the princess seam, off-center vent, waist seam, and button placement."
+      width: 624
+      height: 1100
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/4th-doctor-wine-velvet-frock-coat-prototype-right-view.jpg"
+      alt: "4th Doctor Who wine velvet frock coat prototype in cotton displaying the full right view verifying the style accuracy of the sleeve's deep cuff and button placement."
+      width: 624
+      height: 1100
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/4th-doctor-wine-velvet-frock-coat-prototype-left-view.jpg"
+      alt: "4th Doctor Who wine velvet frock coat prototype in cotton displaying the full left view verifying the style accuracy of the sleeve drape and skirt's flap pocket."
+      width: 624
+      height: 1100
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/marshall-wine-velvet-coat4.jpg"
+      alt: "A happy customer in our handcrafted wine velvet frock coat cosplaying 4th Doctor Tom Baker, elegantly draping the multi-colored scarf."
+      width: 557
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/marshall-wine-velvet-coat2.jpg"
+      alt: "A happy customer in our handcrafted wine velvet frock coat cosplaying 4th Doctor Tom Baker, a serious mood poses."
+      width: 557
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/marshall-wine-velvet-coat1.jpg"
+      alt: "A happy customer in our handcrafted wine velvet frock coat cosplaying 4th Doctor Tom Baker."
+      width: 557
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/marshall-wine-velvet-coat3.jpg"
+      alt: "A happy customer in our handcrafted wine velvet frock coat cosplaying 4th Doctor Tom Baker, closeup view."
+      width: 557
+      height: 1000
+  swatches:
+    pa_velvet-fabric:
+      ref: "../../swatches/pa_velvet-fabric.md"
+      terms: ["lavender-velvet", "wine-velvet", "black-velvet", "blue-velvet", "burgundy-velvet", "green-velvet", "light-green-velvet", "maroon-velvet", "navy-velvet", "red-velvet", "black-velvet-crushed"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Fourth Doctor Tom Baker's Wine Velvet Frock Coat

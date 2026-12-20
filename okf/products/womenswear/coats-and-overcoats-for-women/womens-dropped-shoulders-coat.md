@@ -14,9 +14,41 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/02/womens-long-dress-coat-oversized.jpg"
+    alt: "Woman in a women's oversized camel wool cashmere coat with dropped shoulders and 3/4 bell sleeves, worn open, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/womens-long-dress-coat-oversized-full-back-view.jpg"
+      alt: "Back of a women's oversized wool cashmere coat with a shoulder yoke and straight hem, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Camel.jpg"
+      alt: "Close-up of camel wool cashmere cloth used for the women's oversized coat in the photos, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Black.jpg"
+      alt: "Close-up of black wool cashmere cloth for the women's oversized drop shoulder coat, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Navy.jpg"
+      alt: "Close-up of navy wool cashmere cloth for a women's oversized coat with bell sleeves, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Coffee-Brown.jpg"
+      alt: "Close-up of coffee brown wool cashmere cloth for the women's oversized coat, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_wool-cashmere-fabric:
+      ref: "../../../swatches/pa_wool-cashmere-fabric.md"
+      terms: ["a7-woolcashmereblack", "43-woolcashmerebrown", "a9-woolcashmerecamel", "d2-woolcashmerecharcoal", "c6-woolcashmerecoffeebrown", "79-woolcashmerenavy"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Oversized Wool Cashmere Coat, Drop Shoulder

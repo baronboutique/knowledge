@@ -14,9 +14,77 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-tie-pocket-square-cream-col-136.jpg"
+    alt: "Mens silk tie and pocket square set cream."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-tie-pocket-square-pink-col-19.jpg"
+      alt: "Mens silk tie and pocket square set pink."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-tie-pocket-square-lilac-col-29.jpg"
+      alt: "Mens silk tie and pocket square set in lilac color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-tie-pocket-square-off-white.jpg"
+      alt: "Mens silk tie and pocket square set off-white."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-tie-pocket-square-navy-70DD.jpg"
+      alt: "Mens silk tie and pocket square set navy."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-tie-pocket-square-mustard-col-142.jpg"
+      alt: "Mens silk tie and pocket square set mustard."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-tie-pocket-square-coral-col-81.jpg"
+      alt: "Mens silk tie and pocket square set coral."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-tie-pocket-square-blood-red-col-242.jpg"
+      alt: "Mens silk tie and pocket square set bloodred."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-tie-pocket-square-black.jpg"
+      alt: "Mens silk tie and pocket square set black."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-tie-pocket-square-silver-col-34.jpg"
+      alt: "Mens silk tie and pocket square set silver."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-tie-pocket-square-royal-blue-col-53.jpg"
+      alt: "Mens silk tie and pocket square set royal blue."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-tie-pocket-square-purple-31D.jpg"
+      alt: "Mens silk tie and pocket square set purple."
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/rolled-silk-necktie-storage-container.jpg"
+      alt: "Rolled silk necktie storage container that fits in the drawer or the closet."
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/silk-necktie-hanging-rack.jpg"
+      alt: "Solid silk necktie hanging rack that fits in the closet."
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/silk-pocket-squares-container-storage.jpg"
+      alt: "Storing silk pocket squares in a plastic container."
+      width: 638
+      height: 600
+  swatches:
+    pa_satin-silk-tie-colors:
+      ref: "../../swatches/pa_satin-silk-tie-colors.md"
+      terms: ["black", "blood-red-colno-242", "coral-colno-81", "cream-colno-136", "lilac-colno-29", "mustard-colno-142", "navy-colno-70d", "off-white", "pastel-pink-colno-19", "purple-colno-31d", "royal-blue-colno-53", "silver-colno-33"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Mens Silk Tie & Pocket Square Set Handmade

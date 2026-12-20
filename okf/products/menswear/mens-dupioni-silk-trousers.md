@@ -14,9 +14,120 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/09/mens-dupioni-silk-dress-pants.jpg"
+    alt: "Men's green dupioni silk pants, flat front with belt, worn with a black top and red loafers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/mens-dupioni-silk-dress-pants-full-side-view.jpg"
+      alt: "Men's silk dress pants in green dupioni from the side, crisp slubbed silk falling straight, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/mens-dupioni-silk-dress-pants-full-back-view.jpg"
+      alt: "Men's silk trousers from behind in green dupioni, piped back pockets and a straight leg with a sheen, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/parrot-green-dupioni-silk.jpg"
+      alt: "Men's green silk pants cloth, a bright parrot green dupioni silk with slubs, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/black-dupioni-silk.jpg"
+      alt: "Men's black silk pants cloth, a dark dupioni silk with a slate sheen, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/white-dupioni-silk.jpg"
+      alt: "Men's white dupioni silk trousers cloth, a crisp bright white silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/cream-dupioni-silk.jpg"
+      alt: "Men's cream dupioni silk pants cloth, a soft ivory slub silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/silver-dupioni-silk.jpg"
+      alt: "Men's silver dupioni silk trousers cloth, a pale gray silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/english-khaki-dupioni-silk.jpg"
+      alt: "Men's English khaki dupioni silk cloth, a taupe silk with slubs, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/chocolate-dupioni-silk.jpg"
+      alt: "Men's chocolate dupioni silk pants cloth, a mauve brown silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/blue-dupioni-silk.jpg"
+      alt: "Men's blue dupioni silk trousers cloth, a vivid royal blue silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2023/01/light-blue-dupioni-silk.jpg"
+      alt: "Men's light blue dupioni silk pants cloth, a pale ice blue silk, swatch close view"
+      width: 468
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/aqua-dupioni-silk.jpg"
+      alt: "Men's aqua dupioni silk trousers cloth, a soft sky blue silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/turquoise-dupioni-silk.jpg"
+      alt: "Men's turquoise dupioni silk pants cloth, a bright cyan silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/sea-green-dupioni-silk.jpg"
+      alt: "Men's sea green dupioni silk trousers cloth, a deep teal silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/lime-green-dupioni-silk.jpg"
+      alt: "Men's lime green dupioni silk pants cloth, a vivid grass green silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/yellow-dupioni-silk.jpg"
+      alt: "Men's yellow dupioni silk trousers cloth, a strong golden yellow silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/royal-gold-dupioni-silk.jpg"
+      alt: "Men's royal gold dupioni silk pants cloth, a warm gold silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/orange-dupioni-silk.jpg"
+      alt: "Men's orange dupioni silk trousers cloth, a bright orange silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/red-dupioni-silk.jpg"
+      alt: "Men's red dupioni silk pants cloth, a clear bright red silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/blood-red-dupioni-silk.jpg"
+      alt: "Men's blood red dupioni silk trousers cloth, a deep red silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/crimson-pink-dupioni-silk.jpg"
+      alt: "Men's crimson pink dupioni silk pants cloth, a soft rose pink silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/royal-pink-dupioni-silk.jpg"
+      alt: "Men's royal pink dupioni silk trousers cloth, a vivid magenta silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/purple-dupioni-silk.jpg"
+      alt: "Men's purple dupioni silk pants cloth, a bright violet silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/cream-turquoise-dupioni-silk.jpg"
+      alt: "Men's cream turquoise dupioni silk trousers cloth, a pale mint silk, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_dupioni-silk-fabric:
+      ref: "../../swatches/pa_dupioni-silk-fabric.md"
+      terms: ["aqua-dupioni-silk", "black-dupioni-silk", "blood-red-dupioni-silk", "blue-dupioni-silk", "chocolate-dupioni-silk", "cream-dupioni-silk", "cream-turquoise-dupioni-silk", "crimson-pink-dupioni-silk", "english-khaki-dupioni-silk", "green-dupioni-silk", "light-blue-dupioni-silk", "lime-green-dupioni-silk", "orange-dupioni-silk", "purple-dupioni-silk", "red-dupioni-silk", "royal-gold-dupioni-silk", "royal-pink-dupioni-silk", "sea-green-dupioni-silk", "silver-dupioni-silk", "turquoise-dupioni-silk", "white-dupioni-silk", "yellow-dupioni-silk"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Dupioni Silk Trousers

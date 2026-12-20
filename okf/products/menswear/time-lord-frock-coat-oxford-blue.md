@@ -14,9 +14,73 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-frock-coat-oxford-blue-walking-front.jpg"
+    alt: "Male model walking in front view, wearing oxford blue Time Lord Frock Coat with piping details, waist pockets, and notch lapels, custom tailored by Baron Boutique."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-frock-coat-oxford-blue-walking-side.jpg"
+      alt: "Male model walking in side view, wearing oxford blue Time Lord Frock Coat, showcasing movement and fit from Baron Boutique."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-frock-coat-oxford-blue-front.jpg"
+      alt: "Time Lord Frock Coat in oxford blue wool, front view on male model, custom tailored by Baron Boutique."
+      width: 832
+      height: 1248
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-frock-coat-oxford-blue-back.jpg"
+      alt: "Back view of Time Lord Frock Coat in oxford blue wool, showing tailoring details, vent and frock, custom made by Baron Boutique."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-frock-coat-oxford-blue-side.jpg"
+      alt: "Side profile of oxford blue Time Lord Frock Coat on male model, showcasing fit and fabric from Baron Boutique."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-frock-coat-oxford-blue-profile.jpg"
+      alt: "Profile view of oxford blue Time Lord Frock Coat on male model, showcasing sleeve drape, cuff and button details along with below knee length from Baron Boutique."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-test-frock-coat-front-view-closed.jpg"
+      alt: "Customer wearing Baron Boutique’s Time Lord Test Frock Coat in a front full view with buttons closed, showcasing fit, cut, and tailoring details before final production."
+      width: 600
+      height: 983
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-test-frock-coat-front-view.jpg"
+      alt: "Customer trying on Baron Boutique’s Time Lord Test Frock Coat, front full view with buttons open, designed to confirm comfort, drape, and tailoring adjustments before crafting the final coat."
+      width: 600
+      height: 983
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-test-frock-coat-back-view.jpg"
+      alt: "Customer modeling Baron Boutique’s Time Lord Test Frock Coat, full back view showcasing tailoring lines, coat length, and rear details during the fitting stage."
+      width: 600
+      height: 983
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-test-frock-coat-side-view.jpg"
+      alt: "Side profile view of a customer in Baron Boutique’s Time Lord Test Frock Coat, highlighting sleeve length, coat silhouette, and fit adjustments before final tailoring."
+      width: 600
+      height: 983
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-frock-coat-trim-details.jpg"
+      alt: "An image showcasing the trim details of the Time Lord frock coat."
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-frock-coat-oxford-blue-interior-pockets.jpg"
+      alt: "Time Lord Frock Coat in oxford blue wool, interior profile view showcasing interior pockets and underarm sweat pad for better protection, custom tailored by Baron Boutique."
+      width: 1066
+      height: 1600
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/time-lord-frock-coat-oxford-blue-interior-front.jpg"
+      alt: "Time Lord Frock Coat in oxford blue wool, interior front view showcasing ocean blue lining hand stitched and custom tailored by Baron Boutique."
+      width: 1066
+      height: 1600
+  swatches:
+    pa_tropical-wool-fabric:
+      ref: "../../swatches/pa_tropical-wool-fabric.md"
+      terms: ["beige-tropical-wool", "79000-7-black", "79000-11-blue", "79000-21-brown", "79000-5-charcoal-grey", "79000-6-dark-grey", "79000-13-gray", "79000-1-light-grey", "79000-3-medium-grey", "79000-12-melange", "79000-9-navy", "79000-23-oxford-blue", "79901-10-tan", "79000-22-white"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Time Lord Frock Coat (Oxford Blue)

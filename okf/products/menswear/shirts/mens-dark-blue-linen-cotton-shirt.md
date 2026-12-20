@@ -14,9 +14,69 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/10/mens-linen-cotton-shirts.jpg"
+    alt: "Men's dark blue linen cotton shirt with short sleeves, point collar and chest pocket, worn over light trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/mens-linen-cotton-shirts-full-back-view.jpg"
+      alt: "Men's dark blue linen cotton shirt from behind, short sleeves and straight hem worn untucked, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/dark-blue-2.jpg"
+      alt: "Men's dark blue linen cotton shirt cloth, a deep navy linen cotton, the color in our photos, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/white-11.jpg"
+      alt: "Men's white linen cotton shirt cloth, a clean white linen cotton, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/off-white-3.jpg"
+      alt: "Men's off white linen cotton shirt cloth, a soft off white linen cotton, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-khaki.jpg"
+      alt: "Men's light khaki linen cotton shirt cloth, a light sand khaki linen cotton, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/stone-gray.jpg"
+      alt: "Men's stone grey linen cotton shirt cloth, a mid stone gray linen cotton, swatch close view"
+      width: 380
+      height: 380
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/brown-11.jpg"
+      alt: "Men's brown linen cotton shirt cloth, a heathered brown linen cotton, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/gold-1.jpg"
+      alt: "Men's gold linen cotton shirt cloth, a soft straw gold linen cotton, swatch close view"
+      width: 373
+      height: 373
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/lime-1.jpg"
+      alt: "Men's lime linen cotton shirt cloth, a bright lime green linen cotton, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/turquoise-3.jpg"
+      alt: "Men's turquoise linen cotton shirt cloth, a bright turquoise linen cotton, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/lilac.jpg"
+      alt: "Men's lilac linen cotton shirt cloth, a soft lilac linen cotton, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/black-39.jpg"
+      alt: "Men's black linen cotton shirt cloth, a black linen cotton, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_linen-cotton-blend-fabric:
+      ref: "../../../swatches/pa_linen-cotton-blend-fabric.md"
+      terms: ["black-linen-cotton", "brown-linen-cotton", "dark-blue-linen-cotton", "gold-linen-cotton", "light-khaki-linen-cotton", "lilac-linen-cotton", "lime-linen-cotton", "off-white-linen-cotton", "stone-grey-linen-cotton", "turquoise-linen-cotton", "white-linen-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Linen-Cotton Shirt, Short Sleeves, Custom Made

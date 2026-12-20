@@ -14,9 +14,40 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/04/custom-dinner-jacket-houndstooth-pattern.jpg"
+    alt: "Men's black and white houndstooth dinner jacket, black satin peak lapels, one button, white shirt and black tie, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/04/custom-dinner-jacket-houndstooth-pattern-full-back-view.jpg"
+      alt: "Men's houndstooth dinner jacket from behind, two side vents, clean back and four covered buttons at each cuff, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/black-and-white.jpg"
+      alt: "Men's dinner jacket cloth, black and white houndstooth in Super 140s worsted wool, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/tan-and-black.jpg"
+      alt: "Men's dinner jacket cloth, beige and black houndstooth in Super 140s worsted wool, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/blue-and-white.jpg"
+      alt: "Men's dinner jacket cloth, blue and white houndstooth in Super 140s worsted wool, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_houndstooth-wool-fabric:
+      ref: "../../../swatches/pa_houndstooth-wool-fabric.md"
+      terms: ["1c-vbc-4863939", "13-vbc-6342211", "8a-vbc-6342212"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made

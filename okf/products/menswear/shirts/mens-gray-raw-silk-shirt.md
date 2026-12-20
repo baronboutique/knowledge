@@ -14,9 +14,76 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/10/mens-gray-raw-silk-shirt.jpg"
+    alt: "Men's gray raw silk shirt, short sleeves, point collar and chest pocket, folded to show slubbed texture, front view"
+    width: 860
+    height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/grey-raw-silk.jpg"
+      alt: "Men's grey short sleeve raw silk cloth, a silver gray raw silk, as photographed, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/steel-grey-raw-silk.jpg"
+      alt: "Men's steel grey short sleeve raw silk cloth, a blue gray raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/natural-raw-silk.jpg"
+      alt: "Men's natural short sleeve raw silk cloth, an off white raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/unprocessed-raw-silk.jpg"
+      alt: "Men's unprocessed short sleeve raw silk cloth, an undyed raw silk with dark flecks, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/gold-raw-silk.jpg"
+      alt: "Men's gold short sleeve raw silk cloth, a warm sand gold raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/yellow-raw-silk.jpg"
+      alt: "Men's yellow short sleeve raw silk cloth, a soft straw yellow raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/orange-raw-silk.jpg"
+      alt: "Men's orange short sleeve raw silk cloth, a burnt orange raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/red-raw-silk.jpg"
+      alt: "Men's red short sleeve raw silk cloth, a coral red raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/blood-red-raw-silk.jpg"
+      alt: "Men's blood red short sleeve raw silk cloth, a deep red raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-raw-silk.jpg"
+      alt: "Men's pink short sleeve raw silk cloth, a soft pink raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-hot-raw-silk.jpg"
+      alt: "Men's hot pink short sleeve raw silk cloth, a vivid magenta raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/brown-raw-silk.jpg"
+      alt: "Men's brown short sleeve raw silk cloth, a muted mauve brown raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/petrol-blue-raw-silk.jpg"
+      alt: "Men's petrol blue short sleeve raw silk cloth, a bright teal blue raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/aqua-green-raw-silk.jpg"
+      alt: "Men's aqua green short sleeve raw silk cloth, a bright turquoise raw silk, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_raw-silk-fabric:
+      ref: "../../../swatches/pa_raw-silk-fabric.md"
+      terms: ["aqua-green-raw-silk", "blood-red-raw-silk", "brown-raw-silk", "gold-raw-silk", "grey-raw-silk", "hot-pink-raw-silk", "natural-raw-silk", "orange-raw-silk", "petrol-blue-raw-silk", "pink-raw-silk", "red-raw-silk", "steel-grey-raw-silk", "unprocessed-raw-silk", "yellow-raw-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Gray Raw Silk Shirt, Short Sleeves, Custom Made

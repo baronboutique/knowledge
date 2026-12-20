@@ -14,9 +14,41 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/multicolor-tartan-cashmere-scarf-woman-style.jpg"
+    alt: "Elegant woman wearing a multicolor tartan cashmere scarf, standing framed by a traditional archway in Kathmandu, Nepal."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/tartan-cashmere-scarf-detail-pattern.jpg"
+      alt: "Close-up detail of a multicolor tartan cashmere scarf showcasing the classic check pattern and soft fabric texture."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-multicolor-tartan-cashmere-scarf-archway.jpg"
+      alt: "Woman in navy sweater and black pants wearing a multicolor tartan cashmere scarf standing in a carved wooden archway."
+      width: 860
+      height: 1290
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-multicolor-tartan-cashmere-scarf-highland-dusk.jpeg"
+      alt: "Woman wearing a multicolor tartan cashmere scarf standing in a mossy Highland landscape at dusk, with a loch reflecting the sunset and rolling glens in the background."
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/multicolor-tartan-cashmere-scarf-yarn-detail.jpeg"
+      alt: "Close-up of midnight navy cashmere yarn in natural light, highlighting the smooth texture and artisanal quality used in crafting the multicolor tartan cashmere scarf."
+      width: 600
+      height: 802
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/multicolor-tartan-cashmere-scarf-sizing-and-finishing.jpeg"
+      alt: "Artistic studio photo of multicolor tartan cashmere scarf draped over a black handbag with gold accents—showcasing the soft texture, fluid drape, and bold blue and red pattern in a minimalist white setting."
+      width: 765
+      height: 765
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/multicolor-tartan-cashmere-scarf-wash-care-instructions.jpeg"
+      alt: "Multicolor Tartan Cashmere Scarf gently soaking in cold water with mild detergent, cedar chips, and lavender, presented in a cozy spa-inspired flat-lay."
+      width: 800
+      height: 531
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Multicolor Tartan Cashmere Scarf – Hand-Finished in Twill Weave

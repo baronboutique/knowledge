@@ -14,9 +14,68 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/07/13th-doctor-teal-crop-pants-profile-view.jpeg"
+    alt: "Women's screen-inspired Thirteenth Doctor teal cropped pants in mohair wool, 2-inch waistband and turn-up cuff, profile view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/13th-doctor-teal-crop-pants-side-view.jpeg"
+      alt: "Women's screen-inspired 13th Doctor teal cropped pants showing waistband, slanted pocket, straight leg and mid-calf turn-up, side view"
+      width: 859
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/13th-doctor-teal-crop-pants-back-view.jpeg"
+      alt: "Women's Thirteenth Doctor teal cropped pants with split V at the back of the waistband and 2-inch turn-ups, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/13th-doctor-teal-crop-pants-front-view.jpeg"
+      alt: "Woman wearing women's screen-inspired 13th Doctor teal cropped pants, high waistband, slanted pockets, mid-calf turn-ups, front three-quarter view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/13th-doctor-teal-crop-pants-length-customization-illustration-right-view.jpg"
+      alt: "Side view of teal cropped pants with a turn-up cuff, showing a longer crop length option"
+      width: 400
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/13th-doctor-teal-crop-pants-slim-fit-illsutration.jpg"
+      alt: "Side view of teal cropped pants with a slimmer leg and a turn-up cuff"
+      width: 400
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-teal.jpg"
+      alt: "Close-up of teal mohair wool for screen-inspired Thirteenth Doctor cropped pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-navy.jpg"
+      alt: "Close-up of navy mohair wool for screen-inspired Thirteenth Doctor cropped pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-black.jpg"
+      alt: "Close-up of black mohair wool for screen-inspired Thirteenth Doctor cropped pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-dark-grey.jpg"
+      alt: "Close-up of dark gray mohair wool for screen-inspired Thirteenth Doctor cropped pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-medium-grey.jpg"
+      alt: "Close-up of medium gray mohair wool for screen-inspired Thirteenth Doctor cropped pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-light-grey.jpg"
+      alt: "Close-up of light gray mohair wool for screen-inspired Thirteenth Doctor cropped pants"
+      width: 400
+      height: 400
+  swatches:
+    pa_mohair-wool-fabric:
+      ref: "../../../swatches/pa_mohair-wool-fabric.md"
+      terms: ["black-mohair", "dark-grey-mohair", "light-grey-mohair", "medium-grey-mohair", "navy-mohair", "teal-mohair"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Screen-Inspired Thirteenth Doctor Teal Cropped Pants

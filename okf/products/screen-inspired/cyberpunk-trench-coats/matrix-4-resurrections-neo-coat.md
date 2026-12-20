@@ -14,9 +14,48 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2022/01/the-matrix-resurrections-coat-front-view.jpg"
+    alt: "The Matrix 4 Resurrections Keanu Reeves Neo Coat, full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2022/01/the-matrix-resurrections-coat-right-view.jpg"
+      alt: "The Matrix 4 Resurrections Keanu Reeves Neo Coat, full right view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2022/01/the-matrix-resurrections-coat-left-view.jpg"
+      alt: "The Matrix 4 Resurrections Keanu Reeves Neo Coat, full left view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2022/01/the-matrix-resurrections-coat-back-view.jpg"
+      alt: "The Matrix 4 Resurrections Keanu Reeves Neo Coat, full back view."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2022/01/the-matrix-resurrections-try-on-test-coat-front-view.jpg"
+      alt: "The matrix resurrections Neo's Try-on Test coat, full front view."
+      width: 1318
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2022/01/the-matrix-resurrections-try-on-test-coat-back-view.jpg"
+      alt: "The matrix resurrections Neo's Try-on Test coat, full back view."
+      width: 1318
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2022/01/the-matrix-resurrections-try-on-test-coat-side-view.jpg"
+      alt: "The matrix resurrections Neo's Try-on Test coat, full side view."
+      width: 1318
+      height: 1318
+  swatches:
+    pa_worsted-wool-plain-fabric:
+      ref: "../../../swatches/pa_worsted-wool-plain-fabric.md"
+      terms: ["lsr1-9501-10-black", "lsr1-9501-2-blue", "lsr1-9501-9-charcoal", "lsr1-9501-dark-brown", "lsr1-9501-8-dark-grey", "lsr1-9501-7-light-grey", "lsr1-9501-1-lightest-brown", "lsr1-9501-6-navy"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # The Matrix 4 Resurrections Keanu Reeves Neo Coat

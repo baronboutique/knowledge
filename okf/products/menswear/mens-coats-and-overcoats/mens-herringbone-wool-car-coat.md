@@ -14,10 +14,86 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/11/mens-herringbone-wool-car-coat-front-view-shirt-collar-v-weave.jpg"
+    alt: "Men's herringbone car coat in brown tweed on a stand, five-button front, shirt-style collar and angled welt pockets, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/11/mens-herringbone-car-coat-back-view-tweed-wool-center-vent.jpg"
+      alt: "Men's tweed car coat from behind on a stand, brown herringbone, topstitched center seam and vent, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/11/herringbone-car-coat-mens-side-profile-welt-pocket-5-button.jpg"
+      alt: "Men's herringbone tweed car coat in profile, showing the angled welt pocket, straight bottom and sleeve line, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/11/tweed-car-coat-mens-lifestyle-casual-styling.jpg"
+      alt: "Men's brown herringbone car coat worn open over a cream cable sweater and jeans, a tailored car coat, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/11/mens-tweed-car-coat-herringbone-back-styled-model.jpg"
+      alt: "Men's tweed car coat worn by a model, brown herringbone across the shoulders and down to the vent, back view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/11/car-coat-test-garment-front-view-custom-fit.jpg"
+      alt: "Men's free test car coat in pale cotton, cut from the client's measurements, five buttons and shirt collar, front view"
+      width: 750
+      height: 1041
+    - url: "https://baronboutique.com/wp-content/uploads/2025/11/car-coat-fitting-toile-back-view-bespoke-tailoring.jpg"
+      alt: "Men's cotton test car coat from behind, checking the back length, vent and shoulder blades before the tweed, back view"
+      width: 750
+      height: 1041
+    - url: "https://baronboutique.com/wp-content/uploads/2025/11/car-coat-toile-side-profile-right-custom-tailoring.jpg"
+      alt: "Men's cotton test car coat on the right side, checking sleeve pitch, armhole and coat length, right side view"
+      width: 750
+      height: 1041
+    - url: "https://baronboutique.com/wp-content/uploads/2025/11/bespoke-car-coat-fitting-canvas-side-profile-left.jpg"
+      alt: "Men's cotton test car coat on the left, checking the line from collar to hem before cutting, left side view"
+      width: 750
+      height: 1041
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/11/charcoal-herringbone-wool-JK.9426.jpg"
+      alt: "Men's car coat cloth in charcoal herringbone wool tweed, a dark weave with a faint green cast, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/11/coffee-brown-herringbone-wool-JK.9427.jpg"
+      alt: "Men's brown car coat cloth, coffee brown herringbone tweed with a soft gray-brown tone, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/11/slate-brown-herringbone-wool-JK.9523.jpg"
+      alt: "Men's brown herringbone tweed fabric close up, slate brown with an olive tone and light flecks, swatch view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/11/light-grey-herringbone-JK.9520.jpg"
+      alt: "Men's light gray herringbone tweed texture, a pale herringbone wool coat texture in salt and pepper, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/11/medium-grey-herringbone-JK.9521.jpg"
+      alt: "Men's car coat tweed in medium gray herringbone, a blue-gray weave with a clear V pattern, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/11/dark-grey-herringbone-JK.9522.jpg"
+      alt: "Men's dark gray herringbone tweed close up, deep slate blue-gray herringbone wool coat fabric, swatch view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/11/teal-green-herringbone-wool-JK.9429.jpg"
+      alt: "Men's teal green herringbone tweed pattern close up, a deep green wool weave for a car coat, swatch view"
+      width: 800
+      height: 800
+  swatches:
+    pa_tc-series-herringbone-fabric:
+      ref: "../../../swatches/pa_tc-series-herringbone-fabric.md"
+      terms: ["charcoal-herringbone-tweed-wool-g-jk9426", "coffee-brown-herringbone-wool-g-jk-9427", "dark-grey-herringbone-g-jk9522", "light-grey-herringbone-g-jk-9520", "medium-grey-herringbone-g-jk-9521", "slate-brown-herringbone-tweed-wool-g-jk-9523", "teal-green-herringbone-wool-g-jk-9429"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Herringbone Car Coat in Wool Blend Tweed

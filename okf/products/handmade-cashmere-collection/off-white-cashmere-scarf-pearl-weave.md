@@ -14,10 +14,50 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-modeling-off-white-pearl-weave-scarf-styled.jpg"
+    alt: "Woman in a rust turtleneck and black trousers wearing a women's off white cashmere scarf hanging long, front view"
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/off-white-pearl-weave-cashmere-scarf-texture-closeup.jpg"
+      alt: "Close-up of a women's off white cashmere scarf in pearl weave texture worn over a rust sweater, detail view"
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/styling-off-white-pearl-weave-cashmere-scarf-outdoor.jpg"
+      alt: "Women's off white pearl weave cashmere scarf wrapped high around the neck over a rust sweater, outdoor three-quarter view"
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/off-white-pearl-weave-cashmere-scarf-hanging-mountain-view.jpeg"
+      alt: "Women's off white pearl weave cashmere scarf hanging full length against snowy mountains, full length view"
+      width: 860
+      height: 1295
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-wearing-pearl-weave-cashmere-scarf-indoor-lifestyle.jpeg"
+      alt: "Woman in a white shirt and jeans wearing a women's off white cashmere scarf draped as a shawl, front view"
+      width: 860
+      height: 1291
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/off-white-pearl-weave-cashmere-scarf-studio-pose-crouching.jpeg"
+      alt: "Woman in jeans wearing a women's off white cashmere scarf draped over the shoulders as a wide shawl, front view"
+      width: 600
+      height: 904
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/off-white-pearl-weave-cashmere-scarf-rolled-product-shot.jpeg"
+      alt: "Women's off white pearl weave cashmere scarf rolled and draped over a white display block, product view"
+      width: 600
+      height: 788
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/fine-pearl-weave-cashmere-fibers-macro.jpeg"
+      alt: "Cashmere fiber close up: macro of fine off white cashmere wool fibers in yarn for a women's scarf, detail view"
+      width: 600
+      height: 753
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/washing-off-white-pearl-weave-cashmere-scarf-care.jpeg"
+      alt: "Women's off white pearl weave cashmere scarf rolled in a bowl of water for gentle hand washing, top view"
+      width: 600
+      height: 866
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Off-White Cashmere Scarf – Hand-Finished in Pearl Weave

@@ -14,9 +14,128 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-front-view.jpg"
+    alt: "Men's raw silk blazer in unprocessed natural raw silk, side view, peak lapel open showing paisley lining, two-button stance"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-chest-welt-pocket-pocket-flap-view.jpg"
+      alt: "Men's raw silk blazer in unprocessed natural raw silk, side view, chest welt pocket and horizontal flap hip pocket detail"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-paisley-lining-view.jpg"
+      alt: "Men's raw silk blazer in unprocessed natural raw silk, interior lining view, full grey paisley acetate lining, three-button cuff"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-back-double-vent.jpg"
+      alt: "Men's raw silk blazer in unprocessed natural raw silk, side view, double back vent showing grey paisley lining underneath"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-three-button-peak-lapel-view.jpg"
+      alt: "Men's raw silk blazer in unprocessed natural raw silk, close-up shoulder and lapel view, peak lapel and button stance detail"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-full-front-view.jpg"
+      alt: "Men's raw silk blazer in unprocessed natural raw silk, full front view, three-roll-two button stance, peak lapel, flap hip pockets"
+      width: 1318
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/off-white-satin-silk.jpg"
+      alt: "Off White satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/beige-satin-silk.jpg"
+      alt: "Beige satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/chocolate-satin-silk.jpg"
+      alt: "Chocolate satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/black-satin-silk.jpg"
+      alt: "Black satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/charcoal-satin-silk.jpg"
+      alt: "Charcoal satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/navy-satin-silk.jpg"
+      alt: "Navy satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/french-blue-satin-silk.jpg"
+      alt: "French Blue satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/baby-blue-satin-silk.jpg"
+      alt: "Baby Blue satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/aqua-green-satin-silk.jpg"
+      alt: "Aqua Green satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/green-satin-silk.jpg"
+      alt: "Green satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/olive-green-satin-silk.jpg"
+      alt: "Olive Green satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/sage-green-satin-silk.jpg"
+      alt: "Sage Green satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/royal-purple-satin-silk.jpg"
+      alt: "Royal Purple satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/blood-red-satin-silk.jpg"
+      alt: "Blood Red satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/red-satin-silk.jpg"
+      alt: "Red satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/orange-brick-satin-silk.jpg"
+      alt: "Orange Brick satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/orange-satin-silk.jpg"
+      alt: "Orange satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/hot-pink-satin-silk.jpg"
+      alt: "Hot Pink satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-satin-silk.jpg"
+      alt: "Pink satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/yellow-satin-silk.jpg"
+      alt: "Yellow satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-full-back-view.jpg"
+      alt: "Men's raw silk blazer in unprocessed natural raw silk, full back view, double vent with satin lining, hand-stitched cuffs"
+      width: 1318
+      height: 1318
+  swatches:
+    pa_raw-silk-fabric:
+      ref: "../../../swatches/pa_raw-silk-fabric.md"
+      terms: ["aqua-green-raw-silk", "blood-red-raw-silk", "brown-raw-silk", "gold-raw-silk", "grey-raw-silk", "hot-pink-raw-silk", "natural-raw-silk", "orange-raw-silk", "petrol-blue-raw-silk", "pink-raw-silk", "red-raw-silk", "steel-grey-raw-silk", "unprocessed-raw-silk", "yellow-raw-silk"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Raw Silk Blazer, Made to Your Measurements

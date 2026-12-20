@@ -14,9 +14,36 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-col-203-1.jpg"
+    alt: "Womens silk neck scarf in royal pink 22×75 inches with plenty of material to wrap around the head or shoulders in many ways."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-col-100D-1.jpg"
+      alt: "Womens silk neck scarf in dark fuchsia 22×75 inches with plenty of material to wrap around the head or shoulders in many ways."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-col-91-1.jpg"
+      alt: "Womens silk neck scarf in aquamarine 22×75 inches with plenty of material to wrap around the head or shoulders in many ways."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-black-1.jpg"
+      alt: "Womens silk neck scarf in black 22×75 inches with plenty of material to wrap around the head or shoulders in many ways."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-col-41-1.jpg"
+      alt: "Womens silk neck scarf in aubergine 22×75 inches with plenty of material to wrap around the head or shoulders in many ways."
+      width: 860
+      height: 1318
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["brown-sugar-colno-177", "henna-colno-169", "raspberry-colno-195", "rustic-brick-colno-180d", "tyrian-deep-purple-colno-47d", "black-color-option", "off-white-color-option", "yellow-colno-5", "chartreuse-colno-7", "pastel-green-colno-8", "eucalyptus-colno-11d", "hunter-green-colno-13", "patina-green-colno-16", "forest-green-colno-17d", "baby-pink-colno-18l", "pastel-pink-colno-19", "hot-pink-colno-22", "red-colno-24", "lilac-colno-28", "light-purple-colno-31", "purple-colno-31d", "light-silver-colno-32l", "silver-colno-34", "rhino-colno-36", "aubergine-colno-41", "persian-pink-colno-44", "tyrian-purple-colno-47", "blue-colno-50", "persian-blue-colno-53", "carrot-colno-61", "vibrant-orange-colno-62d", "slate-blue-colno-69", "navy-colno-70d", "celeste-colno-71l", "turquoise-colno-72", "wheat-colno-73", "ginger-colno-76", "pumpkin-colno-78", "petrol-blue-colno-90l", "aquamarine-colno-91", "algae-colno-95", "fuchsia-colno-98", "dark-fuchsia-colno-100d", "carrot-orange-colno-144", "basil-colno-152", "pistachio-colno-161", "butterscotch-colno-165", "olive-colno-168", "sacramento-colno-174", "blue-teal-colno-187", "pink-colno-201", "royal-pink-colno-203", "scarlet-colno-242", "garnet-colno-242d", "plum-colno-245", "deep-navy-colno-266", "deep-purple-colno-323", "green-teal-colno-395", "orange-brick-colno-403", "dark-olive-colno-405", "dark-burgundy-colno-406"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Womens Silk Neck Scarf Satin Silk 75 Inches Long Head Scarf Shoulders Silk Wrap

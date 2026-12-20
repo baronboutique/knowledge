@@ -14,9 +14,39 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/04/navy-blue-wedding-tuxedo-black-lapel.jpg"
+    alt: "Men's navy herringbone wool tuxedo with black silk satin peak lapels, single-button closure and chest welt pocket, full front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/04/navy-blue-wedding-tuxedo-jacket-front-view.jpg"
+      alt: "Men's navy herringbone tuxedo jacket close-up front view showing black silk satin peak lapel roll and chest welt pocket construction detail"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/04/navy-blue-wedding-tuxedo-jacket-back-view.jpg"
+      alt: "Men's navy herringbone tuxedo jacket back view showing two side vents and clean herringbone wool drape"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/04/navy-blue-wedding-tuxedo-pants-front-view.jpg"
+      alt: "Men's navy herringbone wedding tuxedo trousers front view, flat front with black silk satin side stripe and side-tab waistband adjuster"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/04/navy-blue-wedding-tuxedo-pants-back-view.jpg"
+      alt: "Men's navy herringbone wedding tuxedo trousers back view, two piped back pockets with button closure and satin side stripe detail"
+      width: 860
+      height: 1318
+  swatches:
+    pa_herringbone-8301-fabric:
+      ref: "../../../swatches/pa_herringbone-8301-fabric.md"
+      terms: ["8301-1-gray-herringbone", "8301-10-navy-blue-herringbone", "8301-11-midnight-blue-herringbone", "8301-2-dark-gray-herringbone", "8301-3-charcoal-herringbone", "8301-5-black-herringbone", "8301-6-med-gray-herringbone", "8301-8-dusky-blue-herringbone", "8301-9-petrol-blue-herringbone"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Navy Herringbone Tuxedo with Black Satin Peak Lapels

@@ -14,10 +14,52 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-office-work-blazer-jacket.jpg"
+    alt: "Woman in a women's light gray sharkskin blazer with a black leather-trimmed collar and one button, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-office-work-blazer-jacket-back-view.jpg"
+      alt: "Back of a women's leather-trimmed sharkskin blazer showing the black leather collar, ladies blazer back side view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/Sharkskin-Grey.jpg"
+      alt: "Close-up of gray sharkskin wool for the women's leather-trimmed sharkskin blazer in the photos, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/Sharkskin-Dark-Grey.jpg"
+      alt: "Close-up of dark gray sharkskin wool for a women's charcoal office blazer, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/Sharkskin-Slate-Blue.jpg"
+      alt: "Close-up of slate blue sharkskin wool for a women's office jacket, fabric close up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/leather-black.jpg"
+      alt: "Close-up of black leather collar trim for a women's sharkskin blazer, trim view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/velvet-black.jpg"
+      alt: "Close-up of black velvet collar trim for a women's sharkskin blazer, trim view"
+      width: 400
+      height: 400
+  swatches:
+    pa_sharkskin-wool-fabric:
+      ref: "../../../swatches/pa_sharkskin-wool-fabric.md"
+      terms: ["sharkakin-slate-blue", "sharkskin-black", "sharkskin-blue", "sharkskin-dark-grey", "sharkskin-grey", "sharkskin-light-grey", "sharkskin-navy", "sharkskin-petrol-blue"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
+    pa_collar-trim:
+      ref: "../../../swatches/pa_collar-trim.md"
+      terms: ["black-leather-for-collar", "black-velvet-for-collar", "brown-leather-for-collar", "brown-velvet-for-collar"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Leather-Trimmed Sharkskin Blazer, Custom Made

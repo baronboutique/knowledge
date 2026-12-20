@@ -14,10 +14,105 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/08/linen-pants-for-beach-wedding.jpg"
+    alt: "Men's white linen pants for a beach wedding, pointed waistband tab, gray striped shirt, tan suede shoes, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/linen-pants-for-beach-wedding-full-side-view.jpg"
+      alt: "Men's white linen wedding pants from the side, slanted pocket and clean straight leg over suede shoes, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/linen-pants-for-beach-wedding-full-back-view.jpg"
+      alt: "Men's white linen beach wedding trousers from behind, split waistband and buttoned welt back pocket, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/white-linen.jpg"
+      alt: "Men's white linen trousers cloth for beach wedding pants, a bright clean white, swatch close view"
+      width: 401
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/off-white-linen.jpg"
+      alt: "Men's off white linen wedding pants cloth, a soft warm ivory, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/natural-linen.jpg"
+      alt: "Men's natural linen trousers cloth, an undyed oatmeal shade, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/herringbone-narural-linen.jpg"
+      alt: "Men's natural herringbone linen pants cloth with a fine zigzag weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/soft-tan-linen.jpg"
+      alt: "Men's soft tan linen trousers cloth, a light sandy beige, swatch close view"
+      width: 401
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/khaki-linen.jpg"
+      alt: "Men's khaki linen wedding pants cloth, a warm mid khaki, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/light-blue-linen.jpg"
+      alt: "Men's light blue linen trousers cloth, a pale sky blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/corn-flower-linen.jpg"
+      alt: "Men's cornflower blue linen pants cloth, a soft mid blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/lavender-linen.jpg"
+      alt: "Men's lavender linen wedding trousers cloth, a pale lilac, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-linen.jpg"
+      alt: "Men's pink linen trousers cloth, a soft summer pink, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/turquoise-linen.jpg"
+      alt: "Men's turquoise linen pants cloth, a bright sea blue green, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/grey-linen.jpg"
+      alt: "Men's gray linen trousers cloth, a light stone gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/blue-linen.jpg"
+      alt: "Men's blue linen wedding pants cloth, a strong mid blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/dark-blue-linen.jpg"
+      alt: "Men's dark blue linen trousers cloth, a deep navy blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/charcoal-linen.jpg"
+      alt: "Men's charcoal linen pants cloth, a dark slate gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/brown-linen.jpg"
+      alt: "Men's brown linen trousers cloth, a warm chocolate brown, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/burgundy-linen.jpg"
+      alt: "Men's burgundy linen wedding trousers cloth, a deep wine red, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/black-linen.jpg"
+      alt: "Men's black linen trousers cloth, a deep matte black, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_linen-fabric:
+      ref: "../../swatches/pa_linen-fabric.md"
+      terms: ["black-linen", "blue-linen", "brown-linen", "burgundy-linen", "charcoal-linen", "cornflower-linen", "dark-blue-linen", "grey-linen", "herringbone-natural-linen", "khaki-linen", "lavender-linen", "light-blue-linen", "natural-linen", "off-white-linen", "pink-linen", "soft-tan-linen", "turquoise-linen", "white-linen"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Linen Pants for a Beach Wedding

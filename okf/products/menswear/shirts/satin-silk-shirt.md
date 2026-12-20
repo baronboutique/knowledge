@@ -14,9 +14,117 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/06/mens-white-satin-silk-shirt-portrait-view.jpeg"
+    alt: "Men's satin white dress shirt in silk, classic collar and long sleeves, worn open with black trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/06/mens-white-satin-silk-shirt-profile-view.jpeg"
+      alt: "Men's satin silk shirt in white from the side, showing how the silk drapes at sleeve and waist, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/06/mens-white-satin-silk-shirt-back-view.jpeg"
+      alt: "Men's white silk dress shirt from behind, smooth satin back catching the light across the shoulders, back view"
+      width: 682
+      height: 1024
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/11/mens-white-satin-silk-shirt-custom-epaulettes-flap-pockets-front-view.jpg"
+      alt: "Men's white satin silk shirt customized with buttoned epaulettes and two pleated chest pockets with button flaps, front view"
+      width: 764
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2026/11/mens-white-satin-silk-shirt-custom-box-pleat-back-view.jpg"
+      alt: "Men's white satin silk shirt customized with a box pleat down the back and buttoned epaulettes, back view"
+      width: 764
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/off-white-satin-silk.jpg"
+      alt: "Men's off white satin silk shirt cloth, a soft white silk satin, the color in our photos, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/black-satin-silk.jpg"
+      alt: "Men's black satin silk shirt cloth, a deep black silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/charcoal-satin-silk.jpg"
+      alt: "Men's charcoal satin silk shirt cloth, a dark gray silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/navy-satin-silk.jpg"
+      alt: "Men's navy satin silk shirt cloth, a deep navy silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/french-blue-satin-silk.jpg"
+      alt: "Men's french blue satin silk shirt cloth, a bright cobalt silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/baby-blue-satin-silk.jpg"
+      alt: "Men's baby blue satin silk shirt cloth, a pale sky blue silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/aqua-green-satin-silk.jpg"
+      alt: "Men's aqua green satin silk shirt cloth, a pale aqua silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/sage-green-satin-silk.jpg"
+      alt: "Men's sage green satin silk shirt cloth, a soft gray green silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/olive-green-satin-silk.jpg"
+      alt: "Men's olive green satin silk shirt cloth, a deep olive silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/green-satin-silk.jpg"
+      alt: "Men's green satin silk shirt cloth, a bright lime green silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/beige-satin-silk.jpg"
+      alt: "Men's beige satin silk shirt cloth, a golden beige silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/yellow-satin-silk.jpg"
+      alt: "Men's yellow satin silk shirt cloth, a bright lemon silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/orange-satin-silk.jpg"
+      alt: "Men's orange satin silk shirt cloth, a bright orange red silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/orange-brick-satin-silk.jpg"
+      alt: "Men's orange brick satin silk shirt cloth, a burnt orange silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/red-satin-silk.jpg"
+      alt: "Men's red satin silk shirt cloth, a bright red silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/blood-red-satin-silk.jpg"
+      alt: "Men's blood red satin silk shirt cloth, a deep crimson silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-satin-silk.jpg"
+      alt: "Men's pink satin silk shirt cloth, a pale pink silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/hot-pink-satin-silk.jpg"
+      alt: "Men's hot pink satin silk shirt cloth, a vivid magenta silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/royal-purple-satin-silk.jpg"
+      alt: "Men's royal purple satin silk shirt cloth, a deep plum silk satin, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/chocolate-satin-silk.jpg"
+      alt: "Men's chocolate satin silk shirt cloth, a dark brown silk satin, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_satin-silk-fabric:
+      ref: "../../../swatches/pa_satin-silk-fabric.md"
+      terms: ["aqua-green-satin-silk", "baby-blue-satin-silk", "beige-satin-silk", "black-satin-silk", "blood-red-satin-silk", "charcoal-satin-silk", "chocolate-satin-silk", "french-blue-satin-silk", "green-satin-silk", "hot-pink-satin-silk", "navy-satin-silk", "off-white-satin-silk", "olive-green-satin-silk", "orange-brick-satin-silk", "orange-satin-silk", "pink-satin-silk", "red-satin-silk", "royal-purple-satin-silk", "sage-green-satin-silk", "yellow-satin-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Satin Silk Shirt in 100% Natural Silk, Custom Made

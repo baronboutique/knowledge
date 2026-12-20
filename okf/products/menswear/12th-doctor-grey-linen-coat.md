@@ -14,9 +14,69 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/04/12th-doctor-grey-linen-coat-side-view-sleeve-cuff-styled-baron-boutique.jpg"
+    alt: "12th Doctor grey linen frock coat side profile view showing sleeve cuff gold buttons and ¾ length silhouette. The series 10 custom cosplay coat, Baron Boutique."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/04/12th-doctor-grey-linen-coat-back-pleated-skirt-gold-buttons-baron-boutique.jpg"
+      alt: "12th Doctor grey linen coat back view showing signature pleated skirt panels and decorative gold buttons. The series 10 Peter Capaldi cosplay replica, Baron Boutique."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/04/12th-doctor-grey-linen-coat-open-lapel-detail-baron-boutique.jpg"
+      alt: "12th Doctor grey linen frock coat open showing wide notch lapel and gold button placement. Custom made to measure Peter Capaldi Series 10 replica, Baron Boutique."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/04/12th-doctor-grey-linen-frock-coat-front-view-baron-boutique.jpg"
+      alt: "12th Doctor grey linen frock coat front view. A series 10 screen-accurate replica with gold dome buttons and wide notch lapel, custom-made by Baron Boutique."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/04/12th-doctor-grey-linen-coat-three-quarter-view-closed-baron-boutique.jpg"
+      alt: "12th Doctor grey linen frock coat three-quarter front view, coat closed showing clean button line and ¾ length screen-accurate Series 10 cosplay coat custom-made by Baron Boutique."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/04/12th-doctor-grey-linen-coat-test-coat-front-view-baron-boutique.jpg"
+      alt: "12th Doctor grey linen coat free test coat front view, 3-button closure and contrasting lapel detail, cotton trial garment custom-made to measurements by Baron Boutique."
+      width: 700
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/04/12th-doctor-grey-linen-coat-test-coat-back-pleated-skirt-baron-boutique.jpg"
+      alt: "12th Doctor grey linen coat free test coat back view showing pleated skirt panels, custom-made cotton trial garment by Baron Boutique."
+      width: 700
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/04/12th-doctor-grey-linen-coat-test-coat-side-view-silhouette-baron-boutique.jpg"
+      alt: "12th Doctor grey linen coat free test coat side profile view showing coat length and pleated skirt silhouette, custom fit trial garment by Baron Boutique."
+      width: 700
+      height: 800
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/customer-picture-12th-doctor-grey-linen-coat-profile-view.jpg.jpg"
+      alt: "12th Doctor grey linen final coat's excellent drape illustrated by the customer for whom the coat was custom-made to measurements by Baron Boutique."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/customer-picture-12th-doctor-grey-linen-coat-back-view.jpg.jpg"
+      alt: "Customer wearing a custom-made 12th Doctor grey linen coat by Baron Boutique, showcasing the full back view and sleeves button."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/customer-picture-12th-doctor-grey-linen-coat-front-view.jpg"
+      alt: "12th Doctor grey linen final coat front view, 3-button closure custom-made to measurements for a customer by Baron Boutique."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/customer-picture-12th-doctor-grey-linen-coat-motion-view.jpg.jpg"
+      alt: "Customer wearing a custom-made 12th Doctor grey linen coat by Baron Boutique, showcasing the back view with pleated skirt details and button accents in profile."
+      width: 860
+      height: 1318
+  swatches:
+    pa_slub-linen-fabric:
+      ref: "../../swatches/pa_slub-linen-fabric.md"
+      terms: ["slub-linen-black-colno-09", "slub-linen-blue-colno-13", "slub-linen-brick-colno-48", "slub-linen-brown-colno-62", "slub-linen-charcoal-colno-36", "slub-linen-dark-tan-colno-43", "slub-linen-forest-green-colno-73", "slub-linen-gold-colno-88t", "slub-linen-grey-colno-12", "slub-linen-light-blue-colno-87t", "slub-linen-light-grey-colno-63", "slub-linen-natural-colno-70", "slub-linen-navy-colno-23", "slub-linen-off-white-colno-68", "slub-linen-olive-colno-28", "slub-linen-persian-blue-colno-79", "slub-linen-dark-red-colno-78", "slub-linen-white-colno-08"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # 12th Grey Linen Coat, Capaldi Series 10

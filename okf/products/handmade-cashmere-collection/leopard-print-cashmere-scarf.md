@@ -14,9 +14,49 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/leopard-print-cashmere-scarf-flared.jpg"
+    alt: "Woman wearing a leopard print cashmere scarf in a twill weave, styled over a cable-knit sweater standing against a rustic brick wall, while wind blows the cashmere scarf's edges."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/leopard-print-cashmere-scarf-close-up.jpg"
+      alt: "Hand holding a lightweight leopard print cashmere scarf with frayed edges, woven in twill weave, displayed against a warm-toned outdoor background."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/leopard-print-cashmere-scarf-twill-weave.jpg"
+      alt: "Woman wearing a leopard print cashmere scarf in a twill weave, styled over a cable-knit sweater and satin skirt, standing against a rustic brick wall."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/leopard-print-cashmere-scarf-neck-wrap-view.jpg"
+      alt: "Woman wearing a leopard print cashmere scarf in a twill weave wrapped around her neck, styled over a cable-knit sweater, a close-up view."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/leopard-print-cashmere-scarf.jpg"
+      alt: "Woman wearing a leopard print cashmere scarf in a twill weave, styled over a cable-knit sweater standing against a rustic brick wall."
+      width: 860
+      height: 1290
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-wearing-leopard-print-cashmere-scarf-city-twilight.jpeg"
+      alt: "Confident woman wearing a leopard print cashmere scarf, walking through a golden-lit city street at twilight, exuding elegance and freedom."
+      width: 680
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/leopard-cashmere-yarn-closeup-soft-featherlight-fibers.jpeg"
+      alt: "Close-up of lightweight leopard-toned cashmere yarn, showcasing its soft, delicate texture and artisanal quality in natural light."
+      width: 675
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/leopard-print-cashmere-scarf-travel-display-versatile-design.jpeg"
+      alt: "Leopard print cashmere scarf displayed flat and rolled for travel, highlighting its rectangular shape, loose edges, and vibrant design."
+      width: 680
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/cashmere-scarf-care-washing-soaking-accessories-flatlay.jpeg"
+      alt: "Leopard print cashmere scarf gently soaking in cold water with mild detergent, cedar chips, and lavender, presented in a cozy spa-inspired flat-lay."
+      width: 680
+      height: 1024
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Hand-Finished Leopard Print Cashmere Scarf

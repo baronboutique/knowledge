@@ -14,9 +14,32 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/08/light-salmon-pink-hand-knitted-cashmere-scarf-neck-drape.jpg"
+    alt: "Model styled in a light salmon pink cashmere scarf, draped casually around the neck, emphasizing the versatility and luxurious feel of hand-knitted 100% cashmere."
+    width: 1440
+    height: 2160
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/light-salmon-pink-hand-knitted-cashmere-scarf-shoulder-wrap.jpg"
+      alt: "Model wearing a light salmon pink hand-knitted cashmere scarf, wrapped elegantly around the shoulders, showcasing the soft texture and natural drape of 100% pure cashmere."
+      width: 1440
+      height: 2160
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/light-salmon-pink-hand-knitted-cashmere-scarf-in-motion.jpg"
+      alt: "Light salmon pink hand-knitted cashmere scarf in motion, highlighting its lightweight, breathable fabric and the fine craftsmanship of 100% pure cashmere."
+      width: 1440
+      height: 2160
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/light-salmon-pink-hand-knitted-cashmere-scarf-head-wrap-scaled.jpg"
+      alt: "Model wearing a light salmon pink hand-knitted cashmere scarf as a stylish head wrap, showcasing its versatility and softness of 100% cashmere."
+      width: 1707
+      height: 2560
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["light-salmon-pink-colno-82"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Hand Felted Light Salmon Pink Cashmere Scarf Wrap

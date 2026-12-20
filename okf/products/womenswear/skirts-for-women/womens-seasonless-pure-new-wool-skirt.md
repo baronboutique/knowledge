@@ -14,9 +14,52 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-below-the-knee-pencil-skirt.jpg"
+    alt: "Women's below the knee pencil skirt in navy Super 160s wool with a tall waistband, worn with heels, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-below-the-knee-pencil-skirt-full-back-view.jpg"
+      alt: "Women's pencil skirt back view in dark gray wool, showing the waistband, center back zipper and vent, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-127-Navy-Blue.jpg"
+      alt: "Women's below knee pencil skirt wool in navy blue, a smooth Super 160s worsted swatch, close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-124-Dark-Grey.jpg"
+      alt: "Women's pencil skirt wool in dark gray, the Super 160s worsted shown in our back photo, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-128-Black.jpg"
+      alt: "Women's midi pencil skirt cloth in black Super 160s worsted wool with a fine smooth face, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-125-Midnight-Blue.jpg"
+      alt: "Women's below the knee skirt cloth in midnight blue worsted wool, a deep blue Super 160s swatch, close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-122-Medium-Grey.jpg"
+      alt: "Women's tailored skirt cloth in medium gray Super 160s worsted wool for year round wear, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-121-Light-Grey.jpg"
+      alt: "Women's pencil skirt cloth in light gray worsted wool, a pale Super 160s swatch for warm months, close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_vbc-fabric:
+      ref: "../../../swatches/pa_vbc-fabric.md"
+      terms: ["32-vbc-128", "3b-vbc-124", "4b-vbc-121", "d2-vbc-122", "4c-vbc-125", "a2-vbc-127", "d5-vbc-126"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Below the Knee Pencil Skirt With a Tall Waistband

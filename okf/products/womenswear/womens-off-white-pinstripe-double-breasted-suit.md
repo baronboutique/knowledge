@@ -14,10 +14,53 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/07/womens-off-white-pinstripe-double-breasted-merino-wool-suit-front-view.jpg"
+    alt: "Woman wearing a women's white pinstripe double-breasted suit in cream merino wool with wide-leg trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/womens-off-white-pinstripe-double-breasted-merino-wool-suit-back-view.jpg"
+      alt: "Back of a women's off white pinstripe double-breasted suit with a ventless jacket and wide-leg trousers, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/womens-off-white-pinstripe-double-breasted-blazer-close-up-view.jpg"
+      alt: "Close-up of a women's white pinstripe double-breasted suit showing a peak lapel and black horn buttons, blazer close up view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/off-white-black-bold-stripes-907300.jpg"
+      alt: "Close-up of off white pinstripe merino wool with black stripes for the women's white pinstripe suit, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/black-with-red-bold-stripes-907303.jpg"
+      alt: "Close-up of black wool with a red pinstripe for a women's double-breasted striped suit, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/charcoal-with-bold-white-rope-stripes-907283.jpg"
+      alt: "Close-up of charcoal wool with a white rope stripe for a women's pinstripe suit, fabric close up view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/grey-with-dark-blue-bold-stripes-907302.jpg"
+      alt: "Close-up of gray wool with a navy stripe for a women's striped double-breasted suit, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/womens-off-white-pinstripe-double-breasted-suit-jacket-styled-as-separates.jpg"
+      alt: "Woman wearing a women's white pinstripe double-breasted blazer as a separate with black trousers, styled view"
+      width: 1000
+      height: 1000
+  swatches:
+    pa_merino-wool-stripes-fabric:
+      ref: "../../swatches/pa_merino-wool-stripes-fabric.md"
+      terms: ["black-with-bold-white-rope-stripes-907285", "black-with-red-bold-stripes-907303", "blue-with-white-bold-rope-stripes-907284", "charcoal-with-bold-white-rope-stripes-907283", "grey-with-bold-white-rope-stripes-907282", "grey-with-dark-blue-bold-stripes-907302", "light-grey-with-bold-pink-stripes-907301", "off-white-black-bold-stripes-907300"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's White Pinstripe Double-Breasted Suit in Cream Merino Wool

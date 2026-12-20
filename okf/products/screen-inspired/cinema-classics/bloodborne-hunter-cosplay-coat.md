@@ -14,9 +14,32 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/03/hunter-coat-bloodborne-cosplay-profile-view.jpg"
+    alt: "Hunter coat for Bloodborne cosplay, a profile view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/hunter-coat-bloodborne-cosplay.jpg"
+      alt: "Hunter coat for Bloodborne cosplay, a full front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/hunter-coat-bloodborne-cosplay-side-view.jpg"
+      alt: "Hunter coat for Bloodborne cosplay, a side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/hunter-coat-bloodborne-cosplay-back-view.jpg"
+      alt: "Hunter coat for Bloodborne cosplay, a back view."
+      width: 860
+      height: 1318
+  swatches:
+    pa_twill-cotton-chino-fabric:
+      ref: "../../../swatches/pa_twill-cotton-chino-fabric.md"
+      terms: ["black-chino-twill-cotton", "blue-chino-twill-cotton", "brown-chino-twill-cotton", "burgundy-chino-twill-cotton", "green-chino-twill-cotton", "grey-chino-twill-cotton", "hunter-green-twill-cotton", "khaki-chino-twill-cotton", "light-grey-chino-twill-cotton", "navy-chino-twill-cotton", "olive-green-chino-twill-cotton", "purple-chino-twill-cotton", "red-chino-twill-cotton", "sky-blue-chino-twill-cotton", "tan-chino-twill-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Hunter Coat Bloodborne Cosplay

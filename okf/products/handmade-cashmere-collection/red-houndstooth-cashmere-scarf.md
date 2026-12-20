@@ -14,9 +14,45 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/red-houndstooth-cashmere-scarf-neck-wrap-view.jpg"
+    alt: "Red houndstooth cashmere scarf styled on a model, flowing naturally to highlight its pattern weave and vibrant crimson tones."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/red-houndstooth-cashmere-scarf-close-up.jpg"
+      alt: "Close-up of red houndstooth cashmere scarf showing fine diamond weave texture and premium cashmere fibers."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/red-houndstooth-cashmere-scarf-fringe-view.jpg"
+      alt: "Woman gracefully draping a flowing red houndstooth cashmere scarf standing against a historic brick wall in Nepal."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/red-houndstooth-cashmere-scarf.jpg"
+      alt: "Woman drapes a red houndstooth cashmere scarf around her neck standing in front of a carved wooden doorway in Nepal."
+      width: 860
+      height: 1290
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/red-houndstooth-cashmere-scarf-handwoven-personal-story.jpeg"
+      alt: "Woman wearing a red and gray houndstooth cashmere scarf wrapped around her neck over a cream sweater"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/red-houndstooth-cashmere-scarf-yarn-detail.jpg"
+      alt: "Ball of red cashmere yarn held in a hand, the yarn the houndstooth scarf is woven from"
+      width: 800
+      height: 616
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/red-houndstooth-cashmere-scarf-sizing-and-finishin.jpeg"
+      alt: "Red and gray houndstooth cashmere scarf laid flat with its fringed ends, beside a black handbag"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/red-houndstooth-cashmere-scarf-wash-care-instructions.jpeg"
+      alt: "Still life of a red houndstooth cashmere scarf being gently hand-washed in cold water with mild detergent, shown alongside lavender sachets, cedar chips, and drying towels for care and storage guidance."
+      width: 816
+      height: 1024
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Red Houndstooth Cashmere Scarf – Hand-Finished in Diamond Weave

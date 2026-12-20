@@ -14,9 +14,52 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/09/the-performance-tropical-wool-suit-for-women.jpg"
+    alt: "Woman in a women's black tropical wool pantsuit with a two-button jacket and slim tapered trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/the-performance-tropical-wool-suit-for-women-profile-view.jpg"
+      alt: "Women's tropical wool pantsuit jacket with slim peak lapels and angled hacking pockets, side profile view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/womens-performance-tropical-wool-suit-jacket-close-up.jpg"
+      alt: "Close-up of the women's tropical wool suit jacket with two buttons and slim peak lapels, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/the-performance-tropical-wool-suit-back-for-women.jpg"
+      alt: "Back of a women's tropical wool pantsuit with a ventless jacket and tapered trousers, suit back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-7-Black.jpg"
+      alt: "Close-up of black tropical wool cloth used for the women's black tropical wool suit in the photos, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-9-Navy.jpg"
+      alt: "Close-up of navy tropical wool cloth for a women's navy tropical wool pantsuit, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-5-Charcoal-Grey.jpg"
+      alt: "Close-up of charcoal gray tropical wool cloth for a women's business pantsuit, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-1-Light-Grey.jpg"
+      alt: "Close-up of light gray tropical wool cloth for a women's lightweight summer suit, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_tropical-wool-fabric:
+      ref: "../../../swatches/pa_tropical-wool-fabric.md"
+      terms: ["79000-7-black", "79000-11-blue", "79000-21-brown", "79000-5-charcoal-grey", "79000-6-dark-grey", "79000-13-gray", "79000-1-light-grey", "79000-3-medium-grey", "79000-12-melange", "79000-9-navy", "79000-23-oxford-blue", "79901-10-tan", "79000-22-white"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Performance Tropical Wool Suit, Lightweight Pantsuit

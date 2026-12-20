@@ -14,9 +14,61 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/02/12th-doctor-who-series-9-coat.jpg"
+    alt: "Peter Capaldi 12th Doctor Who coat replica from series 9."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/12th-doctor-who-series-9-coat-lining-view.jpg"
+      alt: "Peter Capaldi 12th Doctor Who coat replica from series 9, a lining view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/12th-doctor-who-series-9-coat-full-side-view.jpg"
+      alt: "Peter Capaldi 12th Doctor Who coat replica from series 9, a full-side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/12th-doctor-who-series-9-coat-full-back-view.jpg"
+      alt: "Peter Capaldi 12th Doctor Who coat replica from series 9, a full-back view."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/unique-fitting-process-free-test-garment.jpg"
+      alt: "Peter Capaldi's 12th Doctor Who series 9 coat EXCLUSIVE FREE TEST GARMENT."
+      width: 800
+      height: 800
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/12th-doctor-who-series-9-coat-comparison.jpg"
+      alt: "Side-by-side comparison of the 12th Doctor’s Series 9 navy blue coat. On the left, Peter Capaldi wears the original costume version with a white shirt, black waistcoat, and trousers. On the right, a customer models a replica coat styled with a green button-up shirt and jeans, highlighting the coat’s accurate design and its versatility for everyday wear."
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/12th-doctor-who-series9-coat-screen-accurate-details.jpg"
+      alt: "Peter Capaldi's 12th Doctor Who coat replica from series 9 featuring the screen accurate details displayed over image."
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/hand-stitching-sleeve-lining.jpg"
+      alt: "A tailor hand stitching sleeve lining."
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/customer-wearing-12th-doctor-series-9-coat.jpg"
+      alt: "A customer wearing a navy blue 12th Doctor Series 9 wool coat with a red lining, styled casually with black pants and a dark sweater featuring a subtle pattern. The coat’s structured fit and premium construction make it versatile for both cosplay and everyday wear, effortlessly blending sophistication with a touch of Timelord style."
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/melton-wool-fabric-avaolable-colors.jpg"
+      alt: "Melton wool fabric available 13 colors"
+      width: 1333
+      height: 462
+  swatches:
+    pa_melton-wool-fabric:
+      ref: "../../swatches/pa_melton-wool-fabric.md"
+      terms: ["black-melton-wool", "burgundy-red-melton-wool", "camel-melton-wool", "charcoal-melton-wool", "cobalt-melton-wool", "dark-grey-melton-wool", "gold-yellow-melton-wool", "grey-melton-wool", "light-brown-melton-wool", "light-grey-melton-wool", "navy-melton-wool", "13-teal", "turquoise-melton-wool"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "89-black", "9e-blue", "6d-brown", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "47-gold", "d0-green", "25-gray", "6b-maroon", "43-navy", "18-offwhite", "af-olive", "1a-orange", "ea-purple", "fa-red", "23-seablue", "ee-smokegray", "7a-tan", "b3-teal", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # 12th Doctor Who Series 9 Coat

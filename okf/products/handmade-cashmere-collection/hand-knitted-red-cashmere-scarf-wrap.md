@@ -14,9 +14,32 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/08/hand-knitted-red-cashmere-scarf-in-motion.jpg"
+    alt: "Model walking confidently, holding one end of a red cashmere scarf in one hand while spreading the other end to showcase the texture, width, and elegance of the hand-knitted 100% cashmere. The model is dressed in a white pant and shirt set, emphasizing the scarf's luxurious quality."
+    width: 879
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/hand-knitted-red-cashmere-scarf-shoulder-neck-wrap.jpg"
+      alt: "Model wearing a red hand-knitted cashmere scarf wrapped around her neck, with one end elegantly tucked into her white shirt. The scarf’s luxurious texture and elegant style are highlighted against the model's outfit."
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/hand-knitted-red-cashmere-scarf-shoulder-drape.jpg"
+      alt: "Model posing with a red cashmere scarf draped over her shoulder and the other end elegantly cascading over her arm, styled similarly to a red carpet or cocktail party pose. The image highlights the luxurious and sophisticated drape of the hand-knitted 100% cashmere scarf."
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/hand-knitted-red-cashmere-scarf-neck-drape.jpg"
+      alt: "Model elegantly posed in a white pant and shirt set, with a red cashmere scarf draped around her neck, showcasing the luxurious feel and versatility of hand-knitted 100% cashmere."
+      width: 879
+      height: 1318
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["red-colno-24"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Hand Felted Red Cashmere Scarf Wrap

@@ -14,9 +14,27 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/04/blue-linen-suits-for-men.jpg"
+    alt: "Men's blue linen suit custom-made, single-breasted two-button, notch lapels, half-lined canvas front jacket, horn buttons, full front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/04/blue-linen-suits-for-men-full-back-view.jpg"
+      alt: "Men's blue linen suit custom-made, full back view, two side vents, unlined trousers, clean linen drape for summer heat"
+      width: 860
+      height: 1318
+  swatches:
+    pa_linen-fabric:
+      ref: "../../../swatches/pa_linen-fabric.md"
+      terms: ["black-linen", "blue-linen", "brown-linen", "burgundy-linen", "charcoal-linen", "cornflower-linen", "dark-blue-linen", "grey-linen", "herringbone-natural-linen", "khaki-linen", "lavender-linen", "light-blue-linen", "natural-linen", "off-white-linen", "pink-linen", "soft-tan-linen", "turquoise-linen", "white-linen"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Blue Linen Suit for Men, Made to Your Measurements

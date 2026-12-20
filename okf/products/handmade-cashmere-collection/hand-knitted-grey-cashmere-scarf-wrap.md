@@ -14,9 +14,32 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/08/hand-knitted-grey-cashmere-scarf-drape-full-view.jpg"
+    alt: "A woman elegantly posing with a grey cashmere scarf, wrapped around her body in a full drape, showcasing its generous size, delicate handmade texture, and fringed edges."
+    width: 879
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/hand-knitted-grey-cashmere-scarf-casual-neck-shoulder-wrap.jpg"
+      alt: "Model wrapped in a grey cashmere scarf, hand-knitted and felted, highlighting the scarf's soft texture, light fringe edges, and luxurious feel, perfect for versatile styling."
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/hand-knitted-grey-cashmere-scarf-body-wrap.jpg"
+      alt: "Model wearing a grey cashmere scarf, hand-knitted and felted, draped over the shoulders, showcasing its lightweight and soft texture."
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/hand-knitted-grey-cashmere-scarf-in-motion.jpg"
+      alt: "Model elegantly posing with a grey cashmere scarf, demonstrating its generous size and delicate, handmade texture, perfect for use as a wrap or shawl."
+      width: 879
+      height: 1318
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["grey-colno32"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Hand Felted Grey Cashmere Scarf Wrap

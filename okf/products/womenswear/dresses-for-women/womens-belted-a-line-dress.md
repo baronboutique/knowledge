@@ -14,9 +14,45 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/01/belted-V-neck-shift-dress-pockets-knee-length.jpg"
+    alt: "Woman in a women's black belted V-neck shift dress in cotton twill with two flap pockets, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/belted-V-neck-shift-dress-pockets-knee-length-full-back-view.jpg"
+      alt: "Back of a women's black cotton shift dress with the tie belt and a hidden zip, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/black-twill-cotton-chino.jpg"
+      alt: "Close-up of black cotton chino twill for the women's belted shift dress in the photos, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/navy-twill-cotton-chino.jpg"
+      alt: "Close-up of navy cotton chino twill for a women's V-neck shift dress, fabric view"
+      width: 396
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/khaki-twill-cotton-chino.jpg"
+      alt: "Close-up of khaki cotton chino twill for a women's belted cotton dress with pockets, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/olive-gren-twill-cotton-chino.jpg"
+      alt: "Close-up of olive green cotton chino twill for a women's tailored shift dress, fabric close up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/red-twill-cotton-chino.jpg"
+      alt: "Close-up of red cotton chino twill for a women's sleeveless belted dress, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_twill-cotton-chino-fabric:
+      ref: "../../../swatches/pa_twill-cotton-chino-fabric.md"
+      terms: ["black-chino-twill-cotton", "blue-chino-twill-cotton", "brown-chino-twill-cotton", "burgundy-chino-twill-cotton", "green-chino-twill-cotton", "grey-chino-twill-cotton", "hunter-green-twill-cotton", "khaki-chino-twill-cotton", "light-grey-chino-twill-cotton", "navy-chino-twill-cotton", "olive-green-chino-twill-cotton", "purple-chino-twill-cotton", "red-chino-twill-cotton", "sky-blue-chino-twill-cotton", "tan-chino-twill-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Belted V-Neck Shift Dress in Cotton Twill, With Pockets

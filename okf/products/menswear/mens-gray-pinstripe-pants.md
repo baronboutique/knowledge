@@ -14,9 +14,80 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/07/gray-pinstripe-suit-pants.jpg"
+    alt: "Men's grey pinstripe pants with faint blue stripes, cuffed hem, white shirt and brown shoes, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/back-view-the-authority-pinstripe-trousers-for-men.jpg"
+      alt: "Men's gray pinstripe trousers from behind under a matching jacket, cuffed hem and straight stripes, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/grey-with-faint-blue-pinstripes-907232.jpg"
+      alt: "Men's grey pinstripe trousers cloth with a faint blue pin line on mid gray, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/charcoal-with-red-pinstripe-907233.jpg"
+      alt: "Men's charcoal pinstripe pants cloth with a fine red pin line, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/black-with-red-pinstripes-907235.jpg"
+      alt: "Men's black pinstripe trousers cloth with a fine red pin line, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/navy-with-red-pinstripes-907234.jpg"
+      alt: "Men's navy pinstripe trousers cloth with a fine red pin line, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/charcoal-with-red-stripes-907236.jpg"
+      alt: "Men's charcoal striped pants cloth with wider red stripes, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/grey-with-bold-white-rope-stripes-907282.jpg"
+      alt: "Men's grey striped trousers cloth with a bold white rope stripe, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/grey-with-dark-blue-bold-stripes-907302.jpg"
+      alt: "Men's grey striped pants cloth with a bold dark blue stripe, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/light-grey-with-bold-pink-stripes-907301.jpg"
+      alt: "Men's light grey striped trousers cloth with a bold pink stripe, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/charcoal-with-bold-white-rope-stripes-907283.jpg"
+      alt: "Men's charcoal striped trousers cloth with a bold white rope stripe, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/black-with-bold-white-rope-stripes-907285.jpg"
+      alt: "Men's black striped pants cloth with a bold white rope stripe, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/black-with-red-bold-stripes-907303.jpg"
+      alt: "Men's black striped trousers cloth with a bold red stripe, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/blue-with-white-bold-rope-stripes-907284.jpg"
+      alt: "Men's blue striped trousers cloth with a bold white rope stripe, swatch close view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/off-white-black-bold-stripes-907300.jpg"
+      alt: "Men's off white striped pants cloth with a bold black stripe, swatch close view"
+      width: 800
+      height: 800
+  swatches:
+    pa_merino-wool-stripes-fabric:
+      ref: "../../swatches/pa_merino-wool-stripes-fabric.md"
+      terms: ["grey-with-faint-blue-pinstripes-907232", "black-with-red-pinstripes-907235", "charcoal-with-red-pinstripes-907233", "navy-with-red-pinstripes-907234", "charcoal-with-red-stripes-907236", "black-with-bold-white-rope-stripes-907285", "black-with-red-bold-stripes-907303", "blue-with-white-bold-rope-stripes-907284", "charcoal-with-bold-white-rope-stripes-907283", "grey-with-bold-white-rope-stripes-907282", "grey-with-dark-blue-bold-stripes-907302", "light-grey-with-bold-pink-stripes-907301", "off-white-black-bold-stripes-907300"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Grey Pinstripe Pants in Super 150s Wool

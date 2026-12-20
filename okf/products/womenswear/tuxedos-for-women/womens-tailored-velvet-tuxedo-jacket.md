@@ -14,9 +14,48 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-velvet-tuxedo-blazer.jpg"
+    alt: "Woman in a women's dark velvet tuxedo jacket with silk satin peak lapels and a single button, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-velvet-tuxedo-blazer-full-side-view.jpg"
+      alt: "Women's velvet tuxedo blazer seen from the side, showing the shaped waist and single button, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-velvet-tuxedo-blazer-full-back-view.jpg"
+      alt: "Back of a women's velvet tuxedo jacket with a clean ventless back, ladies blazer back side view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/black-velvet.jpg"
+      alt: "Close-up of black velvet for a women's black velvet tuxedo jacket with satin lapels, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/burgundy-velvet.jpg"
+      alt: "Close-up of burgundy velvet for a women's burgundy velvet tuxedo blazer, fabric close up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/navy-velvet.jpg"
+      alt: "Close-up of navy velvet for a women's navy velvet tuxedo jacket, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/green-velvet.jpg"
+      alt: "Close-up of green velvet for a women's green velvet tuxedo blazer, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_velvet-fabric:
+      ref: "../../../swatches/pa_velvet-fabric.md"
+      terms: ["lavender-velvet", "wine-velvet", "black-velvet", "blue-velvet", "burgundy-velvet", "green-velvet", "light-green-velvet", "maroon-velvet", "navy-velvet", "red-velvet", "black-velvet-crushed"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Velvet Tuxedo Jacket With Silk Satin Peak Lapels

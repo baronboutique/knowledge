@@ -14,10 +14,69 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/07/2008-gotham-villain-single-breasted-purple-melton-wool-overcoat.jpg"
+    alt: "Men's 2008 Joker inspired purple trench coat in Melton wool on a mannequin, single-breasted with peak lapels, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2008-gotham-villain-purple-trench-coat-orange-lining.jpg"
+      alt: "Men's purple Joker trench coat worn open on a mannequin, orange lining and flared cuffs, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2008-purple-trench-coat-rear-view-triple-vents.jpg"
+      alt: "Men's 2008 Joker inspired purple Melton coat on a mannequin, shoulders and three rear vents, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2008-gotham-villain-purple-melton-wool-coat-three-quarter-view.jpg"
+      alt: "Men's purple Joker trench coat on a mannequin, peak lapels and long skirt, three-quarter front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2008-gotham-villain-purple-melton-wool-overcoat-rear-triple-vents.jpg"
+      alt: "Men's 2008 Joker inspired purple coat on a mannequin, three rear vents falling open, three-quarter back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2008-gotham-villain-purple-melton-wool-coat-side-profile.jpg"
+      alt: "Men's purple Melton wool Joker trench coat on a mannequin, sleeve and skirt length, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2008-gotham-villain-purple-coat-flared-cuffs-close-up.jpg"
+      alt: "Men's 2008 Joker trench coat sleeve, flared cuff with five hand-stitched buttons, close-up view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2008-gotham-villain-purple-coat-triple-vents-flow.jpg"
+      alt: "Men's purple Joker trench coat on a mannequin, one rear vent opened by hand to show the skirt, side view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/2008-joker-trench-coat-test-coat-front-view.jpg"
+      alt: "Client's cotton test coat for a men's 2008 Joker inspired purple trench coat, peak lapels and placket, front view"
+      width: 540
+      height: 720
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/2008-joker-trench-coat-test-coat-side-view.jpg"
+      alt: "Client's cotton test coat for a men's 2008 Joker trench coat, sleeve flare and coat length checked, side view"
+      width: 540
+      height: 720
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/2008-joker-trench-coat-test-coat-other-side-view.jpg"
+      alt: "Client's cotton test coat for a men's Joker inspired purple trench coat, hip pocket and skirt checked, side view"
+      width: 540
+      height: 720
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/2008-joker-trench-coat-test-coat-back-view.jpg"
+      alt: "Client's cotton test coat for a men's 2008 Joker trench coat, shoulders and rear vents checked, back view"
+      width: 540
+      height: 720
+  swatches:
+    pa_melton-wool-fabric:
+      ref: "../../../swatches/pa_melton-wool-fabric.md"
+      terms: ["aubergine-melton-wool", "black-melton-wool", "burgundy-red-melton-wool", "camel-melton-wool", "charcoal-melton-wool", "cobalt-melton-wool", "dark-grey-melton-wool", "gold-yellow-melton-wool", "grey-melton-wool", "light-brown-melton-wool", "light-grey-melton-wool", "navy-melton-wool", "purple-melton-wool", "13-teal", "turquoise-melton-wool"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
-generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:51:57Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # 2008 Joker Inspired Purple Trench Coat in Melton Wool

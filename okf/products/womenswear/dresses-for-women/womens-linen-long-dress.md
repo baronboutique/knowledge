@@ -14,9 +14,49 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/01/long-linen-dress-sleeveless.jpg"
+    alt: "Woman in a women's black sleeveless linen maxi dress with a crew neck and a flared A-line skirt, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/long-linen-dress-sleeveless-full-back-view.jpg"
+      alt: "Back of a women's black linen maxi dress showing the sleeveless cut and the long flared hem, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/black-linen.jpg"
+      alt: "Close-up of black linen for the women's sleeveless linen maxi dress in the photos, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/natural-linen.jpg"
+      alt: "Close-up of natural linen for a women's custom linen dress, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/white-linen.jpg"
+      alt: "Close-up of white linen for a women's long linen sleeveless dress, fabric close up view"
+      width: 401
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/corn-flower-linen.jpg"
+      alt: "Close-up of cornflower blue linen for a women's linen maxi dress sleeveless, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/burgundy-linen.jpg"
+      alt: "Close-up of burgundy linen for a women's linen summer dress, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/khaki-linen.jpg"
+      alt: "Close-up of khaki linen for a women's sleeveless maxi dress in linen, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_linen-fabric:
+      ref: "../../../swatches/pa_linen-fabric.md"
+      terms: ["black-linen", "blue-linen", "brown-linen", "burgundy-linen", "charcoal-linen", "cornflower-linen", "dark-blue-linen", "grey-linen", "herringbone-natural-linen", "khaki-linen", "lavender-linen", "light-blue-linen", "natural-linen", "off-white-linen", "pink-linen", "soft-tan-linen", "turquoise-linen", "white-linen"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Sleeveless Linen Maxi Dress, Custom Made

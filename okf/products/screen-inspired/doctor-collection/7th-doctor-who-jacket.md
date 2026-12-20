@@ -14,9 +14,56 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2018/05/7th-doctor-who-jacket-stone.jpg"
+    alt: "Front view of the custom-tailored 7th Doctor Who stone jacket, showcasing its iconic utility pockets and screen-accurate design."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2018/05/7th-doctor-who-jacket-stone-side-view.jpg"
+      alt: "Side profile of the 7th Doctor Who jacket, highlighting its custom-tailored fit and lightweight drape."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2018/05/7th-doctor-who-jacket-stone-back-view.jpg"
+      alt: "Back view of the 7th Doctor Who jacket, featuring the screen-accurate belted back and double vents."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/07/7th-doctor-who-jacket-brown.jpg"
+      alt: "A man dressed in a 7th Doctor Who brown jacket, sitting on a park bench. He is also wearing a patterned scarf, a vest with red question marks, plaid trousers, and a straw hat with a colorful band. He is holding a red-handled umbrella and smiling at the camera."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/07/7th-doctor-who-jacket-brown-view2.jpg"
+      alt: "A man dressed as the Seventh Doctor from Doctor Who, standing in front of a vintage phone booth. He is wearing a brown blazer, a vest with red question marks, plaid trousers, and a patterned scarf. He holds a red-handled umbrella and a small electronic device, smiling at the camera."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/07/7th-doctor-who-jacket-stone-door-view.jpg"
+      alt: "A man dressed as the Seventh Doctor from Doctor Who, standing in front of a door. He is wearing a stone colored blazer, a vest with red question marks, plaid trousers, a patterned scarf, and a hat. He holds a red-handled umbrella and is smiling at the camera."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-7th-doctor-who-try-on-jacket-front-view.jpg"
+      alt: "Men's 7th Doctor Who try-on test jacket, a full front view."
+      width: 736
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-7th-doctor-who-try-on-jacket-back-view.jpg"
+      alt: "Men's 7th Doctor Who try-on test jacket, a full back view."
+      width: 736
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-7th-doctor-who-try-on-jacket-side-view.jpg"
+      alt: "Men's 7th Doctor Who try-on test jacket, a full side view."
+      width: 736
+      height: 1000
+  swatches:
+    pa_gabardine-wool-fabric:
+      ref: "../../../swatches/pa_gabardine-wool-fabric.md"
+      terms: ["black-gabardine-wool", "burgundy-gabardine-wool", "dark-brown-gabardine-wool", "dark-grey-gabardine-wool", "grey-gabardine-wool", "khaki-gabardine-wool", "navy-blue-gabardine-wool", "olive-gabardine-wool", "purple-gabardine-wool", "red-gabardine-wool", "stone-gabardine-wool"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # 7th Doctor Who Jacket

@@ -14,10 +14,53 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/08/mens-navy-peacoat.jpg"
+    alt: "Men's navy blue peacoat slim fit in a double-breasted style."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/mens-navy-peacoat-full-back-view.jpg"
+      alt: "Men's navy blue peacoat slim fit in a double-breasted style, a full back view."
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Navy.jpg"
+      alt: "Picture of wool-cashmere fabric in navy color."
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Charcoal-Grey.jpg"
+      alt: "Charcoal grey wool-cashmere fabric swatch for men's and women's custom coats, dense 18 oz weave, soft slate tone"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Black.jpg"
+      alt: "Black wool-cashmere fabric swatch for men's and women's custom coats, dense 18 oz weave, deep matte tone"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Camel.jpg"
+      alt: "Camel wool-cashmere fabric swatch for men's and women's custom coat, dense 18 oz weave, warm tan tone"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Brown.jpg"
+      alt: "Brown wool-cashmere fabric swatch for men's and women's custom coats, dense 18 oz weave, mid-brown tone"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Coffee-Brown.jpg"
+      alt: "Coffee brown wool-cashmere fabric swatch for men's and women's custom coat, dense 18 oz weave, deep espresso tone"
+      width: 400
+      height: 400
+  swatches:
+    pa_wool-cashmere-fabric:
+      ref: "../../swatches/pa_wool-cashmere-fabric.md"
+      terms: ["a7-woolcashmereblack", "43-woolcashmerebrown", "a9-woolcashmerecamel", "d2-woolcashmerecharcoal", "c6-woolcashmerecoffeebrown", "79-woolcashmerenavy"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Navy Blue Peacoat, Slim Fit in Wool-Cashmere

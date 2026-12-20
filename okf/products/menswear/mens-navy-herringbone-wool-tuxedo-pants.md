@@ -14,9 +14,60 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/09/navy-tuxedo-pants.jpg"
+    alt: "Men's navy blue tuxedo pants in herringbone wool with buckle side adjusters, white shirt and black shoes, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/navy-tuxedo-pants-full-back-view.jpg"
+      alt: "Men's navy herringbone tuxedo trousers from behind, buttoned back pockets and a beltless waistband, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/8301-10-Navy-Blue-Herringbone.jpg"
+      alt: "Men's navy blue herringbone herringbone tuxedo trousers cloth, a deep navy with a fine zigzag weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/8301-11-Midnight-Blue-Herringbone.jpg"
+      alt: "Men's midnight blue herringbone herringbone tuxedo trousers cloth, a blue so dark it reads near black, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/8301-8-Dusky-Blue-Herringbone.jpg"
+      alt: "Men's dusky blue herringbone herringbone tuxedo trousers cloth, a soft muted blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/8301-5-Black-Herringbone.jpg"
+      alt: "Men's black herringbone herringbone tuxedo trousers cloth, a deep black with a subtle texture, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/8301-3-Charcoal-Herringbone.jpg"
+      alt: "Men's charcoal herringbone herringbone tuxedo trousers cloth, a near black gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/8301-2-Dark-Gray-Herringbone.jpg"
+      alt: "Men's dark gray herringbone herringbone tuxedo trousers cloth, a deep slate gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/8301-6-Med-Gray-Herringbone.jpg"
+      alt: "Men's medium gray herringbone herringbone tuxedo trousers cloth, a classic mid gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/8301-1-Gray-Herringbone.jpg"
+      alt: "Men's gray herringbone herringbone tuxedo trousers cloth, a light classic gray, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_herringbone-8301-fabric:
+      ref: "../../swatches/pa_herringbone-8301-fabric.md"
+      terms: ["8301-1-gray-herringbone", "8301-10-navy-blue-herringbone", "8301-11-midnight-blue-herringbone", "8301-2-dark-gray-herringbone", "8301-3-charcoal-herringbone", "8301-5-black-herringbone", "8301-6-med-gray-herringbone", "8301-8-dusky-blue-herringbone", "8301-9-petrol-blue-herringbone"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Navy Blue Tuxedo Pants in Herringbone Wool

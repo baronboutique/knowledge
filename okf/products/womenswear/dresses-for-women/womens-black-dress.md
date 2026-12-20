@@ -14,9 +14,44 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/01/black-dress-with-leather-trim-sleeveless-zipper-back.jpg"
+    alt: "Woman in a women's black sheath dress with genuine leather trim at the boat neck, armholes and waist, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/black-dress-with-leather-trim-sleeveless-zipper-back-full-back-view.jpg"
+      alt: "Back of a women's black leather trim dress with a hidden center back zip and a back vent, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-7-Black.jpg"
+      alt: "Close-up of black Super 140s tropical wool for the women's black dress with leather trim in the photos, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-9-Navy.jpg"
+      alt: "Close-up of navy tropical wool for a women's sheath dress with leather trim, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-5-Charcoal-Grey.jpg"
+      alt: "Close-up of charcoal gray tropical wool for a women's leather trim dress, fabric close up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-23-Oxford-Blue.jpg"
+      alt: "Close-up of Oxford blue tropical wool for a women's sleeveless sheath dress for work, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_tropical-wool-fabric:
+      ref: "../../../swatches/pa_tropical-wool-fabric.md"
+      terms: ["beige-tropical-wool", "79000-7-black", "79000-11-blue", "79000-21-brown", "79000-5-charcoal-grey", "79000-6-dark-grey", "79000-13-gray", "79000-1-light-grey", "79000-3-medium-grey", "79000-12-melange", "79000-9-navy", "79000-23-oxford-blue", "79901-10-tan", "79000-22-white"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "89-black", "9e-blue", "6d-brown", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "47-gold", "d0-green", "25-gray", "6b-maroon", "43-navy", "18-offwhite", "af-olive", "1a-orange", "ea-purple", "fa-red", "23-seablue", "ee-smokegray", "7a-tan", "b3-teal", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Black Dress With Leather Trim, Sleeveless Sheath in Wool

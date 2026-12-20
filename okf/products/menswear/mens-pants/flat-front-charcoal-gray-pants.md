@@ -14,9 +14,76 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/08/mens-charcoal-gray-pants.jpg"
+    alt: "Men's charcoal gray dress pants, a white shirt with charcoal gray pants and black shoes, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/mens-charcoal-gray-pants-full-back-view.jpg"
+      alt: "Men's charcoal grey formal trousers from behind, dark charcoal pants with buttoned welt back pockets, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-5-Charcoal.jpg"
+      alt: "Men's dark charcoal grey trousers cloth, the charcoal color pants fabric in high-twist wool, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-4-Dark-Gray.jpg"
+      alt: "Men's dark gray slacks cloth for dark grey formal pants, a deep slate high-twist wool, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-3-Gray.jpg"
+      alt: "Men's gray slacks cloth, mid gray high-twist wool for mens grey dress pants, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Light-Gray.jpg"
+      alt: "Men's light gray high-twist wool trousers cloth, a pale summer gray for dress pants, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-8-Black.jpg"
+      alt: "Men's black high-twist wool dress trousers cloth, a deep formal black, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-7-Navy.jpg"
+      alt: "Men's navy dress pants cloth in high-twist wool, a dark navy, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-6B-Blue.jpg"
+      alt: "Men's blue high-twist wool trousers cloth, a deep royal navy, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/WD-12A-Brown.jpg"
+      alt: "Men's brown high-twist wool dress pants cloth, a dark chocolate, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/W1004-Tan.jpg"
+      alt: "Men's tan high-twist wool trousers cloth, a warm khaki tan, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/beige.jpg"
+      alt: "Men's beige wool trousers cloth in high-twist wool, a soft camel beige, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/grey-black-stripes.jpg"
+      alt: "Men's black with gray stripe high-twist wool trousers cloth, a visible pinstripe, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/black-self-stripes.jpg"
+      alt: "Men's black self stripe wool dress pants cloth, a tonal stripe, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_high-twist-wool-fabric:
+      ref: "../../../swatches/pa_high-twist-wool-fabric.md"
+      terms: ["180100-3-gray", "180100-4-dark-gray", "180100-5-charcoal", "180100-6b-blue", "180100-7-navy", "180100-8-black", "beige-fresco-wool", "black-with-grey-stripes", "black-with-self-stripes", "wd-12a-brown", "light-gray", "red", "w1004-tan"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Charcoal Gray Dress Pants in High-Twist Wool

@@ -1,0 +1,76 @@
+# Swatch Catalogs
+
+Swatch photos for every option (fabric, lining and others) offered on published Baron Boutique products. One catalog per option type, plus the [Cloth Index](cloths.md), which lists each physical cloth once (612 cloths). An option or cloth that is not listed here is not offered.
+
+- [Fabric Swatches: 10th Suit Fabrics](pa_10th-suit-fabric.md): 2 options, 3 products
+- [Fabric Swatches: 14 Oz Wool Fabric](pa_14-oz-wool-fabric.md): 6 options, 1 product
+- [Lining Swatches: Lining Fabric](pa_acetate-lining.md): 35 options, 212 products
+- [Color Swatches](pa_available-colors.md): 97 options, 23 products
+- [Fabric Swatches: Birdseye Wool Fabric](pa_birdseye-wool-fabric.md): 12 options, 1 product
+- [Cape Fabric Swatches](pa_cape-cloth-count-dooku.md): 13 options, 2 products
+- [Fabric Swatches: Chalk Stripe Wool](pa_chalk-stripe-wool-fabric.md): 9 options, 2 products
+- [Collar Trim Fabric Swatches](pa_collar-trim.md): 17 options, 11 products
+- [Fabric Swatches: Corduroy Fabric](pa_corduroy-fabric.md): 13 options, 2 products
+- [Fabric Swatches: Crepe Silk Fabric](pa_crepe-silk-fabric.md): 16 options, 4 products
+- [Fabric Swatches: Dupioni Silk Fabric](pa_dupioni-silk-fabric.md): 22 options, 7 products
+- [Fabric Swatches: Egyptian Cotton Fabric](pa_egyptian-cotton-fabric.md): 8 options, 5 products
+- [Face 1: Left Satin Silk Color Swatches](pa_face1-left-satin-silk-color.md): 21 options, 1 product
+- [Face 2: Right Satin Silk Color Swatches](pa_face2-right-satin-silk-col.md): 21 options, 1 product
+- [Fabric Swatches: Faux Suede Fabric](pa_faux-suede-fabric.md): 4 options, 1 product
+- [Fabric Swatches: Flannel Wool Fabric](pa_flannel-wool-fabric.md): 10 options, 17 products
+- [Fabric Swatches: FLGV Stripes Fabric](pa_flgv-stripes-fabric.md): 5 options, 1 product
+- [Fabric Swatches: Chino Cotton](pa_ga-chino-cotton-fabric.md): 18 options, 1 product
+- [Fabric Swatches: Gabardine Wool Fabric](pa_gabardine-wool-fabric.md): 11 options, 5 products
+- [Fabric Swatches: Gingham Cotton Fabric](pa_gingham-cotton-fabric.md): 9 options, 1 product
+- [Fabric Swatches: Glen Plaid Fabric](pa_glen-plaid-fabric.md): 6 options, 1 product
+- [Fabric Swatches: 8301 Herringbone Fabric](pa_herringbone-8301-fabric.md): 9 options, 2 products
+- [Fabric Swatches: High Twist Wool Fabric](pa_high-twist-wool-fabric.md): 13 options, 8 products
+- [Fabric Swatches: Houndstooth Wool Fabric](pa_houndstooth-wool-fabric.md): 3 options, 1 product
+- [Fabric Swatches: Iconic Wool Fabric](pa_iconic-wool-fabric.md): 13 options, 6 products
+- [Fabric Swatches: Jacket and Cape Fabric](pa_jacket-and-cape-fabric-vos.md): 10 options, 1 product
+- [Leather Swatches](pa_leather-lamb-cow.md): 3 options, 4 products
+- [Fabric Swatches: Linen Cotton Blend Fabric](pa_linen-cotton-blend-fabric.md): 11 options, 3 products
+- [Fabric Swatches: Linen Fabric](pa_linen-fabric.md): 18 options, 16 products
+- [Fabric Swatches: Melton Wool Fabric](pa_melton-wool-fabric.md): 15 options, 13 products
+- [Fabric Swatches: Merino Wool Fabric](pa_merino-wool-plain-fabric.md): 28 options, 5 products
+- [Fabric Swatches: Merino Wool Stripes](pa_merino-wool-stripes-fabric.md): 13 options, 3 products
+- [Fabric Swatches: Mohair Wool Fabric](pa_mohair-wool-fabric.md): 6 options, 10 products
+- [Fabric Swatches: Monks Wool Fabric](pa_monks-wool-fabric.md): 8 options, 1 product
+- [Fabric Swatches: Navy Stripes Fabric](pa_navy-stripes-fabric.md): 10 options, 2 products
+- [Fabric Swatches: Noil Silk Fabric](pa_noil-silk-fabric.md): 9 options, 1 product
+- [Fabric Swatches: Oxford Cotton Fabric](pa_oxford-cotton-fabric.md): 11 options, 3 products
+- [Fabric Swatches: Pants Fabric](pa_pants-fabric-drydon-vos.md): 10 options, 1 product
+- [Fabric Swatches: Pinwale Corduroy Fabric](pa_pinwale-corduroy-fabric.md): 6 options, 1 product
+- [Fabric Swatches: PTD Series Plain](pa_ptd-series-plain-fabric.md): 6 options, 6 products
+- [Fabric Swatches: PTD Stripe Series](pa_ptd-series-stripes-fabric.md): 4 options, 1 product
+- [Fabric Swatches: Raw Silk Fabric](pa_raw-silk-fabric.md): 14 options, 3 products
+- [Fabric Swatches: Sateen Wool Fabric](pa_sateen-wool-fabric.md): 10 options, 1 product
+- [Fabric Swatches: Satin Silk Fabric](pa_satin-silk-fabric.md): 20 options, 2 products
+- [Satin Silk Lining Swatches](pa_satin-silk-liner.md): 20 options, 2 products
+- [Satin Silk Color Swatches](pa_satin-silk-tie-colors.md): 27 options, 3 products
+- [Fabric Swatches: Serge Wool-fabric](pa_serge-wool-fabric.md): 4 options, 1 product
+- [Fabric Swatches: Sharkskin Wool Fabric](pa_sharkskin-wool-fabric.md): 8 options, 11 products
+- [Fabric Swatches: Silk And Wool Blend](pa_silk-wool-blend-fabric.md): 8 options, 2 products
+- [Lining Swatches: Sleeves Lining](pa_sleeves-lining.md): 10 options, 1 product
+- [Fabric Swatches: Slub Linen Fabric](pa_slub-linen-fabric.md): 18 options, 1 product
+- [Fabric Swatches: Super 130s Wool Fabric](pa_super-130s-wool-fabric.md): 20 options, 1 product
+- [Fabric Swatches: Herringbone Wool Fabric](pa_tc-series-herringbone-fabric.md): 7 options, 1 product
+- [Fabric Swatches: Tropical Wool Fabric](pa_tropical-wool-fabric.md): 14 options, 28 products
+- [Tunic Fabric Swatches](pa_tunic-cloth.md): 11 options, 1 product
+- [Tunic & Pants Fabric Swatches](pa_tunic-pants-count-dooku.md): 13 options, 1 product
+- [Fabric Swatches: Twill Cotton Chino](pa_twill-cotton-chino-fabric.md): 15 options, 6 products
+- [Fabric Swatches: Twill Cotton Fabric](pa_twill-cotton-fabric.md): 8 options, 4 products
+- [Fabric Swatches: Twill Cotton Heavy](pa_twill-cotton-heavy-fabric.md): 5 options, 1 product
+- [Fabric Swatches: vbc](pa_vbc-fabric.md): 7 options, 14 products
+- [Fabric Swatches: Velvet](pa_velvet-fabric.md): 11 options, 17 products
+- [Vest Fabric Swatches](pa_vest-cloth.md): 14 options, 2 products
+- [Fabric Swatches: Wool Cashmere Fabric](pa_wool-cashmere-fabric.md): 6 options, 8 products
+- [Fabric Swatches: Wool Tweed Fabric](pa_wool-tweed-fabric.md): 11 options, 1 product
+- [Fabric Swatches: Merino Wool Cashmere Chalk Stripes](pa_wool-wool-cash-stripe-fabric.md): 5 options, 2 products
+- [Fabric Swatches: Worsted Wool Plain Fabric](pa_worsted-wool-plain-fabric.md): 8 options, 4 products
+
+## Related
+
+- [Cloth Index](cloths.md)
+- [Products Index](../products/index.md)
+- [Baron Boutique](../company.md)

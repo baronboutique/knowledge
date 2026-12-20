@@ -14,9 +14,129 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/05/matrix-reloaded-neo-coat-motion.jpg"
+    alt: "Men's Neo matrix coat in motion, a client walking in daylight as the pleated skirt flares behind him, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/matrix-reloaded-neo-close.jpg"
+      alt: "Men's neo matrix black coat, sunglasses and mandarin collar on a client, a neo black coat close up, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/matrix-reloaded-neo-coat-iconic-stop-gesture.jpg"
+      alt: "Men's Matrix Reloaded inspired coat worn by a client raising one hand in the stop gesture, mandarin collar, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/matrix-reloaded-neo-coat-kick-action.jpg"
+      alt: "Men's neo matrix costume in action, a client kicking indoors while the long wool skirt swings out, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/matrix-reloaded-neo-coat-bullet-dodge-backward-lean.jpg"
+      alt: "Men's matrix neo outfit in a backward lean, a client bending low, the coat skirt on the floor, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/matrix-reloaded-neo-coat-night-beckoning-gesture.jpg"
+      alt: "Men's neo the matrix black coat at night, a client beckoning with one hand under street lights, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/matrix-reloaded-neo-coat.jpg"
+      alt: "Men's Matrix Reloaded Neo coat on a stand, single-breasted with covered buttons and a mandarin collar, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/matrix-reloaded-neo-coat-full-side-view.jpg"
+      alt: "Men's Neo cassock coat on a stand in profile, showing the below-ankle length and the flared skirt, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/matrix-reloaded-neo-coat-full-back-view.jpg"
+      alt: "Men's Neo coat on a stand from behind, princess seams running into a pleated, flared skirt, back view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/10/matrix-reloaded-try-on-test-coat-front_view.jpg"
+      alt: "Men's mint cotton test coat for the Neo coat, worn by a client to check buttons and collar, front view"
+      width: 600
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2021/10/matrix-reloaded-try-on-test-coat-back_view.jpg"
+      alt: "Men's cotton test coat for the Matrix Reloaded inspired coat, checking back length and skirt fullness, back view"
+      width: 600
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2021/10/matrix-reloaded-try-on-test-coat-side-views.jpg"
+      alt: "Men's mint cotton test coat in profile, checking how the cassock coat length and skirt hang, side view"
+      width: 600
+      height: 1000
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/matrix-reloaded-neo-coat-cosplayer_night-move.jpg"
+      alt: "Men's neo matrix outfit at night, a client standing wide as the black coat skirt swirls around him, front view"
+      width: 800
+      height: 513
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/matrix-reloaded-neo-coat-superhero-landing-pose.jpg"
+      alt: "Men's matrix neo costume in a crouching neo matrix pose at night, the coat skirt on the pavement, side view"
+      width: 640
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/matrix-reloaded-neo-coat-side-high-kick.jpg"
+      alt: "Men's neo cosplay in the Matrix Reloaded inspired coat, a high kick at night, the skirt lifting, side view"
+      width: 640
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/matrix-reloaded-neo-coat-cosplayer.jpg"
+      alt: "Men's Neo cosplay coat worn by a client at night outside an arena, black coat and sunglasses, front view"
+      width: 640
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/matrix-reloaded-neo-coat-cosplayer-night_move.jpg"
+      alt: "Men's neo outfit in a neo pose at night, the neo matrix long black coat swinging, front view"
+      width: 640
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2022/05/matrix-reloaded-coat-front-view.jpeg"
+      alt: "Men's winter weight Matrix Reloaded inspired coat worn by a client at home, buttoned to the collar, front view"
+      width: 632
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2022/05/matrix-reloaded-coat-back-view.jpeg"
+      alt: "Men's winter weight Neo coat from behind, worn by a client at home, princess seams and full skirt, back view"
+      width: 632
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/8305-3-Black.jpg"
+      alt: "Men's Matrix coat cloth in black monks wool, a matte, fine dotted weave that reads deep charcoal, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/8305-2-Dark-Grey.jpg"
+      alt: "Men's monks wool coat cloth in dark grey with a fine dotted texture, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/8305-1-Grey.jpg"
+      alt: "Men's monks wool coat cloth in light grey, a pale salt and pepper texture, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/8305-11-Dark-Navy.jpg"
+      alt: "Men's monks wool coat cloth in dark navy, a near black blue weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/8305-10-Navy.jpg"
+      alt: "Men's monks wool coat cloth in navy with a fine lighter dot, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/8305-9-Petrol-Blue.jpg"
+      alt: "Men's monks wool coat cloth in petrol blue, a bright blue weave with a fine dot, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/8305-7-Slate-Blue.jpg"
+      alt: "Men's monks wool coat cloth in slate blue, a muted blue gray with a soft violet cast, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/8305-4-Dark-Brown.jpg"
+      alt: "Men's monks wool coat cloth in dark brown, a warm brown weave with a fine dot, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_monks-wool-fabric:
+      ref: "../../../swatches/pa_monks-wool-fabric.md"
+      terms: ["8305-1-grey", "8305-10-navy", "8305-11-dark-navy", "8305-2-dark-grey", "8305-3-black", "8305-4-dark-brown", "8305-7-slate-blue", "8305-9-petrol-blue"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Matrix Reloaded Inspired Neo Coat in Black Wool, Custom Made

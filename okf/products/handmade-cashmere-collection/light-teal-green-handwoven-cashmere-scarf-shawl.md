@@ -14,10 +14,38 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/02/featherlight-felted-teal-cashmere-scarf-front-view.jpg"
+    alt: "Woman in a black T-shirt and jeans wearing a women's light teal cashmere scarf hanging loose, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/02/featherlight-felted-teal-cashmere-scarf-close-up.jpg"
+      alt: "Cashmere scarf close up texture of a women's light teal handwoven scarf, showing soft fine fibers in folds, detail view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/02/featherlight-felted-teal-cashmere-scarf-side-view.jpg"
+      alt: "Women's light teal cashmere scarf falling in long soft folds to the hip over black and denim, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/02/featherlight-felted-teal-cashmere-scarf-neck-wrap-view.jpg"
+      alt: "Close-up of a women's soft teal cashmere scarf wrapped high at the neck over a black top, detail view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/artisan-weaving-cashmere-handloom-kathmandu.jpg"
+      alt: "Weaver's wooden handloom in Kathmandu strung with fine cashmere warp threads for a women's teal scarf, close-up view"
+      width: 1200
+      height: 1200
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["light-teal"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Light Teal Green Handwoven Cashmere Scarf Shawl

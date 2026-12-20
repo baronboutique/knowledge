@@ -14,9 +14,72 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2023/10/4th-doctor-red-corduroy-jacket-front-view.jpg"
+    alt: "4th Doctor jacket in rust/oxblood corduroy for Tom Baker cosplay, full front view,"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2023/10/4th-doctor-red-corduroy-jacket-button-closed-view.jpg"
+      alt: "4th Doctor jacket in rust/oxblood corduroy for Tom Baker cosplay, full front view with buttons fastened."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2023/10/4th-doctor-red-corduroy-jacket-full-left-view.jpg"
+      alt: "4th Doctor jacket in rust/oxblood corduroy for Tom Baker cosplay, full-length left-side view to show grey suede elbow patch details, sleeve flap, football horn buttons, chest and hip box pleat pockets with suede piping details."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2023/10/4th-doctor-red-corduroy-jacket-full-right-view.jpg"
+      alt: "4th Doctor jacket in rust/oxblood corduroy for Tom Baker cosplay, full-length right-side view to show grey suede elbow patch details, back waist belt and kick pleat."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2023/10/4th-doctor-red-corduroy-jacket-full-back_view.jpg"
+      alt: "4th Doctor jacket in rust/oxblood corduroy for Tom Baker cosplay, full back view with elbow patches and seam details,"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2023/10/4th-doctor-red-corduroy-jacket-full-interior-view.jpg"
+      alt: "4th Doctor jacket in rust/oxblood corduroy for Tom Baker cosplay, full interior view to show blue lining, facing details and interior pockets."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2023/10/4th-doctor-red-corduroy-jacket-interior-side-view.jpg"
+      alt: "4th Doctor jacket in rust/oxblood corduroy for Tom Baker cosplay, full interior side view to show sleeve lining details and interior triangular pocket flap."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/tom-baker-corduroy-try-on-coat-front-view.jpg"
+      alt: "4th Doctor 12th Season Corduroy Coat's Try-On Test Coat full front view."
+      width: 574
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/tom-baker-corduroy-try-on-coat-front-view2.jpg"
+      alt: "4th Doctor 12th Season Corduroy Coat's Try-On Test Coat front casual view."
+      width: 574
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/tom-baker-corduroy-try-on-coat-side-view.jpg"
+      alt: "4th Doctor 12th Season Corduroy Coat's Try-On Test Coat full side view."
+      width: 574
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/tom-baker-corduroy-try-on-coat-side-stretch-view.jpg"
+      alt: "4th Doctor 12th Season Corduroy Coat's Try-On Test Coat side stretch view."
+      width: 574
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/tom-baker-corduroy-try-on-coat-back-view.jpg"
+      alt: "4th Doctor 12th Season Corduroy Coat's Try-On Test Coat full back view."
+      width: 574
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/tom-baker-corduroy-try-on-coat-back-stretch-view.jpg"
+      alt: "4th Doctor 12th Season Corduroy Coat's Try-On Test Coat full back stretch view."
+      width: 574
+      height: 1000
+  swatches:
+    pa_corduroy-fabric:
+      ref: "../../../swatches/pa_corduroy-fabric.md"
+      terms: ["4th-oxblood-corduroy-narrow-wale", "black-corduroy-narrow-wale", "black-corduroy-wide-wale", "brown-corduroy-narrow-wale", "green-corduroy-narrow-wale", "lilac-corduroy-narrow-wale", "mustard-corduroy-narrow-wale", "natural-corduroy-narrow-wale", "navy-corduroy-narrow-wale", "oxblood-corduroy-narrow-wale", "purple-corduroy-narrow-wale", "red-corduroy-narrow-wale", "tan-corduroy-narrow-wale"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # 4th Doctor Jacket Rust/Oxblood Corduroy Tom Baker Cosplay

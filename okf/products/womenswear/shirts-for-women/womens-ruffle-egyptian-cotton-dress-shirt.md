@@ -14,9 +14,57 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/01/womens-white-ruffle-collar-shirt.jpg"
+    alt: "Women's white ruffle collar shirt in Egyptian cotton, a ruffle neck down the hidden placket and ruffled cuffs, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/womens-white-ruffle-collar-shirt-back-view.jpg"
+      alt: "Women's white ruffled collar shirt from behind, the high ruffle collar, back darts and ruffle cuff shirt sleeves, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/white-3.jpg"
+      alt: "Women's white Egyptian cotton dress shirt cloth, a smooth bright white weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/black-4.jpg"
+      alt: "Women's black Egyptian cotton shirt cloth for a black ruffle collar shirt, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/pink-1.jpg"
+      alt: "Women's pale pink Egyptian cotton shirt cloth, a soft blush weave for a ruffle shirt, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/lavender.jpg"
+      alt: "Women's lavender Egyptian cotton shirt cloth, a very pale purple weave with fine texture, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-purple.jpg"
+      alt: "Women's light purple Egyptian cotton shirt cloth, a clear lilac weave for a frilly shirt, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/blue-3.jpg"
+      alt: "Women's blue Egyptian cotton shirt cloth, a mid blue weave for a ruffled dress shirt, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-blue-1.jpg"
+      alt: "Women's light blue Egyptian cotton shirt cloth, a pale icy blue weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/sky-blue.jpg"
+      alt: "Women's sky blue Egyptian cotton shirt cloth, a soft blue weave with fine texture, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_egyptian-cotton-fabric:
+      ref: "../../../swatches/pa_egyptian-cotton-fabric.md"
+      terms: ["black-egyptian-cotton", "blue-egyptian-cotton", "lavender-egyptian-cotton", "light-blue-egyptian-cotton", "light-purple-egyptian-cotton", "pink-egyptian-cotton", "sky-blue-egyptian-cotton", "white-egyptian-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's White Ruffle Collar Shirt in Egyptian Cotton

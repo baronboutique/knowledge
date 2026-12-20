@@ -14,10 +14,46 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-glen-plaid-cashmere-scarf-neck-style-refined.jpg"
+    alt: "Man in cream knit sweater wearing a tan and white glen plaid cashmere scarf draped elegantly around the neck, showcasing sophisticated tailoring and premium houndstooth pattern."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-glen-plaid-cashmere-scarf-profile-business-casual.jpg"
+      alt: "Profile view of a man wearing a tan and white plaid cashmere neck scarf, demonstrating polished business-casual styling with understated luxury and refined craftsmanship."
+      width: 832
+      height: 1248
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-glen-plaid-cashmere-scarf-grade-a-weave-detail.jpg"
+      alt: "Close-up detail shot showing the fine Grade A cashmere houndstooth weave of the men's scarf, highlighting premium fiber quality and meticulous textile craftsmanship."
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-tan-white-plaid-cashmere-scarf-suit-outdoor-bench.jpg"
+      alt: "A man in a dark grey suit and blue tie sits on an outdoor bench, wearing a light brown and white glen plaid cashmere scarf draped around his neck. A green plant is visible behind him to the left, and a window with white shutters is to the right."
+      width: 864
+      height: 1184
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/tibetan-plateau-cashmere-goats-cashmere-fiber-harvesting.jpg"
+      alt: "Shepherds tend to a large herd of white cashmere goats on a dusty road in the vast, mountainous landscape of the Tibetan Plateau. Snow-capped peaks rise in the background under a blue sky, illustrating the ethical sourcing of Grade A cashmere fibers for the men's glen plaid cashmere scarf."
+      width: 1184
+      height: 864
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-plaid-cashmere-scarf-versatility-collage.jpg"
+      alt: "A three-panel collage showcasing the versatility of a men's tan and white glen plaid cashmere scarf. The left panel, 'The Executive Layer,' shows a man in a grey suit and scarf walking confidently in an office setting. The middle panel, 'Casual Confidence,' depicts the same man smiling while wearing the scarf with a cream sweater at an outdoor cafe. The right panel, 'Travel Essential for Men,' features him wearing the scarf as a wrap on an airplane, looking out the window, with luggage visible in the overhead compartment"
+      width: 864
+      height: 1184
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-plaid-cashmere-scarf-texture-hand-detail.jpg"
+      alt: "A close-up overhead shot of a man's hand gently touching a folded tan and white glen plaid cashmere scarf on a dark, textured surface. The intricate houndstooth weave, soft texture, and fringed edge of the Grade A cashmere are clearly visible, emphasizing the scarf's quality construction and luxurious feel."
+      width: 1024
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/tan-white-glen-plaid-cashmere-scarf-care-washing.jpeg"
+      alt: "A tan and white glen plaid 100% cashmere scarf rolled in a bowl of water, demonstrating care or washing instructions, with soap and towels nearby."
+      width: 600
+      height: 826
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Glen Plaid Cashmere Scarf – Tan & White Houndstooth

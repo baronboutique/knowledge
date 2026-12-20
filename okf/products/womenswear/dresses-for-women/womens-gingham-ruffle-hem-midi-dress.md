@@ -14,9 +14,45 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/01/gingham-ruffle-hem-midi-dress-removable-belt.jpg"
+    alt: "Woman in a women's gingham ruffle hem midi dress with a scoop neck and tie belt, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/gingham-ruffle-hem-midi-dress-removable-belt-full-back-view.jpg"
+      alt: "Back of a women's gingham midi dress showing the deep V back, tie belt and flounce hem, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/midnight.jpg"
+      alt: "Close-up of Midnight navy and white gingham for a women's ruffle hem midi dress, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/true.jpg"
+      alt: "Close-up of True small navy gingham check for a women's cotton poplin midi dress, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/admiral.jpg"
+      alt: "Close-up of Admiral bright blue and white gingham for a women's gingham ruffle dress, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/emerald.jpg"
+      alt: "Close-up of Emerald green and white gingham for a women's ruffle hem midi dress, fabric close up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/scotch.jpg"
+      alt: "Close-up of Scotch yellow and white gingham for a women's cotton gingham midi dress, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_gingham-cotton-fabric:
+      ref: "../../../swatches/pa_gingham-cotton-fabric.md"
+      terms: ["admiral-gingham", "dear-sea-gingham", "emerald-gingham", "haze-gingham", "midnight-gingham", "scotch-gingham", "slate-gingham", "tiger-gingham", "true-gingham"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Gingham Ruffle Hem Midi Dress in Cotton Poplin

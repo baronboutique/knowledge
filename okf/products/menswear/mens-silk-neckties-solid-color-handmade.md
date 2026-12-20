@@ -14,9 +14,117 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/05/emerald-satin-silk-tie-col-395.jpg"
+    alt: "Mens handmade satin silk necktie in solid emerald color."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/pink-satin-silk-tie-col-19.jpg"
+      alt: "Mens handmade satin silk necktie in solid pastel pink color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/mustard-satin-silk-tie-col-142.jpg"
+      alt: "Mens handmade satin silk necktie in solid mustard color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/lilac-satin-silk-tie-col-29.jpg"
+      alt: "Mens handmade satin silk necktie in solid lilac color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cream-satin-silk-tie-col-136.jpg"
+      alt: "Mens handmade satin silk necktie in solid cream color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/brown-satin-silk-tie-col-126.jpg"
+      alt: "Mens handmade satin silk necktie in solid brown color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/blood-red-satin-silk-tie-col-242.jpg"
+      alt: "Mens handmade satin silk necktie in solid blood-red color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/silver-satin-silk-tie-col-33.jpg"
+      alt: "Mens handmade satin silk necktie in solid silver color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/purple-satin-silk-tie-col-31D.jpg"
+      alt: "Mens handmade satin silk necktie in solid purple color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/royal-purple-blue-satin-silk-tie-245.jpg"
+      alt: "Mens handmade satin silk necktie in solid royal purple color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/olive-satin-silk-tie-col-169.jpg"
+      alt: "Mens handmade satin silk necktie in solid olive color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/hot-pink-satin-silk-tie-col-22.jpg"
+      alt: "Mens handmade satin silk necktie in solid hot pink color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/green-satin-silk-tie-col-11D.jpg"
+      alt: "Mens handmade satin silk necktie in solid green color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/gold-satin-silk-tie-col-197.jpeg"
+      alt: "Mens handmade satin silk necktie in solid gold color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/black-satin-silk-tie.jpg"
+      alt: "Mens handmade satin silk necktie in solid black color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/silver-satin-silk-tie-col-35.jpg"
+      alt: "Mens handmade satin silk necktie in solid dark silver color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/red-satin-silk-tie-col-24.jpg"
+      alt: "Mens handmade satin silk necktie in solid red color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/off-white-satin-silk-tie.jpg"
+      alt: "Mens handmade satin silk necktie in solid off-white color."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/navy-satin-silk-tie-col-70D.jpg"
+      alt: "Mens handmade satin silk necktie in solid navy color."
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/mens-silk-neckties-packaging-image2.jpg"
+      alt: "Emerald green mens satin silk necktie handmade tissue wrapped in a paper box."
+      width: 600
+      height: 550
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/mens-silk-neckties-packaging-image1.jpg"
+      alt: "Emerald green mens satin silk necktie handmade being ready for shipment."
+      width: 600
+      height: 550
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/mens-silk-neckties-packaging-image3.jpg"
+      alt: "Emerald green mens satin silk necktie handmade folded neatly in a hard cover paper box."
+      width: 600
+      height: 550
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/mens-silk-neckties-packaging-image4.jpg"
+      alt: "Emerald green mens satin silk necktie handmade packed in a hard covered box ready for shipment with FedEx."
+      width: 600
+      height: 550
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/rolled-silk-necktie-storage-container.jpg"
+      alt: "Rolled silk necktie storage container that fits in the drawer or the closet."
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/silk-necktie-hanging-rack.jpg"
+      alt: "Solid silk necktie hanging rack that fits in the closet."
+      width: 600
+      height: 600
+  swatches:
+    pa_satin-silk-tie-colors:
+      ref: "../../swatches/pa_satin-silk-tie-colors.md"
+      terms: ["aqua-colno-91", "black", "blood-red-colno-242", "brown-col-no-126", "coral-colno-81", "cream-colno-136", "dark-silver-colno-35", "emerald-colno-395", "gold-colno-197", "green-colno-11d", "hot-pink-colno-22", "lavender-colno-43l", "lilac-colno-29", "magenta-colno-47d", "mustard-colno-142", "navy-colno-70d", "off-white", "olive-colno-169", "orange-colno-62", "pastel-pink-colno-19", "purple-colno-31d", "red", "royal-blue-colno-53", "royal-purple-colno-245", "silver-colno-33", "yellow-colno-5"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Mens Satin Silk Neckties Solid Color Handmade

@@ -14,9 +14,53 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/10/mens-twill-dress-shirts.jpg"
+    alt: "Men's light blue twill dress shirt with classic collar, chest pocket and two-button cuffs, worn with dark trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/mens-twill-dress-shirts-full-back-view.jpg"
+      alt: "Men's light blue twill dress shirt from behind, one-piece yoke and side pleats for room across the shoulders, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-blue-2.jpg"
+      alt: "Men's light blue twill dress shirt cloth, a pale sky blue twill, the color in our photos, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/navy-2.jpg"
+      alt: "Men's navy twill dress shirt cloth, a deep navy twill, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/gray-3.jpg"
+      alt: "Men's grey twill dress shirt cloth, a mid gray twill, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/black-5.jpg"
+      alt: "Men's black twill dress shirt cloth, a deep black twill, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/brown-1.jpg"
+      alt: "Men's brown twill dress shirt cloth, a dark chocolate twill, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/burgundy-2.jpg"
+      alt: "Men's burgundy twill dress shirt cloth, a deep wine twill, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/red-3.jpg"
+      alt: "Men's red twill dress shirt cloth, a strong red twill, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_twill-cotton-fabric:
+      ref: "../../../swatches/pa_twill-cotton-fabric.md"
+      terms: ["black-twill-cotton", "brown-twill-cotton", "burgundy-twill-cotton", "gray-twill-cotton", "light-blue-twill-cotton", "navy-twill-cotton", "red-twill-cotton", "royal-purple-twill-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Twill Dress Shirt in Light Blue Cotton Twill

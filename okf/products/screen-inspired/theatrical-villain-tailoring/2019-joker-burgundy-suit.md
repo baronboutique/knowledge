@@ -14,10 +14,57 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/07/2019-staircase-villain-burgundy-melton-wool-three-piece-suit.jpg"
+    alt: "Men's 2019 Joker inspired burgundy three-piece suit in Melton wool, two-button jacket and gold waistcoat, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2019-staircase-villain-burgundy-three-piece-suit-walking-pose.jpg"
+      alt: "Men's burgundy Joker suit with gold yellow five-button waistcoat, walking pose, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2019-staircase-villain-burgundy-three-piece-suit-action-pose.jpg"
+      alt: "Men's 2019 Joker inspired burgundy suit, contrast of the gold waistcoat in motion, three-quarter view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2019-staircase-villain-burgundy-suit-side-profile.jpg"
+      alt: "Men's burgundy Melton wool Joker suit, jacket and trouser line, side view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2019-staircase-villain-cotton-test-suit-fitting.jpg"
+      alt: "Client's cotton test suit for a men's 2019 Joker inspired burgundy suit, jacket checked at home, three-panel view"
+      width: 943
+      height: 850
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2019-staircase-villain-cotton-test-waistcoat-trousers.jpg"
+      alt: "Client's cotton test waistcoat and trousers for a men's 2019 Joker burgundy suit, three-panel fitting view"
+      width: 755
+      height: 750
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2019-staircase-villain-cotton-test-trousers.jpg"
+      alt: "Client's cotton test trousers for a men's Joker inspired three-piece suit, length and seat checked, three-panel view"
+      width: 878
+      height: 750
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/2019-staircase-villain-burgundy-three-piece-suit-customer-fit.jpg"
+      alt: "Client wearing his finished 2019 Joker inspired burgundy suit with gold waistcoat at home, full-length front view"
+      width: 403
+      height: 800
+  swatches:
+    pa_melton-wool-fabric:
+      ref: "../../../swatches/pa_melton-wool-fabric.md"
+      terms: ["black-melton-wool", "burgundy-red-melton-wool", "camel-melton-wool", "charcoal-melton-wool", "cobalt-melton-wool", "dark-grey-melton-wool", "gold-yellow-melton-wool", "grey-melton-wool", "light-brown-melton-wool", "light-grey-melton-wool", "navy-melton-wool", "purple-melton-wool", "13-teal", "turquoise-melton-wool"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "89-black", "9e-blue", "6d-brown", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "47-gold", "d0-green", "25-gray", "6b-maroon", "43-navy", "18-offwhite", "af-olive", "1a-orange", "ea-purple", "fa-red", "23-seablue", "ee-smokegray", "7a-tan", "b3-teal", "42-white"]
+    pa_vest-cloth:
+      ref: "../../../swatches/pa_vest-cloth.md"
+      terms: ["black-melton-wool-vest", "burgundy-red-melton-wool-vest", "camel-melton-wool-vest", "charcoal-melton-wool-vest", "gold-yellow-melton-wool-vest", "navy-melton-wool-vest", "purple-melton-wool-vest"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
-generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:52:07Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # 2019 Joker Inspired Burgundy Suit, Three-Piece with Gold Waistcoat

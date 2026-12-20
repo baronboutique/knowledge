@@ -14,9 +14,49 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2019/04/destination-wedding-suit.jpg"
+    alt: "Men's bespoke destination wedding suit with floor-length cape in black Fresco wool, full front view showing mandarin collar tunic six-button fastening and silk-lined cape"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2019/04/destination-wedding-suit-back-view.jpg"
+      alt: "Men's bespoke destination wedding cape suit in black Fresco wool, full back view showing floor-length cape with pleated back and satin silk lining"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2019/04/destination-wedding-suit-pants.jpg"
+      alt: "Men's bespoke destination wedding suit trousers in black Fresco wool, front view showing flat front cut and leg-lengthening silhouette"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2019/04/destination-wedding-suit-jacket-side-view.jpg"
+      alt: "Men's bespoke destination wedding tunic jacket in black Fresco wool, side view showing mandarin collar profile and hand-stitched shoulder construction"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2019/04/destination-wedding-suit-jacket-back-view.jpg"
+      alt: "Men's bespoke destination wedding tunic jacket in black Fresco wool, full back view showing clean silhouette and side vents"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2019/04/destination-wedding-suit-jacket.jpg"
+      alt: "Men's bespoke destination wedding tunic jacket in black Fresco wool, full front view showing mandarin collar six-button closure and hand-stitched construction"
+      width: 860
+      height: 1318
+  swatches:
+    pa_cape-cloth-count-dooku:
+      ref: "../../../swatches/pa_cape-cloth-count-dooku.md"
+      terms: ["beige-fresco-wool-cape-fabric", "black-fresco-wool-cape-fabric", "blue-fresco-wool-cape-fabric", "charcoal-fresco-wool-cape-fabric", "chocolate-brown-fresco-wool-cape-fabric", "dark-grey-fresco-wool-cape-fabric", "grey-fresco-wool-cape-fabric", "light-grey-fresco-wool-cape-fabric", "navy-blue-fresco-wool-cape-fabric", "purple-fresco-wool-cape-fabric", "red-fresco-wool-cape-fabric", "tan-fresco-wool-cape-fabric", "white-fresco-wool-cape-fabric"]
+    pa_satin-silk-liner:
+      ref: "../../../swatches/pa_satin-silk-liner.md"
+      terms: ["aqua-green-satin-silk-lining", "baby-blue-satin-silk-lining", "beige-satin-silk-lining", "black-satin-silk-lining", "blood-red-satin-silk-lining", "charcoal-satin-silk-lining", "chocolate-satin-silk-lining", "french-blue-satin-silk-lining", "green-satin-silk-lining", "hot-pink-satin-silk-lining", "navy-satin-silk-lining", "off-white-satin-silk-lining", "olive-green-satin-silk-lining", "orange-brick-satin-silk-lining", "orange-satin-silk-lining", "pink-satin-silk-lining", "red-satin-silk-lining", "royal-purple-satin-silk-lining", "sage-green-satin-silk-lining", "yellow-satin-silk-lining"]
+    pa_tunic-pants-count-dooku:
+      ref: "../../../swatches/pa_tunic-pants-count-dooku.md"
+      terms: ["beige-fresco-wool-tunic-pant", "black-fresco-wool-tunic-pant", "blue-fresco-wool-tunic-pant", "charcoal-fresco-wool-tunic-pant", "chocolate-brown-fresco-wool-tunic-pant", "dark-grey-fresco-wool-tunic-pant", "grey-fresco-wool-tunic-pant", "light-grey-fresco-wool-tunic-pant", "navy-blue-fresco-wool-tunic-pant", "purple-fresco-wool-tunic-pant", "red-fresco-wool-tunic-pant", "tan-fresco-wool-tunic-pant", "white-fresco-wool-tunic-pant"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Destination Wedding Suit with Cape, Custom Made in Fresco Wool

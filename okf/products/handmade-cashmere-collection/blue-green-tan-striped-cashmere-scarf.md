@@ -14,9 +14,49 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/himalayan-horizon-striped-cashmere-scarf-front-view.jpg"
+    alt: "A woman holds out the end of the Himalayan Horizon striped cashmere scarf, showing the deep green section and the fringed, hand-finished edge. Blue and green stripes are visible above."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/himalayan-horizon-striped-cashmere-scarf-blue-green-tan-detail.jpg"
+      alt: "A close-up of a woman wearing the Himalayan Horizon striped cashmere scarf wrapped around her neck and draped over a grey sweater, showing the blue, green, and tan horizontal stripe pattern."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/himalayan-horizon-lightweight-cashmere-scarf-texture.jpg"
+      alt: "A woman in a grey sweater wears the Himalayan Horizon striped cashmere scarf, featuring blue, green, and tan stripes, wrapped around her neck. She holds the scarf near her face."
+      width: 860
+      height: 1290
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/luxury-blue-green-striped-cashmere-scarf-on-woman.jpeg"
+      alt: "A woman in a light grey ribbed sweater is crouching against a grey background, wearing the Himalayan Horizon striped cashmere scarf draped over her shoulder. The scarf features horizontal stripes in blue and deep green."
+      width: 600
+      height: 867
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/himalayan-horizon-striped-cashmere-scarf-lifestyle.jpeg"
+      alt: "A woman sits on a wooden bench wearing a white shirt and the Himalayan Horizon striped cashmere scarf, draped over her shoulders. The scarf features horizontal stripes in blue and deep green."
+      width: 600
+      height: 848
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/himalayan-horizon-striped-cashmere-scarf-on-model.jpeg"
+      alt: "A woman in a grey sweater and jeans is crouching, wearing the Himalayan Horizon striped cashmere scarf draped over her shoulders. The scarf features horizontal stripes in blue, deep green, muted tan, and dark tones."
+      width: 600
+      height: 811
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/himalayan-horizon-striped-cashmere-scarf-yarn-raw-material.jpeg"
+      alt: "Extreme close-up of deep green cashmere yarn, highlighting the fine fiber texture used for the Himalayan Horizon striped scarf raw material."
+      width: 600
+      height: 887
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/himalayan-horizon-striped-cashmere-scarf-display.jpeg"
+      alt: "The Himalayan Horizon striped cashmere scarf, hand-finished in twill weave, is displayed rolled on a white cube next to a black handbag, showing the blue, green, and tan stripe pattern."
+      width: 600
+      height: 794
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/himalayan-horizon-striped-cashmere-scarf-wash-care.jpeg"
+      alt: "The Himalayan Horizon striped cashmere scarf is shown being hand-washed in a white bowl, illustrating cashmere care. The scarf's blue, green, and deep green striped sections are visible."
+      width: 600
+      height: 904
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Himalayan Horizon Striped Cashmere Scarf – Hand-Finished in Twill Weave

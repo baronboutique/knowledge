@@ -14,9 +14,47 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/03/james-bond-casino-royale-suit.jpg"
+    alt: "James Bond navy pinstripe 3-piece suit from Casino Royal final scene. Suit jacket full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/james-bond-casino-royale-suit-jacket-back-view.jpg"
+      alt: "James Bond navy pinstripe 3-piece suit from Casino Royal final scene. Suit jacket full back view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/james-bond-casino-royale-suit-jacket-side-view.jpg"
+      alt: "James Bond navy pinstripe 3-piece suit from Casino Royal final scene. Suit jacket full side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/james-bond-casino-royale-suit-vest-front-view.jpg"
+      alt: "James Bond navy pinstripe 3-piece suit from Casino Royal final scene. Suit vest full front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/james-bond-casino-royale-suit-vest-back-view.jpg"
+      alt: "James Bond navy pinstripe 3-piece suit from Casino Royal final scene. Suit vest full back view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/james-bond-casino-royale-suit-pant-zipper-view.jpg"
+      alt: "James Bond navy pinstripe 3-piece suit from Casino Royal final scene. Suit pants front closure view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/james-bond-casino-royale-suit-pant-front-view.jpg"
+      alt: "James Bond navy pinstripe 3-piece suit from Casino Royal final scene. Suit pants full front view."
+      width: 860
+      height: 1318
+  swatches:
+    pa_merino-wool-plain-fabric:
+      ref: "../../swatches/pa_merino-wool-plain-fabric.md"
+      terms: ["120-510-002-navy-chalk-stripe-bold-normal", "120-515-001-light-grey-pin-stripe-medium", "120-515-002-medium-grey-pin-stripe-medium", "120-515-003-dark-grey-pin-stripe-medium", "120-515-004-light-navy-pin-stripe-medium", "120-515-005-dark-navy-pin-stripe-medium-jpg", "120-515-006-black-pin-stripe-medium", "120-515-007-ivory-pinstripe-medium", "120-535-006-navy-blue-stripe-bold-medium", "120-540-002-navy-red_double-chalk-stripe-medium", "120-540-003-grey-brown_double-chalk-stripe-medium"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # James Bond Casino Royale Final Scene Inspired 3 Piece Suit

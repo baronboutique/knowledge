@@ -14,9 +14,52 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2022/02/11th-doctor-cosplay-matt-smith-green-coat-front-view.jpg"
+    alt: "11the Doctor green coat for Matt Smith cosplay, a full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/11th-doctor-cosplay-matt-smith-green-coat-sleeve-view.jpg"
+      alt: "11the Doctor green coat for Matt Smith cosplay, a full sleeve view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/11th-doctor-cosplay-matt-smith-green-coat-side-view.jpg"
+      alt: "11the Doctor green coat for Matt Smith cosplay, a full side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/11th-doctor-cosplay-matt-smith-green-coat-full-back-view.jpg"
+      alt: "11the Doctor green coat for Matt Smith cosplay, a full back view."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/11th-doctor-cosplay-matt-smith-green-try-on-coat.jpg"
+      alt: "11th Doctor Who Matt Smith cosplay green try-on test coat full front view."
+      width: 1000
+      height: 1268
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/11th-doctor-cosplay-matt-smith-green-try-on-coat-full-back-view.jpg"
+      alt: "11th Doctor Who Matt Smith cosplay green try-on test coat full back view."
+      width: 1000
+      height: 1268
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/11th-doctor-cosplay-matt-smith-green-try-on-coat-side-view.jpg"
+      alt: "11th Doctor Who Matt Smith cosplay green try-on test coat full side view."
+      width: 1000
+      height: 1268
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/11th-doctor-cosplay-matt-smith-green-try-on-coat-unbuttoned.jpg"
+      alt: "11th Doctor Who Matt Smith cosplay green try-on test coat full front view unbuttoned."
+      width: 1000
+      height: 1268
+  swatches:
+    pa_twill-cotton-chino-fabric:
+      ref: "../../swatches/pa_twill-cotton-chino-fabric.md"
+      terms: ["black-chino-twill-cotton", "blue-chino-twill-cotton", "brown-chino-twill-cotton", "burgundy-chino-twill-cotton", "green-chino-twill-cotton", "grey-chino-twill-cotton", "khaki-chino-twill-cotton", "light-grey-chino-twill-cotton", "navy-chino-twill-cotton", "olive-green-chino-twill-cotton", "purple-chino-twill-cotton", "red-chino-twill-cotton", "sky-blue-chino-twill-cotton", "tan-chino-twill-cotton"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Eleventh Doctor Inspired Green Frock Coat

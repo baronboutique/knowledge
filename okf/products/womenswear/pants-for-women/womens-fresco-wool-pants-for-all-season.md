@@ -14,9 +14,80 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-mid-rise-tapered-leg-dress-pants.jpg"
+    alt: "Woman in women's gray tapered dress pants of fresco wool, mid rise and ankle length, gray sweater, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-mid-rise-tapered-leg-dress-pants-full-back-view.jpg"
+      alt: "Back view of women's gray fresco wool dress pants, a suit pants back with button-through welt pockets"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Light-Gray.jpg"
+      alt: "Close-up of light gray fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-3-Gray.jpg"
+      alt: "Close-up of gray fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-4-Dark-Gray.jpg"
+      alt: "Close-up of dark gray fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-5-Charcoal.jpg"
+      alt: "Close-up of charcoal fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-8-Black.jpg"
+      alt: "Close-up of black fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-7-Navy.jpg"
+      alt: "Close-up of navy fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-6B-Blue.jpg"
+      alt: "Close-up of blue fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/grey-black-stripes.jpg"
+      alt: "Close-up of black with gray stripes fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/black-self-stripes.jpg"
+      alt: "Close-up of black with self stripes fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/W1004-Tan.jpg"
+      alt: "Close-up of tan fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/beige.jpg"
+      alt: "Close-up of beige fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/WD-12A-Brown.jpg"
+      alt: "Close-up of brown fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Red.jpg"
+      alt: "Close-up of red fresco wool for women's tapered dress pants"
+      width: 400
+      height: 400
+  swatches:
+    pa_high-twist-wool-fabric:
+      ref: "../../../swatches/pa_high-twist-wool-fabric.md"
+      terms: ["180100-3-gray", "180100-4-dark-gray", "180100-5-charcoal", "180100-6b-blue", "180100-7-navy", "180100-8-black", "beige-fresco-wool", "black-with-grey-stripes", "black-with-self-stripes", "wd-12a-brown", "light-gray", "red", "w1004-tan"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Tapered Dress Pants in Fresco Wool, Ankle Length

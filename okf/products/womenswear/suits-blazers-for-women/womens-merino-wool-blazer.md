@@ -14,10 +14,49 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/09/the-sculpted-wool-blazer-for-women.jpg"
+    alt: "Woman in a women's navy merino wool blazer with peak lapels and a single button at the waist, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/the-sculpted-wool-blazer-for-women-full-back-view.jpg"
+      alt: "Back of a women's fitted merino wool blazer with no vent and a clean line over the hips, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/the-sculpted-wool-blazer-for-women-full-side-view.jpg"
+      alt: "Women's tailored wool blazer in navy merino showing the feminine silhouette and darted waist, side profile view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/8300-8-Navy.jpg"
+      alt: "Close-up of navy merino wool cloth used for the women's merino wool blazer in the photos, fabric view"
+      width: 364
+      height: 356
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/8300-7-Charcoal.jpg"
+      alt: "Close-up of charcoal merino wool cloth for a women's tailored wool blazer in a darker shade, fabric view"
+      width: 372
+      height: 372
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/8300-11-Cobalt.jpg"
+      alt: "Close-up of cobalt blue merino wool cloth for a women's cobalt blue blazer with peak lapels, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/8300-19-Chocolate-Brown.jpg"
+      alt: "Close-up of chocolate brown merino wool cloth for a women's brown wool blazer worn with denim, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_merino-wool-plain-fabric:
+      ref: "../../../swatches/pa_merino-wool-plain-fabric.md"
+      terms: ["8300-1-tan", "8300-11-cobalt", "8300-12-crimson-blue", "8300-13-blue", "8300-19-chocolate-brown", "8300-2-olive", "8300-20-blue-teal", "8300-4-light-gray", "8300-5-gray", "8300-6-dark-gray", "8300-7-charcoal", "8300-8-navy", "8300-9-black", "8302-1-charcoal-pinstripe", "8302-2-navy-pinstripe", "8302-3-black-pinstripe", "8309-1-light-brown-narrow-pinstripe"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Merino Wool Blazer, Fitted With Peak Lapels

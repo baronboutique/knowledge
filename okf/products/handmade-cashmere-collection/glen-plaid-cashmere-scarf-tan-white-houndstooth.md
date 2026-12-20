@@ -14,9 +14,53 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/tan-white-glen-plaid-cashmere-scarf-sitting-lifestyle.jpg"
+    alt: "A woman sitting outside, wearing a tan and white glen plaid 100% cashmere scarf draped over a white sweater and brown pants."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/tan-white-glen-plaid-cashmere-scarf-styling.jpg"
+      alt: "A woman standing and adjusting a tan and white glen plaid 100% cashmere scarf styled around her neck."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/tan-white-glen-plaid-cashmere-scarf-close-up.jpg"
+      alt: "Close-up of a woman wearing a tan and white glen plaid 100% cashmere scarf wrapped around her neck."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/tan-white-glen-plaid-cashmere-scarf-detail-texture.jpg"
+      alt: "Close-up detail of the tan and white glen plaid 100% cashmere scarf showing the weave, ultra-soft texture, and fringe over a cable knit sweater."
+      width: 860
+      height: 1290
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/tan-white-glen-plaid-cashmere-scarf-styled-wrap-sitting.jpeg"
+      alt: "A woman sitting on a bench, wearing a tan and white glen plaid 100% cashmere scarf styled as a wrap over a white shirt and jeans."
+      width: 600
+      height: 844
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/tan-white-glen-plaid-cashmere-scarf-styled_wrap-travel-ready.jpeg"
+      alt: "Woman smiling indoors, wearing a tan and white Glen plaid cashmere scarf styled as a wrap, gently holding a suitcase handle, evoking a sense of warmth and travel readiness."
+      width: 600
+      height: 794
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/tan-white-glen-plaid-cashmere-scarf-styled-coat-outdoor.jpeg"
+      alt: "A woman walking outdoors, wearing a tan and white glen plaid 100% cashmere scarf draped over a light brown coat."
+      width: 600
+      height: 902
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/tan-white-cashmere-scarf-material-yarn.jpeg"
+      alt: "A hand holds a strand of tan yarn from a large skein, representing the 100% cashmere material used for the scarf."
+      width: 600
+      height: 398
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/tan-white-glen-plaid-cashmere-scarf-studio-product-display.jpeg"
+      alt: "A tan and white glen plaid 100% cashmere scarf draped over a white cube next to a black handbag, shown in a product still life."
+      width: 600
+      height: 813
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/tan-white-glen-plaid-cashmere-scarf-care-washing.jpeg"
+      alt: "A tan and white glen plaid 100% cashmere scarf rolled in a bowl of water, demonstrating care or washing instructions, with soap and towels nearby."
+      width: 600
+      height: 826
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Glen Plaid Cashmere Scarf – Tan & White Houndstooth Weave

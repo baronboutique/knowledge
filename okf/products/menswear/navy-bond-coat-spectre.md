@@ -14,9 +14,38 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/03/james-bond-coat-navy-blue-spectre.jpg"
+    alt: "James Bond coat in navy blue from Spectre, a full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/james-bond-coat-navy-blue-spectre-full-side-view.jpg"
+      alt: "James Bond coat in navy blue from Spectre, a full side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/james-bond-coat-navy-blue-spectre-full-sleeve-view.jpg"
+      alt: "James Bond coat in navy blue from Spectre, a full sleeve view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/james-bond-coat-navy-blue-spectre-full-back-view.jpg"
+      alt: "James Bond coat in navy blue from Spectre, a full back view."
+      width: 860
+      height: 1318
+  swatches:
+    pa_flannel-wool-fabric:
+      ref: "../../swatches/pa_flannel-wool-fabric.md"
+      terms: ["tc65001-camel", "tc650017-burgundy", "tc650018-red", "tc65002-grey", "tc650029-chocolate-brown", "tc65003-dark-grey", "tc65004-charcoal", "tc650041-light-grey", "tc65005-blue", "tc65006-black"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
+    pa_collar-trim:
+      ref: "../../swatches/pa_collar-trim.md"
+      terms: ["black-corduroy-collar-fabric", "black-velvet-for-collar", "blue-velvet-collar-fabric", "brown-corduroy-collar-fabric", "brown-velvet-for-collar", "green-velvet-collar-fabric", "lavender-velvet-for-collar", "light-green-velvet-collar-fabric", "maroon-velvet-collar-fabric", "navy-corduroy-collar-fabric", "navy-velvet-collar-fabric", "oxblood-corduroy-collar-fabric", "red-velvet-collar-fabric", "main-fabric-collar", "tan-corduroy-collar-fabric"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # James Bond Navy Blue Coat Spectre

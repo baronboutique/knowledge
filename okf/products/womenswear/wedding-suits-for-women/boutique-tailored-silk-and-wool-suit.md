@@ -14,9 +14,44 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/11/womens-tailored-suit.jpg"
+    alt: "Woman in a women's gray wool and silk suit with a high three-button jacket and tapered trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/11/womens-tailored-suit-full-back-view.jpg"
+      alt: "Back of a women's wool and silk suit showing the center vent, top-stitched center back seam and trousers, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/11/LP-601023-Grey.jpg"
+      alt: "Close-up of the gray wool and silk cloth used for the women's suit in the photos, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/11/LP-601030-Charcoal.jpg"
+      alt: "Close-up of charcoal wool and silk blend cloth for a women's charcoal suit with a subtle sheen, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/11/LP-536052-Petrol-Blue.jpg"
+      alt: "Close-up of petrol blue wool and silk blend cloth for a women's tailored suit for weddings, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/11/LP-601033-Black.jpg"
+      alt: "Close-up of black wool and silk blend cloth for a women's black silk suit for formal evenings, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_silk-wool-blend-fabric:
+      ref: "../../../swatches/pa_silk-wool-blend-fabric.md"
+      terms: ["lp-536049-light-grey", "lp-536052-petrol-blue", "lp-601023-grey", "lp-601024-dark-grey", "lp-601029-dark-khaki", "lp-601030-charcoal", "lp-601033-black", "lp-601036-navy"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Wool and Silk Blend Suit, Three-Button Jacket

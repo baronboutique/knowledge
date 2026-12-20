@@ -14,9 +14,44 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-fresco-wool-suit.jpg"
+    alt: "Woman in a women's gray fresco wool suit with a single-button jacket and tapered trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-fresco-wool-suit-jacket-view.jpg"
+      alt: "Close view of a women's gray fresco suit jacket with slim notch lapels and piped hip pockets, jacket view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-3-Gray.jpg"
+      alt: "Close-up of gray fresco wool suit fabric showing the open weave texture for a women's suit, fabric close up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-5-Charcoal.jpg"
+      alt: "Close-up of charcoal fresco wool fabric texture with its open weave, for a women's fresco suit, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-7-Navy.jpg"
+      alt: "Close-up of navy wool fresco cloth for a women's fresco wool suit and blazer, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-8-Black.jpg"
+      alt: "Close-up of black fresco wool suit fabric for a women's black fresco suit, fabric close up view"
+      width: 400
+      height: 400
+  swatches:
+    pa_high-twist-wool-fabric:
+      ref: "../../../swatches/pa_high-twist-wool-fabric.md"
+      terms: ["180100-3-gray", "180100-4-dark-gray", "180100-5-charcoal", "180100-6b-blue", "180100-7-navy", "180100-8-black", "beige-fresco-wool", "black-with-grey-stripes", "black-with-self-stripes", "wd-12a-brown", "light-gray", "red", "w1004-tan"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Fresco Performance Suit, Wool Blend, Single Button

@@ -14,9 +14,77 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/09/crowley-good-omens-season-02-black-blazer-front.jpg"
+    alt: "Front view of Crowley's black blazer from Good Omens Season 2, showing a sleek lapel design and button detailing."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/crowley-good-omens-season-02-black-blazer-back-view.jpg"
+      alt: "Back view of Crowley's black blazer from Good Omens Season 2, featuring a tailored fit and smooth fabric."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/crowley-good-omens-season-02-black-blazer-under-collar-felt-view.jpg"
+      alt: "Close-up of the under-collar red felt detail on Crowley's black blazer from Good Omens Season 2, highlighting the craftsmanship."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/crowley-good-omens-season-02-black-blazer-vertical-view.jpg"
+      alt: "Vertical view of the red felt detail on Crowley's black blazer from Good Omens Season 2, highlighting the craftsmanship."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/crowley-good-omens-season-02-black-blazer-unfasten-view.jpg"
+      alt: "Un-buttoned front view of Crowley's black blazer from Good Omens Season 2, showing 100% accuracy of this replica."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/crowley-good-omens-season-02-black-blazer-side-view.jpg"
+      alt: "Side view of Crowley's black blazer from Good Omens Season 2, showing sleeve drape and the collar details."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/crowley-good-omens-season-02-test-blazer-front-view.jpg"
+      alt: "This front view of the Good Omens Season 02 Crowley black blazer test fitting on a customer, showcasing the double-breasted design and sharp lapels."
+      width: 615
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/crowley-good-omens-season-02-test-blazer-back-view.jpg"
+      alt: "This is a back view of the Good Omens Season 02 Crowley black blazer test fitting on a customer. It displays tailored details with a structured shoulder design."
+      width: 615
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/crowley-good-omens-season-02-test-blazer-right-view.jpg"
+      alt: "This right view of the Good Omens Season 02 Crowley black blazer test fitting on a customer, showcasing the drape and position of the sleeve."
+      width: 615
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/crowley-good-omens-season-02-test-blazer-left-view.jpg"
+      alt: "This left view of the Good Omens Season 02 Crowley black blazer test fitting on a customer, showcasing the collar and the contrast under the collar felt."
+      width: 615
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/crowley-good-omens-season-02-test-blazer-front-view-unbuttoned.jpg"
+      alt: "This un-buttoned front view of the Good Omens Season 02 Crowley black blazer test fitting on a customer, showcasing the drape and double-breasted design of the blazer."
+      width: 615
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/crowley-good-omens-season-02-test-blazer-back-view-wings.jpg"
+      alt: "Back view of the Good Omens Season 02 Crowley black blazer test jacket on a customer with large black wings attached, showing how the jacket accommodates wing slits for cosplay."
+      width: 615
+      height: 1000
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/wing-slot-position-top.jpg"
+      alt: "Calculating the top shoulder seam wing slot slit for accuracy and comfort. It is 1.5\" long slot slit and it is 1.5\" away from the neck."
+      width: 887
+      height: 577
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/wing-slot-position-bottom.jpg"
+      alt: "Calculating the back wing slot slit position for accuracy and comfort. It is 1.5\" long slot slit 2\" away from the jacket side seam right beneath the armhole."
+      width: 848
+      height: 552
+  swatches:
+    pa_sateen-wool-fabric:
+      ref: "../../swatches/pa_sateen-wool-fabric.md"
+      terms: ["sateen-wool-black", "sateen-wool-blue", "sateen-wool-brown", "sateen-wool-burgundy", "sateen-wool-charcoal", "sateen-wool-green", "sateen-wool-grey", "sateen-wool-steel-blue", "sateen-wool-stone", "sateen-wool-yellow"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Good Omens Season 02 Crowley Black Blazer

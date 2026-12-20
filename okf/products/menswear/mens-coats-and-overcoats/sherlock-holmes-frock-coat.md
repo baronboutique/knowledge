@@ -14,9 +14,48 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/02/sherlock-holmes-coat-2009-film.jpg"
+    alt: "Men's black wide-wale corduroy Sherlock Holmes coat with wide peak lapels, knee length, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/sherlock-holmes-coat-2009-film-full-side-view.jpg"
+      alt: "Men's black corduroy Sherlock Holmes coat inspired by the 2009 film, frock skirt to the knee, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/sherlock-holmes-coat-2009-film-full-back-view.jpg"
+      alt: "Men's black corduroy frock coat inspired by Sherlock Holmes, frock skirt with center vent, back view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/sherlock-holmes-frock-coat-test-coat-front-view.jpg"
+      alt: "Client's cotton test coat for a men's Sherlock Holmes frock coat, peak lapels and three buttons at home, front view"
+      width: 400
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/sherlock-holmes-frock-coat-test-coat-side-left-view.jpg"
+      alt: "Client's cotton test coat for a men's Sherlock Holmes coat, sleeve and body length checked at home, side view"
+      width: 400
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/sherlock-holmes-frock-coat-test-coat-side-right-view.jpg"
+      alt: "Client's cotton test coat for a men's corduroy frock coat, frock skirt hanging from the waist button, side view"
+      width: 400
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/sherlock-holmes-frock-coat-test-coat-back-view.jpg"
+      alt: "Client's cotton test coat for a men's Sherlock Holmes frock coat, waist buttons and skirt pleats, back view"
+      width: 400
+      height: 800
+  swatches:
+    pa_corduroy-fabric:
+      ref: "../../../swatches/pa_corduroy-fabric.md"
+      terms: ["4th-oxblood-corduroy-narrow-wale", "black-corduroy-narrow-wale", "black-corduroy-wide-wale", "brown-corduroy-narrow-wale", "green-corduroy-narrow-wale", "lilac-corduroy-narrow-wale", "mustard-corduroy-narrow-wale", "natural-corduroy-narrow-wale", "navy-corduroy-narrow-wale", "oxblood-corduroy-narrow-wale", "purple-corduroy-narrow-wale", "red-corduroy-narrow-wale", "tan-corduroy-narrow-wale"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
-generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:51:52Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Sherlock Holmes Coat, 2009 Film Inspired Black Corduroy Frock Coat

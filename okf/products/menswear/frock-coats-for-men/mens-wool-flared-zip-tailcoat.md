@@ -14,9 +14,52 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/09/mens-wool-flared-zip-tailcoat-side-view.jpg"
+    alt: "Side view of a men's black wool tailcoat with a high collar and asymmetrical gold zipper, showing the flared back."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/mens-wool-flared-tailcoat-full-back.jpg"
+      alt: "Full back view of the men's black wool tailcoat, showcasing the dramatic flare and cut of the tails."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/mens-wool-flared-zip-tailcoat-front-view.jpg"
+      alt: "Front view of a men's modern black wool tailcoat featuring a stand-up collar and a full-length asymmetrical gold zipper."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/mens-flared-wool-tailcoat-rear-angle.jpg"
+      alt: "Three-quarter back view of the men's black wool tailcoat, showing the drape and movement of the flared tails."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/mens-asymmetrical-zip-tailcoat-angled.jpg"
+      alt: "Angled side profile of the men's black wool tailcoat, emphasizing the cut of the front panels and the flared back."
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/mens-zip-tailcoat-neck-close-up.jpg"
+      alt: "close-up of the high stand-up collar and gleaming gold asymmetrical zipper on the men's wool tailcoat."
+      width: 859
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/mens-wool-flared-zip-tailcoat-interior-lining-view.jpg"
+      alt: "Men's black wool zip-up tailcoat opened to reveal the vibrant purple inner lining."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/mens-wool-zip-tailcoat-flared-skirt-view.jpg"
+      alt: "Back view of a men's black wool flared tailcoat, highlighting the fitted waist and long, flowing tails."
+      width: 860
+      height: 1318
+  swatches:
+    pa_birdseye-wool-fabric:
+      ref: "../../../swatches/pa_birdseye-wool-fabric.md"
+      terms: ["navy-blue-birdseye-wool-fabric", "slate-blue-birdseye-wool-fabric", "light-tan-birdseye-wool-fabric", "oxford-blue-birdseye-wool-fabric", "teal-blue-birdseye-wool-fabric", "grey-birdseye-wool-fabric", "dark-grey-birdseye-wool-fabric", "charcoal-birdseye-wool-fabric", "dark-brown-birdseye-wool-fabric", "black-birdseye-wool-fabric", "faint-blue-birdseye-wool-fabric", "marine-blue-birdseye-wool-fabric"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Wool Flared Zip Tailcoat

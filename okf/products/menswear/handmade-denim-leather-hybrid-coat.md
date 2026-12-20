@@ -14,9 +14,48 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/08/mens-denim-leather-hybrid-coat-full-front-view.jpg"
+    alt: "A mannequin displaying men's handmade light blue denim hybrid coat in a 3/4 length with hand-distressed leather sleeves, lapels, and the collar; a full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/mens-denim-leather-hybrid-coat-profile-view.jpg"
+      alt: "A mannequin displaying men's handmade light blue denim hybrid coat in a 3/4 length with hand-distressed leather sleeves, lapels, and the collar; profile view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/mens-denim-leather-hybrid-coat-full-side-view.jpg"
+      alt: "A mannequin displaying men's handmade light blue denim hybrid coat in a 3/4 length with hand-distressed leather sleeves, lapels, and the collar; a full left view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/mens-denim-leather-hybrid-coat-full-back-view.jpg"
+      alt: "A mannequin displaying men's handmade light blue denim hybrid coat in a 3/4 length with hand-distressed leather sleeves, lapels, and the collar; a full back view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/mens-denim-leather-hybrid-coat-full-right-view.jpg"
+      alt: "A mannequin displaying men's handmade light blue denim hybrid coat in a 3/4 length with hand-distressed leather sleeves, lapels, and the collar; a full right-side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/mens-denim-leather-hybrid-coat-interior-back-view.jpg"
+      alt: "A mannequin displaying men's handmade light blue denim hybrid coat in a 3/4 length with hand-distressed leather sleeves, lapels, and the collar; a full interior back view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/mens-denim-leather-hybrid-coat-interior-front-view.jpg"
+      alt: "A mannequin displaying men's handmade light blue denim hybrid coat in a 3/4 length with hand-distressed leather sleeves, lapels, and the collar; a full interior front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/mens-denim-leather-hybrid-coat-interior-profile-view.jpg"
+      alt: "A mannequin displaying men's handmade light blue denim hybrid coat in a 3/4 length with hand-distressed leather sleeves, lapels, and the collar; a full interior profile view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/mens-denim-leather-hybrid-coat-interior-side-view.jpg"
+      alt: "A mannequin displaying men's handmade light blue denim hybrid coat in a 3/4 length with hand-distressed leather sleeves, lapels, and the collar; a full interior side view."
+      width: 860
+      height: 1318
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # 3/4 Length Denim-Leather Hybrid Coat

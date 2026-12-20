@@ -14,9 +14,48 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/09/merino-wool-dress-pants.jpg"
+    alt: "Men's merino wool dress pants in dark gray chalk stripe, gray shirt and tie, black shoes, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/merino-wool-dress-pants-full-back-view.jpg"
+      alt: "Men's dark gray chalk stripe merino wool trousers from behind, buttoned back pockets and straight stripes, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/LSR1-9503-3-dark-grey-chalk-stripes.jpg"
+      alt: "Men's dark gray chalk stripe merino wool trousers cloth with a soft light stripe, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/LSR1-9503-2-grey-chalk-stripes.jpg"
+      alt: "Men's gray chalk stripe merino wool dress pants cloth, a mid gray with soft stripes, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/LSR1-9503-1-light-grey-chalk-stripes.jpg"
+      alt: "Men's light gray chalk stripe merino wool trousers cloth with a pale gray ground, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/LSR1-9503-4-navy-chalk-stripes.jpg"
+      alt: "Men's navy chalk stripe merino wool dress pants cloth with soft light stripes, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/LSR1-9503-5-black-chalk-stripes.jpg"
+      alt: "Men's black chalk stripe merino wool trousers cloth with soft gray stripes, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_wool-wool-cash-stripe-fabric:
+      ref: "../../swatches/pa_wool-wool-cash-stripe-fabric.md"
+      terms: ["af-lsr1-9503-5-black-chalk-st", "1f-lsr1-9503-3-dark-grey-chal", "ee-lsr1-9503-2-grey-chalk-str", "50-lsr1-9503-1-light-grey-cha", "19-lsr1-9503-4-navy-chalk-str"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Chalk Stripe Merino Wool Dress Pants

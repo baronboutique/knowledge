@@ -14,10 +14,40 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/07/dupioni-silk-blazer-custom-made.jpg"
+    alt: "Men's blazer in 100% pink dupioni silk on a black mannequin stand, displaying the full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/07/dupioni-silk-blazer-custom-made-interior-view.jpg"
+      alt: "Men's blazer in 100% pink dupioni silk on a black mannequin stand, displaying the interior blue lining color and pockets."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/07/dupioni-silk-blazer-custom-made-right-view.jpg"
+      alt: "Men's blazer in 100% pink dupioni silk on a black mannequin stand, displaying the full right view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/07/dupioni-silk-blazer-custom-made-back-view.jpg"
+      alt: "Men's blazer in 100% pink dupioni silk on a black mannequin stand, displaying the full back view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/07/dupioni-silk-blazer-custom-made-left-view.jpg"
+      alt: "Men's blazer in 100% pink dupioni silk on a black mannequin stand, displaying the full left view."
+      width: 860
+      height: 1318
+  swatches:
+    pa_dupioni-silk-fabric:
+      ref: "../../../swatches/pa_dupioni-silk-fabric.md"
+      terms: ["aqua-dupioni-silk", "black-dupioni-silk", "blood-red-dupioni-silk", "blue-dupioni-silk", "chocolate-dupioni-silk", "cream-dupioni-silk", "cream-turquoise-dupioni-silk", "crimson-pink-dupioni-silk", "english-khaki-dupioni-silk", "green-dupioni-silk", "light-blue-dupioni-silk", "lime-green-dupioni-silk", "orange-dupioni-silk", "purple-dupioni-silk", "red-dupioni-silk", "royal-gold-dupioni-silk", "royal-pink-dupioni-silk", "sea-green-dupioni-silk", "silver-dupioni-silk", "turquoise-dupioni-silk", "white-dupioni-silk", "yellow-dupioni-silk"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Mens Silk Blazer Dupioni Silk

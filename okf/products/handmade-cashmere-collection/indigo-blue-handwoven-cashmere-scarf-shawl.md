@@ -14,10 +14,50 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/08/indigo-blue-cashmere-scarf-stylish-women.jpg"
+    alt: "Woman wearing a women's indigo blue cashmere scarf in a soft high neck loop over a cream top, front view"
+    width: 879
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/indigo-blue-cashmere-scarf-full-body-women.jpg"
+      alt: "Women's indigo blue cashmere shawl opened wide over both arms as a full body shawl, front view"
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/indigo-blue-cashmere-scarf-classic-wrap-women.jpg"
+      alt: "Women's indigo cashmere scarf wrapped across one shoulder and around the neck, ends at the side, three-quarter view"
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/indigo-blue-cashmere-scarf-shawl-wrap-women.jpg"
+      alt: "Women's indigo blue cashmere stole over one shoulder, long end falling to the hip over cream trousers, side view"
+      width: 879
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/11/handwoven-indigo-blue-cashmere-shawl.jpg"
+      alt: "Woman on a balcony at dusk wearing a women's indigo blue handwoven cashmere shawl, front view"
+      width: 992
+      height: 992
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/aquamarine-blue-cashmere-scarf-handloom-weave-texture-detail.jpg"
+      alt: "Close-up of the open 200/2 handloom weave of our women's indigo cashmere shawl, shown in aquamarine, detail view"
+      width: 1672
+      height: 941
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/tibetan-plateau-cashmere-goats-cashmere-fiber-harvesting.jpg"
+      alt: "Herders with cashmere goats on the Tibetan Plateau, source of the fiber in our women's indigo shawl, wide view"
+      width: 1184
+      height: 864
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/artisan-weaving-cashmere-handloom-kathmandu.jpg"
+      alt: "Weaver's wooden handloom in Kathmandu strung with fine cashmere warp threads for a women's indigo shawl, close-up view"
+      width: 1200
+      height: 1200
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["indigo-blue-colno-70dd"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Indigo Blue Handwoven Cashmere Scarf Shawl

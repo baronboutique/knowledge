@@ -14,9 +14,56 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/11/mens-wool-dress-vest.jpg"
+    alt: "Men's wool waistcoat in dark gray Super 160s worsted, five buttons, chest welt and waist pockets, with tie, front view"
+    width: 860
+    height: 1310
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/11/mens-wool-dress-vest-full-back-view.jpg"
+      alt: "Men's suit vest back view, satin back panel with a belt and buckle adjuster at the waist, vest back view"
+      width: 810
+      height: 1310
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-124-Dark-Grey.jpg"
+      alt: "Men's dark gray Super 160s worsted waistcoat cloth, a deep smooth gray close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-122-Medium-Grey.jpg"
+      alt: "Men's medium gray worsted wool waistcoat cloth, a classic mid gray close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-121-Light-Grey.jpg"
+      alt: "Men's light gray Super 160s wool waistcoat cloth, a pale summer gray close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-126-Steel-Grey.jpg"
+      alt: "Men's steel gray worsted wool waistcoat cloth, a cool taupe gray close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-127-Navy-Blue.jpg"
+      alt: "Men's navy blue Super 160s worsted waistcoat cloth, a classic navy close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-125-Midnight-Blue.jpg"
+      alt: "Men's midnight blue wool waistcoat cloth, a blue so dark it reads near black, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-128-Black.jpg"
+      alt: "Men's black Super 160s worsted waistcoat cloth, a deep formal black close up, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_vbc-fabric:
+      ref: "../../../swatches/pa_vbc-fabric.md"
+      terms: ["32-vbc-128", "3b-vbc-124", "4b-vbc-121", "d2-vbc-122", "4c-vbc-125", "a2-vbc-127", "d5-vbc-126"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Wool Waistcoat in Super 160s Worsted

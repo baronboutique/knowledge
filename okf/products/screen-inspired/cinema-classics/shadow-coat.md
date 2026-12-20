@@ -14,9 +14,79 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/03/alec-baldwin-the-shadow-coat-costume-with-scarf.jpg"
+    alt: "100% screen accurate shadow coat costume replica from the 1994 film The Shadow starring Alec Baldwin. The costume with the red scarf."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/alec-baldwin-the-shadow-coat-costume.jpg"
+      alt: "100% screen accurate shadow coat costume replica from the 1994 film The Shadow starring Alec Baldwin. The costume full front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/alec-baldwin-the-shadow-coat-costume-cape-fastening-view.jpg"
+      alt: "100% screen accurate shadow coat costume replica from the 1994 film The Shadow starring Alec Baldwin. The cape fastening view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/alec-baldwin-the-shadow-coat-costume-cape-full-back-view.jpg"
+      alt: "100% screen accurate shadow coat costume replica from the 1994 film The Shadow starring Alec Baldwin. A full-length cape back view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/alec-baldwin-the-shadow-coat-costume-cape-full-front-view.jpg"
+      alt: "100% screen accurate shadow coat costume replica from the 1994 film The Shadow starring Alec Baldwin. A full-length cape front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/alec-baldwin-the-shadow-coat-costume-cape-full-interior-view.jpg"
+      alt: "100% screen accurate shadow coat costume replica from the 1994 film The Shadow starring Alec Baldwin. A full-length cape interior view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/alec-baldwin-the-shadow-coat-costume-coat-full-front-view.jpg"
+      alt: "100% screen accurate shadow coat costume replica from the 1994 film The Shadow starring Alec Baldwin. A full-length coat front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/alec-baldwin-the-shadow-coat-chest-pocket-view.jpg"
+      alt: "100% screen accurate shadow coat costume replica from the 1994 film The Shadow starring Alec Baldwin. Chest welt pocket view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/alec-baldwin-the-shadow-coat-costume-coat-full-interior-view.jpg"
+      alt: "100% screen accurate shadow coat costume replica from the 1994 film The Shadow starring Alec Baldwin. A full-length coat interior view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/alec-baldwin-the-shadow-coat-sleeve-buttons-view.jpg"
+      alt: "100% screen accurate shadow coat costume replica from the 1994 film The Shadow, starring Alec Baldwin. Sleeve buttons view."
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/happy-customer-shadow-coat-costume-front-view.jpg"
+      alt: "A happy customer in the shadow coat costume with the cape flared, front view."
+      width: 600
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/happy-customer-shadow-coat-costume-long-coat-view.jpg"
+      alt: "A happy customer in the shadow coat costume without the cape, long coat with the red scarf front view."
+      width: 600
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/happy-customer-shadow-coat-costume-back-view.jpg"
+      alt: "A happy customer in the shadow coat costume with the cape, back view."
+      width: 600
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/happy-customer-shadow-coat-costume-long-coat-side-view.jpg"
+      alt: "A happy customer in the shadow coat costume without the cape, long coat with the red scarf side view."
+      width: 600
+      height: 1000
+  swatches:
+    pa_gabardine-wool-fabric:
+      ref: "../../../swatches/pa_gabardine-wool-fabric.md"
+      terms: ["black-gabardine-wool", "burgundy-gabardine-wool", "dark-brown-gabardine-wool", "dark-grey-gabardine-wool", "grey-gabardine-wool", "khaki-gabardine-wool", "navy-blue-gabardine-wool", "olive-gabardine-wool", "purple-gabardine-wool", "red-gabardine-wool", "stone-gabardine-wool"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
+    pa_satin-silk-fabric:
+      ref: "../../../swatches/pa_satin-silk-fabric.md"
+      terms: ["aqua-green-satin-silk", "baby-blue-satin-silk", "beige-satin-silk", "black-satin-silk", "blood-red-satin-silk", "charcoal-satin-silk", "chocolate-satin-silk", "french-blue-satin-silk", "green-satin-silk", "hot-pink-satin-silk", "navy-satin-silk", "off-white-satin-silk", "olive-green-satin-silk", "orange-brick-satin-silk", "orange-satin-silk", "pink-satin-silk", "red-satin-silk", "royal-purple-satin-silk", "sage-green-satin-silk", "yellow-satin-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Shadow Coat Costume from Alec Baldwin's "The Shadow"

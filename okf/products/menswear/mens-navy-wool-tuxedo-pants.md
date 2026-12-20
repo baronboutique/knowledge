@@ -14,9 +14,84 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/09/mens-navy-dress-pants.jpg"
+    alt: "Men's navy dress pants with a single pleat and buckle side adjusters, white shirt and black shoes, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/mens-navy-dress-pants-full-back-view.jpg"
+      alt: "Men's dark navy tailored trousers from behind, buttoned back pockets and side adjusters at the waist, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-9-Navy.jpg"
+      alt: "Men's navy tropical wool dress pants cloth, the deep navy in our photos, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-23-Oxford-Blue.jpg"
+      alt: "Men's oxford blue tropical wool dress pants cloth, a muted mid blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-11-Blue.jpg"
+      alt: "Men's blue tropical wool dress pants cloth, a brighter deep blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-7-Black.jpg"
+      alt: "Men's black tropical wool dress pants cloth, a deep formal black, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-5-Charcoal-Grey.jpg"
+      alt: "Men's charcoal grey tropical wool dress pants cloth, a gray that is nearly black, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-6-Dark-Gray.jpg"
+      alt: "Men's dark grey tropical wool dress pants cloth, a deep slate, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-13-Gray.jpg"
+      alt: "Men's grey tropical wool dress pants cloth, a classic gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-3-Medium-Grey.jpg"
+      alt: "Men's medium grey tropical wool dress pants cloth, a plain mid gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-1-Light-Grey.jpg"
+      alt: "Men's light grey tropical wool dress pants cloth, a pale summer gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-12-Melange.jpg"
+      alt: "Men's melange tropical wool dress pants cloth, a heathered gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-21-Brown.jpg"
+      alt: "Men's brown tropical wool dress pants cloth, a rich dark brown, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79901-10-Tan.jpg"
+      alt: "Men's tan tropical wool dress pants cloth, a warm sandy tan, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/beige-tropical-wool_WB1017.jpg"
+      alt: "Men's beige tropical wool dress pants cloth, a soft pale beige, swatch close view"
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-22-White.jpg"
+      alt: "Men's white tropical wool dress pants cloth, a clean summer white, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_tropical-wool-fabric:
+      ref: "../../swatches/pa_tropical-wool-fabric.md"
+      terms: ["beige-tropical-wool", "79000-7-black", "79000-11-blue", "79000-21-brown", "79000-5-charcoal-grey", "79000-6-dark-grey", "79000-13-gray", "79000-1-light-grey", "79000-3-medium-grey", "79000-12-melange", "79000-9-navy", "79000-23-oxford-blue", "79901-10-tan", "79000-22-white"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Navy Dress Pants in Super 140s Tropical Wool

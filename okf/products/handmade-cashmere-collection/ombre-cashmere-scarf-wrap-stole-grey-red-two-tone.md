@@ -14,9 +14,53 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/ombre-cashmere-scarf-wrap-stole-grey-red-two-tone-model.jpg"
+    alt: "Full photo of woman wearing red and grey ombre cashmere scarf wrap stole outside with an ancient wooden frame on backdrop."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/ombre-cashmere-scarf-wrap-stole-red-grey-closeup-drape.jpg"
+      alt: "Detail of the ultra-soft red and grey ombre cashmere scarf wrap stole on a sweater."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/ombre-cashmere-scarf-wrap-stole-red-grey-texture-detail.jpg"
+      alt: "Close view highlighting the texture and ombre color gradient of the cashmere scarf wrap stole."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/ombre-cashmere-scarf-wrap-stole-red-grey-sweater-outdoor.jpg"
+      alt: "Woman styles red and grey ombre cashmere scarf wrap stole with sweater outdoors."
+      width: 860
+      height: 1290
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/ombre-cashmere-scarf-wrap-stole-red-grey-silver-dress.jpeg"
+      alt: "Elegant woman wears red and grey ombre cashmere scarf wrap stole with silver dress."
+      width: 600
+      height: 729
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/ombre-cashmere-scarf-wrap-stole-red-grey-casual-jeans.jpeg"
+      alt: "Woman wears red and grey ombre cashmere scarf wrap stole casually with jeans and tank top."
+      width: 600
+      height: 681
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/ombre-cashmere-scarf-wrap-stole-full-width-back-view.jpeg"
+      alt: "Back view showing full size and red to grey ombre pattern of the cashmere scarf wrap stole."
+      width: 600
+      height: 724
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/grey-cashmere-yarn-raw-material.jpeg"
+      alt: "Close up of soft grey cashmere yarn, the material for the ombre scarf wrap."
+      width: 600
+      height: 708
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/ombre-cashmere-scarf-wrap-stole-red-grey-luxury-handbag.jpg"
+      alt: "Luxury red and grey ombre cashmere scarf wrap stole draped over a black handbag."
+      width: 600
+      height: 601
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/ombre-cashmere-scarf-wrap-stole-washing-care.jpeg"
+      alt: "Red and grey ombre cashmere scarf wrap stole shown being washed in a bowl."
+      width: 600
+      height: 718
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Ombre Cashmere Scarf Wrap Stole

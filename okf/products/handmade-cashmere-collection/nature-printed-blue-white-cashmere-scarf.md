@@ -14,9 +14,41 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/nature-printed-cashmere-scarf-blue.jpg"
+    alt: "Woman draped in a blue and white cashmere scarf with antique landscape print, standing in front of a carved wooden doorway in Nepal."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/nature-printed-blue-cashmere-scarf-wrap.jpg"
+      alt: "Woman wrapped in a blue and white cashmere scarf with antique landscape print, standing in front of a carved wooden doorway in Nepal."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/nature-printed-blue-cashmere-scarf-drape-flow.jpg"
+      alt: "Woman gracefully draping a flowing blue and white cashmere scarf with antique landscape print, standing against a historic brick wall in Nepal."
+      width: 860
+      height: 1290
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-wearing-indigo-printed-cashmere-scarf-garden-scene.jpeg"
+      alt: "Woman wearing deep indigo blue and white cashmere scarf with vintage nature print, inspired by 18th-century garden scenes"
+      width: 708
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/nature-printed-cashmere-scarf-yarn-detail.jpeg"
+      alt: "Close-up of the Nature-Printed Blue & White Cashmere Scarf’s yarn texture, showcasing the fine 200/2 yarn count, micron diameter, and smooth, soft weave."
+      width: 958
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/printed-blue-white-cashmere-scarf-sizing-and-finishing.jpeg"
+      alt: "Red houndstooth cashmere scarf folded to show its full 80\"x80\" rectangular size, live edge finish, and versatility as a scarf, wrap, or stole."
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/printed-blue-white-cashmere-scarf-wash-care-instructions.jpeg"
+      alt: "Still life of a printed blue-white cashmere scarf being gently hand-washed in cold water with mild detergent, shown alongside lavender sachets, cedar chips, and drying towels for care and storage guidance."
+      width: 800
+      height: 800
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Nature-Printed Blue & White Cashmere Scarf

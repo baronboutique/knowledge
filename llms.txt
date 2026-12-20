@@ -20,6 +20,8 @@ Links below point to plain markdown wherever a markdown version exists, and to t
 - [llms-full.txt](https://baronboutique.com/llms-full.txt): complete structured knowledge base — products with specifications and prices, FAQs, services, and policies
 - [OKF Knowledge Bundle](https://baronboutique.com/okf/index.md): full machine-readable knowledge graph in Open Knowledge Format — company, products, categories, services, guides, policies, and hand-authored workshop concepts and playbooks, with relative links between every file
 - [Knowledge Repository (GitHub)](https://github.com/baronboutique/knowledge): the complete OKF bundle mirrored and version-controlled on GitHub, synced automatically from this site
+- [Swatch Catalogs](https://baronboutique.com/okf/swatches/index.md): full-size swatch photos for every fabric, lining and other option offered on Baron Boutique products, 66 catalogs
+- [Cloth Index](https://baronboutique.com/okf/swatches/cloths.md): every physical cloth offered on a published product, listed once with every way it is offered; a cloth not listed is not available
 
 ## Construction and Craft
 

@@ -14,9 +14,63 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-linen-frock-coat-summer-wedding-tailored-dress-coat-front-view.jpg"
+    alt: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat Full Front View."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-linen-frock-coat-summer-wedding-tailored-dress-coat-side-view.jpg"
+      alt: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat Full Side View."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-linen-frock-coat-summer-wedding-tailored-dress-coat-interior-view.jpg"
+      alt: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat Interior View."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-linen-frock-coat-summer-wedding-tailored-dress-coat-lining-view.jpg"
+      alt: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat Lining View."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-linen-frock-coat-summer-wedding-tailored-dress-coat-pocket-view.jpg"
+      alt: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat Pocket View."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-linen-frock-coat-summer-wedding-tailored-dress-coat-back-view.jpg"
+      alt: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat Full Back View."
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/faux-flap-pocket.jpg"
+      alt: "Men's linen frock coat, horizontal exterior pocket with faux flap."
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/buttons-front.jpg"
+      alt: "Men's linen frock coat 6 front show buttons."
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/interior-breast-pockets.jpg"
+      alt: "Men's linen frock coat interior breast pockets."
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/off-centered-vent.jpg"
+      alt: "Men's linen frock coat off-centered vent."
+      width: 600
+      height: 600
+  swatches:
+    pa_linen-fabric:
+      ref: "../../../swatches/pa_linen-fabric.md"
+      terms: ["black-linen", "blue-linen", "brown-linen", "burgundy-linen", "charcoal-linen", "cornflower-linen", "dark-blue-linen", "grey-linen", "herringbone-natural-linen", "khaki-linen", "lavender-linen", "light-blue-linen", "natural-linen", "off-white-linen", "pink-linen", "soft-tan-linen", "turquoise-linen", "white-linen"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
+    pa_collar-trim:
+      ref: "../../../swatches/pa_collar-trim.md"
+      terms: ["black-corduroy-collar-fabric", "black-leather-for-collar", "black-velvet-for-collar", "blue-velvet-collar-fabric", "brown-corduroy-collar-fabric", "brown-leather-for-collar", "brown-velvet-for-collar", "green-velvet-collar-fabric", "light-green-velvet-collar-fabric", "maroon-velvet-collar-fabric", "navy-corduroy-collar-fabric", "navy-velvet-collar-fabric", "oxblood-corduroy-collar-fabric", "red-velvet-collar-fabric", "main-fabric-collar", "tan-corduroy-collar-fabric"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Linen Frock Coat Summer Wedding Tailored Dress Coat

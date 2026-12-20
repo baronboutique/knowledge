@@ -14,10 +14,42 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/08/yellow-cashmere-scarf-stylish-body-wrap-women.jpg"
+    alt: "Woman in a black vest and trousers swinging a women's yellow cashmere scarf open around her body, front view"
+    width: 879
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/yellow-cashmere-scarf-classic-neck-drape-women.jpg"
+      alt: "Women's yellow cashmere scarf draped around the neck, both long ends falling to the knee, front view"
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/yellow-cashmere-scarf-infinity-neck-loop-women.jpg"
+      alt: "Women's yellow cashmere neck scarf in a soft high loop over a black buttoned vest, close-up view"
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/yellow-cashmere-scarf-elegant-body-drape-women.jpg"
+      alt: "Women's yellow cashmere shawl draped over one shoulder, fringed end falling over a black vest, front view"
+      width: 879
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/aquamarine-blue-cashmere-scarf-handloom-weave-texture-detail.jpg"
+      alt: "Close-up of the open 200/2 handloom weave of our women's yellow cashmere scarf, shown in aquamarine, detail view"
+      width: 1672
+      height: 941
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/artisan-weaving-cashmere-handloom-kathmandu.jpg"
+      alt: "Weaver's wooden handloom in Kathmandu strung with fine cashmere warp threads for a women's yellow scarf, close-up view"
+      width: 1200
+      height: 1200
+  swatches:
+    pa_available-colors:
+      ref: "../../../swatches/pa_available-colors.md"
+      terms: ["yellow-colno-5"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Handwoven Yellow Cashmere Scarf Shawl

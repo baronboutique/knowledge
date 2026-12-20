@@ -14,10 +14,45 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-skirt-suit.jpg"
+    alt: "Woman in a women's pinstripe skirt suit with a three-button peak lapel jacket and a knee-length pencil skirt, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-skirt-suit-full-back-view.jpg"
+      alt: "Back of a women's pinstripe skirt suit with a ventless jacket and a slit pencil skirt, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/FLGV-5-3-Gray-With-Medium-Chalk-Stripes.jpg"
+      alt: "Close-up of gray pinstripe wool for a women's gray pinstripe skirt suit, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/FLGV-5-4-Charcoal-With-Medium-Chalk-Stripes.jpg"
+      alt: "Close-up of charcoal pinstripe wool cloth for a women's wool skirt suit, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/FLGV-5-5-Navy-With-Medium-Chalk-Stripes.jpg"
+      alt: "Close-up of navy pinstripe wool for the women's navy pinstripe skirt suit in the photos, fabric close up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/FLGV-9-7-Black-With-Orange-Dotted-Stripes.jpg"
+      alt: "Close-up of black wool with a dotted orange stripe for a women's black pinstripe skirt suit, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_flgv-stripes-fabric:
+      ref: "../../../swatches/pa_flgv-stripes-fabric.md"
+      terms: ["flgv-5-3", "flgv-5-4", "flgv-5-5", "flgv-5-6", "flgv-9-7"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Custom Skirt Suit in Pinstripe Wool

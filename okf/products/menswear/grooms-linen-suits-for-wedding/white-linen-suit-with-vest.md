@@ -14,10 +14,44 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-suit-with-vest.jpg"
+    alt: "Men's white linen three-piece suit with vest, full front view, canvas front construction and notch lapel detail"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-suit-with-vest-jacket-full-view.jpg"
+      alt: "Men's white linen suit jacket full front view, single-breasted two-button, handpick stitching on notch lapel"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-suit-with-vest-jacket-full-side-view.jpg"
+      alt: "Men's white linen suit jacket full side view, two side vents and hand-stitched sleeve buttons visible"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-suit-with-vest-jacket-full-back-view.jpg"
+      alt: "Men's white linen suit jacket full back view, two side vents and clean linen drape, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-vest.jpg"
+      alt: "Men's white linen waistcoat with five buttons and piped waist pockets, over a striped shirt and chambray tie, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-vest-full-back-view.jpg"
+      alt: "Men's white linen waistcoat back view, white satin back with a strap and buckle at the waist, waistcoat back view"
+      width: 860
+      height: 1318
+  swatches:
+    pa_linen-fabric:
+      ref: "../../../swatches/pa_linen-fabric.md"
+      terms: ["black-linen", "blue-linen", "brown-linen", "burgundy-linen", "charcoal-linen", "cornflower-linen", "dark-blue-linen", "grey-linen", "herringbone-natural-linen", "khaki-linen", "lavender-linen", "light-blue-linen", "natural-linen", "off-white-linen", "pink-linen", "soft-tan-linen", "turquoise-linen", "white-linen"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # White Linen Suit With Vest, Custom Made Three-Piece in 18 Colors

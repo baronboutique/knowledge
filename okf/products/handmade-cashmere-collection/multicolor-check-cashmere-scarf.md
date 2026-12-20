@@ -14,9 +14,45 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/multicolor-plaid-cashmere-scarf-kathmandu-twilight.jpg"
+    alt: "Model wearing the Kathmandu Twilight Check Cashmere Stole draped evenly on both sides over a cream sweater, showcasing the rich jewel-tone checkered pattern."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/kathmandu-twilight-check-cashmere-stole-draped.jpg"
+      alt: "Side angle of the Kathmandu Twilight Check Cashmere Stole, highlighting its soft drape and vibrant checkered pattern in deep teal, maroon, and navy hues."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/multicolor-plaid-cashmere-scarf-kathmandu-twilight-close-up.jpg"
+      alt: "Model styling the Kathmandu Twilight Check Cashmere Stole wrapped around the neck close-up view, emphasizing vivid color blending."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/kathmandu-twilight-check-cashmere-stole.jpg"
+      alt: "Model styling the Kathmandu Twilight Check Cashmere Stole wrapped around the neck, emphasizing warmth, versatility, and vivid color blending."
+      width: 860
+      height: 1290
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-wearing-multicolor-plaid-cashmere-scarf-kathmandu-alleys.jpeg"
+      alt: "Evening Stroll in Kathmandu Alleys: Woman Wearing Luxurious Multicolor Check Cashmere Scarf in Golden Hour Light."
+      width: 600
+      height: 900
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/multicolor-plaid-cashmere-scarf-yarn-detail.jpeg"
+      alt: "Close-up of the Multicolor Check Cashmere Scarf’s yarn texture, showcasing the fine 28/1 yarn count and soft weave."
+      width: 600
+      height: 856
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/multicolor-plaid-cashmere-scarf-sizing-and-finishing.jpeg"
+      alt: "Multicolor Check Cashmere Scarves: Rolled and Draped Product Photography on White Plinth."
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/multicolor-plaid-cashmere-scarf-wash-care-instructions.jpeg"
+      alt: "Multicolor Check Cashmere Scarf’ gently soaking in cold water with mild detergent, cedar chips, and lavender, presented in a cozy spa-inspired flat-lay."
+      width: 800
+      height: 800
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Multicolor Check Cashmere Scarf

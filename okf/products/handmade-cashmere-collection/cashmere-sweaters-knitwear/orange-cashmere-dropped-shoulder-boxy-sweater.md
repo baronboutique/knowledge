@@ -14,10 +14,54 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/05/ember-glow-cashmere-dropped-shoulder-boxy-sweater-orange-three-quarter-view.jpg"
+    alt: "Woman in a women's orange cashmere boxy sweater with navy tipping at the neck and hem, three-quarter view"
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/ember-glow-cashmere-dropped-shoulder-boxy-sweater-orange-profile-view.jpg"
+      alt: "Woman in profile in a women's orange cashmere sweater showing the dropped shoulder and relaxed drape, side view"
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/ember-glow-cashmere-dropped-shoulder-boxy-sweater-orange-sleeve-cuff-detail.jpg"
+      alt: "Close-up of the ribbed sleeve cuff of a women's orange cashmere sweater with navy tipping, detail view"
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/ember-glow-cashmere-dropped-shoulder-boxy-sweater-orange-front-view.jpg"
+      alt: "Woman in a women's orange cashmere dropped shoulder sweater, waist length with ribbed hem, front view"
+      width: 860
+      height: 1290
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/ember-glow-orange-cashmere-sweater-woman-walking-street-style.jpeg"
+      alt: "Woman walking past a white wall in a women's orange cashmere sweater with dropped shoulders and navy tipping, side view"
+      width: 680
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/ember-glow-orange-cashmere-sweater-woman-holding-mug-cozy-moment.jpeg"
+      alt: "Woman by a window holding a mug in a women's orange cashmere sweater with ribbed cuffs, close side view"
+      width: 955
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/ember-glow-cashmere-dropped-shoulder-boxy-sweater-orange-product-features.jpeg"
+      alt: "Women's orange cashmere boxy sweater laid flat beside glasses, a book and a mug, showing round neck, top view"
+      width: 840
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/orange-cashmere-yarn-raw-material-details.jpeg"
+      alt: "Cone of orange cashmere yarn used to knit the women's boxy sweater, fiber and yarn texture close-up view"
+      width: 659
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/ember-glow-cashmere-dropped-shoulder-boxy-sweater-navy-tipping-details.jpeg"
+      alt: "Close-up of the ribbed cuff edge of a women's orange cashmere sweater with fine navy tipping, detail view"
+      width: 682
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/ember-glow-cashmere-dropped-shoulder-boxy-sweater-orange-washing-care.jpeg"
+      alt: "Women's orange cashmere sweater being hand washed in a basin of cool water with mild detergent, top view"
+      width: 1024
+      height: 678
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Orange Cashmere Dropped Shoulder Sweater

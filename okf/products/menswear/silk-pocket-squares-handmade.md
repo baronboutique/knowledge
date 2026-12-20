@@ -14,9 +14,121 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-purple-col-31D.jpg"
+    alt: "Custom silk pocket squares handmade in solid purple color satin silk."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-red-col-24.jpg"
+      alt: "Custom silk pocket squares handmade in solid red color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-black.jpg"
+      alt: "Custom silk pocket squares handmade in solid black color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-royal-blue-col-53.jpg"
+      alt: "Custom silk pocket squares handmade in solid royal blue color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-pink-col-19.jpg"
+      alt: "Custom silk pocket squares handmade in solid pink color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-olive-col-169.jpg"
+      alt: "Custom silk pocket squares handmade in solid olive color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-off-white.jpg"
+      alt: "Custom silk pocket squares handmade in solid off-white color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-navy-col-70DD.jpg"
+      alt: "Custom silk pocket squares handmade in solid navy color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-mustard-col-142.jpg"
+      alt: "Custom silk pocket squares handmade in solid mustard color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-magenta-col-47D.jpg"
+      alt: "Custom silk pocket squares handmade in solid magenta color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-lilac-col-29.jpg"
+      alt: "Custom silk pocket squares handmade in solid lilac color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-green-col-11D.jpg"
+      alt: "Custom silk pocket squares handmade in solid green color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-emerald-col-395.jpg"
+      alt: "Custom silk pocket squares handmade in solid emerald color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-cream-col-136.jpg"
+      alt: "Custom silk pocket squares handmade in solid cream color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-coral-col-81.jpg"
+      alt: "Custom silk pocket squares handmade in solid coral color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-brown-col-126.jpg"
+      alt: "Custom silk pocket squares handmade in solid brown color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-blood-red-col-242.jpg"
+      alt: "Custom silk pocket squares handmade in solid red color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-aqua-col-91.jpg"
+      alt: "Custom silk pocket squares handmade in solid aqua color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-yellow-col-5.jpg"
+      alt: "Custom silk pocket squares handmade in solid yellow color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-silver-col-34.jpg"
+      alt: "Custom silk pocket squares handmade in solid silver color satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/satin-silk-pocket-square-royal-purple-col-245.jpg"
+      alt: "Custom silk pocket squares handmade in solid royal purple color satin silk."
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/silk-pocket-squares-handmade-packaging-image1.jpg"
+      alt: "Custom silk pocket squares handmade in pastel pink and silver are displayed alongside."
+      width: 600
+      height: 550
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/silk-pocket-squares-handmade-packaging-image2.jpg"
+      alt: "Custom silk pocket squares handmade in pastel pink stacked over silver in a box."
+      width: 600
+      height: 550
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/silk-pocket-squares-handmade-packaging-image3.jpg"
+      alt: "Custom silk pocket squares handmade in pastel pink & silver wrapped in tissue in a hardcover box."
+      width: 600
+      height: 550
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/silk-pocket-squares-handmade-packaging-image4.jpg"
+      alt: "Custom silk pocket squares handmade in pastel pink & silver in a hardcover box ready for shipping."
+      width: 600
+      height: 550
+    - url: "https://baronboutique.com/wp-content/uploads/2021/05/silk-pocket-squares-container-storage.jpg"
+      alt: "Storing silk pocket squares in a plastic container."
+      width: 638
+      height: 600
+  swatches:
+    pa_satin-silk-tie-colors:
+      ref: "../../swatches/pa_satin-silk-tie-colors.md"
+      terms: ["aqua-colno-91", "black", "blood-red-colno-242", "brown-col-no-126", "coral-colno-81", "cream-colno-136", "dark-silver-colno-35", "emerald-colno-395", "gold-colno-197", "green-colno-11d", "hot-pink-colno-22", "lavender-colno-43l", "lilac-colno-29", "magenta-colno-47d", "mustard-colno-142", "navy-colno-70d", "off-white", "olive-colno-169", "orange-colno-62", "pastel-pink-colno-19", "purple-colno-31d", "red", "royal-blue-colno-53", "royal-purple-colno-245", "silver-colno-33", "yellow-colno-5", "sea-green-colno-91-anna"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Hand Finished Silk Pocket Squares

@@ -14,9 +14,52 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/02/12th-doctor-navy-blue-velvet-coat.jpg"
+    alt: "12th Doctor navy blue velvet coat for Peter Capaldi cosplay."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/12th-doctor-navy-blue-velvet-coat-full-front-view.jpg"
+      alt: "12th Doctor navy blue velvet coat for Peter Capaldi cosplay, a full front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/12th-doctor-navy-blue-velvet-coat-full-side-view.jpg"
+      alt: "12th Doctor navy blue velvet coat for Peter Capaldi cosplay, a full side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/12th-doctor-navy-blue-velvet-coat-full-back-view.jpg"
+      alt: "12th Doctor navy blue velvet coat for Peter Capaldi cosplay, a full back view."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/12th-doctor-navy-blue-velvet-test-coat-front-view.jpg"
+      alt: "12th Doctor navy blue velvet try-on test coat for Peter Capaldi cosplay, a full front view."
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/12th-doctor-navy-blue-velvet-test-coat-back-view.jpg"
+      alt: "12th Doctor navy blue velvet try-on test coat for Peter Capaldi cosplay, a full back view."
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/12th-doctor-navy-blue-velvet-test-coat-right-view.jpg"
+      alt: "12th Doctor navy blue velvet try-on test coat for Peter Capaldi cosplay, a full right view."
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/12th-doctor-navy-blue-velvet-test-coat-left-view.jpg"
+      alt: "12th Doctor navy blue velvet try-on test coat for Peter Capaldi cosplay, a full left view."
+      width: 600
+      height: 800
+  swatches:
+    pa_velvet-fabric:
+      ref: "../../swatches/pa_velvet-fabric.md"
+      terms: ["black-velvet", "blue-velvet", "burgundy-velvet", "green-velvet", "light-green-velvet", "maroon-velvet", "navy-velvet", "red-velvet"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "89-black", "9e-blue", "6d-brown", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "47-gold", "d0-green", "25-gray", "6b-maroon", "43-navy", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "23-seablue", "ee-smokegray", "7a-tan", "b3-teal", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # 12th Doctor Navy Blue Velvet Coat Peter Capaldi Cosplay

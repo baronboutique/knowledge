@@ -14,9 +14,58 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/06/newt-inspired-herringbone-tweed-coat-front-view.jpg"
+    alt: "Front view of Newt inspired grey herringbone tweed coat with leather accents, tailored wizard-style overcoat crafted in British tweed for cosplay, fantasy fashion, and vintage enthusiasts."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/06/newt-coat-grey-herringbone-edition.jpg"
+      alt: "Elegant front angle of grey herringbone tweed Newt-inspired coat with premium leather pocket accents, designed for dark academia, cosplay, and fantasy-inspired wardrobes."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/06/british-herringbone-tweed-wizard-coat.jpg"
+      alt: "Side profile of British herringbone tweed wizard coat inspired by cinematic fantasy fashion, featuring structured tailoring, leather trim accents, and vintage explorer styling."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/06/fantastic-inspired-grey-tweed-coat.jpg"
+      alt: "Back view of Fantastic inspired grey tweed coat featuring authentic herringbone texture, belted back detail, and timeless British tailoring for wizard-inspired fashion lovers."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/newt-inspired-herringbone-tweed-coat-leather-accents.jpeg"
+      alt: "Close-up detail of Newt inspired herringbone tweed coat highlighting luxury leather accents, refined tailoring, and authentic British tweed texture."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/newt-inspired-test-coat-cotton-fit-confirmation.jpg"
+      alt: "Front, side, and back views of a cotton test coat made for fit confirmation before crafting the final Newt Scamander inspired British herringbone tweed coat with leather accents."
+      width: 1250
+      height: 893
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/newt-inspired-herringbone-tweed-coat-lay-flat-top-front-view.jpeg"
+      alt: "Lay-flat front view of fantasy-inspired grey herringbone tweed coat with leather trim details, combining cinematic wizard aesthetics with classic British tailoring."
+      width: 1119
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/newt-inspired-herringbone-tweed-coat-lay-flat-top-back-view.jpeg"
+      alt: "Lay-flat back view of handcrafted Newt-inspired herringbone tweed overcoat with adjustable back belt detail, showcasing premium British tweed craftsmanship and wizard-inspired design."
+      width: 1119
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/100-percent-pure-new-wool-herringbone-british-tweed.jpg"
+      alt: "100% pure new wool herringbone tweed fabric for Newt inspired coat with classic British tailoring."
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/newt-coat-fabric-cutting-leather-scissor.jpg"
+      alt: "Premium grey herringbone tweed fabric with leather accent material, tailoring tools, and pattern drafting setup used in crafting a Newt Scamander inspired British tweed coat with cinematic wizard-style detailing."
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/british-herringbone-tweed-coat-cloth-interior-lining-cloth.jpg"
+      alt: "Newt Scamander inspired grey herringbone tweed coat cloth featuring premium lining, authentic British tweed fabric label, and refined handcrafted tailoring."
+      width: 749
+      height: 1000
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Newt Inspired British Herringbone Tweed Coat

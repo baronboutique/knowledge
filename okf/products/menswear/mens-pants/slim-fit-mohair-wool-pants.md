@@ -14,9 +14,52 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/08/slim-fit-wool-mohair-pants.jpg"
+    alt: "Men's black mohair wool dress pants in a slim cut, white shirt, black tie and black shoes, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/slim-fit-wool-mohair-pants-full-back-view.jpg"
+      alt: "Men's black mohair trousers from behind, a buttoned welt back pocket and a slim, clean seat, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-black.jpg"
+      alt: "Men's black mohair wool trousers cloth with a faint sheen, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-dark-grey.jpg"
+      alt: "Men's dark gray mohair wool dress pants cloth, a deep slate gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-medium-grey.jpg"
+      alt: "Men's medium gray mohair wool trousers cloth, a classic mid gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-light-grey.jpg"
+      alt: "Men's light gray mohair wool dress trousers cloth, a pale summer gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-navy.jpg"
+      alt: "Men's navy mohair wool pants cloth, a dark navy blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-teal.jpg"
+      alt: "Men's teal mohair wool trousers cloth, a deep blue green, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_mohair-wool-fabric:
+      ref: "../../../swatches/pa_mohair-wool-fabric.md"
+      terms: ["black-mohair", "dark-grey-mohair", "light-grey-mohair", "medium-grey-mohair", "navy-mohair", "teal-mohair"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Mohair Wool Dress Pants

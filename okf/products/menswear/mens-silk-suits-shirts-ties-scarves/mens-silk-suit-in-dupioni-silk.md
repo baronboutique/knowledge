@@ -14,9 +14,69 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-dupioni-silk-suit-green-front-view.jpg"
+    alt: "Man wearing a custom-made men's green dupioni silk suit, front view showing two-button closure, notch lapels and flap pockets"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-dupioni-silk-suit-green-full-view.jpg"
+      alt: "Man in a custom-made green dupioni silk suit shown at a three-quarter angle, showing the natural texture and soft luster of the silk"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-dupioni-silk-suit-green-side-angle.jpg"
+      alt: "Side view of a man in a men's green dupioni silk suit, highlighting the notch lapel, slanted pocket and working three-button sleeve cuff"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/mens-dupioni-silk-suit-green-back-view.jpg"
+      alt: "Back view of a man in a custom-made men's green dupioni silk suit, showing the single back vent and clean jacket drape"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/mens-silk-try-on-test-suit-front-view.jpg"
+      alt: "Front view of a customer wearing his cotton test suit for a men's dupioni silk suit, sent before the silk was cut"
+      width: 399
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/mens-silk-try-on-test-suit-back-view.jpeg"
+      alt: "Back view of a customer's cotton test suit for a men's dupioni silk suit, used to check the jacket's drape before the silk was cut"
+      width: 400
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/mens-silk-try-on-test-suit-side-views.jpg"
+      alt: "Side views of a customer's cotton test suit for a men's dupioni silk suit, used to check posture and silhouette"
+      width: 400
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/mens-silk-try-on-test-suit-pant-front-view.jpg"
+      alt: "Customer wearing the cotton test suit trousers for his men's dupioni silk suit, checking the fit and trouser break"
+      width: 400
+      height: 800
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/mens-purple-dupioni-silk-suit-front-view.jpg"
+      alt: "Men's silk suit in purple dupioni silk front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/mens-purple-dupioni-silk-suit-side-view.jpg"
+      alt: "Men's silk suit in purple dupioni silk side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/mens-purple-dupioni-silk-suit-back-view.jpg"
+      alt: "Men's silk suit in purple dupioni silk back view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2022/06/mens-purple-dupioni-silk-suit-pants-front-view.jpg"
+      alt: "Men's silk suit pants in purple dupioni silk front view."
+      width: 860
+      height: 1318
+  swatches:
+    pa_dupioni-silk-fabric:
+      ref: "../../../swatches/pa_dupioni-silk-fabric.md"
+      terms: ["aqua-dupioni-silk", "black-dupioni-silk", "blood-red-dupioni-silk", "blue-dupioni-silk", "chocolate-dupioni-silk", "cream-dupioni-silk", "cream-turquoise-dupioni-silk", "crimson-pink-dupioni-silk", "english-khaki-dupioni-silk", "green-dupioni-silk", "light-blue-dupioni-silk", "lime-green-dupioni-silk", "orange-dupioni-silk", "purple-dupioni-silk", "red-dupioni-silk", "royal-gold-dupioni-silk", "royal-pink-dupioni-silk", "sea-green-dupioni-silk", "silver-dupioni-silk", "turquoise-dupioni-silk", "white-dupioni-silk", "yellow-dupioni-silk"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
-generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:52:10Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's 100% Dupioni Silk Suit, Custom Made to Your Measurements

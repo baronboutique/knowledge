@@ -14,9 +14,52 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-col-406.jpg"
+    alt: "Dark Burgundy mens aviator silk neck scarf 75 inches long in 100% pure satin silk."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-off-white.jpg"
+      alt: "Off-white mens aviator silk neck scarf 75 inches long in 100% pure satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-col-395.jpg"
+      alt: "Green Teal mens aviator silk neck scarf 75 inches long in 100% pure satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-col-169.jpg"
+      alt: "Henna mens aviator silk neck scarf 75 inches long in 100% pure satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-col-70D.jpg"
+      alt: "Navy mens aviator silk neck scarf 75 inches long in 100% pure satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-col-36.jpg"
+      alt: "Rhino grey color mens aviator silk neck scarf 75 inches long in 100% pure satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-col-19.jpg"
+      alt: "Pastel Pink mens aviator silk neck scarf 75 inches long in 100% pure satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-col-17.jpg"
+      alt: "Forest Green mens aviator silk neck scarf 75 inches long in 100% pure satin silk."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/satin-silk-scarf-black.jpg"
+      alt: "Black mens aviator silk neck scarf 75 inches long in 100% pure satin silk."
+      width: 860
+      height: 1318
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["bright-pink-colno203", "brown-sugar-colno-177", "emerald-green-colno395", "grey-colno32", "henna-colno-169", "indigo-blue-colno-70dd", "light-salmon-pink-colno-82", "raspberry-colno-195", "rustic-brick-colno-180d", "salmon-pink-colno-83", "tyrian-deep-purple-colno-47d", "sea-green-colno93-anna", "black-color-option", "off-white-color-option", "baby-yellow-colno-2", "yellow-colno-5", "chartreuse-colno-7", "pastel-green-colno-8", "eucalyptus-colno-11d", "hunter-green-colno-13", "patina-green-colno-16", "forest-green-colno-17d", "baby-pink-colno-18l", "pastel-pink-colno-19", "hot-pink-colno-22", "red-colno-24", "burgundy-colno-27", "lilac-colno-28", "light-purple-colno-31", "purple-colno-31d", "light-silver-colno-32l", "silver-colno-34", "rhino-colno-36", "lavender-colno-38", "aubergine-colno-41", "royal-purple-colno-42d", "persian-pink-colno-44", "tyrian-purple-colno-47", "baby-blue-colno-48", "blue-colno-50", "persian-blue-colno-53", "dark-blue-colno-54d", "shea-butter-colno-57", "honey-colno-60", "carrot-colno-61", "vibrant-orange-colno-62d", "teal-blue-colno-66", "slate-blue-colno-69", "navy-colno-70d", "celeste-colno-71l", "turquoise-colno-72", "wheat-colno-73", "ginger-colno-76", "pumpkin-colno-78", "peppermint-orange-colno-81", "tan-hide-colno-83", "petrol-blue-colno-90l", "aquamarine-colno-91", "algae-colno-95", "fuchsia-colno-98", "dark-fuchsia-colno-100d", "walnut-colno-108", "beaver-colno-110", "chocolate-colno-113", "rose-brown-colno-116", "dark-rose-brown-colno-120", "indigo-carmine-colno-122", "aniline-blue-colno-123", "shadow-colno-134d", "ivory-colno-136", "golden-brown-colno-138", "nugget-gold-colno-142", "carrot-orange-colno-144", "mauve-colno-145", "wine-berry-colno-147d", "basil-colno-152", "fiery-orange-colno-154", "costa-del-sol-colno-160", "pistachio-colno-161", "butterscotch-colno-165", "olive-colno-168", "sacramento-colno-174", "blue-teal-colno-187", "pink-colno-201", "royal-pink-colno-203", "scarlet-colno-242", "garnet-colno-242d", "plum-colno-245", "deep-navy-colno-266", "deep-purple-colno-323", "green-teal-colno-395", "orange-brick-colno-403", "dark-olive-colno-405", "dark-burgundy-colno-406"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Mens Aviator Silk Neck Scarf 75 Inches Long 100% Satin Silk 60+ Colors

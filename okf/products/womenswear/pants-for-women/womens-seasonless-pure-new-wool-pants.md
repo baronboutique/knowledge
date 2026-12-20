@@ -14,9 +14,73 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-lightweight-wool-work-dress-pants.jpg"
+    alt: "Woman in women's dark gray wool tailored pants, lined Super 160s wool dress trousers with a tapered leg, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-lightweight-wool-work-dress-pants-full-back-view.jpg"
+      alt: "Women's charcoal gray dress pants in lined wool from behind, two piped back pockets and a clean seat, back view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/womens-wool-trousers-test-pants-front-view.jpg"
+      alt: "Customer at home in a cotton test pair of women's wool trousers, straight leg at the natural waist, front view"
+      width: 800
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/womens-wool-trousers-test-pants-back-view.jpg"
+      alt: "Customer's cotton test pair of women's tailored trousers, showing the seat and a straight fall, dress pants back view"
+      width: 800
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/womens-wool-trousers-test-pants-left-side-view.jpg"
+      alt: "Customer in a test pair of women's straight leg dress pants, checking the rise and seat, left side view"
+      width: 800
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/womens-wool-trousers-test-pants-right-side-view.jpg"
+      alt: "Customer's test pair of women's wool work pants in cotton, the leg falling straight to the shoe, right side view"
+      width: 800
+      height: 1000
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-124-Dark-Grey.jpg"
+      alt: "Close-up of dark gray Super 160s wool for women's charcoal gray dress pants, fine plain weave, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-128-Black.jpg"
+      alt: "Close-up of black Super 160s wool trouser cloth for women's black dress pants for work, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-122-Medium-Grey.jpg"
+      alt: "Close-up of medium gray Super 160s wool for women's everyday gray work trousers, smooth worsted fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-121-Light-Grey.jpg"
+      alt: "Close-up of light gray Super 160s wool for women's light gray summer trousers, fine plain weave fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-126-Steel-Grey.jpg"
+      alt: "Close-up of steel gray Super 160s wool with a warm undertone for women's gray dress pants, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-127-Navy-Blue.jpg"
+      alt: "Close-up of navy blue Super 160s wool for women's navy tailored trousers, smooth worsted fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-125-Midnight-Blue.jpg"
+      alt: "Close-up of midnight blue Super 160s wool for women's dark blue office trousers, close fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_vbc-fabric:
+      ref: "../../../swatches/pa_vbc-fabric.md"
+      terms: ["32-vbc-128", "3b-vbc-124", "4b-vbc-121", "d2-vbc-122", "4c-vbc-125", "a2-vbc-127", "d5-vbc-126"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Lined Wool Trousers in Super 160s Wool

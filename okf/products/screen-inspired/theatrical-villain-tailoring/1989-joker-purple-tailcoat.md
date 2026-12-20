@@ -14,10 +14,38 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/07/1989-gotham-villain-purple-evening-tailcoat.jpg"
+    alt: "Men's 1989 Joker inspired purple tailcoat on a hanger, double-breasted front with peak lapels and tails, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/1989-gotham-villain-purple-evening-tailcoat-back-view.jpg"
+      alt: "Men's purple tailcoat on a hanger, two back waist buttons and long tails, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/1989-gotham-villain-purple-tailcoat-lapel-detail.jpg"
+      alt: "Men's 1989 Joker inspired purple tailcoat, wide peak lapels and fabric-covered buttons, close-up front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/1989-gotham-villain-purple-tailcoat-sleeve-cuff.jpg"
+      alt: "Men's purple evening tailcoat sleeve, fabric-covered cuff buttons stitched by hand, close-up view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/1989-gotham-villain-purple-tailcoat-interior-lining.jpg"
+      alt: "Men's 1989 Joker inspired purple tailcoat opened to show the purple lining and inner pocket, interior view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/1989-gotham-villain-cotton-test-tailcoat-prototype.jpg"
+      alt: "Client's cotton test tailcoat for a men's 1989 Joker inspired purple tailcoat, checked in a mirror at home, front view"
+      width: 585
+      height: 1000
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
-generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:52:03Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # 1989 Joker Inspired Purple Tailcoat, Evening Cut with Tails

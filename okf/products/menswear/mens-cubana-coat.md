@@ -14,9 +14,31 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/08/mens-cubana-coat.jpg"
+    alt: "men's cubana coat"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/mens-cubana-coat-full-side-view.jpg"
+      alt: "men's cubana coat full side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/mens-cubana-coat-full-back-view.jpg"
+      alt: "men's cubana coat full back view"
+      width: 860
+      height: 1318
+  swatches:
+    pa_flannel-wool-fabric:
+      ref: "../../swatches/pa_flannel-wool-fabric.md"
+      terms: ["tc65001-camel", "tc650017-burgundy", "tc650018-red", "tc65002-grey", "tc650029-chocolate-brown", "tc65003-dark-grey", "tc65004-charcoal", "tc650041-light-grey", "tc65005-blue", "tc65006-black"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "89-black", "9e-blue", "6d-brown", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "47-gold", "d0-green", "25-gray", "6b-maroon", "43-navy", "18-offwhite", "af-olive", "1a-orange", "ea-purple", "fa-red", "23-seablue", "ee-smokegray", "b3-teal", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Cubana Coat

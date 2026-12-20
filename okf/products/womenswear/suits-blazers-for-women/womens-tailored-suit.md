@@ -14,10 +14,45 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/tailored-womens-suits.jpg"
+    alt: "Woman in a women's black tailored business suit with wide peak lapels, two buttons and a ticket pocket, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/tailored-womens-suits-back-view.jpg"
+      alt: "Back of a women's black business suit jacket with side vents, double vent blazer back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-128-Black.jpg"
+      alt: "Close-up of black Super 160s wool for the women's black tailored suit in the photos, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-127-Navy-Blue.jpg"
+      alt: "Close-up of navy blue Super 160s wool for a women's navy business suit, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-124-Dark-Grey.jpg"
+      alt: "Close-up of dark gray Super 160s worsted wool for a women's tailored business suit, fabric close up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/VBC-121-Light-Grey.jpg"
+      alt: "Close-up of light gray Super 160s worsted wool for a women's custom suit, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_vbc-fabric:
+      ref: "../../../swatches/pa_vbc-fabric.md"
+      terms: ["32-vbc-128", "3b-vbc-124", "4b-vbc-121", "d2-vbc-122", "4c-vbc-125", "a2-vbc-127", "d5-vbc-126"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Business Suit, Tailor Made in Super 160s Wool

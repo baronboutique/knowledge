@@ -14,10 +14,67 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/10/egyptian-cotton-dress-shirts.jpg"
+    alt: "Men's light blue Egyptian cotton dress shirt with button-down collar and chest pocket, worn tucked, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/egyptian-cotton-dress-shirts-full-back-view.jpg"
+      alt: "Men's Egyptian cotton dress shirt from behind, one-piece yoke and center pleat lying flat when tucked, back view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/mens-light-blue-egyptian-cotton-test-shirt-front-view.jpg"
+      alt: "Men's test cotton shirt worn by a client at home for an Egyptian cotton dress shirt, front view"
+      width: 1000
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/mens-light-blue-egyptian-cotton-test-shirt-back-view.jpg"
+      alt: "Men's test cotton shirt from behind, client checking the back and shirt length before the final cut, back view"
+      width: 1000
+      height: 1000
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-blue-1.jpg"
+      alt: "Men's light blue Egyptian cotton shirt cloth, a soft light blue Egyptian cotton, as photographed, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/white-3.jpg"
+      alt: "Men's white Egyptian cotton shirt cloth, a clean white Egyptian cotton for business and formal wear, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/sky-blue.jpg"
+      alt: "Men's sky blue Egyptian cotton shirt cloth, a brighter sky blue Egyptian cotton for daytime, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/blue-3.jpg"
+      alt: "Men's blue Egyptian cotton shirt cloth, a mid blue Egyptian cotton for office wear, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/pink-1.jpg"
+      alt: "Men's pink Egyptian cotton shirt cloth, a pale pink Egyptian cotton for suits and ties, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/lavender.jpg"
+      alt: "Men's lavender Egyptian cotton shirt cloth, a soft lavender Egyptian cotton for suits, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-purple.jpg"
+      alt: "Men's light purple Egyptian cotton shirt cloth, a light purple Egyptian cotton for evening, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/black-4.jpg"
+      alt: "Men's black Egyptian cotton shirt cloth, a deep black Egyptian cotton for evening wear, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_egyptian-cotton-fabric:
+      ref: "../../../swatches/pa_egyptian-cotton-fabric.md"
+      terms: ["black-egyptian-cotton", "blue-egyptian-cotton", "lavender-egyptian-cotton", "light-blue-egyptian-cotton", "light-purple-egyptian-cotton", "pink-egyptian-cotton", "sky-blue-egyptian-cotton", "white-egyptian-cotton"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Egyptian Cotton Dress Shirt, 220 Thread Count, Custom Made

@@ -14,9 +14,69 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-mohair-wool-suit.jpg"
+    alt: "Woman wearing a women's mohair suit in light gray, two-button jacket and straight-leg trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-mohair-wool-suit-back-view.jpg"
+      alt: "Back of a women's mohair and wool suit jacket with a center vent over straight trousers, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-mohair-wool-suit-pants-front-view.jpg"
+      alt: "Women's mohair wool suit trousers with a flat front and straight leg, trousers front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-mohair-wool-suit-pants-back-view.jpg"
+      alt: "Back of women's mohair suit trousers with two back pockets and belt loops, trousers back view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/womens-mohair-suit-test-suit-front-view.jpg"
+      alt: "Client's test suit in cotton for a women's mohair suit, checked at home for fit, front view"
+      width: 480
+      height: 640
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/womens-mohair-suit-test-suit-back-view.jpg"
+      alt: "Client's test suit in cotton for a women's mohair suit, jacket and trousers checked at home, back view"
+      width: 480
+      height: 640
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/womens-mohair-suit-test-suit-side-view.jpg"
+      alt: "Client's test suit in cotton for a women's mohair suit, trouser fit at hip and thigh checked, side view"
+      width: 480
+      height: 640
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/womens-mohair-suit-test-suit-other-side-view.jpg"
+      alt: "Client's test suit in cotton for a women's mohair suit, jacket waist checked at home, side view"
+      width: 480
+      height: 640
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-light-grey.jpg"
+      alt: "Close-up of light gray mohair and wool cloth used for the women's mohair suit in the photos, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-black.jpg"
+      alt: "Close-up of black wool mohair suit fabric showing its sheen and texture, women's suit fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-navy.jpg"
+      alt: "Close-up of navy mohair wool suit fabric for a women's business suit, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/mohair-wool-teal.jpg"
+      alt: "Close-up of teal mohair suiting cloth for a women's statement suit, fabric close up view"
+      width: 400
+      height: 400
+  swatches:
+    pa_mohair-wool-fabric:
+      ref: "../../../swatches/pa_mohair-wool-fabric.md"
+      terms: ["black-mohair", "dark-grey-mohair", "light-grey-mohair", "medium-grey-mohair", "navy-mohair", "teal-mohair"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
-generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:52:13Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Mohair Suit in Mohair and Wool, Two-Button

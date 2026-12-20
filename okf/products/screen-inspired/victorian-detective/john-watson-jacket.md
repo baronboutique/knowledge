@@ -14,9 +14,53 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/02/john-watson-shooting-jacket-full-front-view.jpg"
+    alt: "Men's black John Watson shooting jacket buttoned over a white shirt, corduroy collar and flap pockets, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/john-watson-shooting-jacket-unfasten-view.jpg"
+      alt: "Men's black Watson shooting jacket worn open, leather rifle patch on the right shoulder and chest pockets, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/john-watson-shooting-jacket-pocket-view.jpg"
+      alt: "Men's black John Watson shooting jacket, leather rifle patch on the right shoulder and flap chest pocket, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/john-watson-shooting-jacket-full-side-view.jpg"
+      alt: "Men's black Watson shooting jacket from the side, leather elbow patch and hip pocket with flap, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/john-watson-shooting-jacket-full-back-view.jpg"
+      alt: "Men's black John Watson shooting jacket from behind, center pleat, half belt and leather shoulder and elbow patches, back view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/john-watson-shooting-jacket-test-jacket-front-view.jpg"
+      alt: "Client's cotton test jacket for a men's John Watson shooting jacket, open below the chest at home, front view"
+      width: 765
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/john-watson-shooting-jacket-test-jacket-back-view.jpg"
+      alt: "Client's cotton test jacket for a men's John Watson shooting jacket, center pleat and half belt, back view"
+      width: 765
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/john-watson-shooting-jacket-test-jacket-side-left-view.jpg"
+      alt: "Client's cotton test jacket for a men's Watson shooting jacket, elbow patch and sleeve length checked, side view"
+      width: 765
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/john-watson-shooting-jacket-test-jacket-side-right-view.jpg"
+      alt: "Client's cotton test jacket for a men's Watson shooting jacket, right shoulder rifle patch and elbow patch, side view"
+      width: 765
+      height: 1000
+  swatches:
+    pa_twill-cotton-heavy-fabric:
+      ref: "../../../swatches/pa_twill-cotton-heavy-fabric.md"
+      terms: ["black-twill-cotton-heavy", "green-twill-cotton-heavy", "khaki-twill-cotton-heavy", "navy-twill-cotton-heavy", "red-twill-cotton-heavy"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
-generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:51:55Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # John Watson Inspired Black Shooting Jacket, Custom Made

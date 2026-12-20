@@ -14,10 +14,62 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-wearing-baby-blue-floral-embroidered-cashmere-scarf-outdoors-medium-shot.jpg"
+    alt: "Medium portrait of a woman wearing the sunflower embroidered baby blue cashmere scarf against a backdrop of traditional architecture."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-wearing-baby-blue-floral-embroidered-cashmere-scarf-indoors-seated.jpeg"
+      alt: "Stylish woman seated indoors wearing sunflower embroidered baby blue cashmere scarf over a white shirt and jeans, next to a green plant."
+      width: 860
+      height: 1293
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-face-closeup-wearing-baby-blue-floral-embroidered-cashmere-scarf.jpg"
+      alt: "Close-up portrait of a woman's face, elegantly framed by the soft folds of the baby blue cashmere scarf."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-wearing-baby-blue-floral-embroidered-cashmere-scarf-autumn-balcony.jpeg"
+      alt: "Woman wearing baby blue sunflower embroidered cashmere scarf over grey coat, standing on a balcony with golden autumn trees in the background."
+      width: 860
+      height: 1295
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-full-length-wearing-baby-blue-floral-embroidered-cashmere-scarf-historic-building.jpg"
+      alt: "Full-length portrait of a woman wearing the baby blue sunflower embroidered cashmere scarf with brown sweater and black pants, standing before traditional architecture."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-profile-wearing-baby-blue-floral-embroidered-cashmere-scarf-autumn-view.jpeg"
+      alt: "Side profile of a woman wearing the baby blue sunflower cashmere scarf and grey coat, looking out from a balcony with autumn foliage."
+      width: 860
+      height: 1295
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/baby-blue-floral-embroidery-cashmere-scarf-drape-embroidery-detail-closeup.jpg"
+      alt: "Close-up detail of the baby blue cashmere scarf draped on a woman, showing texture, fringe, and sunflower embroidery."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/baby-blue-floral-embroidered-cashmere-scarf-draped-coastal-rocks-waves.jpeg"
+      alt: "Sunflower Embroidered baby blue cashmere scarf artfully draped over dark, weathered rocks on a coastline with crashing waves."
+      width: 860
+      height: 1295
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/woman-crouching-wearing-baby-blue-floral-embroidered-cashmere-scarf-indoor-lifestyle.jpeg"
+      alt: "Woman crouching in a studio wearing the baby blue sunflower embroidered cashmere scarf draped stylishly over white top and jeans."
+      width: 600
+      height: 843
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/fine-baby-blue-cashmere-yarn-macro-texture.jpeg"
+      alt: "Close-up macro shot of fine baby blue cashmere yarn skeins, showing soft texture, held gently by a hand."
+      width: 600
+      height: 826
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/baby-blue-floral-embroidered-cashmere-scarf-rolled-draped-handbag-studio.jpeg"
+      alt: "Sunflower embroidered baby blue cashmere scarf rolled on white plinth and draped over black handbag in minimalist studio setting."
+      width: 600
+      height: 678
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/caring-baby-blue-floral-embroidered-cashmere-scarf-washing-flatlay.jpeg"
+      alt: "Flat lay showing the baby blue floral embroidered cashmere scarf being gently washed in a white basin, surrounded by towels and care products."
+      width: 600
+      height: 904
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # The Sunflower-Embroidered Baby Blue Cashmere Wrap

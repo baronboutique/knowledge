@@ -14,9 +14,61 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/high-waisted-work-skirt-for-ladies.jpg"
+    alt: "Women's navy high-waisted sharkskin pencil skirt work outfit with a tucked white blouse, knee length, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/high-waisted-work-skirt-for-ladies-back-view.jpg"
+      alt: "Women's navy sharkskin pencil skirt with hidden center back zipper, button waistband and center back vent, back view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/womens-sharkskin-pencil-skirt-test-skirt-front-view.jpg"
+      alt: "Customer at home in a women's cotton test skirt for a high-waisted pencil skirt, checking the fit, front view"
+      width: 640
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/womens-sharkskin-pencil-skirt-test-skirt-back-view.jpg"
+      alt: "Customer at home in a women's cotton test skirt, the pencil skirt back view before her fitting notes, back view"
+      width: 640
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/womens-sharkskin-pencil-skirt-test-skirt-back-pinned-view.jpg"
+      alt: "Customer's women's cotton test skirt pinned at center back with notes to take in 1.75 and 1 inch, back view"
+      width: 640
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/womens-sharkskin-pencil-skirt-test-skirt-right-side-pinned-view.jpg"
+      alt: "Customer at home in a women's cotton test skirt pinned at the back to check the seat, right side view"
+      width: 640
+      height: 800
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/navy-5.jpg"
+      alt: "Close-up of navy sharkskin worsted wool cloth for a women's high-waisted pencil skirt, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/petrol-blue.jpg"
+      alt: "Close-up of petrol blue sharkskin wool cloth for a women's work pencil skirt, two-tone weave, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/Sharkskin-Grey.jpg"
+      alt: "Close-up of gray sharkskin wool cloth for a women's tailored pencil skirt, showing the fine texture, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/Sharkskin-Black.jpg"
+      alt: "Close-up of black sharkskin wool cloth for a women's black pencil skirt for work, close fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_sharkskin-wool-fabric:
+      ref: "../../../swatches/pa_sharkskin-wool-fabric.md"
+      terms: ["sharkakin-slate-blue", "sharkskin-black", "sharkskin-blue", "sharkskin-dark-grey", "sharkskin-grey", "sharkskin-light-grey", "sharkskin-navy", "sharkskin-petrol-blue"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's High-Waisted Pencil Skirt in Sharkskin Wool, Custom Made

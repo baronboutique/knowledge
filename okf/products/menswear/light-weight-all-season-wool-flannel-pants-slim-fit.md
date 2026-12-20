@@ -14,9 +14,68 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/09/flannel-dress-pants.jpg"
+    alt: "Men's burgundy flannel dress pants in a slim cut, white shirt, black tie and black shoes, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/flannel-dress-pants-full-back-view.jpg"
+      alt: "Men's burgundy wool flannel trousers from behind, buttoned piped pockets and buckle side adjusters, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/FLA-17-Burgundy.jpg"
+      alt: "Men's burgundy slim flannel dress pants cloth, the deep wine red in our photos, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-18-Red.jpg"
+      alt: "Men's red slim flannel dress pants cloth, a brighter brushed red, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-31A-Camel.jpg"
+      alt: "Men's camel slim flannel dress pants cloth, a warm golden tan, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-29-Chocolate-Brown.jpg"
+      alt: "Men's chocolate brown slim flannel dress pants cloth, a deep warm brown, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-19-Blue.jpg"
+      alt: "Men's blue slim flannel dress pants cloth, a brushed navy, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-21-Black.jpg"
+      alt: "Men's black slim flannel dress pants cloth, a soft matte black, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-23-Charcoal.jpg"
+      alt: "Men's charcoal slim flannel dress pants cloth, a near black gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-24-Dark-Grey.jpg"
+      alt: "Men's dark grey slim flannel dress pants cloth, a deep slate, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-26-Grey.jpg"
+      alt: "Men's grey slim flannel dress pants cloth, a soft mid gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-41-Light-Grey.jpg"
+      alt: "Men's light grey slim flannel dress pants cloth, a pale brushed gray, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_flannel-wool-fabric:
+      ref: "../../swatches/pa_flannel-wool-fabric.md"
+      terms: ["tc65001-camel", "tc650017-burgundy", "tc650018-red", "tc65002-grey", "tc650029-chocolate-brown", "tc65003-dark-grey", "tc65004-charcoal", "tc650041-light-grey", "tc65005-blue", "tc65006-black"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Slim Flannel Dress Pants in Burgundy Wool Flannel

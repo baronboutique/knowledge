@@ -14,9 +14,28 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/07/2-button-linen-jacket-unstructured.jpg"
+    alt: "Men's turquoise linen jacket tailored in lightweight unlined linen, featuring a relaxed fit, natural shoulder line, and breathable summer comfort, front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/2-button-linen-jacket-unstructured-full-side-view.jpg"
+      alt: "Men's turquoise linen blazer from side view showcasing its lightweight unlined construction, soft natural drape, and relaxed summer silhouette."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/2-button-linen-jacket-unstructured-full-back-view.jpg"
+      alt: "Men's custom-made turquoise linen jacket with clean back profile and side vents for ease of movement, crafted in lightweight unlined linen, rear view."
+      width: 860
+      height: 1318
+  swatches:
+    pa_linen-fabric:
+      ref: "../../../swatches/pa_linen-fabric.md"
+      terms: ["black-linen", "blue-linen", "brown-linen", "burgundy-linen", "charcoal-linen", "cornflower-linen", "dark-blue-linen", "grey-linen", "herringbone-natural-linen", "khaki-linen", "lavender-linen", "light-blue-linen", "natural-linen", "off-white-linen", "pink-linen", "soft-tan-linen", "turquoise-linen", "white-linen"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Unlined Linen Jacket, Unstructured 2-Button in 18 Colors

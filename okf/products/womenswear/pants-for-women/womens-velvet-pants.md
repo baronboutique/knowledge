@@ -14,9 +14,72 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/red-velvet-mid-rise-womens-skinny-pants.jpg"
+    alt: "Woman wearing women's red velvet pants, mid-rise skinny trousers with front pockets and black ankle boots, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/red-velvet-mid-rise-womens-skinny-pants-full-back-view.jpg"
+      alt: "Back view of women's red velvet skinny pants with two patch back pockets and a slim leg to the ankle"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/red-velvet.jpg"
+      alt: "Close-up of red velvet trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/burgundy-velvet.jpg"
+      alt: "Close-up of burgundy velvet trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/maroon-velvet.jpg"
+      alt: "Close-up of maroon velvet trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/wine-velvet.jpg"
+      alt: "Close-up of wine velvet trouser cloth in a deep purple red"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/black-velvet.jpg"
+      alt: "Close-up of black velvet trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/black-velvet-crushed.jpg"
+      alt: "Close-up of crushed black velvet trouser cloth with a textured shine"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/navy-velvet.jpg"
+      alt: "Close-up of navy velvet trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/blue-velvet.jpg"
+      alt: "Close-up of royal blue velvet trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/green-velvet.jpg"
+      alt: "Close-up of emerald green velvet trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/light-green-velvet.jpg"
+      alt: "Close-up of olive green velvet trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2024/07/lavender-velvet.jpg"
+      alt: "Close-up of lavender velvet trouser cloth"
+      width: 400
+      height: 400
+  swatches:
+    pa_velvet-fabric:
+      ref: "../../../swatches/pa_velvet-fabric.md"
+      terms: ["lavender-velvet", "wine-velvet", "black-velvet", "blue-velvet", "burgundy-velvet", "green-velvet", "light-green-velvet", "maroon-velvet", "navy-velvet", "red-velvet", "black-velvet-crushed"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Velvet Skinny Trousers in Stretch Velvet

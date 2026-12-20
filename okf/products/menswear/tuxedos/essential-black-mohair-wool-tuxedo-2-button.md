@@ -14,9 +14,27 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/07/essential-black-mohair-wool-tuxedo.jpg"
+    alt: "Men's black mohair tuxedo custom-made, single-breasted two-button closure, silk satin notch lapel, canvas front construction, full front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/essential-black-mohair-wool-tuxedo-pants-full-view.jpg"
+      alt: "Men's black mohair tuxedo trousers custom-made, flat front cut, silk satin waistband, leg-lengthening silhouette, full front view"
+      width: 860
+      height: 1318
+  swatches:
+    pa_mohair-wool-fabric:
+      ref: "../../../swatches/pa_mohair-wool-fabric.md"
+      terms: ["black-mohair", "dark-grey-mohair", "light-grey-mohair", "medium-grey-mohair", "navy-mohair", "teal-mohair"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "89-black", "9e-blue", "6d-brown", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "47-gold", "d0-green", "25-gray", "6b-maroon", "43-navy", "18-offwhite", "af-olive", "1a-orange", "ea-purple", "fa-red", "23-seablue", "ee-smokegray", "7a-tan", "b3-teal", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Black Mohair Tuxedo, Made to Your Measurements

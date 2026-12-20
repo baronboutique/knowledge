@@ -14,10 +14,73 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/08/mens-grey-wool-herringbone-topcoat.jpg"
+    alt: "Man in a men's custom made overcoat in gray herringbone British tweed, worn open over a sweater, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/mens-grey-wool-herringbone-topcoat-full-back-view.jpg"
+      alt: "Back of a men's gray herringbone overcoat in British tweed with a center vent and four-button cuffs, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/medium-grey-herringbone-wool-tweed_P1170034.jpg"
+      alt: "Close-up of medium gray herringbone British tweed, the herringbone wool coat texture of this men's overcoat, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/light-grey-herringbone-wool-tweed_P1160025-1.jpg"
+      alt: "Close-up of light gray herringbone tweed for a men's light gray herringbone topcoat, fabric close up view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/slate-blue-herringbone-wool-tweed_P3100039.jpg"
+      alt: "Close-up of slate blue herringbone British tweed for a men's wool herringbone overcoat, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/denim-blue-multi-color-flecks-herringbone-wool-tweed_P3100033.jpg"
+      alt: "Close-up of denim blue herringbone tweed with colored flecks for a men's tweed overcoat, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/ocean-blue-herringbone-wool-tweed_P3100030.jpg"
+      alt: "Close-up of ocean blue herringbone wool tweed for a men's custom herringbone topcoat, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/bright-blue-herringbone-wool-tweed_P3100024.jpg"
+      alt: "Close-up of bright blue herringbone British tweed for a men's blue herringbone overcoat, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/olive-green-herringbone-wool-tweed_P3100042.jpg"
+      alt: "Close-up of olive green herringbone tweed for a men's green herringbone overcoat, fabric close up view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/moss-green-herringbone-wool-tweed_-P3100027.jpg"
+      alt: "Close-up of moss green herringbone British tweed for a men's country tweed overcoat, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/lime-herringbone-wool-tweed_P3070024.jpg"
+      alt: "Close-up of lime green herringbone tweed for a men's statement herringbone topcoat, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/burnt-red-herringbone-wool-tweed_P1160019.jpg"
+      alt: "Close-up of burnt red herringbone British tweed for a men's red herringbone overcoat, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/salsa-herringbone-wool-tweed_P3070030.jpg"
+      alt: "Close-up of salsa red herringbone wool tweed for a men's custom tweed topcoat, fabric view"
+      width: 800
+      height: 800
+  swatches:
+    pa_wool-tweed-fabric:
+      ref: "../../../swatches/pa_wool-tweed-fabric.md"
+      terms: ["burnt-red-herringbone", "denim-blue-herringbone", "light-grey-herringbone", "lime-green-herringbone", "medium-grey-herringbone", "moss-green-herringbone", "ocean-blue-herringbone", "olive-green-herringbone", "salsa-red-herringbone", "slate-blue-herringbone", "bright-blue-herringbone"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Custom Made Overcoat in Gray Herringbone British Tweed

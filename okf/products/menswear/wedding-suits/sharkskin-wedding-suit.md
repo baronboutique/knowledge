@@ -14,9 +14,39 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/07/slate-blue-wedding-suit.jpg"
+    alt: "Slate blue wedding suit for men with 2 button closure and notch lapels, a full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/04/slate-blue-wedding-suit-jacket-front-view.jpg"
+      alt: "Slate blue wedding suit for men with 2 button closure, a close-up front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/04/slate-blue-wedding-suit-jacket-back-view.jpg"
+      alt: "Slate blue wedding suit for men with 2 side vents, a close-up rearview."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/04/slate-blue-wedding-suit-pants-front-view.jpg"
+      alt: "Slate blue wedding suit pants for men with hook closure and belt loops, a full front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/04/slate-blue-wedding-suit-pants-back-view.jpg"
+      alt: "Slate blue wedding suit pants for men with two back button closure pockets, a full back view."
+      width: 860
+      height: 1318
+  swatches:
+    pa_sharkskin-wool-fabric:
+      ref: "../../../swatches/pa_sharkskin-wool-fabric.md"
+      terms: ["sharkakin-slate-blue", "sharkskin-black", "sharkskin-blue", "sharkskin-dark-grey", "sharkskin-grey", "sharkskin-light-grey", "sharkskin-navy", "sharkskin-petrol-blue"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Slate Blue Sharkskin Suit

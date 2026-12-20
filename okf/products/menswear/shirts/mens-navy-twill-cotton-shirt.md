@@ -14,9 +14,61 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/10/navy-twill-shirt.jpg"
+    alt: "Men's navy twill button-down shirt with front placket, worn tucked into dark jeans with a brown belt, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/navy-twill-shirt-full-back-view.jpg"
+      alt: "Men's navy twill shirt from behind, box pleat below the yoke with a locker loop at the top, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/black-twill-shirt.jpg"
+      alt: "Men's black twill button-down shirt, the same cut in black twill cotton, worn with gray trousers, front view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/navy-2.jpg"
+      alt: "Men's navy twill button-down cloth, a deep navy twill, the color in our photos, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/black-5.jpg"
+      alt: "Men's black twill button-down cloth, a deep black twill, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/gray-3.jpg"
+      alt: "Men's grey twill button-down cloth, a mid gray twill, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-blue-2.jpg"
+      alt: "Men's light blue twill button-down cloth, a pale sky blue twill, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/brown-1.jpg"
+      alt: "Men's brown twill button-down cloth, a dark chocolate twill, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/burgundy-2.jpg"
+      alt: "Men's burgundy twill button-down cloth, a deep wine twill, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/red-3.jpg"
+      alt: "Men's red twill button-down cloth, a strong red twill, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/royal-purple.jpg"
+      alt: "Men's royal purple twill button-down cloth, a deep royal purple twill, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_twill-cotton-fabric:
+      ref: "../../../swatches/pa_twill-cotton-fabric.md"
+      terms: ["black-twill-cotton", "brown-twill-cotton", "burgundy-twill-cotton", "gray-twill-cotton", "light-blue-twill-cotton", "navy-twill-cotton", "red-twill-cotton", "royal-purple-twill-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Navy Twill Button-Down Shirt, Custom Made

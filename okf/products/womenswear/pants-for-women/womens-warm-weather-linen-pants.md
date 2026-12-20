@@ -14,9 +14,92 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-solid-linen-straight-leg-pants-with-pockets.jpg"
+    alt: "Woman wearing women's black straight leg linen trousers with belt loops and slanted front pockets over heeled sandals, front view"
+    width: 860
+    height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/black-linen.jpg"
+      alt: "Close-up of black linen trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/charcoal-linen.jpg"
+      alt: "Close-up of charcoal linen trouser cloth with a mixed dark gray yarn"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/grey-linen.jpg"
+      alt: "Close-up of gray linen trouser cloth with a black and white mixed yarn"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/dark-blue-linen.jpg"
+      alt: "Close-up of dark navy blue linen trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/blue-linen.jpg"
+      alt: "Close-up of blue linen trouser cloth with a textured denim-like yarn"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/brown-linen.jpg"
+      alt: "Close-up of brown linen trouser cloth in a warm tobacco brown"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/burgundy-linen.jpg"
+      alt: "Close-up of burgundy linen trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/herringbone-narural-linen.jpg"
+      alt: "Close-up of natural herringbone linen trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/khaki-linen.jpg"
+      alt: "Close-up of khaki linen trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/natural-linen.jpg"
+      alt: "Close-up of natural undyed-look linen trouser cloth in beige"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/soft-tan-linen.jpg"
+      alt: "Close-up of soft tan linen trouser cloth"
+      width: 401
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/turquoise-linen.jpg"
+      alt: "Close-up of turquoise linen trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/corn-flower-linen.jpg"
+      alt: "Close-up of cornflower blue linen trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/white-linen.jpg"
+      alt: "Close-up of white linen trouser cloth"
+      width: 401
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/off-white-linen.jpg"
+      alt: "Close-up of off-white linen trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/light-blue-linen.jpg"
+      alt: "Close-up of light blue linen trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/lavender-linen.jpg"
+      alt: "Close-up of lavender linen trouser cloth"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-linen.jpg"
+      alt: "Close-up of pink linen trouser cloth"
+      width: 400
+      height: 400
+  swatches:
+    pa_linen-fabric:
+      ref: "../../../swatches/pa_linen-fabric.md"
+      terms: ["black-linen", "blue-linen", "brown-linen", "burgundy-linen", "charcoal-linen", "cornflower-linen", "dark-blue-linen", "grey-linen", "herringbone-natural-linen", "khaki-linen", "lavender-linen", "light-blue-linen", "natural-linen", "off-white-linen", "pink-linen", "soft-tan-linen", "turquoise-linen", "white-linen"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Straight Leg Linen Trousers in Pure Linen

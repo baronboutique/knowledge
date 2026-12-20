@@ -14,10 +14,45 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-business-suit-in-pinstripe.jpg"
+    alt: "Woman in a women's pinstripe suit in a dark pinstripe, two-button jacket and straight-leg trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-business-suit-in-pinstripe-back-view.jpg"
+      alt: "Back of a women's pinstripe pant suit with a ventless jacket and straight-leg trousers, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/04/120.515.003-dark-grey-pin-stripe-medium.jpg"
+      alt: "Close-up of dark gray pinstripe merino cashmere cloth for a women's pinstripe business suit, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/04/120.515.005.-dark-navy-pin-stripe-medium.jpg"
+      alt: "Close-up of dark navy pinstripe cloth for a women's navy pinstripe pant suit, fabric close up view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/04/120.515.006.-black-pin-stripe-medium.jpg"
+      alt: "Close-up of black pinstripe merino cashmere cloth for a women's black pinstripe suit, fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/04/120.540.002-navy-red_double-chalk-stripe-medium.jpg"
+      alt: "Close-up of navy double chalk stripe cloth with a red stripe for a women's power suit, fabric view"
+      width: 800
+      height: 800
+  swatches:
+    pa_merino-wool-plain-fabric:
+      ref: "../../../swatches/pa_merino-wool-plain-fabric.md"
+      terms: ["120-510-002-navy-chalk-stripe-bold-normal", "120-515-001-light-grey-pin-stripe-medium", "120-515-002-medium-grey-pin-stripe-medium", "120-515-003-dark-grey-pin-stripe-medium", "120-515-004-light-navy-pin-stripe-medium", "120-515-005-dark-navy-pin-stripe-medium-jpg", "120-515-006-black-pin-stripe-medium", "120-515-007-ivory-pinstripe-medium", "120-535-006-navy-blue-stripe-bold-medium", "120-540-002-navy-red_double-chalk-stripe-medium", "120-540-003-grey-brown_double-chalk-stripe-medium"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Pinstripe Suit, Custom Made in Merino-Cashmere Blend

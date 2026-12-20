@@ -14,10 +14,50 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/05/fog-cashmere-cable-knit-turtleneck-sweater-front.jpg"
+    alt: "Front view of a Baron Boutique Fog Cable Knit Cashmere Turtleneck Sweater featuring a classic fit and ribbed hem."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/fog-cashmere-cable-knit-turtleneck-sweater-close-up.jpg"
+      alt: "Close-up of a Baron Boutique Fog Cable Knit Cashmere Turtleneck Sweater highlighting the cable knit texture and turtleneck neckline."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/fog-cashmere-cable-knit-turtleneck-sweater-fabric-texture.jpg"
+      alt: "Texture detail showcasing the 100% pure cashmere of the Baron Boutique Fog Cable Knit Turtleneck Sweater."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/fog-cashmere-cable-knit-turtleneck-sweater-sleeve-detail.jpg"
+      alt: "Detailed view of the long sleeve and ribbed cuff of a Baron Boutique Fog Cable Knit Cashmere Turtleneck Sweater."
+      width: 860
+      height: 1290
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/fog-cashmere-cable-knit-turtleneck-sweater-woman-indoor.jpeg"
+      alt: "A woman wearing a fog cable-knit cashmere turtleneck sweater leaning against a textured wall, with a hand in her jeans pocket, displaying a relaxed and stylish look."
+      width: 681
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/fog-cashmere-cable-knit-turtleneck-sweater-woman-outdoor.jpeg"
+      alt: "A stylish woman in a fog cable-knit cashmere turtleneck sweater with long sleeves, posing outdoors against a textured wall with one hand in her pocket, exuding confidence."
+      width: 680
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/fog-cashmere-cable-knit-turtleneck-sweater-product-shot-studio.jpeg"
+      alt: "Close-up of a folded, soft fog cable-knit turtleneck sweater showcasing the texture of the knit."
+      width: 681
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/fog-cashmere-yarn-raw-material.jpeg"
+      alt: "Macro shot highlighting the fine, luxurious texture of white cashmere yarn, emphasizing its softness and quality."
+      width: 1024
+      height: 680
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/wash-care-for-cashmere-cable-knit-turtleneck-sweater.jpeg"
+      alt: "A white cable-knit sweater partially submerged in water in a white bowl, alongside a bottle of delicate garment wash, ready for gentle handwashing."
+      width: 1024
+      height: 678
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Fog Cable Knit Cashmere Turtleneck Sweater

@@ -14,9 +14,104 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-vest.jpg"
+    alt: "Men's white linen waistcoat with five buttons and piped waist pockets, over a striped shirt and chambray tie, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-vest-full-side-view.jpg"
+      alt: "Men's white linen vest side view, showing armhole, waist pocket and where the length meets the trousers, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-vest-full-back-view.jpg"
+      alt: "Men's white linen waistcoat back view, white satin back with a strap and buckle at the waist, waistcoat back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/white-linen.jpg"
+      alt: "Men's white linen waistcoat cloth, a bright clean white, the color in our photos, swatch close view"
+      width: 401
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/off-white-linen.jpg"
+      alt: "Men's off white linen waistcoat cloth, a soft warm ivory close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/natural-linen.jpg"
+      alt: "Men's natural linen waistcoat cloth, an undyed oatmeal shade close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/herringbone-narural-linen.jpg"
+      alt: "Men's natural herringbone linen waistcoat cloth with a fine zigzag weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/soft-tan-linen.jpg"
+      alt: "Men's soft tan linen waistcoat cloth, a light sandy beige close up, swatch close view"
+      width: 401
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/khaki-linen.jpg"
+      alt: "Men's khaki linen waistcoat cloth, a warm mid khaki close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/brown-linen.jpg"
+      alt: "Men's brown linen waistcoat cloth, a warm chocolate brown close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/grey-linen.jpg"
+      alt: "Men's gray linen waistcoat cloth, a light stone gray close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/charcoal-linen.jpg"
+      alt: "Men's charcoal linen waistcoat cloth, a dark slate gray close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/black-linen.jpg"
+      alt: "Men's black linen waistcoat cloth, a deep matte black close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/light-blue-linen.jpg"
+      alt: "Men's light blue linen waistcoat cloth, a pale sky blue close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/corn-flower-linen.jpg"
+      alt: "Men's cornflower blue linen waistcoat cloth, a soft mid blue close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/blue-linen.jpg"
+      alt: "Men's blue linen waistcoat cloth, a strong mid blue close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/dark-blue-linen.jpg"
+      alt: "Men's dark blue linen waistcoat cloth, a deep navy blue close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/turquoise-linen.jpg"
+      alt: "Men's turquoise linen waistcoat cloth, a bright sea blue green close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-linen.jpg"
+      alt: "Men's pink linen waistcoat cloth, a soft summer pink close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/lavender-linen.jpg"
+      alt: "Men's lavender linen waistcoat cloth, a pale lilac close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/burgundy-linen.jpg"
+      alt: "Men's burgundy linen waistcoat cloth, a deep wine red close up, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_linen-fabric:
+      ref: "../../../swatches/pa_linen-fabric.md"
+      terms: ["black-linen", "blue-linen", "brown-linen", "burgundy-linen", "charcoal-linen", "cornflower-linen", "dark-blue-linen", "grey-linen", "herringbone-natural-linen", "khaki-linen", "lavender-linen", "light-blue-linen", "natural-linen", "off-white-linen", "pink-linen", "soft-tan-linen", "turquoise-linen", "white-linen"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Linen Waistcoat in Pure Pre-Washed Linen

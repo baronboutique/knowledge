@@ -14,10 +14,42 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/08/ivory-cashmere-scarf-stylish-neck-wrap-women.jpg"
+    alt: "Woman wearing a women's ivory cashmere scarf wrapped high around the neck over an ivory blazer, close-up front view"
+    width: 879
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/ivory-cashmere-scarf-full-body-wrap-women.jpg"
+      alt: "Women's ivory cashmere shawl worn as a full body shawl over an ivory blazer and trousers, front view"
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/ivory-cashmere-scarf-elegant-body-flow-women.jpg"
+      alt: "Women's sheer ivory cashmere shawl held open in the air, light passing through the fine handwoven weave, front view"
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/ivory-cashmere-scarf-elegant-body-drape-women.jpg"
+      alt: "Women's ivory cashmere stole draped over one shoulder and falling down the back over an ivory suit, back three-quarter view"
+      width: 879
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/aquamarine-blue-cashmere-scarf-handloom-weave-texture-detail.jpg"
+      alt: "Close-up of the open 200/2 handloom weave of our women's ivory cashmere shawl, shown in aquamarine, detail view"
+      width: 1672
+      height: 941
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/artisan-weaving-cashmere-handloom-kathmandu.jpg"
+      alt: "Weaver's wooden handloom in Kathmandu strung with fine cashmere warp threads for a women's ivory shawl, close-up view"
+      width: 1200
+      height: 1200
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["ivory-colno-136"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Handwoven Ivory Cashmere Scarf Shawl

@@ -14,9 +14,49 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/03/dryden-vos-costume.jpg"
+    alt: "Dryden Vos Costume from Solo: A Star Wars Story. A full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/dryden-vos-costume-side-by-side.jpg"
+      alt: "Dryden Vos Costume from Solo: A Star Wars Story. A side-by-side comparison view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/dryden-vos-costume-side-view.jpg"
+      alt: "Dryden Vos Costume from Solo: A Star Wars Story. A full side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/dryden-vos-costume-jacket.jpg"
+      alt: "Dryden Vos jacket from Solo: A Star Wars Story. A full front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/dryden-vos-costume-pants.jpg"
+      alt: "Dryden Vos pants from Solo: A Star Wars Story. A full front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/dryden-vos-costume-silk-shirt.jpg"
+      alt: "Dryden Vos crêpe silk shirt from Solo: A Star Wars Story. A full front view."
+      width: 860
+      height: 1318
+  swatches:
+    pa_jacket-and-cape-fabric-vos:
+      ref: "../../../swatches/pa_jacket-and-cape-fabric-vos.md"
+      terms: ["180100-3-gray-drydon-vos", "180100-4-dark-gray-drydon-vos", "180100-7-navy-drydon-vos", "180100-8-black-drydon-vos", "chocolate-brown-drydon-vos", "purple-drydon-vos", "red-drydon-vos", "w1004-tan-drydon-vos", "black-with-self-stripes-drydon-vos", "black-with-grey-stripes-drydon-vos"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "89-black", "9e-blue", "6d-brown", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "47-gold", "d0-green", "25-gray", "6b-maroon", "43-navy", "18-offwhite", "af-olive", "1a-orange", "ea-purple", "fa-red", "23-seablue", "ee-smokegray", "7a-tan", "b3-teal", "42-white"]
+    pa_pants-fabric-drydon-vos:
+      ref: "../../../swatches/pa_pants-fabric-drydon-vos.md"
+      terms: ["black-with-self-stripes-drydon-vos-pants", "black-with-grey-stripes-drydon-vos-pants", "180100-8-black-drydon-vos-pants", "180100-7-navy-drydon-vos-pants", "180100-4-dark-gray-drydon-vos-pants", "180100-3-gray-drydon-vos-pants", "chocolate-brown-drydon-vos-pants", "purple-drydon-vos-pants", "red-drydon-vos-pants", "w1004-tan-drydon-vos-pants"]
+    pa_crepe-silk-fabric:
+      ref: "../../../swatches/pa_crepe-silk-fabric.md"
+      terms: ["aqua-crepe-silk", "beetroot-crepe-silk", "black-crepe-silk", "buttercup-crepe-silk", "dark-blue-crepe-silk", "dark-grey-crepe-silk", "lavender-crepe-silk", "light-grey-crepe-silk", "lime-crepe-silk", "mandarin-red-crepe-silk", "orange-crepe-silk", "red-crepe-silk", "rose-crepe-silk", "royal-blue-crepe-silk", "sage-crepe-silk", "white-crepe-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Dryden Vos Costume Solo: A Star Wars Story Inspired Cosplay

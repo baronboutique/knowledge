@@ -14,9 +14,85 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/10/mens-raw-silk-shirts.jpg"
+    alt: "Men's gold raw silk shirt with cutaway collar, chest pocket and two-button cuff, folded to show slubbed silk, front view"
+    width: 860
+    height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/raw-silk-try-on-test-shirt-front-view.jpg"
+      alt: "Men's test cotton shirt for raw silk shirt, worn by a client to check collar, chest and sleeves, front view"
+      width: 1000
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/raw-silk-try-on-test-shirt-back-view.jpg"
+      alt: "Men's test cotton shirt from behind, checking the back, yoke and shirt length before the silk is cut, back view"
+      width: 1000
+      height: 1000
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/gold-raw-silk.jpg"
+      alt: "Men's gold raw silk shirt cloth, a warm sand gold raw silk, the color in our photos, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/natural-raw-silk.jpg"
+      alt: "Men's natural raw silk shirt cloth, an off white raw silk with slubs, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/unprocessed-raw-silk.jpg"
+      alt: "Men's unprocessed raw silk shirt cloth, an undyed raw silk with dark flecks, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/yellow-raw-silk.jpg"
+      alt: "Men's yellow raw silk shirt cloth, a soft straw yellow raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/orange-raw-silk.jpg"
+      alt: "Men's orange raw silk shirt cloth, a burnt orange raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/red-raw-silk.jpg"
+      alt: "Men's red raw silk shirt cloth, a coral red raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/blood-red-raw-silk.jpg"
+      alt: "Men's blood red raw silk shirt cloth, a deep red raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-raw-silk.jpg"
+      alt: "Men's pink raw silk shirt cloth, a soft pink raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-hot-raw-silk.jpg"
+      alt: "Men's hot pink raw silk shirt cloth, a vivid magenta raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/brown-raw-silk.jpg"
+      alt: "Men's brown raw silk shirt cloth, a muted mauve brown raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/grey-raw-silk.jpg"
+      alt: "Men's grey raw silk shirt cloth, a light silver gray raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/steel-grey-raw-silk.jpg"
+      alt: "Men's steel grey raw silk shirt cloth, a blue gray raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/petrol-blue-raw-silk.jpg"
+      alt: "Men's petrol blue raw silk shirt cloth, a bright teal blue raw silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/aqua-green-raw-silk.jpg"
+      alt: "Men's aqua green raw silk shirt cloth, a bright turquoise raw silk, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_raw-silk-fabric:
+      ref: "../../../swatches/pa_raw-silk-fabric.md"
+      terms: ["aqua-green-raw-silk", "blood-red-raw-silk", "brown-raw-silk", "gold-raw-silk", "grey-raw-silk", "hot-pink-raw-silk", "natural-raw-silk", "orange-raw-silk", "petrol-blue-raw-silk", "pink-raw-silk", "red-raw-silk", "steel-grey-raw-silk", "unprocessed-raw-silk", "yellow-raw-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Raw Silk Shirt in 100% Silk, Custom Made

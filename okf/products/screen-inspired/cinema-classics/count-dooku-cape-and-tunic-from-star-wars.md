@@ -14,9 +14,62 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/03/count-dooku-outfit-star-wars.jpg"
+    alt: "Men's Count Dooku inspired cape and tunic on a mannequin, brown cape open over the black tunic, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/count-dooku-cape-side-view.jpg"
+      alt: "Men's Star Wars inspired chocolate brown cape in fresco wool hanging to the floor, cape side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/count-dooku-cape-back-view.jpg"
+      alt: "Men's Count Dooku inspired floor-length brown wool cape showing the full drape from the shoulders, cape back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/count-dooku-cape-brooches-view.jpg"
+      alt: "Silver metallic brooches joined by a chain at the collar of a men's Count Dooku inspired brown cape, detail view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/count-dooku-tunic.jpg"
+      alt: "Men's black gabardine wool tunic inspired by Count Dooku, mandarin collar and hidden buttons, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/count-dooku-tunic-side-view.jpg"
+      alt: "Men's black wool tunic inspired by Star Wars with a high mandarin collar and straight hem, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/count-dooku-tunic-back-view.jpg"
+      alt: "Men's black gabardine tunic inspired by Count Dooku showing the double rear vents, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/count-dooku-cape.jpg"
+      alt: "Men's Count Dooku inspired cape opened to show the 100% silk satin lining inside the brown wool, front view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/customer-photo-count-dooku-cape-tunic-costume.jpeg"
+      alt: "Customer at home wearing his men's chocolate brown Count Dooku inspired cape over a black tunic, full body front view"
+      width: 1000
+      height: 1069
+  swatches:
+    pa_cape-cloth-count-dooku:
+      ref: "../../../swatches/pa_cape-cloth-count-dooku.md"
+      terms: ["beige-fresco-wool-cape-fabric", "black-fresco-wool-cape-fabric", "blue-fresco-wool-cape-fabric", "charcoal-fresco-wool-cape-fabric", "chocolate-brown-fresco-wool-cape-fabric", "dark-grey-fresco-wool-cape-fabric", "grey-fresco-wool-cape-fabric", "light-grey-fresco-wool-cape-fabric", "navy-blue-fresco-wool-cape-fabric", "purple-fresco-wool-cape-fabric", "red-fresco-wool-cape-fabric", "tan-fresco-wool-cape-fabric", "white-fresco-wool-cape-fabric"]
+    pa_satin-silk-liner:
+      ref: "../../../swatches/pa_satin-silk-liner.md"
+      terms: ["aqua-green-satin-silk-lining", "baby-blue-satin-silk-lining", "beige-satin-silk-lining", "black-satin-silk-lining", "blood-red-satin-silk-lining", "charcoal-satin-silk-lining", "chocolate-satin-silk-lining", "french-blue-satin-silk-lining", "green-satin-silk-lining", "hot-pink-satin-silk-lining", "navy-satin-silk-lining", "off-white-satin-silk-lining", "olive-green-satin-silk-lining", "orange-brick-satin-silk-lining", "orange-satin-silk-lining", "pink-satin-silk-lining", "red-satin-silk-lining", "royal-purple-satin-silk-lining", "sage-green-satin-silk-lining", "yellow-satin-silk-lining"]
+    pa_tunic-cloth:
+      ref: "../../../swatches/pa_tunic-cloth.md"
+      terms: ["black-gabardine-wool-tunic", "burgundy-gabardine-wool-tunic", "dark-brown-gabardine-wool-tunic", "dark-grey-gabardine-wool-tunic", "grey-gabardine-wool-tunic", "khaki-gabardine-wool-tunic", "navy-blue-gabardine-wool-tunic", "olive-gabardine-wool", "purple-gabardine-wool-tunic", "red-gabardine-wool-tunic", "stone-gabardine-wool-tunic"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Count Dooku Cape and Tunic Star Wars

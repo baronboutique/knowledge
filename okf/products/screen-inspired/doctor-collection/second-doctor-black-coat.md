@@ -14,9 +14,52 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/09/second-doctor-who-black-coat-action-view.jpg"
+    alt: "Second Doctor Who black coat in action view, showing the iconic long silhouette with button closure and high-quality wool fabric."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/second-doctor-who-black-coat-profile-view.jpg"
+      alt: "Profile view of the Second Doctor Who black coat, showcasing the classic collar, side pockets, and elegant drape."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/second-doctor-who-black-coat-model-back-view.jpg"
+      alt: "Back view of the Second Doctor Who black coat, highlighting the tailored fit and back vent for comfortable movement."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/second-doctor-who-black-coat.jpg"
+      alt: "2nd Doctor Who black coat with baggy pockets."
+      width: 668
+      height: 1024
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/second-doctor-who-test-coat-front-view.jpg"
+      alt: "Front view of the Second Doctor's iconic black coat prototype, showcasing the 4-button closure and the coat's relaxed fit for style and comfort evaluation."
+      width: 834
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/second-doctor-who-test-coat-side-view.jpg"
+      alt: "Side view of the Second Doctor's iconic coat prototype, highlighting the structured sleeve design and the distinctive drape of the large baggy pocket."
+      width: 834
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/second-doctor-who-test-coat-back-view.jpg"
+      alt: "The back view of the second Doctor's iconic coat prototype highlights its streamlined design with a center back vent for ease of movement and a tailored fit for style evaluation."
+      width: 834
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2024/09/second-doctor-who-test-coat-profile-view.jpg"
+      alt: "Profile view of the Second Doctor's iconic coat prototype, highlighting the tailored fit, distinct pocket design, and flowing back pleats for added movement."
+      width: 834
+      height: 1000
+  swatches:
+    pa_gabardine-wool-fabric:
+      ref: "../../../swatches/pa_gabardine-wool-fabric.md"
+      terms: ["black-gabardine-wool", "burgundy-gabardine-wool", "dark-brown-gabardine-wool", "dark-grey-gabardine-wool", "grey-gabardine-wool", "khaki-gabardine-wool", "navy-blue-gabardine-wool", "olive-gabardine-wool", "purple-gabardine-wool", "red-gabardine-wool", "stone-gabardine-wool"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Second Doctor Coat Black

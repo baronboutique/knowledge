@@ -14,9 +14,80 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/09/womens-flat-front-slim-fit-bootcut-pants.jpg"
+    alt: "Woman wearing women's slim tailored bootcut pants in cobalt blue wool, flared from the knee over heels, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/09/womens-flat-front-slim-fit-bootcut-pants-full-back-view.jpg"
+      alt: "Back view of women's slim bootcut trousers in cobalt blue wool with single-welt back pockets and a clean bootcut silhouette"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/LSR-830011-Cobalt.jpg"
+      alt: "Close-up of cobalt blue Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/79000-25-Royal-Blue.jpg"
+      alt: "Close-up of royal blue Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/79000-30-Deep-Purple.jpg"
+      alt: "Close-up of deep purple Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/79000-29-Orchid.jpg"
+      alt: "Close-up of orchid purple Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/79000-28-Pink-Melange.jpg"
+      alt: "Close-up of pink melange Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/79000-32-Red.jpg"
+      alt: "Close-up of red Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/79000-35-Light-Maroon.jpg"
+      alt: "Close-up of maroon brown Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/79000-31-Green.jpg"
+      alt: "Close-up of green Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/79000-7D-Black.jpg"
+      alt: "Close-up of black Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/79000-5C-Charcoal-Grey.jpg"
+      alt: "Close-up of charcoal gray Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/79000-6D-Dark-Grey.jpg"
+      alt: "Close-up of dark gray Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/GUWN-31-Off-White.jpg"
+      alt: "Close-up of off-white Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/79000-22-White.jpg"
+      alt: "Close-up of white Super 140s wool for bootcut trousers"
+      width: 400
+      height: 400
+  swatches:
+    pa_iconic-wool-fabric:
+      ref: "../../../swatches/pa_iconic-wool-fabric.md"
+      terms: ["59900-26-royal-blue", "59900-28-pink-melange", "59900-29-orchid", "59900-30-deep-purple", "59900-31-green", "59900-32-red", "59900-33-light-maroon", "59900-38-white", "79000-5c-charcoal-grey", "79000-6d-dark-grey", "79000-7d-black", "lsr-830011-cobalt", "vbc-886-610-550-off-white"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Slim Tailored Bootcut Trousers in Super 140s Wool

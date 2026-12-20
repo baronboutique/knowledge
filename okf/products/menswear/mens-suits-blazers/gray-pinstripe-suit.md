@@ -14,9 +14,92 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/07/gray-pinstripe-suit.jpg"
+    alt: "Man wearing a men's light gray pinstripe suit with a single-breasted two-button jacket, white shirt and lavender patterned tie, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/gray-pinstripe-jacket.jpg"
+      alt: "Men's gray pinstripe suit jacket with white pinstripes and notch lapels, worn with a white shirt and patterned tie, front view"
+      width: 864
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/gray-pinstripe-jacket-back-view.jpg"
+      alt: "Back view of a men's gray pinstripe suit jacket showing two side vents and the vertical stripe running straight down the back"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/gray-pinstripe-pants.jpg"
+      alt: "Men's gray pinstripe pants, custom-made in Super 150s merino wool, flat front with sharp stripe clarity, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/gray-pinstripe-pants-full-back-view.jpg"
+      alt: "Men's gray pinstripe pants, custom-made in Super 150s merino wool, turn-up cuff with excellent drape, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/grey-with-faint-blue-pinstripes-907232.jpg"
+      alt: "Close-up of light gray wool suit cloth with faint blue pinstripes, the cloth of the suit in the photos"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/light-grey-with-bold-pink-stripes-907301.jpg"
+      alt: "Close-up of gray wool suit cloth with bold pink stripes"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/grey-with-bold-white-rope-stripes-907282.jpg"
+      alt: "Close-up of mid gray wool suit cloth with bold white rope stripes"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/grey-with-dark-blue-bold-stripes-907302.jpg"
+      alt: "Close-up of mid gray wool suit cloth with bold dark blue stripes"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/charcoal-with-red-pinstripe-907233.jpg"
+      alt: "Close-up of charcoal wool suit cloth with fine red pinstripes"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/charcoal-with-red-stripes-907236.jpg"
+      alt: "Close-up of dark charcoal wool suit cloth with red stripes"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/charcoal-with-bold-white-rope-stripes-907283.jpg"
+      alt: "Close-up of charcoal wool suit cloth with bold white rope stripes"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/black-with-red-pinstripes-907235.jpg"
+      alt: "Close-up of black wool suit cloth with fine red pinstripes"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/black-with-bold-white-rope-stripes-907285.jpg"
+      alt: "Close-up of black wool suit cloth with bold white rope stripes"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/black-with-red-bold-stripes-907303.jpg"
+      alt: "Close-up of black wool suit cloth with bold red stripes"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/10/navy-with-red-pinstripes-907234.jpg"
+      alt: "Close-up of navy wool suit cloth with fine red pinstripes"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/blue-with-white-bold-rope-stripes-907284.jpg"
+      alt: "Close-up of blue wool suit cloth with bold white rope stripes"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/off-white-black-bold-stripes-907300.jpg"
+      alt: "Close-up of off-white wool suit cloth with bold black stripes"
+      width: 800
+      height: 800
+  swatches:
+    pa_merino-wool-stripes-fabric:
+      ref: "../../../swatches/pa_merino-wool-stripes-fabric.md"
+      terms: ["grey-with-faint-blue-pinstripes-907232", "black-with-red-pinstripes-907235", "charcoal-with-red-pinstripes-907233", "navy-with-red-pinstripes-907234", "charcoal-with-red-stripes-907236", "black-with-bold-white-rope-stripes-907285", "black-with-red-bold-stripes-907303", "blue-with-white-bold-rope-stripes-907284", "charcoal-with-bold-white-rope-stripes-907283", "grey-with-bold-white-rope-stripes-907282", "grey-with-dark-blue-bold-stripes-907302", "light-grey-with-bold-pink-stripes-907301", "off-white-black-bold-stripes-907300"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Gray Pinstripe Suit in Merino Wool

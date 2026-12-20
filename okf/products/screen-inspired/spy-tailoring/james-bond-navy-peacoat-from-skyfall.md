@@ -14,9 +14,53 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/02/james-bond-skyfall-peacoat.jpg"
+    alt: "James Bond Skyfall peacoat full front view. The front view of the Skyfall peacoat shows double-breasted with 6x3 button closure and peak lapels."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/james-bond-skyfall-peacoat-full-side-view.jpg"
+      alt: "James Bond Skyfall peacoat full side view. The side view of the Skyfall peacoat shows the diagonal waist pocket and the horizontal hip pocket with a flap."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/james-bond-skyfall-peacoat-under-flap-view.jpg"
+      alt: "James Bond Skyfall peacoat hip pocket under flap view. The under flap of the hip pocket of the Skyfall peacoat has lambskin leather trim details."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/james-bond-skyfall-peacoat-full-back-view.jpg"
+      alt: "James Bond Skyfall peacoat full back view. The back view of the Skyfall peacoat shows under collar lambskin leather details and a center vent."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/james-bond-skyfall-peacoat-sleeve-cuff-view.jpg"
+      alt: "James Bond Skyfall peacoat sleeves cuff view. The sleeves cuff of the Skyfall peacoat has triangular stitching details."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2023/01/skyfall-test-peacoat-front-view.jpeg"
+      alt: "Skyfall Navy Peacoat's try-on test coat, a full front view."
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2023/01/skyfall-test-peacoat-back-view.jpeg"
+      alt: "Skyfall Navy Peacoat's try-on test coat, a full back view."
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2023/01/skyfall-test-peacoat-right-view.jpeg"
+      alt: "Skyfall Navy Peacoat's try-on test coat, a full right view."
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2023/01/skyfall-test-peacoat-left-view.jpeg"
+      alt: "Skyfall Navy Peacoat's try-on test coat, a full left view."
+      width: 600
+      height: 800
+  swatches:
+    pa_melton-wool-fabric:
+      ref: "../../../swatches/pa_melton-wool-fabric.md"
+      terms: ["aubergine-melton-wool", "black-melton-wool", "burgundy-red-melton-wool", "camel-melton-wool", "charcoal-melton-wool", "cobalt-melton-wool", "dark-grey-melton-wool", "gold-yellow-melton-wool", "grey-melton-wool", "light-brown-melton-wool", "light-grey-melton-wool", "navy-melton-wool", "purple-melton-wool", "13-teal", "turquoise-melton-wool"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # James Bond Skyfall Peacoat

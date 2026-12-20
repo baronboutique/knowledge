@@ -14,9 +14,72 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/04/blue-velvet-dinner-jacket.jpg"
+    alt: "Men's blue velvet dinner jacket with a peak lapel and one button, over a white shirt and jeans, front view"
+    width: 1174
+    height: 1799
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/04/blue-velvet-dinner-jacket-full-back-view.jpg"
+      alt: "Men's blue velvet jacket from behind, smooth velvet across the shoulders and two side vents, worn with jeans, back view"
+      width: 1174
+      height: 1799
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/blue-velvet.jpg"
+      alt: "Men's blue velvet swatch for the dinner jacket, a rich royal blue pile shown close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/navy-velvet.jpg"
+      alt: "Men's navy velvet swatch for a navy velvet dinner jacket, a dark blue pile close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/black-velvet.jpg"
+      alt: "Men's black velvet swatch for a dinner jacket, a soft black pile with a low sheen, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/black-velvet-crushed.jpg"
+      alt: "Men's black crushed velvet swatch with a mottled, crushed pile and silver highlights, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/burgundy-velvet.jpg"
+      alt: "Men's burgundy velvet swatch for an evening jacket, a deep red with a soft sheen, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/wine-velvet.jpg"
+      alt: "Men's wine velvet swatch for a dinner jacket, a dark plum purple pile close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/maroon-velvet.jpg"
+      alt: "Men's maroon velvet swatch for an evening jacket, a deep brownish red pile, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/red-velvet.jpg"
+      alt: "Men's red velvet swatch for a dinner jacket, a bright scarlet pile with a sheen, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/green-velvet.jpg"
+      alt: "Men's green velvet swatch for an evening jacket, a deep bottle green pile, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/light-green-velvet.jpg"
+      alt: "Men's light green velvet swatch for a dinner jacket, an olive lime pile close up, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2024/07/lavender-velvet.jpg"
+      alt: "Men's lavender velvet swatch for an evening jacket, a soft lilac pile close up, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_velvet-fabric:
+      ref: "../../../swatches/pa_velvet-fabric.md"
+      terms: ["lavender-velvet", "wine-velvet", "black-velvet", "blue-velvet", "burgundy-velvet", "green-velvet", "light-green-velvet", "maroon-velvet", "navy-velvet", "red-velvet", "black-velvet-crushed"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Blue Velvet Dinner Jacket, Custom Made with Canvas Front

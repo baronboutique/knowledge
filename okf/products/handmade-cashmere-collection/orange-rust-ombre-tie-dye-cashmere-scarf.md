@@ -14,9 +14,53 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/orange-rust-ombre-tie-dye-cashmere-scarf.jpg"
+    alt: "Woman wearing an orange rust ombre tie-dye cashmere scarf draped over a beige cable-knit sweater and brown trousers, standing against a carved wooden door with a brick wall backdrop — luxury lightweight twill weave scarf styled for autumn fashion."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/orange-rust-ombre-tie-dye-cashmere-scarf-woman-doorway.jpg"
+      alt: "A stylish woman stands in front of an ornate wooden doorway, wearing a cream cable knit sweater, brown satin pants, and a pink to orange ombré cashmere scarf draped elegantly over her shoulder. Outdoor portrait highlighting the scarf and architectural details."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/orange-rust-ombre-tie-dye-cashmere-scarf-neck-wrap-view.jpg"
+      alt: "Woman wearing an orange rust ombre tie-dye cashmere scarf wrapped around her neck and draped over a beige cable-knit sweater standing against a brick wall backdrop — highlighting the fringe details and twill weave."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/orange-rust-ombre-tie-dye-cashmere-scarf-fringe-details.jpg"
+      alt: "Close-up of a woman wearing a lightweight orange rust and pink ombre tie-dye cashmere scarf in a twill weave, layered over a beige cable-knit sweater and brown wide-leg trousers, styled for autumn layering and cozy luxury."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/orange-rust-ombre-tie-dye-cashmere-scarf-close-up-view.jpg"
+      alt: "Close-up of a lightweight orange rust and pink ombre tie-dye cashmere scarf in a twill weave, layered over a beige cable-knit sweater."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/orange-rust-ombre-tie-dye-cashmere-scarf-model-indoor-setting.jpeg"
+      alt: "Stylish woman modeling a orange rust ombre tie-dye cashmere scarf while seated on a wooden bench indoors. She pairs the lightweight scarf with a white button-up shirt, ripped blue jeans, and tan wooden-heeled clogs. Natural light streams in from a large window with a palm plant in the background."
+      width: 860
+      height: 1295
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/orange-rust-ombre-tie-dye-cashmere-scarf-casual-style-display.jpeg"
+      alt: "Woman wearing an orange rust ombre tie-dye cashmere scarf draped over a white knit sweater and dark blue cropped jeans, styled with beige block-heeled clogs—luxurious lightweight accessory for fall layering and casual elegance."
+      width: 600
+      height: 697
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/rust-color-cashmere-yarn.jpeg"
+      alt: "Close-up macro detail of rust cashmere yarn, highlighting its ultra-fine texture and softness."
+      width: 600
+      height: 559
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/orange-rust-ombre-tie-dye-cashmere-scarf-handbag-yarn-product-display.jpeg"
+      alt: "Orange rust ombre tie-dye cashmere scarf rolled and draped over rust-colored cashmere yarn ball, styled with black handbag—luxury product display for artisanal cashmere fashion."
+      width: 600
+      height: 819
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/orange-rust-ombre-tie-dye-scarf-delicate-wash.jpeg"
+      alt: "Caring for your ombre tie-dye cashmere scarf wrap: a flat-lay scene depicting gentle handwashing with mild detergent and soft accessories."
+      width: 600
+      height: 398
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Orange Rust Ombre Tie-Dye Cashmere Scarf – Hand-Finished in Twill

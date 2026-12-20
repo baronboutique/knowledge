@@ -14,10 +14,65 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/09/chalk-stripe-pants.jpg"
+    alt: "Men's navy chalk stripe pants in merino wool, light blue shirt, burgundy tie and black monk shoes, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/chalk-stripe-pants-full-back-view.jpg"
+      alt: "Men's navy chalk stripe trousers from behind, two buttoned piped pockets and straight stripes, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/79107-4-Navy.jpg"
+      alt: "Men's navy chalk stripe merino wool trousers cloth with a soft narrow stripe, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/79107-2-Gray.jpg"
+      alt: "Men's gray chalk stripe merino wool pants cloth with a soft narrow stripe, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/79107-3-Dark-Gray.jpg"
+      alt: "Men's dark gray chalk stripe merino wool trousers cloth with a narrow light stripe, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/79107-5-Black.jpg"
+      alt: "Men's black chalk stripe merino wool pants cloth with a narrow gray stripe, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/Stripe-D6106-1.jpg"
+      alt: "Men's gray bold chalk stripe merino wool trousers cloth with widely spaced stripes, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2022/11/Stripe-D6106-2-Charcoal.jpg"
+      alt: "Men's charcoal bold chalk stripe merino wool pants cloth with widely spaced stripes, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2022/11/Stripe-D6106-3-Navy.jpg"
+      alt: "Men's navy bold chalk stripe merino wool trousers cloth with widely spaced stripes, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2022/11/Stripe-D6106-4-Black-Bold-stripes.jpg"
+      alt: "Men's black bold chalk stripe merino wool pants cloth with widely spaced stripes, swatch close view"
+      width: 404
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2022/11/Stripe-D6106-5-Dark-Brown.jpg"
+      alt: "Men's dark brown bold chalk stripe merino wool trousers cloth with widely spaced stripes, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_chalk-stripe-wool-fabric:
+      ref: "../../swatches/pa_chalk-stripe-wool-fabric.md"
+      terms: ["4c-79107-2gray", "63-79107-3darkgray", "fc-79107-4navy", "26-79107-5black", "39-striped6106-1", "3e-striped6106-5", "navy-bold-chalk-stripes", "49-striped6106-4", "dark-brown-bold-chalk-stripes"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Navy Chalk Stripe Pants in Merino Wool

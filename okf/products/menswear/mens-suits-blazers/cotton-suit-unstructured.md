@@ -14,9 +14,109 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/07/unstructured-cotton-suit.jpg"
+    alt: "Slim fit unstructured cotton suit, custom-made in single-breasted style with two back vents — Baron Boutique"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/unstructured-cotton-suit-jacket-full-view.jpg"
+      alt: "Custom unstructured cotton suit jacket, full front view showing notch lapel and handpicked stitching — Baron Boutique"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/unstructured-cotton-suit-jacket-full-back-view.jpg"
+      alt: "Unstructured cotton suit jacket full back view with two side vents custom-made in 100% chino cotton, Baron Boutique"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/unstructured-cotton-suit-pants-full-view.jpg"
+      alt: "Slim fit unstructured cotton suit trousers, flat front with slanted pockets custom-made, Baron Boutique"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/unstructured-cotton-suit-pants-full-back-view.jpg"
+      alt: "Custom-made cotton suit trousers back view showing piped pockets with button closure — Baron Boutique"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/BOL.012-navy-chino-cotton.webp"
+      alt: "Navy chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/BOL.013-black-chino-cotton.webp"
+      alt: "Black chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/BOL.024-red-chino-cotton.webp"
+      alt: "Bright red chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/BOL.033-lemon-chino-cotton.webp"
+      alt: "Lemon yellow chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/BOL.044-burgundy-chino-cotton.webp"
+      alt: "Burgundy chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/BOL.048-khaki-chino-cotton.webp"
+      alt: "Burnt orange khaki chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/PAL.001-white-chino-cotton.webp"
+      alt: "White chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/PAL.003-light-blue-chino-cotton.webp"
+      alt: "Light blue chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/PAL.012-light-pink-chino-cotton.webp"
+      alt: "Blush light pink chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/PAL.019-mustard-chino-cotton.webp"
+      alt: "Mustard yellow chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/PAL.024-purple-chino-cotton.webp"
+      alt: "Rich purple chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/PAL.025-blue-chino-cotton.webp"
+      alt: "Blue chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/PAL.029-teal-chino-cotton.webp"
+      alt: "Teal chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/PAL.030-slate-blue-chino-cotton.webp"
+      alt: "Pale slate blue chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/PAL.032-tan-chino-cotton.webp"
+      alt: "Tan beige chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/PAL.033-sea-blue-chino-cotton.webp"
+      alt: "Sea blue chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/PAL.034-light-grey-chino-cotton.webp"
+      alt: "Light grey chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+    - url: "https://baronboutique.com/wp-content/uploads/2026/03/PAL.035-grey-chino-cotton.webp"
+      alt: "Medium grey chino cotton fabric swatch – 100% cotton unstructured suit material, Baron Boutique"
+      width: 500
+      height: 500
+  swatches:
+    pa_ga-chino-cotton-fabric:
+      ref: "../../../swatches/pa_ga-chino-cotton-fabric.md"
+      terms: ["black-chino-cotton-bol-013", "blue-chino-cotton-pal-025", "bright-red-chino-cotton-bol-024", "burgundy-chino-cotton-bol-044", "burnt-orange-khaki-bol-048", "lemon-yellow-chino-cotton-bol-033", "light-blue-chino-cotton-pal-003", "light-grey-chino-cotton-pal-034", "light-pink-chino-cotton-pal-012", "medium-grey-chino-cotton-pal-035", "mustard-chino-cotton-pal-019", "navy-chino-cotton-bol-012", "purple-chino-cotton-pal-024", "sea-blue-chino-cotton-pal-033", "slate-blue-chino-cotton-pal-030", "tan-beige-chino-cotton-pal-032", "teal-chino-cotton-pal-029", "white-chino-cotton-pal-001"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # The Unstructured Cotton Suit Slim Fit Custom Made

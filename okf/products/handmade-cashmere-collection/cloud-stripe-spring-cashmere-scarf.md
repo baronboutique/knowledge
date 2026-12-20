@@ -14,9 +14,49 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/cloud-stripe-spring-cashmere-scarf-model.jpg"
+    alt: "Woman wearing a Cloud Stripe Spring cashmere scarf wrapped around her neck and draped over her shoulder, styled with an orange sweater, highlighting the soft grey and white horizontal stripe pattern."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/cloud-stripe-spring-cashmere-scarf-stripe-details.jpg"
+      alt: "Woman wearing a Cloud Stripe Spring cashmere scarf wrapped around her neck and draped over her shoulder, styled with an orange sweater, close-up stripes view."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/cloud-stripe-spring-cashmere-scarf-fringe.jpg"
+      alt: "Woman wearing a Cloud Stripe Spring cashmere scarf wrapped around her neck and draped over her shoulder, styled with an orange sweater, highlighting the fringe edges."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/cloud-stripe-cashmere-scarf-rooftop-terrace.jpeg"
+      alt: "Woman wearing a cloud stripe spring cashmere scarf on a rooftop terrace with city skyline."
+      width: 860
+      height: 1295
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/cloud-stripe-scarf-details-rooftop.jpeg"
+      alt: "Close-up details of cloud stripe spring cashmere scarf worn on a rooftop terrace with soft morning light."
+      width: 860
+      height: 1295
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/cloud-stripe-cashmere-scarf-casual-style.jpeg"
+      alt: "Woman in orange sweater and jeans wearing a cloud stripe cashmere scarf in a casual squatting pose."
+      width: 600
+      height: 745
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/grey-cashmere-yarn.jpg"
+      alt: "Hand holding grey cashmere yarn skein, a close-up macro detail highlighting its ultra-fine texture and softness."
+      width: 600
+      height: 396
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/stripe-cashmere-scarf-handbag-product-display.jpeg"
+      alt: "Blue and white striped cashmere scarf draped over a black handbag, with a second scarf rolled on a white stand"
+      width: 600
+      height: 706
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/cloud-stripe-scarf-delicate-wash.jpeg"
+      alt: "Cloud stripe spring cashmere scarf soaking in a washbowl, highlighting delicate care."
+      width: 600
+      height: 738
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Cloud Stripe Spring Cashmere Scarf

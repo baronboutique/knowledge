@@ -14,9 +14,89 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/01/silk-shirt-dress-womens.jpg"
+    alt: "Women's black crepe silk shirt dress with a tie waist belt, worn as a long tunic over trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/silk-shirt-dress-womens-back-view.jpg"
+      alt: "Women's silk crepe shirt dress from behind, a yoke with center pleat and the tie belt, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/black-crepe-silk.jpg"
+      alt: "Women's black crepe silk dress cloth, a deep matte silk for a shirt dress, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/white-crepe-silk.jpg"
+      alt: "Women's white crepe silk shirt dress cloth, a soft matte white silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/dark-blue-crepe-silk.jpg"
+      alt: "Women's dark blue crepe silk dress cloth, a muted navy matte silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/dark-grey-crepe-silk.jpg"
+      alt: "Women's dark gray crepe silk shirt dress cloth, a charcoal silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/light-grey-crepe-silk.jpg"
+      alt: "Women's light gray crepe silk dress cloth, a pale silver silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/royal-blue-crepe-silk.jpg"
+      alt: "Women's royal blue crepe silk shirt dress cloth, a cobalt silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/sage-crepe-silk.jpg"
+      alt: "Women's sage crepe silk dress cloth, an olive green matte silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/red-crepe-silk.jpg"
+      alt: "Women's red crepe silk shirt dress cloth, a deep red silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/beetroot-crepe-silk.jpg"
+      alt: "Women's beetroot crepe silk dress cloth, a magenta pink silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/rose-crepe-silk.jpg"
+      alt: "Women's rose crepe silk shirt dress cloth, a coral pink silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/aqua-crepe-silk.jpg"
+      alt: "Women's aqua crepe silk dress cloth, a bright turquoise silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/lavender-crepe-silk.jpg"
+      alt: "Women's lavender crepe silk shirt dress cloth, a lilac silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/buttercup-crepe-silk.jpg"
+      alt: "Women's buttercup crepe silk dress cloth, a sunny yellow silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/lime-crepe-silk.jpg"
+      alt: "Women's lime crepe silk shirt dress cloth, a pale yellow-green silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/orange-crepe-silk.jpg"
+      alt: "Women's orange crepe silk dress cloth, a bright orange silk, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/mandarin-red-crepe-silk.jpg"
+      alt: "Women's mandarin red crepe silk shirt dress cloth, an orange red silk, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_crepe-silk-fabric:
+      ref: "../../../swatches/pa_crepe-silk-fabric.md"
+      terms: ["aqua-crepe-silk", "beetroot-crepe-silk", "black-crepe-silk", "buttercup-crepe-silk", "dark-blue-crepe-silk", "dark-grey-crepe-silk", "lavender-crepe-silk", "light-grey-crepe-silk", "lime-crepe-silk", "mandarin-red-crepe-silk", "orange-crepe-silk", "red-crepe-silk", "rose-crepe-silk", "royal-blue-crepe-silk", "sage-crepe-silk", "white-crepe-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Crepe Silk Shirt Dress With Tie Waist

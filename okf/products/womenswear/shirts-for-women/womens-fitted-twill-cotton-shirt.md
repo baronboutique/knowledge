@@ -14,9 +14,57 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/01/womens-fitted-shirt.jpg"
+    alt: "Women's light blue fitted shirt, a fitted button down shirt women tuck into trousers, cutaway collar, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/womens-fitted-shirt-back-view.jpg"
+      alt: "Women's fitted shirt back view in light blue twill, a female dress shirt with back darts, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-blue-2.jpg"
+      alt: "Women's light blue fitted shirt cloth, pale blue twill cotton with a soft diagonal texture, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/navy-2.jpg"
+      alt: "Women's navy fitted shirt cloth in twill cotton, a deep dark blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/black-5.jpg"
+      alt: "Women's black fitted shirt cloth in twill cotton, a soft-sheen black weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/gray-3.jpg"
+      alt: "Women's gray fitted shirt cloth, mid gray twill cotton for a tailored shirt, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/brown-1.jpg"
+      alt: "Women's brown fitted shirt cloth in twill cotton, a deep chocolate weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/burgundy-2.jpg"
+      alt: "Women's burgundy fitted shirt cloth in twill cotton, a deep wine red, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/red-3.jpg"
+      alt: "Women's red fitted shirt cloth in twill cotton, a vivid strong red, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/royal-purple.jpg"
+      alt: "Women's royal purple fitted shirt cloth in twill cotton, a deep blue purple, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_twill-cotton-fabric:
+      ref: "../../../swatches/pa_twill-cotton-fabric.md"
+      terms: ["black-twill-cotton", "brown-twill-cotton", "burgundy-twill-cotton", "gray-twill-cotton", "light-blue-twill-cotton", "navy-twill-cotton", "red-twill-cotton", "royal-purple-twill-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Fitted Shirt in Twill Cotton

@@ -14,9 +14,56 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/07/10th-doctor-brown-blue-stripe-suit-full-front-view.jpg"
+    alt: "Front view of a Tenth Doctor inspired brown suit with blue pinstripes, four-button jacket worn with a black shirt and sneakers"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/10th-doctor-brown-blue-stripe-suit-jacket-top-close-view.jpg"
+      alt: "Man in a brown pinstripe suit smiling and holding a leather wallet in a green garden, jacket top close view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/10th-doctor-brown-blue-stripe-suit-full-back-view.jpg"
+      alt: "Tenth Doctor inspired brown pinstripe suit from behind, center vent and straight-leg trousers, worn walking up garden steps"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/10th-doctor-brown-blue-stripe-suit-button-closed-lapel-stripe-close-up.jpg"
+      alt: "Close-up of a brown and blue suit, blue pinstripes on brown, notch lapel and flap pocket"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/10th-doctor-brown-blue-stripe-suit-full-side-view.jpg"
+      alt: "Side view of a man in a 10th Doctor suit, brown with blue pinstripes, clean tailored line and flap pockets"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/10th-doctor-suit-test-suit-front-view.jpg"
+      alt: "Client's test suit in cotton for a men's 10th Doctor suit, checked at home for fit, front view"
+      width: 765
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/10th-doctor-suit-test-suit-back-view.jpg"
+      alt: "Client's test suit in cotton for a men's 10th Doctor suit, jacket and trousers checked at home, back view"
+      width: 765
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/10th-doctor-suit-test-suit-side-view.jpg"
+      alt: "Client's test suit in cotton for a men's 10th Doctor suit, sleeve and trouser length checked at home, side view"
+      width: 765
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/10th-doctor-suit-test-suit-chest-view.jpg"
+      alt: "Close-up of a client's men's test suit in cotton with chalk marks and an unfinished collar, front view"
+      width: 765
+      height: 1000
+  swatches:
+    pa_10th-suit-fabric:
+      ref: "../../../swatches/pa_10th-suit-fabric.md"
+      terms: ["blue-with-red-stripes", "brown-with-blue-stripes"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
-generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:52:18Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Tenth Doctor Inspired Brown and Blue Pinstripe Suit, Custom Made

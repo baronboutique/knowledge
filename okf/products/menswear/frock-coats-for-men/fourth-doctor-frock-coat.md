@@ -14,9 +14,38 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/02/4th-doctor-tom-baker-frock-coat.jpg"
+    alt: "Man wearing 4th Doctor Tom Baker men's bespoke beige frock coat replica, full front view, brown velvet collar and cotton piping detail"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/4th-doctor-tom-baker-frock-coat-full-side-view.jpg"
+      alt: "Man wearing 4th Doctor Tom Baker men's bespoke beige wool frock coat replica, full side view, princess seam silhouette and coat length detail"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/4th-doctor-tom-baker-frock-coat-sleeve-view.jpg"
+      alt: "Man wearing 4th Doctor Tom Baker men's bespoke beige frock coat replica, sleeve detail view, 3-button cuff and brown cotton piping"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/4th-doctor-tom-baker-frock-coat-full-back-view.jpg"
+      alt: "Man wearing 4th Doctor Tom Baker men's bespoke beige wool frock coat replica, full back view, off-center back vent and princess seam detail"
+      width: 860
+      height: 1318
+  swatches:
+    pa_high-twist-wool-fabric:
+      ref: "../../../swatches/pa_high-twist-wool-fabric.md"
+      terms: ["180100-3-gray", "180100-4-dark-gray", "180100-5-charcoal", "180100-6b-blue", "180100-7-navy", "180100-8-black", "beige-fresco-wool", "black-with-grey-stripes", "black-with-self-stripes", "wd-12a-brown", "light-gray", "red", "w1004-tan"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
+    pa_collar-trim:
+      ref: "../../../swatches/pa_collar-trim.md"
+      terms: ["black-corduroy-collar-fabric", "blue-velvet-collar-fabric", "brown-corduroy-collar-fabric", "brown-velvet-for-collar", "green-velvet-collar-fabric", "lavender-velvet-for-collar", "light-green-velvet-collar-fabric", "maroon-velvet-collar-fabric", "navy-corduroy-collar-fabric", "navy-velvet-collar-fabric", "oxblood-corduroy-collar-fabric", "red-velvet-collar-fabric", "main-fabric-collar", "tan-corduroy-collar-fabric"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # 4th Doctor Beige Frock Coat Tom Baker Inspired

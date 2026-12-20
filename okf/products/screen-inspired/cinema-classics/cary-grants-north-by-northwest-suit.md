@@ -14,9 +14,53 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/03/cary-grant-north-by-northwest-suit.jpg"
+    alt: "Man wearing Cary Grant North By Northwest men's bespoke grey glen plaid suit replica, full front view, 3-roll-2 button stance and notch lapel detail"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/cary-grant-north-by-northwest-suit-side-view.jpg"
+      alt: "Close-up detail of grey glen plaid worsted wool fabric on Cary Grant North By Northwest men's bespoke suit replica, showing check pattern texture and weave"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/cary-grant-north-by-northwest-suit-back-view.jpg"
+      alt: "Cary Grant North By Northwest men's bespoke grey glen plaid suit replica, full back view, ventless back and clean silhouette detail"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/cary-grant-north-by-northwest-suit-pants.jpg"
+      alt: "Cary Grant North By Northwest men's bespoke suit replica trousers, grey glen plaid, full front view showing high waist and forward-facing double pleats"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/cary-grant-north-by-northwest-suit-pants-front-view.jpg"
+      alt: "Cary Grant North By Northwest men's bespoke suit replica trousers, grey glen plaid, side view showing trouser leg silhouette and cuff turn-up"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/north-by-northwest-suit-unique-fitting-process-free-test-garment.jpg"
+      alt: "Customer wearing Cary Grant North By Northwest suit free test garment, front and back views showing jacket and pleated trousers, Baron Boutique fitting process"
+      width: 800
+      height: 800
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/cary-grants-grey-glen-plaid-suit-in-north-by-northwest-comparison.jpg"
+      alt: "Side-by-side comparison: Cary Grant wearing the original North By Northwest grey glen plaid suit on left, Baron Boutique's inspired version suit on mannequin on right showing construction accuracy"
+      width: 800
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/cary-grant-inspired-suit-available-fabric-colors.jpg"
+      alt: "Fabric swatches for Cary Grant North By Northwest inspired suit in six options: Grey Glen Plaid, Light Tan Glen Plaid, Grey Glen Plaid with Checks, Dark Grey Glen Plaid, Navy Glen Plaid, and Slate Blue Plain"
+      width: 800
+      height: 188
+  swatches:
+    pa_glen-plaid-fabric:
+      ref: "../../../swatches/pa_glen-plaid-fabric.md"
+      terms: ["8310-1-light-tan", "8310-2-grey-check", "8310-3-dark-grey", "8310-6-navy", "cal-d1-7b-slate-blue", "tc756101-grey"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Cary Grant North By Northwest Inspired Suit

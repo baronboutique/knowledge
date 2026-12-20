@@ -14,10 +14,32 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/02/womens-dress-coats-winter.jpg"
+    alt: "Women's dress coat in gold yellow Melton wool with a shirt collar and four-button front, on a stand, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/womens-dress-coats-winter-full-side-view.jpg"
+      alt: "Women's dress coat in gold yellow wool showing the shirt collar and straight knee-length hem, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/womens-dress-coats-winter-full-back-view.jpg"
+      alt: "Back of a women's Melton dress coat with a belted back and deep kick pleat, coat back view"
+      width: 860
+      height: 1318
+  swatches:
+    pa_melton-wool-fabric:
+      ref: "../../../swatches/pa_melton-wool-fabric.md"
+      terms: ["aubergine-melton-wool", "black-melton-wool", "burgundy-red-melton-wool", "camel-melton-wool", "charcoal-melton-wool", "cobalt-melton-wool", "dark-grey-melton-wool", "gold-yellow-melton-wool", "grey-melton-wool", "light-brown-melton-wool", "light-grey-melton-wool", "navy-melton-wool", "purple-melton-wool", "13-teal", "turquoise-melton-wool"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Winter Dress Coat in Melton Wool

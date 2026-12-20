@@ -14,9 +14,48 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/02/matrix-coat-neo-trench-coat-black.jpg"
+    alt: "Matrix coat aka Neo trench coat black from the Matrix 1 movie."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/matrix-coat-neo-trench-coat-black-full-back-view.jpg"
+      alt: "Matrix coat aka Neo trench coat black from the Matrix 1 movie, full back view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/matrix-coat-neo-trench-coat-black-side-close-view.jpg"
+      alt: "Matrix coat aka Neo trench coat black from the Matrix 1 movie, side close-up view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/matrix-coat-neo-trench-coat-black-front-close-view.jpg"
+      alt: "Matrix coat aka Neo trench coat black from the Matrix 1 movie, front close-up view."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/matrix-1-neo-try-on-test-trench-coat-front-view.jpg"
+      alt: "A free Matrix 1 Neo try-on test trench coat in cotton, a full front view."
+      width: 600
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/matrix-1-neo-try-on-test-trench-coat-side-view.jpg"
+      alt: "A free Matrix 1 Neo try-on test trench coat in cotton, a full side view."
+      width: 600
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2021/07/matrix-1-neo-try-on-test-trench-coat-back-view.jpg"
+      alt: "A free Matrix 1 Neo try-on test trench coat in cotton, a full back view."
+      width: 600
+      height: 1000
+  swatches:
+    pa_twill-cotton-chino-fabric:
+      ref: "../../../swatches/pa_twill-cotton-chino-fabric.md"
+      terms: ["black-chino-twill-cotton", "blue-chino-twill-cotton", "brown-chino-twill-cotton", "burgundy-chino-twill-cotton", "green-chino-twill-cotton", "grey-chino-twill-cotton", "hunter-green-twill-cotton", "khaki-chino-twill-cotton", "light-grey-chino-twill-cotton", "navy-chino-twill-cotton", "olive-green-chino-twill-cotton", "purple-chino-twill-cotton", "red-chino-twill-cotton", "sky-blue-chino-twill-cotton", "tan-chino-twill-cotton"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Matrix Coat Neo Trench Coat Black

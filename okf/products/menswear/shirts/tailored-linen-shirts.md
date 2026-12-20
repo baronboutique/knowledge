@@ -14,9 +14,97 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/10/mens-linen-shirts-in-dark-blue.jpg"
+    alt: "Men's dark blue linen shirt with button-down collar and chest pocket, worn tucked into navy trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/mens-linen-shirts-in-dark-blue-full-back-view.jpg"
+      alt: "Men's dark blue linen shirt from behind, center box pleat below the yoke for room across the back, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/dark-blue-linen.jpg"
+      alt: "Men's dark blue linen shirt cloth, a deep navy linen, the color in our photos, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/white-linen.jpg"
+      alt: "Men's white linen shirt cloth, a clean white linen, swatch close view"
+      width: 401
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/off-white-linen.jpg"
+      alt: "Men's off white linen shirt cloth, a soft off white linen, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/natural-linen.jpg"
+      alt: "Men's natural linen shirt cloth, an undyed natural linen, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/herringbone-narural-linen.jpg"
+      alt: "Men's herringbone natural linen shirt cloth, a natural linen with a fine herringbone, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/soft-tan-linen.jpg"
+      alt: "Men's soft tan linen shirt cloth, a pale sand linen, swatch close view"
+      width: 401
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/khaki-linen.jpg"
+      alt: "Men's khaki linen shirt cloth, a warm khaki linen with a visible slub, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/light-blue-linen.jpg"
+      alt: "Men's light blue linen shirt cloth, a light blue linen, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/corn-flower-linen.jpg"
+      alt: "Men's cornflower linen shirt cloth, a cornflower blue linen, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/blue-linen.jpg"
+      alt: "Men's blue linen shirt cloth, a mid blue linen, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/turquoise-linen.jpg"
+      alt: "Men's turquoise linen shirt cloth, a bright turquoise linen for summer days, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/lavender-linen.jpg"
+      alt: "Men's lavender linen shirt cloth, a pale lavender linen, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-linen.jpg"
+      alt: "Men's pink linen shirt cloth, a soft pink linen for daytime weddings, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/burgundy-linen.jpg"
+      alt: "Men's burgundy linen shirt cloth, a deep burgundy linen for evening, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/brown-linen.jpg"
+      alt: "Men's brown linen shirt cloth, a warm mid brown linen with slub, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/grey-linen.jpg"
+      alt: "Men's grey linen shirt cloth, a mid gray linen with slub, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/charcoal-linen.jpg"
+      alt: "Men's charcoal linen shirt cloth, a dark charcoal linen for evening, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/black-linen.jpg"
+      alt: "Men's black linen shirt cloth, a deep black linen for evening wear, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_linen-fabric:
+      ref: "../../../swatches/pa_linen-fabric.md"
+      terms: ["black-linen", "blue-linen", "brown-linen", "burgundy-linen", "charcoal-linen", "cornflower-linen", "dark-blue-linen", "grey-linen", "herringbone-natural-linen", "khaki-linen", "lavender-linen", "light-blue-linen", "natural-linen", "off-white-linen", "pink-linen", "soft-tan-linen", "turquoise-linen", "white-linen"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Tailored Linen Shirt for Weddings and Summer, Custom Made

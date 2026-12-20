@@ -14,9 +14,73 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/07/matrix-reloaded-leather-trench-coat-front.jpg.jpg"
+    alt: "The custom-made Matrix Reloaded leather trench coat, front view, showing the full-button placket and mandarin collar."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/matrix-reloaded-leather-coat-interior.jpg.jpg"
+      alt: "The Matrix leather coat held open to reveal the full satin lining and expert interior construction."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/matrix-reloaded-leather-coat-side-profile.jpg.jpg"
+      alt: "Side profile of the full-length leather Matrix coat, showing the clean lines and inset side pocket detail."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/matrix-reloaded-leather-coat-front-angle.jpg.jpg"
+      alt: "A full view of the custom leather Matrix trench coat, emphasizing its sharp silhouette and high collar."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/matrix-reloaded-leather-coat-side-angle.jpg.jpg"
+      alt: "Angled side-back view of the black leather Neo trench coat, displaying its full-length drape and structure."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/matrix-reloaded-leather-trench-coat-back.jpg.jpg"
+      alt: "Back view of the Matrix Reloaded leather coat, highlighting the center-pleated design and tailored shoulder construction."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/matrix-reloaded-neo-trench-coat-test-fit-front.jpg"
+      alt: "Front view of the blue test coat for the Neo Leather Trench Coat from the Matrix Reloaded. This test coat confirms the fit of the custom-made, genuine black leather trench coat before crafting. The image highlights the single-breasted design, Mandarin collar, and button details."
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/matrix-reloaded-neo-trench-coat-test-fit-back.jpg"
+      alt: "Back view of the test coat for the Neo Leather Trench Coat. This image highlights the iconic center back princess seam and deep pleat, which provide a full range of motion. The test coat ensures a perfect fit before the final black leather trench coat is made."
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/matrix-reloaded-neo-trench-coat-test-fit-right-view.jpg"
+      alt: "Side view of the test coat for the Neo Leather Trench Coat. The image showcases the sleek silhouette and tailored fit of the custom coat, which will be crafted from genuine black leather. It also shows the practical, concealed side pockets."
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/matrix-reloaded-neo-trench-coat-test-fit-side-profile.jpg"
+      alt: "Right angle view of the test coat for the Neo Leather Trench Coat. The image showcases the elegant sleeve fall, pleated side panel of the custom coat, which will be crafted from genuine black leather."
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/matrix-reloaded-neo-trench-coat-test-fit-front-arm-stretch.jpg"
+      alt: "Full-length front view of the test coat with arms stretched out for the custom-made Neo Leather Trench Coat. This set of image demonstrates the overall fit and flow of the coat, including armhole height, neck fit, and the number of buttons. The test coat is used to verify sizing and style before the final black leather version is crafted."
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/matrix-reloaded-neo-trench-coat-test-fit-arm-stretch-back-view.jpg"
+      alt: "Full-length back view of the test coat for the custom-made Neo Leather Trench Coat. This set of image demonstrates the overall flow of the flared skirt and below-ankle length. The test coat is used to verify sizing and style before the final black leather version is crafted."
+      width: 600
+      height: 800
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/matrix-reloaded-leather-coat-collar-detail.jpg.jpg"
+      alt: "A close-up detail shot of the mandarin collar and button placket on the genuine leather Matrix Reloaded coat."
+      width: 1000
+      height: 1000
+  swatches:
+    pa_leather-lamb-cow:
+      ref: "../../../swatches/pa_leather-lamb-cow.md"
+      terms: ["black-lambskin-leather", "dark-brown-lambskin-leather", "cow-nappa-black-leather"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "89-black", "9e-blue", "6d-brown", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "47-gold", "d0-green", "25-gray", "6b-maroon", "43-navy", "18-offwhite", "af-olive", "1a-orange", "ea-purple", "fa-red", "23-seablue", "ee-smokegray", "7a-tan", "b3-teal", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Neo Leather Trench Coat Matrix 2

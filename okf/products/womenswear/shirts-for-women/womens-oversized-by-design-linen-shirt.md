@@ -14,9 +14,73 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/01/womens-oversized-shirt-in-linen.jpg"
+    alt: "Women's black oversized linen shirt with a Mao collar, tunic length over white jeans, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/womens-oversized-shirt-in-linen-side-view.jpg"
+      alt: "Women's oversized black linen shirt in profile, the long tailed hem and side slit visible over white jeans, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/womens-oversized-shirt-in-linen-back-view.jpg"
+      alt: "Women's oversized linen shirt from behind in black, a plain back falling to a curved tail, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/black-39.jpg"
+      alt: "Women's black linen cotton shirt cloth for an oversized shirt, a deep soft black weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/white-11.jpg"
+      alt: "Women's white linen cotton cloth for an oversized summer shirt, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/off-white-3.jpg"
+      alt: "Women's off white linen cotton cloth, a warm natural ecru weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/stone-gray.jpg"
+      alt: "Women's stone gray linen cotton shirt cloth, a soft mid gray slub, swatch close view"
+      width: 380
+      height: 380
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-khaki.jpg"
+      alt: "Women's light khaki linen cotton cloth, a pale sand slub weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/brown-11.jpg"
+      alt: "Women's brown linen cotton shirt cloth, a heathered taupe brown, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/dark-blue-2.jpg"
+      alt: "Women's dark blue linen cotton cloth, a deep navy weave for an oversized shirt, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/gold-1.jpg"
+      alt: "Women's gold linen cotton cloth, a soft straw yellow, swatch close view"
+      width: 373
+      height: 373
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/lime-1.jpg"
+      alt: "Women's lime linen cotton shirt cloth, a bright grass green, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/lilac.jpg"
+      alt: "Women's lilac linen cotton cloth for a summer shirt, a clear lavender, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/turquoise-3.jpg"
+      alt: "Women's turquoise linen cotton shirt cloth, a bright sea blue, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_linen-cotton-blend-fabric:
+      ref: "../../../swatches/pa_linen-cotton-blend-fabric.md"
+      terms: ["black-linen-cotton", "brown-linen-cotton", "dark-blue-linen-cotton", "gold-linen-cotton", "light-khaki-linen-cotton", "lilac-linen-cotton", "lime-linen-cotton", "off-white-linen-cotton", "stone-grey-linen-cotton", "turquoise-linen-cotton", "white-linen-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Oversized Linen Shirt With Mao Collar

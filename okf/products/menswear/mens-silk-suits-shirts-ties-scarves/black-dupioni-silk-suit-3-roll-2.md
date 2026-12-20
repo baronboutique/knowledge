@@ -14,9 +14,56 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-men-front-view.jpeg"
+    alt: "Black dupioni silk suit front view with 3-roll-2 lapel roll, vertical slub, and canvas front construction by Baron Boutique"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-men-back-view.jpeg"
+      alt: "Black dupioni silk suit back view showing double vent construction and shoulder tailoring by Baron Boutique"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-men-side-view.jpeg"
+      alt: "Black dupioni silk suit side profile showing jacket drape and trouser break on bespoke commission by Baron Boutique"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-pant-men-front-view.jpeg"
+      alt: "Black dupioni silk trousers front view with single forward-facing pleat and slanted pockets by Baron Boutique"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-pant-men-back-view.jpeg"
+      alt: "Black dupioni silk trousers back view with piped back pockets and reinforced seams on bespoke suit by Baron Boutique"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-test-garment-front-view-3-roll-2.jpg"
+      alt: "Client's cotton test suit front view showing 3-roll-2 lapel break and jacket fit before final black dupioni silk suit tailoring by Baron Boutique"
+      width: 906
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-test-garment-back-view-3-roll-2.jpg"
+      alt: "Client's cotton test suit back view confirming double vent placement and shoulder fit for bespoke black dupioni silk suit by Baron Boutique"
+      width: 906
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-test-garment-side-view-3-roll-2.jpg"
+      alt: "Client's cotton test suit side profile showing jacket length, trouser drape, and silhouette before final black dupioni silk tailoring by Baron Boutique"
+      width: 906
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-test-garment-fit-view-3-roll-2.jpg"
+      alt: "Close fit view of 3-roll-2 lapel break on cotton test suit confirming canvas front construction before black dupioni silk suit is cut by Baron Boutique"
+      width: 906
+      height: 1000
+  swatches:
+    pa_dupioni-silk-fabric:
+      ref: "../../../swatches/pa_dupioni-silk-fabric.md"
+      terms: ["aqua-dupioni-silk", "black-dupioni-silk", "blood-red-dupioni-silk", "blue-dupioni-silk", "chocolate-dupioni-silk", "cream-dupioni-silk", "cream-turquoise-dupioni-silk", "crimson-pink-dupioni-silk", "english-khaki-dupioni-silk", "green-dupioni-silk", "light-blue-dupioni-silk", "lime-green-dupioni-silk", "orange-dupioni-silk", "purple-dupioni-silk", "red-dupioni-silk", "royal-gold-dupioni-silk", "royal-pink-dupioni-silk", "sea-green-dupioni-silk", "silver-dupioni-silk", "turquoise-dupioni-silk", "white-dupioni-silk", "yellow-dupioni-silk"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # The Black Dupioni Silk Suit for Men - 3 Button Roll to 2

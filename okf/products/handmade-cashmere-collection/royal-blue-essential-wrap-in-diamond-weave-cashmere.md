@@ -14,10 +14,42 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/04/royal-blue-cashmere-scarf-woman-traditional-setting.jpg"
+    alt: "Woman in a navy top wearing a women's royal blue cashmere scarf hanging in a carved wood courtyard, front view"
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/royal-blue-cashmere-scarf-neck-styling.jpg"
+      alt: "Close-up of a women's royal blue cashmere scarf looped softly at the neck over a navy top, detail view"
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/royal-blue-cashmere-scarf-fringe-detail.jpg"
+      alt: "Close-up of the fringe and diamond weave edge of a women's royal blue cashmere wrap, detail view"
+      width: 860
+      height: 1290
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/royal-blue-cashmere-scarf-woman-city-rooftop.jpeg"
+      alt: "Woman in a beige trench coat wearing a women's royal blue cashmere scarf on a city rooftop, front view"
+      width: 600
+      height: 767
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/royal-blue-cashmere-scarf-product-display.jpeg"
+      alt: "Women's royal blue cashmere scarf rolled and draped over a white display block, product view"
+      width: 600
+      height: 764
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/royal-blue-cashmere-yarn-macro-detail.jpeg"
+      alt: "Cashmere fiber macro: close-up of royal blue cashmere wool fibers wound into yarn for a women's scarf, detail view"
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/royal-blue-cashmere-scarf-hand-washing-care.jpeg"
+      alt: "Women's royal blue cashmere wrap being hand washed in a bowl with wool wash and a towel, top view"
+      width: 600
+      height: 775
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Royal Blue Essential Wrap in Diamond Weave Cashmere

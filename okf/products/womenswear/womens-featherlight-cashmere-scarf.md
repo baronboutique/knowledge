@@ -14,10 +14,54 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/08/featherlight-mauve-cashmere-scarf.jpg"
+    alt: "Woman wearing a mauve featherlight cashmere scarf looped once at the neck, the sheer ends hanging to knee length over a cream top and beige tailored trousers."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/featherlight-teal-cashmere-scarf-body-wrap.jpg"
+      alt: "Teal featherlight cashmere scarf held open to show the full 40 by 80-inch width and the sheer open weave."
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/featherlight-mauve-cashmere-scarf-handloom-weave-texture-detail.jpg"
+      alt: "Featherlight mauve cashmere scarf showing fine handloom weave texture and lightweight open weave detail."
+      width: 1365
+      height: 768
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/feather-light-mauve-cashmere-scarf-foldable-hand.jpg"
+      alt: "A full-size mauve featherlight cashmere scarf folded down to sit flat in the palm of one open hand."
+      width: 650
+      height: 650
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/featherlight-mauve-cashmere-scarf-foldable-pocket-scarf.jpg"
+      alt: "Hand holding the folded mauve featherlight cashmere scarf beside a trouser pocket, showing how small it packs down."
+      width: 600
+      height: 700
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/mauve-featherlight-cashmere-scarf-aeroplane-wrap.jpg"
+      alt: "Woman in an aircraft window seat with a mauve featherlight cashmere scarf draped over both shoulders as a wrap, holding a cup of tea."
+      width: 750
+      height: 750
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/featherlight-mauve-cashmere-scarf-wedding-wrap.jpg"
+      alt: "Mauve featherlight cashmere scarf worn open across the shoulders as a wrap at an outdoor garden wedding, with floral arrangements behind."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/featherlight-mauve-cashmere-scarf-tailoring-pair.jpg"
+      alt: "Mauve featherlight cashmere scarf worn looped at the neck over a cream shirt and beige tailored trousers, outdoors beside a stone building."
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/artisan-weaving-cashmere-handloom-kathmandu.jpg"
+      alt: "Master artisan handweaving cashmere scarf on a traditional wood handloom in Kathmandu workshop."
+      width: 1200
+      height: 1200
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["brown-sugar-colno-177", "henna-colno-169", "raspberry-colno-195", "rustic-brick-colno-180d", "tyrian-deep-purple-colno-47d", "black-color-option", "off-white-color-option", "baby-yellow-colno-2", "yellow-colno-5", "chartreuse-colno-7", "pastel-green-colno-8", "eucalyptus-colno-11d", "hunter-green-colno-13", "patina-green-colno-16", "forest-green-colno-17d", "baby-pink-colno-18l", "pastel-pink-colno-19", "hot-pink-colno-22", "red-colno-24", "burgundy-colno-27", "lilac-colno-28", "light-purple-colno-31", "purple-colno-31d", "light-silver-colno-32l", "silver-colno-34", "rhino-colno-36", "lavender-colno-38", "aubergine-colno-41", "royal-purple-colno-42d", "persian-pink-colno-44", "tyrian-purple-colno-47", "baby-blue-colno-48", "blue-colno-50", "persian-blue-colno-53", "dark-blue-colno-54d", "shea-butter-colno-57", "honey-colno-60", "carrot-colno-61", "vibrant-orange-colno-62d", "teal-blue-colno-66", "slate-blue-colno-69", "navy-colno-70d", "celeste-colno-71l", "turquoise-colno-72", "wheat-colno-73", "ginger-colno-76", "pumpkin-colno-78", "peppermint-orange-colno-81", "tan-hide-colno-83", "petrol-blue-colno-90l", "aquamarine-colno-91", "algae-colno-95", "fuchsia-colno-98", "dark-fuchsia-colno-100d", "walnut-colno-108", "beaver-colno-110", "chocolate-colno-113", "rose-brown-colno-116", "dark-rose-brown-colno-120", "indigo-carmine-colno-122", "aniline-blue-colno-123", "shadow-colno-134d", "ivory-colno-136", "golden-brown-colno-138", "nugget-gold-colno-142", "carrot-orange-colno-144", "mauve-colno-145", "wine-berry-colno-147d", "basil-colno-152", "fiery-orange-colno-154", "costa-del-sol-colno-160", "pistachio-colno-161", "butterscotch-colno-165", "olive-colno-168", "sacramento-colno-174", "blue-teal-colno-187", "pink-colno-201", "royal-pink-colno-203", "scarlet-colno-242", "garnet-colno-242d", "plum-colno-245", "deep-navy-colno-266", "deep-purple-colno-323", "green-teal-colno-395", "orange-brick-colno-403", "dark-olive-colno-405", "dark-burgundy-colno-406"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Featherlight Cashmere Scarf for Travel, Weddings & Events

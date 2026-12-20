@@ -14,9 +14,39 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/07/all-season-wool-flannel-suit-tuxedo-image1.jpg"
+    alt: "Men's burgundy flannel tuxedo full front view, Super 120s wool flannel, matte texture, silk satin shawl collar, single button stance, bespoke canvas front construction"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/all-season-wool-flannel-suit-tuxedo-image2.jpg"
+      alt: "Men's burgundy flannel tuxedo jacket front view, bespoke tailoring, silk satin shawl collar detail with matte flannel contrast, satin-piped hip pocket, chest welt pocket"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/all-season-wool-flannel-suit-tuxedo-image3.jpg"
+      alt: "Men's burgundy flannel tuxedo jacket back view, two side vents, bespoke tailored silhouette, Super 120s wool flannel drape, full back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/all-season-wool-flannel-suit-tuxedo-pants-image4.jpg"
+      alt: "Men's burgundy flannel tuxedo trousers front view, flat front bespoke tailoring, buckle side adjusters, no belt loops, acetate-lined to front knee"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/all-season-wool-flannel-suit-tuxedo-pants-image5.jpg"
+      alt: "Men's burgundy flannel tuxedo trousers back view, piped back pockets with button closure, hand-stitched hem, bespoke made-to-measure wool flannel trousers"
+      width: 860
+      height: 1318
+  swatches:
+    pa_flannel-wool-fabric:
+      ref: "../../../swatches/pa_flannel-wool-fabric.md"
+      terms: ["tc65001-camel", "tc650017-burgundy", "tc650018-red", "tc65002-grey", "tc650029-chocolate-brown", "tc65003-dark-grey", "tc65004-charcoal", "tc650041-light-grey", "tc65005-blue", "tc65006-black"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Mens Burgundy Flannel Tuxedo

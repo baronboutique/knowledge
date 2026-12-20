@@ -14,9 +14,57 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/01/womens-black-shirt-with-collar.jpg"
+    alt: "Women's black collared shirt in twill cotton, a woman in black shirt worn untucked over khaki trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/womens-black-shirt-with-collar-back-view.jpg"
+      alt: "Women's tailored black shirt back view with back darts, yoke and a curved hem, collared shirt back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/black-5.jpg"
+      alt: "Women's black twill cotton shirt cloth, a deep black diagonal weave for a dress shirt, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/navy-2.jpg"
+      alt: "Women's navy twill cotton shirt cloth, a dark blue diagonal weave for a collared shirt, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/burgundy-2.jpg"
+      alt: "Women's burgundy twill cotton shirt cloth, a deep wine red weave for a tailored shirt, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/red-3.jpg"
+      alt: "Women's red twill cotton shirt cloth, a clear strong red diagonal weave for a dress shirt, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/royal-purple.jpg"
+      alt: "Women's royal purple twill cotton shirt cloth, a saturated blue purple weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/brown-1.jpg"
+      alt: "Women's dark brown twill cotton shirt cloth, a chocolate brown diagonal weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/gray-3.jpg"
+      alt: "Women's gray twill cotton shirt cloth, a mid gray weave for a collared shirt, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-blue-2.jpg"
+      alt: "Women's light blue twill cotton shirt cloth, a soft pale blue weave for a dress shirt, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_twill-cotton-fabric:
+      ref: "../../../swatches/pa_twill-cotton-fabric.md"
+      terms: ["black-twill-cotton", "brown-twill-cotton", "burgundy-twill-cotton", "gray-twill-cotton", "light-blue-twill-cotton", "navy-twill-cotton", "red-twill-cotton", "royal-purple-twill-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Black Collar Shirt in Twill Cotton

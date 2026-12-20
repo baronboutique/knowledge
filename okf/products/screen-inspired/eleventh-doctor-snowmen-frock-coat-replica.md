@@ -14,9 +14,45 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/08/eleventh-doctor-snowmen-frock-coat-replica-front-view.jpg"
+    alt: "Front view of the Eleventh Doctor's \"Snowmen\" Frock Coat replica, featuring the contrasting black Persian faux fur collar and lapel, three intricate decorative black trim accents with small buttons on each side, and the rich purple moleskin fabric in 100% cotton. The coat is worn open, reflecting the original design."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/eleventh-doctor-snowmen-frock-coat-victorian-back-view.jpg"
+      alt: "Back view of the Eleventh Doctor's \"Snowmen\" Frock Coat replica, showcasing the Victorian-style tailoring, including the waist seam, overlapping center back vent, and small pleats in the skirt. The rich purple moleskin fabric in 100% cotton and black fur collar are visible."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/snowmen-winter-coat-fabric-plum-moleskin-cotton.jpg"
+      alt: "Close-up of heavy cotton moleskin fabric in a rich plum purple hue, showcasing its soft, velvety texture and luxurious drape. This durable and high-quality textile is specifically selected for crafting the exterior of the Snowmen Doctor's frock coat replica, ensuring authenticity and a premium feel."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/snowmen-winter-coat-lining-burgundy-acetate.jpg"
+      alt: "Close-up of a piece of smooth, lustrous burgundy red acetate lining fabric, gently folded to showcase its quality and texture. This premium lining is specifically used for the interior of the Snowmen Doctor's winter frock coat replica, providing a refined and comfortable finish."
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/snowmen-winter-coat-canvas-construction-details.jpg"
+      alt: "Detailed view of the full canvas construction for the Snowmen Doctor's winter frock coat replica, showcasing two plum purple fabric pattern pieces. The left piece features white stitching outlines, while the right piece displays an attached white interfacing layer with characteristic horizontal and vertical tailoring canvas stitching patterns, illustrating the meticulous craftsmanship."
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/snowmen-doctor-coat-replica-braided-frog-closures.jpg"
+      alt: "Close-up of the braided accents on the Snowmen 11th Doctor's coat replica. The detail shows three black braided frog closures running horizontally on the plum-colored fabric, with a black faux-fur trim along the collar, highlighting the authentic Victorian design elements."
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/snowmen-doctor-victorian-coat-replica-back-pleats.jpg"
+      alt: "Rear view of the Snowmen 11th Doctor's Victorian-style coat replica, highlighting the back skirt. The rich plum moleskin cotton fabric features two prominent knife pleats, creating a structured and classic silhouette, true to the original design."
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/08/snowmen-doctor-coat-replica-cuff-braided-detail.jpg"
+      alt: "Detailed view of the bottom left section of the Snowmen 11th Doctor's coat replica, focusing on the cuff and skirt. The sleeve cuff features a double band of black braided trim, complementing the braided frog closures and the black faux-fur collar, showcasing the intricate tailoring."
+      width: 619
+      height: 619
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Eleventh Doctor's "Snowmen" Frock Coat

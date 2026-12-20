@@ -14,9 +14,56 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/07/pure-new-wool-suit-in-year-round-hues.jpg"
+    alt: "Men's light grey wool suit, custom-made in Super 160s VBC worsted wool with canvas front, single-breasted two-button, full front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/pure-new-wool-suit-in-year-round-hues-jacket-view.jpg"
+      alt: "Men's wool suit jacket in light grey Super 160s VBC worsted wool, canvas front construction with notch lapel, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/pure-new-wool-suit-in-year-round-hues-jacket-back-view.jpg"
+      alt: "Men's wool suit jacket back view, two side vents and clean drape in Super 160s VBC light grey worsted wool, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/pure-new-wool-suit-in-year-round-hues-pants-front-view.jpg"
+      alt: "Men's wool suit trousers in light grey Super 160s VBC worsted wool, flat front with acetate lining to the front knee, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/pure-new-wool-suit-in-year-round-hues-pants-back-view.jpg"
+      alt: "Men's wool suit trousers back view, hand-stitched hem and clean drape in Super 160s VBC light grey worsted wool, back view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/mens-wool-suit-test-garment-front-full-view.jpg"
+      alt: "Bespoke men’s wool suit test garment front full view tailored to custom measurements before final suit construction."
+      width: 399
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/mens-wool-suit-test-garment-back-full-view.jpg"
+      alt: "Back full view of bespoke men’s wool suit test garment showing custom tailoring fit and structure."
+      width: 400
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/mens-wool-suit-test-garment-side-view.jpg"
+      alt: "Side view of custom men’s wool suit test garment designed for made-to-measure fitting adjustments."
+      width: 400
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/mens-wool-suit-test-garment-trouser-front-view.jpg"
+      alt: "Front view of bespoke wool suit trousers test garment tailored to exact custom measurements before final production."
+      width: 400
+      height: 800
+  swatches:
+    pa_vbc-fabric:
+      ref: "../../../swatches/pa_vbc-fabric.md"
+      terms: ["32-vbc-128", "3b-vbc-124", "4b-vbc-121", "d2-vbc-122", "4c-vbc-125", "a2-vbc-127", "d5-vbc-126"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Pure New Wool Suit, Custom Made in Super 160s VBC Wool

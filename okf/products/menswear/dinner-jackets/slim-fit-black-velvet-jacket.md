@@ -14,9 +14,40 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/04/black-velvet-shawl-collar-tuxedo-jacket.jpg"
+    alt: "Black velvet shawl collar tuxedo jacket full front view."
+    width: 1174
+    height: 1799
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/04/black-velvet-shawl-collar-tuxedo-jacket-back-view.jpg"
+      alt: "Black velvet shawl collar tuxedo jacket full back view."
+      width: 1174
+      height: 1799
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/10/shawl-collar-velvet-tuxedo-try_on-jacket-front-view.jpg"
+      alt: "Shawl collar lapel velvet tuxedo try-on jacket front view."
+      width: 578
+      height: 900
+    - url: "https://baronboutique.com/wp-content/uploads/2021/10/shawl-collar-velvet-tuxedo-try_on-jacket-back-view.jpg"
+      alt: "Shawl collar lapel velvet tuxedo try-on jacket back view."
+      width: 578
+      height: 900
+    - url: "https://baronboutique.com/wp-content/uploads/2021/10/shawl-collar-velvet-tuxedo-try_on-jacket-side-views-view.jpg"
+      alt: "Shawl collar lapel velvet tuxedo try-on jacket side view."
+      width: 651
+      height: 900
+  swatches:
+    pa_velvet-fabric:
+      ref: "../../../swatches/pa_velvet-fabric.md"
+      terms: ["lavender-velvet", "wine-velvet", "black-velvet", "blue-velvet", "burgundy-velvet", "green-velvet", "light-green-velvet", "maroon-velvet", "navy-velvet", "red-velvet", "black-velvet-crushed"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Black Velvet Shawl Collar Tuxedo Jacket

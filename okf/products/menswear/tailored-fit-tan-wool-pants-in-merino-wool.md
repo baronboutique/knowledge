@@ -14,9 +14,96 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/08/tan-wool-dress-pants.jpg"
+    alt: "Men's tan wool dress pants with a pointed waistband tab, worn with a white shirt and brown shoes, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/tan-wool-dress-pants-full-back-view.jpg"
+      alt: "Men's tan wool trousers from behind, a single welt back pocket with a button and a clean seat, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/8300-1-Tan.jpg"
+      alt: "Men's tan merino wool trousers cloth, a warm sandy tan, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/8300-2-Olive.jpg"
+      alt: "Men's olive merino wool dress pants cloth, a soft green khaki, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/8300-19-Chocolate-Brown.jpg"
+      alt: "Men's chocolate brown merino wool trousers cloth, a deep warm brown, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/8300-4-Light-Gray.jpg"
+      alt: "Men's light gray merino wool dress pants cloth, a pale gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/8300-5-Gray.jpg"
+      alt: "Men's gray merino wool trousers cloth, a classic mid gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/8300-6-Dark-Gray.jpg"
+      alt: "Men's dark gray merino wool dress pants cloth, a deep slate, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/8300-7-Charcoal.jpg"
+      alt: "Men's charcoal merino wool trousers cloth, a dark gray that is nearly black, swatch close view"
+      width: 372
+      height: 372
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/8300-8-Navy.jpg"
+      alt: "Men's navy merino wool dress pants cloth, a dark navy, swatch close view"
+      width: 364
+      height: 356
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/8300-13-Blue.jpg"
+      alt: "Men's blue merino wool trousers cloth, a mid royal blue, swatch close view"
+      width: 400
+      height: 402
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/8300-11-Cobalt.jpg"
+      alt: "Men's cobalt merino wool dress pants cloth, a bright cobalt blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/8300-12-Crimson-Blue.jpg"
+      alt: "Men's crimson blue merino wool trousers cloth, a deep purple blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/8300-20-Blue-Teal.jpg"
+      alt: "Men's blue teal merino wool dress pants cloth, a dark blue green, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/8300-9-Black.jpg"
+      alt: "Men's black merino wool trousers cloth, a deep formal black, swatch close view"
+      width: 323
+      height: 303
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/8302-1-Charcoal-Pinstripe.jpg"
+      alt: "Men's charcoal pinstripe merino wool trousers cloth with a fine light stripe, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/8302-2-Navy-Pinstripe.jpg"
+      alt: "Men's navy pinstripe merino wool dress pants cloth with a fine light stripe, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/8302-3-Black-Pinstripe.jpg"
+      alt: "Men's black pinstripe merino wool trousers cloth with a fine light stripe, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2023/07/8309-1-light-brown-narrow-pinstripe.jpg"
+      alt: "Men's light brown narrow pinstripe merino wool trousers cloth, a warm brown with fine stripes, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_merino-wool-plain-fabric:
+      ref: "../../swatches/pa_merino-wool-plain-fabric.md"
+      terms: ["8300-1-tan", "8300-11-cobalt", "8300-12-crimson-blue", "8300-13-blue", "8300-19-chocolate-brown", "8300-2-olive", "8300-20-blue-teal", "8300-4-light-gray", "8300-5-gray", "8300-6-dark-gray", "8300-7-charcoal", "8300-8-navy", "8300-9-black", "8302-1-charcoal-pinstripe", "8302-2-navy-pinstripe", "8302-3-black-pinstripe", "8309-1-light-brown-narrow-pinstripe"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Tan Wool Dress Pants in Super 130s Merino

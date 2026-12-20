@@ -14,9 +14,48 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/01/cobalt-blue-mini-dress-with-sleeves.jpg"
+    alt: "Woman in a women's cobalt blue mini dress with elbow-length sleeves, a round neck and a front seam, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/cobalt-blue-mini-dress-with-sleeves-full-back-view.jpg"
+      alt: "Back of a women's cobalt blue wool mini dress with elbow sleeves and a center back zip, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/LSR-830011-Cobalt.jpg"
+      alt: "Close-up of cobalt blue wool for the women's cobalt blue mini dress in the photos, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/79000-25-Royal-Blue.jpg"
+      alt: "Close-up of royal blue wool for a women's blue tailored mini dress, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/79000-30-Deep-Purple.jpg"
+      alt: "Close-up of deep purple wool for a women's wool mini dress with sleeves, fabric close up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/79000-31-Green.jpg"
+      alt: "Close-up of green wool for a women's tailored mini dress with elbow sleeves, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/79000-32-Red.jpg"
+      alt: "Close-up of red wool for a women's short tailored dress in wool, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_iconic-wool-fabric:
+      ref: "../../../swatches/pa_iconic-wool-fabric.md"
+      terms: ["59900-26-royal-blue", "59900-28-pink-melange", "59900-29-orchid", "59900-30-deep-purple", "59900-31-green", "59900-32-red", "59900-33-light-maroon", "59900-38-white", "lsr-830011-cobalt", "vbc-886-610-550-off-white"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Tailored Mini Dress in Cobalt Blue Wool, Elbow Sleeves

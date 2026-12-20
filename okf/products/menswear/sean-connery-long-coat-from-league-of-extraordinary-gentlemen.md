@@ -14,9 +14,38 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/03/allan-quatermain-long-coat.jpg"
+    alt: "Allan Quatermain long coat replica from League of Extraordinary Gentlemen. A full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/allan-quatermain-long-coat-full-side-view.jpg"
+      alt: "Allan Quatermain long coat replica from League of Extraordinary Gentlemen. A full side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/allan-quatermain-long-coat-collar-view.jpg"
+      alt: "Allan Quatermain long coat replica from League of Extraordinary Gentlemen. A velvet collar view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/allan-quatermain-long-coat-interior-view.jpg"
+      alt: "Allan Quatermain long coat replica from League of Extraordinary Gentlemen. An interior view."
+      width: 860
+      height: 1318
+  swatches:
+    pa_twill-cotton-chino-fabric:
+      ref: "../../swatches/pa_twill-cotton-chino-fabric.md"
+      terms: ["black-chino-twill-cotton", "blue-chino-twill-cotton", "brown-chino-twill-cotton", "burgundy-chino-twill-cotton", "green-chino-twill-cotton", "grey-chino-twill-cotton", "hunter-green-twill-cotton", "khaki-chino-twill-cotton", "light-grey-chino-twill-cotton", "navy-chino-twill-cotton", "olive-green-chino-twill-cotton", "purple-chino-twill-cotton", "red-chino-twill-cotton", "sky-blue-chino-twill-cotton", "tan-chino-twill-cotton"]
+    pa_collar-trim:
+      ref: "../../swatches/pa_collar-trim.md"
+      terms: ["black-corduroy-collar-fabric", "black-leather-for-collar", "black-velvet-for-collar", "blue-velvet-collar-fabric", "brown-corduroy-collar-fabric", "brown-leather-for-collar", "brown-velvet-for-collar", "green-velvet-collar-fabric", "lavender-velvet-for-collar", "light-green-velvet-collar-fabric", "maroon-velvet-collar-fabric", "navy-corduroy-collar-fabric", "navy-velvet-collar-fabric", "oxblood-corduroy-collar-fabric", "red-velvet-collar-fabric", "main-fabric-collar", "tan-corduroy-collar-fabric"]
+    pa_sleeves-lining:
+      ref: "../../swatches/pa_sleeves-lining.md"
+      terms: ["french-blue", "navy", "red", "tan", "black", "black-paisley", "brown", "burgundy-paisley", "off-white", "white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Allan Quatermain Long Coat League of Extraordinary Gentlemen

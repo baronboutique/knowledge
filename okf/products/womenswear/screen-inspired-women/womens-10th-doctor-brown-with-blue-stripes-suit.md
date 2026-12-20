@@ -14,9 +14,44 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/07/womens-10th-brown-blue-pinstripe-suit-full-front-view.jpg"
+    alt: "Client wearing a women's version of David Tennant as Tenth Doctor in brown pinstripe suit, four buttons, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/womens-10th-brown-blue-pinstripe-suit-chest-pocket-lapel-view.jpg"
+      alt: "Client's women's 10th Doctor pinstripe suit jacket with notch lapels, chest pocket and a patterned tie, close front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/womens-10th-brown-blue-pinstripe-suit-profile-view.jpg"
+      alt: "Client in a women's David Tennant as Tenth Doctor brown pinstripe suit with a long coat over it, three-quarter view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/womens-10th-brown-blue-pinstripe-suit-jacket-close-up-view.jpg"
+      alt: "Women's brown pinstripe suit jacket on a client, a pinstripe suit close up of lapels and four-button front, close view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/tennant-brown-blue-stripes-suit-fabric.jpg"
+      alt: "Brown cloth with blue stripes for the women's 10th Doctor brown suit, a pinstripe suit close up fabric view"
+      width: 800
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/tennant-blue-red-stripes-suit-fabric.jpg"
+      alt: "Blue cloth with red stripes for the women's Tenth Doctor blue suit, close fabric view"
+      width: 800
+      height: 800
+  swatches:
+    pa_10th-suit-fabric:
+      ref: "../../../swatches/pa_10th-suit-fabric.md"
+      terms: ["blue-with-red-stripes", "brown-with-blue-stripes"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-19T18:09:20Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's 10th Doctor Brown Pinstripe Suit, Custom Made

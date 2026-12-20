@@ -14,9 +14,24 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/pink-oxford-shirt-womens-long-sleeves-button-down.jpg"
+    alt: "Women's pink oxford shirt with a button-down collar, sleeves rolled and a flat closed front, tucked into jeans, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/pink-oxford-shirt-womens-long-sleeves-button-down-back-view.jpg"
+      alt: "Women's light pink oxford shirt from behind, two back darts and a one-piece yoke, tucked into jeans, back view"
+      width: 860
+      height: 1318
+  swatches:
+    pa_oxford-cotton-fabric:
+      ref: "../../../swatches/pa_oxford-cotton-fabric.md"
+      terms: ["butter-oxford-cotton", "cornflower-oxford-cotton", "indigo-oxford-cotton", "light-blue-oxford-cotton", "light-brown-oxford-cotton", "pink-oxford-cotton", "white-and-burgundy-stripe-oxford-cotton", "white-and-crimson-stripe-oxford-cotton", "white-and-purple-stripe-oxford-cotton", "white-and-sky-blue-stripe-oxford-cotton", "white-oxford-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Pink Oxford Shirt, Button-Down Collar in Oxford Cotton

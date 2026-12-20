@@ -14,9 +14,64 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/09/mens-sharkskin-dress-pants.jpg"
+    alt: "Men's sharkskin dress pants in navy worsted wool with a round button tab, white shirt and brown shoes, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/mens-sharkskin-dress-pants-full-side-view.jpg"
+      alt: "Men's navy sharkskin wool trousers from the side, a slanted pocket and a straight leg over brown shoes, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/mens-sharkskin-dress-pants-full-back-view.jpg"
+      alt: "Men's navy sharkskin dress pants from behind, piped back pockets with buttons and a clean seat, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/navy-5.jpg"
+      alt: "Men's navy sharkskin wool trousers cloth, a dark two-tone navy weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/petrol-blue.jpg"
+      alt: "Men's petrol blue sharkskin wool dress pants cloth, a deep blue with a green hint, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/Sharkskin-Slate-Blue.jpg"
+      alt: "Men's slate blue sharkskin wool trousers cloth, a muted gray blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/blue-5.jpg"
+      alt: "Men's blue sharkskin wool dress pants cloth, a brighter two-tone blue, swatch close view"
+      width: 345
+      height: 345
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-gray-5.jpg"
+      alt: "Men's light gray sharkskin wool trousers cloth, a pale two-tone gray, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/Sharkskin-Grey.jpg"
+      alt: "Men's gray sharkskin wool dress pants cloth, a mid gray two-tone weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/Sharkskin-Dark-Grey.jpg"
+      alt: "Men's dark gray sharkskin wool trousers cloth, a deep slate two-tone weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/Sharkskin-Black.jpg"
+      alt: "Men's black sharkskin wool dress pants cloth, a black weave with a faint sheen, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_sharkskin-wool-fabric:
+      ref: "../../swatches/pa_sharkskin-wool-fabric.md"
+      terms: ["sharkakin-slate-blue", "sharkskin-black", "sharkskin-blue", "sharkskin-dark-grey", "sharkskin-grey", "sharkskin-light-grey", "sharkskin-navy", "sharkskin-petrol-blue"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Sharkskin Dress Pants in Worsted Wool

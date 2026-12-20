@@ -14,9 +14,48 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/11/womens-dress-suits.jpg"
+    alt: "Woman in a women's gray wool flannel suit dress with a two-button jacket over a sheath dress, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/11/womens-dress-suits-dress-full-view.jpg"
+      alt: "Women's sleeveless wool flannel sheath dress with a V neckline, worn without the jacket, dress front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/11/womens-dress-suits-dress-full-back-view.jpg"
+      alt: "Back of a women's wool flannel sheath dress with a boat neck, hidden zip and center slit, dress back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-26-Grey.jpg"
+      alt: "Close-up of gray wool flannel cloth for the women's wool flannel suit dress, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-23-Charcoal.jpg"
+      alt: "Close-up of charcoal wool flannel cloth for a women's formal suit dress, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-21-Black.jpg"
+      alt: "Close-up of black wool flannel cloth for a women's black dress suit for formal wear, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/FLA-17-Burgundy.jpg"
+      alt: "Close-up of burgundy wool flannel cloth for a women's suit dress in a deep red, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_flannel-wool-fabric:
+      ref: "../../../swatches/pa_flannel-wool-fabric.md"
+      terms: ["tc65001-camel", "tc650017-burgundy", "tc650018-red", "tc65002-grey", "tc650029-chocolate-brown", "tc65003-dark-grey", "tc65004-charcoal", "tc650041-light-grey", "tc65005-blue", "tc65006-black"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Suit Dress in Wool Flannel, Jacket and Sheath Dress

@@ -14,9 +14,44 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/navy-blue-striped-skirt.jpg"
+    alt: "Women's navy pinstripe pencil skirt with thin white stripes and a plain waistband, knee length, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/navy-blue-striped-skirt-full-back-view.jpg"
+      alt: "Women's navy blue striped skirt from behind, stripes running straight down past the hidden zipper, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/PTD-9102-3-Navy-With-White-Stripes.jpg"
+      alt: "Women's navy stripe skirt cloth, navy merino and cashmere with fine white pinstripes, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/PTD-9102-4-Black-With-White-Stripes.jpg"
+      alt: "Women's black pinstripe skirt cloth, black merino and cashmere with fine white stripes, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/PTD-9102-2-Dark-Gray-With-White-Stripes.jpg"
+      alt: "Women's dark gray striped pencil skirt cloth with thin white pinstripes, merino and cashmere swatch, close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/PTD-9102-1-Light-Gray-With-White-Stripes.jpg"
+      alt: "Women's light gray pinstripe skirt cloth, pale merino and cashmere with fine white stripes, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_ptd-series-stripes-fabric:
+      ref: "../../../swatches/pa_ptd-series-stripes-fabric.md"
+      terms: ["6f-ptd-9102-1", "f6-ptd-9102-2", "81-ptd-9102-3", "1f-ptd-9102-4"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Navy Pinstripe Pencil Skirt in Merino and Cashmere

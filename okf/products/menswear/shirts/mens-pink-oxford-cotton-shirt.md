@@ -14,9 +14,69 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-oxford-shirt.jpg"
+    alt: "Men's pink oxford shirt with extreme cutaway collar, navy tie and black trousers, worn as a dress shirt, front view"
+    width: 885
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-oxford-shirt-full-back-view.jpg"
+      alt: "Men's pink oxford shirt from behind, one-piece yoke and plain back, French cuffs at the wrists, back view"
+      width: 858
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/pink.jpg"
+      alt: "Men's pink Oxford shirt cloth, a soft pale pink Oxford, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/white-2.jpg"
+      alt: "Men's white Oxford shirt cloth, a clean white Oxford, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-blue.jpg"
+      alt: "Men's light blue Oxford shirt cloth, a soft light blue Oxford, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/corn-flower.jpg"
+      alt: "Men's cornflower Oxford shirt cloth, a medium blue Oxford, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/indigo.jpg"
+      alt: "Men's indigo Oxford shirt cloth, a muted blue gray Oxford, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/butter.jpg"
+      alt: "Men's butter Oxford shirt cloth, a pale cream yellow Oxford, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-brown.jpg"
+      alt: "Men's light brown Oxford shirt cloth, a warm taupe Oxford, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/burgundy-stripes.jpg"
+      alt: "Men's white and burgundy stripe Oxford shirt cloth, a fine brown and white stripe Oxford, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/crimson-stripes.jpg"
+      alt: "Men's white and crimson stripe Oxford shirt cloth, a fine red and white stripe Oxford, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/purple-stripes.jpg"
+      alt: "Men's white and purple stripe Oxford shirt cloth, a fine purple and white stripe Oxford, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/sky-blue-stripes.jpg"
+      alt: "Men's white and sky blue stripe Oxford shirt cloth, a fine sky blue and white stripe Oxford, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_oxford-cotton-fabric:
+      ref: "../../../swatches/pa_oxford-cotton-fabric.md"
+      terms: ["butter-oxford-cotton", "cornflower-oxford-cotton", "indigo-oxford-cotton", "light-blue-oxford-cotton", "light-brown-oxford-cotton", "pink-oxford-cotton", "white-and-burgundy-stripe-oxford-cotton", "white-and-crimson-stripe-oxford-cotton", "white-and-purple-stripe-oxford-cotton", "white-and-sky-blue-stripe-oxford-cotton", "white-oxford-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Pink Oxford Shirt with Cutaway Collar and French Cuffs

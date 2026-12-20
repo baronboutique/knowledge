@@ -14,9 +14,35 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/03/charcoal-grey-pinstripe-suit-james-bond-skyfall.jpg"
+    alt: "Charcoal grey pinstripe suit to cosplay James Bond from Skyfall, a full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/charcoal-grey-pinstripe-suit-james-bond-skyfall-side-view.jpg"
+      alt: "Charcoal grey pinstripe suit to cosplay James Bond from Skyfall, a full side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/charcoal-grey-pinstripe-suit-pants-james-bond-skyfall.jpg"
+      alt: "The charcoal grey pinstripe suit pants to cosplay James Bond from Skyfall, a full front view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/charcoal-grey-pinstripe-suit-pants-james-bond-skyfall-interior-lining-view.jpg"
+      alt: "The charcoal grey pinstripe suit pants to cosplay James Bond from Skyfall, an interior lining view."
+      width: 860
+      height: 1318
+  swatches:
+    pa_serge-wool-fabric:
+      ref: "../../../swatches/pa_serge-wool-fabric.md"
+      terms: ["tc7000271-grey", "tc7000272-navy", "tc7000274-charcoal", "tc7000275-black"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "89-black", "9e-blue", "6d-brown", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "47-gold", "d0-green", "25-gray", "6b-maroon", "43-navy", "18-offwhite", "af-olive", "1a-orange", "ea-purple", "fa-red", "23-seablue", "ee-smokegray", "7a-tan", "b3-teal", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Charcoal Grey Pinstripe Suit James Bond Skyfall

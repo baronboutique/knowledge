@@ -14,9 +14,57 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2017/04/womens-dress-shirts-for-work.jpg"
+    alt: "Women's dress shirt in black Egyptian cotton, a woman wearing dress shirt over beige trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2017/04/womens-dress-shirts-for-work-back-view.jpg"
+      alt: "Women's dress shirts for work from behind, black Egyptian cotton, back darts and curved hem, dress shirt back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/white-3.jpg"
+      alt: "Women's dress shirt cloth in white Egyptian cotton, smooth and bright for suit shirts, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/black-4.jpg"
+      alt: "Women's black dress shirt cloth in Egyptian cotton, a deep solid black weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-blue-1.jpg"
+      alt: "Women's light blue Egyptian cotton cloth for a work dress shirt, a pale icy blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/sky-blue.jpg"
+      alt: "Women's sky blue dress shirt cloth in Egyptian cotton, a classic shirting blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/blue-3.jpg"
+      alt: "Women's blue Egyptian cotton dress shirt cloth, a clear mid blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/pink-1.jpg"
+      alt: "Women's pink dress shirt cloth in Egyptian cotton, a soft pale pink weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/lavender.jpg"
+      alt: "Women's lavender Egyptian cotton dress shirt cloth, a very pale lilac, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-purple.jpg"
+      alt: "Women's light purple dress shirt cloth in Egyptian cotton, a clear lilac weave, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_egyptian-cotton-fabric:
+      ref: "../../../swatches/pa_egyptian-cotton-fabric.md"
+      terms: ["black-egyptian-cotton", "blue-egyptian-cotton", "lavender-egyptian-cotton", "light-blue-egyptian-cotton", "light-purple-egyptian-cotton", "pink-egyptian-cotton", "sky-blue-egyptian-cotton", "white-egyptian-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Dress Shirt for Work in Egyptian Cotton

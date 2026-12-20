@@ -14,9 +14,60 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/07/10th-doctor-blue-red-stripe-suit-full-front-view.jpg"
+    alt: "Men's 10th Doctor blue suit with red pinstripes worn by a client, four-button jacket and straight-leg trousers, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/10th-doctor-blue-red-stripe-suit-full-back-view.jpg"
+      alt: "Men's Tenth Doctor inspired blue pinstripe suit worn by a client, center vent and plain-hem straight trousers, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/10th-doctor-blue-red-stripe-suit-jacket-profile.jpg"
+      alt: "Men's 10th Doctor blue suit jacket worn by a client, four buttons and patch chest pocket with flap, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/10th-doctor-blue-red-stripe-suit-jacket-full-side-view.jpg"
+      alt: "Men's blue suit with red pinstripes worn by a client, jacket and straight-leg trousers from the side, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/10th-doctor-blue-red-stripe-suit-jacket-pocket-lapel-view.jpg"
+      alt: "Men's 10th Doctor blue suit jacket close up, notch lapel, chest pocket and red pinstripes on blue cotton, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/10th-doctor-blue-red-stripe-suit-jacket-full-back-view.jpg"
+      alt: "Men's Tenth Doctor inspired blue suit jacket on a client, center vent and red pinstripes on blue cotton, back view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/10th-doctor-suit-test-suit-front-view.jpg"
+      alt: "Client's cotton test suit that set the pattern for his men's 10th Doctor blue suit, checked at home, front view"
+      width: 765
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/10th-doctor-suit-test-suit-back-view.jpg"
+      alt: "Client's cotton test suit behind his men's 10th Doctor blue suit, jacket and trousers checked at home, back view"
+      width: 765
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/10th-doctor-suit-test-suit-side-view.jpg"
+      alt: "Client's cotton test suit for his men's 10th Doctor blue suit, sleeve and trouser lengths checked at home, side view"
+      width: 765
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/10th-doctor-suit-test-suit-chest-view.jpg"
+      alt: "Close-up of men's cotton test suit behind a client's 10th Doctor blue suit, chalk marks and unfinished collar, front view"
+      width: 765
+      height: 1000
+  swatches:
+    pa_10th-suit-fabric:
+      ref: "../../../swatches/pa_10th-suit-fabric.md"
+      terms: ["blue-with-red-stripes", "brown-with-blue-stripes"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T07:03:27Z }
-generated: { by: baron-ai-knowledge-manager/1.26.3, at: 2026-12-20T03:52:16Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Tenth Doctor Inspired Blue and Red Pinstripe Suit, Custom Made

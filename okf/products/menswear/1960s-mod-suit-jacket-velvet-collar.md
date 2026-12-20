@@ -14,9 +14,52 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/07/1960s-mod-suit-jacket-velvet-collar-front.jpg"
+    alt: "Front view of a 1960s mod grey suit jacket with a four-button closure and black velvet contrast collar, custom made by Baron Boutique."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/1960s-mod-suit-jacket-velvet-collar-left-side.jpg"
+      alt: "Left side view of a 1960s mod grey suit jacket, showing the structured silhouette and sleeve buttons."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/1960s-mod-suit-jacket-velvet-collar-right-side.jpg"
+      alt: "Right side view of a 1960s mod grey suit jacket, showing the sleek lines and tailored fit."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/1960s-mod-suit-jacket-velvet-collar-back.jpg"
+      alt: "Back view of a 1960s mod grey suit jacket, showing clean tailoring and classic 1960s mod style."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/1960s-mod-suit-pants-front.jpg"
+      alt: "Front view of a 1960s mod grey suit pants featuring zipper fly and extended hook tab closure."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/1960s-mod-suit-pants-back.jpg"
+      alt: "Back view of a 1960s mod grey suit pants featuring two back pockets with button closure."
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/class-of-68-band-in-baron-boutique-tailored-mod-jacket.jpg"
+      alt: "Four members of Class of 89 musical band performing wearing mod jackets tailored by Baron Boutique."
+      width: 800
+      height: 450
+    - url: "https://baronboutique.com/wp-content/uploads/2026/07/1960s-mod-suit-jacket-detailing.jpg"
+      alt: "Details of the mod jacket featuring black velvet collar and pleated jacket skirt back."
+      width: 800
+      height: 414
+  swatches:
+    pa_tropical-wool-fabric:
+      ref: "../../swatches/pa_tropical-wool-fabric.md"
+      terms: ["beige-tropical-wool", "79000-7-black", "79000-11-blue", "79000-21-brown", "79000-5-charcoal-grey", "79000-6-dark-grey", "79000-13-gray", "79000-1-light-grey", "79000-3-medium-grey", "79000-12-melange", "79000-9-navy", "79000-23-oxford-blue", "79901-10-tan", "79000-22-white"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # 1960s Mod Four-Button Suit with Velvet Collar

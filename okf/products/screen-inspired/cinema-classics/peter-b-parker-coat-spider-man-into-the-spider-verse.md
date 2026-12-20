@@ -14,9 +14,36 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/03/peter-b-parker-jacket-full-front-view.jpg"
+    alt: "Peter B Parker green jacket from The Spider-Verse. A full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/peter-b-parker-jacket-full-back-view.jpg"
+      alt: "Peter B Parker green jacket from The Spider-Verse. A full-back view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/peter-b-parker-jacket.jpg"
+      alt: "Peter B Parker green jacket from The Spider-Verse. A custom-made replica."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/peter-b-parker-jacket-side-view.jpg"
+      alt: "Peter B Parker green jacket from The Spider-Verse. A side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/peter-b-parker-jacket-pocket-view.jpg"
+      alt: "Peter B Parker green jacket from The Spider-Verse. A pocket view."
+      width: 860
+      height: 1318
+  swatches:
+    pa_twill-cotton-chino-fabric:
+      ref: "../../../swatches/pa_twill-cotton-chino-fabric.md"
+      terms: ["black-chino-twill-cotton", "blue-chino-twill-cotton", "brown-chino-twill-cotton", "burgundy-chino-twill-cotton", "green-chino-twill-cotton", "grey-chino-twill-cotton", "khaki-chino-twill-cotton", "light-grey-chino-twill-cotton", "navy-chino-twill-cotton", "olive-green-chino-twill-cotton", "purple-chino-twill-cotton", "red-chino-twill-cotton", "sky-blue-chino-twill-cotton", "tan-chino-twill-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Peter B Parker Green Jacket Spider Man Into The Spider Verse

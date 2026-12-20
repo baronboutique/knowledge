@@ -14,10 +14,54 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/05/close-up-woman-rust-cashmere-turtleneck-leaning.jpg"
+    alt: "A close-up of a woman wearing a rust-colored cashmere turtleneck sweater with three shoulder buttons, leaning her arms on a textured white surface with a blurred brick and wood background."
+    width: 860
+    height: 1290
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/woman-rust-cashmere-turtleneck-doorway.jpg"
+      alt: "A poised woman stands in front of a weathered wooden door framed by white and brickwork, wearing a rust-colored cashmere turtleneck sweater and a black skirt."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/detail-rust-cashmere-turtleneck-shoulder-buttons.jpg"
+      alt: "A detailed close-up of the shoulder of a rust-colored cashmere turtleneck sweater, showcasing the high folded neck and three dark decorative buttons."
+      width: 860
+      height: 1290
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/detail-rust-cashmere-turtleneck-cuff-hem.jpg"
+      alt: "A close-up detail of a rust-colored cashmere turtleneck sweater showing the ribbed cuff and hem, with a subtle view of a hand wearing a ring and a blurred wooden background."
+      width: 860
+      height: 1290
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/model-rust-cashmere-turtleneck-side-handbag.jpeg"
+      alt: "Three-quarter view of a woman modeling a rust-colored cashmere turtleneck sweater, right hand on waist, holding a beige handbag, with olive green satin trousers against a white background. Emphasizes the side profile and sleeve."
+      width: 679
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/lifestyle-woman-rust-cashmere-turtleneck-indoors-mug-book.jpeg"
+      alt: "Lifestyle shot of a woman comfortably wearing a rust-colored cashmere turtleneck sweater while reading and sipping tea near a window in a cozy, minimalist indoor setting."
+      width: 816
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/flat-lay-rust-cashmere-turtleneck.jpeg"
+      alt: "Overhead flat lay of a neatly arranged rust-colored cashmere turtleneck sweater on a light neutral surface, showcasing its shape, high neckline, ribbed details, and shoulder buttons."
+      width: 818
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/close-up-rust-cashmere-turtleneck-texture.jpeg"
+      alt: "Intimate close-up highlighting the soft, fine-knit texture of a rust-colored cashmere turtleneck sweater, showcasing the stitch detail and premium quality."
+      width: 680
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/hands-cradling-rust-cashmere-yarn.jpeg"
+      alt: "Close-up of gentle hands holding soft skeins of rust-colored pure cashmere yarn, suggesting the luxurious origin of a fine-knit sweater. Knitting needles subtly in the background."
+      width: 679
+      height: 1024
+    - url: "https://baronboutique.com/wp-content/uploads/2025/05/hand-washing-rust-cashmere-turtleneck.jpeg"
+      alt: "Instructional close-up showing hands gently washing a folded rust-colored cashmere turtleneck sweater in a white basin with delicate detergent and cold water. Highlights the knit texture."
+      width: 678
+      height: 828
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Rust Cashmere Turtleneck Sweater

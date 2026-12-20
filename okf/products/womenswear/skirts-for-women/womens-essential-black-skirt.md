@@ -14,9 +14,52 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-black-skirt-for-work.jpg"
+    alt: "Women's black work skirt in fresco wool, a knee length pencil cut with no waistband, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/12/womens-black-skirt-for-work-full-back-view.jpg"
+      alt: "Women's black pencil skirt for work showing the hidden center back zipper and the vent, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-8-Black.jpg"
+      alt: "Women's black work skirt cloth, a swatch of black Super 130s high-twist fresco wool with an open weave, close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-7-Navy.jpg"
+      alt: "Women's work skirt cloth in navy fresco wool, a deep blue that reads near black indoors, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/180100-5-Charcoal.jpg"
+      alt: "Women's business skirt cloth in charcoal fresco wool, a dark gray Super 130s open weave swatch, close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/08/Light-Gray.jpg"
+      alt: "Women's tailored work skirt cloth in light gray fresco wool for warm months, swatch of the open weave, close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/grey-black-stripes.jpg"
+      alt: "Women's black skirt cloth with gray stripes, a fresco wool swatch with thin gray lines on black, close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/black-self-stripes.jpg"
+      alt: "Women's black office skirt cloth with self stripes, black fresco wool with a faint tonal stripe, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_high-twist-wool-fabric:
+      ref: "../../../swatches/pa_high-twist-wool-fabric.md"
+      terms: ["180100-3-gray", "180100-4-dark-gray", "180100-5-charcoal", "180100-6b-blue", "180100-7-navy", "180100-8-black", "beige-fresco-wool", "black-with-grey-stripes", "black-with-self-stripes", "wd-12a-brown", "light-gray", "red", "w1004-tan"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Black Pencil Skirt for Work in Fresco Wool

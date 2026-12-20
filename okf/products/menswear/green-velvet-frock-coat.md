@@ -14,9 +14,39 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2023/01/green-velvet-frock-coat-front-full-view.jpg"
+    alt: "Full view of the green velvet frock coat on a stand with the lapels and front design details."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2023/01/green-velvet-frock-coat-side-full-view.jpg"
+      alt: "Full side view of the green velvet frock coat on a stand with the sleeve position, cuffs, and button details."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2023/01/green-velvet-frock-coat-back-full-view.jpg"
+      alt: "Full back view of the green velvet frock coat on a stand with the back seam, vent, and skirt design details."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2023/01/green-velvet-frock-coat-interior-front-view.jpg"
+      alt: "Full interior front view of the green velvet frock coat on a stand with the lining, pockets, and facing details."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2023/01/green-velvet-frock-coat-interior-back-view.jpg"
+      alt: "Full interior back view of the green velvet frock coat on a stand with the lining, pleats, and vent details."
+      width: 860
+      height: 1318
+  swatches:
+    pa_velvet-fabric:
+      ref: "../../swatches/pa_velvet-fabric.md"
+      terms: ["lavender-velvet", "wine-velvet", "black-velvet", "blue-velvet", "burgundy-velvet", "green-velvet", "light-green-velvet", "maroon-velvet", "navy-velvet", "red-velvet", "black-velvet-crushed"]
+    pa_acetate-lining:
+      ref: "../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Green Velvet Frock Coat

@@ -14,9 +14,65 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/01/womens-tailored-shirts.jpg"
+    alt: "Women's double collar shirt in white Oxford, a tailored white shirt women wear with front darts, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/womens-tailored-shirts-back-view.jpg"
+      alt: "Women's tailored shirt with darts from behind, white Oxford cotton, back darts shaping the waist, back view"
+      width: 860
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/white-2.jpg"
+      alt: "Women's double collar shirt cloth in white Oxford cotton, a soft textured basket weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/butter.jpg"
+      alt: "Women's butter yellow Oxford cotton shirt cloth, a pale warm yellow weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-blue.jpg"
+      alt: "Women's light blue Oxford shirt cloth, a soft classic shirting blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/corn-flower.jpg"
+      alt: "Women's cornflower blue Oxford cotton cloth, a clear periwinkle blue, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/indigo.jpg"
+      alt: "Women's indigo Oxford cotton shirt cloth, a dark slate blue weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/light-brown.jpg"
+      alt: "Women's light brown Oxford shirt cloth, a soft taupe gray-brown weave, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/burgundy-stripes.jpg"
+      alt: "Women's striped Oxford shirt cloth, white with dark brown-burgundy stripes, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/crimson-stripes.jpg"
+      alt: "Women's white and crimson stripe Oxford cotton cloth, fine reddish stripes on white, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/purple-stripes.jpg"
+      alt: "Women's white and purple stripe Oxford shirt cloth, a lilac and white stripe, swatch close view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/01/sky-blue-stripes.jpg"
+      alt: "Women's white and sky blue stripe Oxford cotton cloth, a fresh blue stripe, swatch close view"
+      width: 400
+      height: 400
+  swatches:
+    pa_oxford-cotton-fabric:
+      ref: "../../../swatches/pa_oxford-cotton-fabric.md"
+      terms: ["butter-oxford-cotton", "cornflower-oxford-cotton", "indigo-oxford-cotton", "light-blue-oxford-cotton", "light-brown-oxford-cotton", "pink-oxford-cotton", "white-and-burgundy-stripe-oxford-cotton", "white-and-crimson-stripe-oxford-cotton", "white-and-purple-stripe-oxford-cotton", "white-and-sky-blue-stripe-oxford-cotton", "white-oxford-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's Double Collar Shirt in Oxford Cotton

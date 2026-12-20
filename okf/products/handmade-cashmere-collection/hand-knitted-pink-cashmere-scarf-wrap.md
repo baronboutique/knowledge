@@ -14,9 +14,32 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/08/hand-knitted-pink-cashmere-scarf-body-wrap.jpg"
+    alt: "A woman in a black vest and pants wraps a hand-knitted pink cashmere scarf around her body, showcasing its lightweight, breathable fabric of 100% pure cashmere."
+    width: 1440
+    height: 2160
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/hand-knitted-pink-cashmere-scarf-casual-neck-drape.jpg"
+      alt: "A woman styles a hand-knitted pink cashmere scarf casually draped around her neck, highlighting its versatility and luxurious feel of hand-knitted 100% cashmere."
+      width: 1440
+      height: 2160
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/hand-knitted-pink-cashmere-scarf-stylish-knot-around-neck.jpg"
+      alt: "A woman styles a pink cashmere scarf in a stylish double knot around her neck, showing off its soft texture and natural drape."
+      width: 1440
+      height: 2160
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/hand-knitted-pink-cashmere-scarf-in-motion.jpg"
+      alt: "A woman in motion, styling a pink cashmere scarf, highlighting its fine craftsmanship and lightness."
+      width: 1440
+      height: 2160
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["pink-colno-201"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Hand Felted Pink Cashmere Scarf Wrap

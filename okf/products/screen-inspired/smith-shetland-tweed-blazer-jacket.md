@@ -14,9 +14,58 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2026/05/smith-shetland-tweed-blazer-front-view.jpg"
+    alt: "A custom men's Shetland tweed blazer, W. Bill pure new wool, notch lapel and three-button closure, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/smith-shetland-tweed-blazer-side-view.jpg"
+      alt: "Men's bespoke Shetland tweed blazer in W. Bill wool, suede oval elbow patch and three-button working cuff, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/smith-shetland-tweed-blazer-pocket-flap-orientation-view.jpg"
+      alt: "Custom tailored Smith Shetland tweed jacket in W. Bill wool, pocket flap check alignment, buttonholes position, and clean body drape, profile view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/smith-shetland-tweed-blazer-side-back-pattern-alignment-view.jpg"
+      alt: "Men's hand-tailored Shetland tweed blazer in W. Bill pure new wool, natural drape and woven flecked texture, an angled view for perfect checks alignment."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/smith-shetland-tweed-blazer-back-view.jpg"
+      alt: "Men's custom-made Shetland tweed blazer in W. Bill wool, single center back vent and clean shoulder line, back view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/shetland-blazer-front-panel-marking.jpeg"
+      alt: "W. Bill Shetland tweed cloth chalk-marked and tape-measured during construction of the men's bespoke blazer, welt pocket detail, workshop view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/shetland-blazer-test-garment-front-view.jpeg"
+      alt: "Cotton test jacket for the men's bespoke Shetland tweed blazer, three-button mock-up with notch lapel, customer fitting, front view"
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/shetland-blazer-test-garment-back-view.jpeg"
+      alt: "Cotton test jacket for the men's bespoke Shetland tweed blazer, basting threads and center back vent, customer fitting, back view"
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/shetland-blazer-test-garment-right-view.jpeg"
+      alt: "Cotton test jacket for the men's Shetland tweed blazer, opposite side seam and lapel return, customer fitting, right side view"
+      width: 600
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/shetland-blazer-test-garment-left-view.jpeg"
+      alt: "Cotton test jacket for the men's Shetland tweed blazer, side seam and sleeve cap basting, customer fitting, left side view"
+      width: 600
+      height: 800
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/shetland-blazer-horizontal-stripe-comparasion.jpeg"
+      alt: "Button position chart for the men's Shetland tweed blazer in W. Bill wool, mapped to the on-screen original, detail view"
+      width: 713
+      height: 826
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Smith Shetland Tweed Blazer, W. Bill 100% Pure New Wool

@@ -14,9 +14,71 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/09/Dracula-Suit-Movie-Replica-Gary-Oldman-Prince-Vlad.jpg"
+    alt: "Man wearing Gary Oldman Dracula suit men's bespoke light grey worsted wool 3-piece replica, full front view, dupioni silk peak lapels and single button detail"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/Gary-Oldman-Dracula-Suit-London-Replica-Full-Outfit.jpg"
+      alt: "Man wearing Gary Oldman Dracula London suit men's bespoke 3-piece replica, full length view, grey wool frock coat and double-breasted dupioni silk vest"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/Prince-Vlad-Dracula-Suit-Back-London-Coat-Replica.jpg"
+      alt: "Man wearing Gary Oldman Dracula suit men's bespoke light grey frock coat replica, full back view, princess seams and center vent detail"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/Bram-Stokers-Dracula-Costume-Frock-Coat-Front.jpg"
+      alt: "Man wearing Gary Oldman Dracula suit men's bespoke grey wool frock coat, front detail view, inset dupioni silk peak lapels and single-button closure"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/Dracula-London-Suit-Vest-Coat-Details.jpg"
+      alt: "Gary Oldman Dracula suit men's bespoke detail view, dupioni silk peak lapels and double-breasted 6-button vest, upper body construction detail"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/Dracula-Pants-London-Suit-Replica.jpg"
+      alt: "Gary Oldman Dracula suit trousers men's bespoke 140s worsted wool, flat front detail view, leg-lengthening cut and hand-stitched hem"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/vlad-dracula-test-coat-front-view.jpg"
+      alt: "Assessing the Silhouette: The full front view allows the customer to check the drape of the coat, the shape of the dupioni silk lapels, and the overall fit across the chest and shoulders."
+      width: 450
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/vlad-dracula-test-coat-back-view.jpg"
+      alt: "Reviewing the Structure: From the back, the customer can confirm the fit across the shoulder blades and the precise execution of the frock coat's pleating and waist buttons."
+      width: 450
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/vlad-dracula-test-coat-right-side_view.jpg"
+      alt: "The 360-Degree Confirmation: A final check from all angles gives the customer complete confidence to approve the fit, knowing their final suit will be tailored flawlessly."
+      width: 450
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/vlad-dracula-test-coat-left-side_view.jpg"
+      alt: "Perfecting the Profile: The side view is crucial for confirming the coat's length, the sleeve pitch, and the elegant line from the shoulder to the hem."
+      width: 450
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/vlad-dracula-test-vest-front-view.jpg"
+      alt: "Dialing in the Layers: This view focuses on the fit of the double-breasted waistcoat, ensuring it layers cleanly over a shirt and integrates seamlessly with the trousers."
+      width: 450
+      height: 800
+    - url: "https://baronboutique.com/wp-content/uploads/2025/07/vlad-dracula-test-trousers-front-view.jpg"
+      alt: "Finalizing the Foundation: By assessing the test trousers alone, the customer can confirm the perfect length, inseam, and overall fit, ensuring a sharp foundation for the entire suit."
+      width: 450
+      height: 800
+  swatches:
+    pa_tropical-wool-fabric:
+      ref: "../../../swatches/pa_tropical-wool-fabric.md"
+      terms: ["beige-tropical-wool", "79000-7-black", "79000-11-blue", "79000-21-brown", "79000-5-charcoal-grey", "79000-6-dark-grey", "79000-13-gray", "79000-1-light-grey", "79000-3-medium-grey", "79000-12-melange", "79000-9-navy", "79000-23-oxford-blue", "79901-10-tan", "79000-22-white"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
+    pa_dupioni-silk-fabric:
+      ref: "../../../swatches/pa_dupioni-silk-fabric.md"
+      terms: ["aqua-dupioni-silk", "black-dupioni-silk", "blood-red-dupioni-silk", "blue-dupioni-silk", "chocolate-dupioni-silk", "cream-dupioni-silk", "cream-turquoise-dupioni-silk", "crimson-pink-dupioni-silk", "english-khaki-dupioni-silk", "green-dupioni-silk", "light-blue-dupioni-silk", "lime-green-dupioni-silk", "orange-dupioni-silk", "purple-dupioni-silk", "red-dupioni-silk", "royal-gold-dupioni-silk", "royal-pink-dupioni-silk", "sea-green-dupioni-silk", "silver-dupioni-silk", "turquoise-dupioni-silk", "white-dupioni-silk", "yellow-dupioni-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Prince Vlad Dracula London Suit

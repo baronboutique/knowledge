@@ -14,10 +14,42 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/08/salmon-pink-cashmere-scarf-elegant-drape-shawl-women.jpg"
+    alt: "Woman in a cream top and beige trousers swinging a women's sheer salmon pink cashmere shawl open, front view"
+    width: 879
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/salmon-pink-cashmere-scarf-whole-body-wrap-women.jpg"
+      alt: "Women's salmon pink cashmere wrap draped over both shoulders and falling to the hip over a cream top, front view"
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/salmon-pink-cashmere-scarf-classic-neck-drape-women.jpg"
+      alt: "Women's salmon pink cashmere scarf wrapped at the neck with one long end falling to the knee, front view"
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/salmon-pink-cashmere-scarf-infinity-neck-loop-women.jpg"
+      alt: "Women's salmon pink cashmere scarf gathered in a big soft loop at the neck over a cream top, front view"
+      width: 879
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/aquamarine-blue-cashmere-scarf-handloom-weave-texture-detail.jpg"
+      alt: "Close-up of the open 200/2 handloom weave of our women's salmon pink cashmere scarf, shown in aquamarine, detail view"
+      width: 1672
+      height: 941
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/artisan-weaving-cashmere-handloom-kathmandu.jpg"
+      alt: "Weaver's wooden handloom in Kathmandu strung with fine cashmere warp threads for a women's salmon pink scarf, close-up view"
+      width: 1200
+      height: 1200
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["salmon-pink-colno-83"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Handwoven Salmon Pink Cashmere Scarf Shawl

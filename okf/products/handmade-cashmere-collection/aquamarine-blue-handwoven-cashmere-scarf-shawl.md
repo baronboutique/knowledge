@@ -14,10 +14,42 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2024/08/aquamarine-blue-cashmere-scarf-body-wrap-women.jpg"
+    alt: "Women's aquamarine cashmere body wrap opened to its full width across the shoulders and arms, front view"
+    width: 879
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/aquamarine-blue-cashmere-scarf-water-fall-neck-round-women.jpg"
+      alt: "Women's aquamarine blue handwoven cashmere shawl draped loosely around the neck and shoulders with fringed ends falling, front view"
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/aquamarine-blue-cashmere-scarf-fashionable-shawl-women.jpg"
+      alt: "Light blue cashmere shawl for women thrown over the head, sheer and airy over a white silk set, front view"
+      width: 879
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/aquamarine-blue-cashmere-scarf-traditional-neck-wrap-women.jpg"
+      alt: "Women's light blue aquamarine cashmere scarf wrapped around the neck twice in a classic loop, front view"
+      width: 879
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/aquamarine-blue-cashmere-scarf-handloom-weave-texture-detail.jpg"
+      alt: "Close-up of women's aquamarine light blue cashmere shawl showing the open 200/2 handloom weave and soft texture, detail view"
+      width: 1672
+      height: 941
+    - url: "https://baronboutique.com/wp-content/uploads/2026/08/artisan-weaving-cashmere-handloom-kathmandu.jpg"
+      alt: "Weaver at a wooden handloom in Kathmandu with fine white cashmere warp threads for a women's shawl, close-up view"
+      width: 1200
+      height: 1200
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["aquamarine-colno-91"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Aquamarine Blue Handwoven Cashmere Scarf Shawl

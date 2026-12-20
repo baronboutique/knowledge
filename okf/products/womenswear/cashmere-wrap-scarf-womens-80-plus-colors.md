@@ -14,9 +14,381 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-62.jpg"
+    alt: "Cashmere wrap scarf womens in 100% cashmere vibrant orange color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+    width: 880
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-406.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere dark burgundy color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-405.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere dark olive color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-403.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere orange brick color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-395.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere green teal color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-323.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere deep purple color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-266.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere deep navy color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-245.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere plum color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-242D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere garnet color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-242.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere scarlet color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-203.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere royal pink color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-201.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere pink color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-195.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere raspberry color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-187.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere blue teal color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-180D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere rustic brick color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-177.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere brown sugar color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-174.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere Sacramento green color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-169.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere henna color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-168.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere olive color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-165.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere butterscotch color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-161.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere pistachio color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-160.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere Costa del Sol green color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-154.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere fiery orange color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-152.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere basil green color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-147D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere wine berry color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-145.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere mauve color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-144.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere carrot orange color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-142.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere nugget gold color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-138.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere golden brown color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-136.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere ivory color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-134D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere shadow color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-123.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere aniline blue color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-122.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere indigo carmine color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-120D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere dark rose brown color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-116.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere rose brown color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-113.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere chocolate color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-110.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere beaver color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-108D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere walnut color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-100D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere dark fuchsia color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-98.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere fuchsia color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-95.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere algae green color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-91.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere aquamarine color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-90L.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere petrol blue color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-83.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere tan hide color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-81.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere peppermint orange color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-78.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere pumpkin color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-76.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere ginger color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-73.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere wheat color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-72.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere turquoise color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-71L.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere Celeste blue color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-70D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere navy color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-69.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere slate blue color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-66.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere teal blue color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-61.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere carrot color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-60.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere honey color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-57.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere shea butter color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-54D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere dark blue color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-53.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere Persian blue color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-50.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere blue color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-48L.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere baby blue color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-47D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% caCashmere wrap scarf womens in 100% cashmere Tyrian deep purple color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf.shmere Tyrian purple color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-47.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere Tyrian purple color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-44.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere Persian pink color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-42D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere royal purple color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-41.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere aubergine color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-38.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere lavender color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-36.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere rhino grey color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-34.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere silver grey color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-32L.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere light silver color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-31D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere purple color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-31.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere light purple color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-28.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere lilac color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-27.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere burgundy color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-24.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere red color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-22.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere hot pink color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-19.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere pastel pink color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-18L.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere baby pink color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-17D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere forest green color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-16.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere patina green color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-13.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere hunter green color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-11D.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere eucalyptus green color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-8.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere pastel green color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-7.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere chartreuse green color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-5.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere yellow color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-2.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere baby yellow color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-off-white.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere off-white color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/06/cashmere-wrap-scarf-womens-100-percent-cashmere-col-black.jpg"
+      alt: "Cashmere wrap scarf womens in 100% cashmere black color, beneficial as a wedding wrap, travel wrap scarf, or a winter scarf."
+      width: 880
+      height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/womens-royal-purple-cashmere-wrap-scarf-hemmed-edge.jpg"
+      alt: "Women's royal purple cashmere wrap scarf with hemmed edge."
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/womens-royal-purple-cashmere-wrap-scarf-in-box.jpg"
+      alt: "Women's royal purple cashmere wrap scarf with the hemmed edge in a hand-made hard-covered paper box."
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/womens-royal-purple-cashmere-wrap-scarf-wrapped-in-tissue.jpg"
+      alt: "Women's royal purple cashmere wrap scarf wrapped separately in hand-made tissues and kept in a hard-covered paper box for shipping."
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2022/02/womens-royal-purple-cashmere-wrap-scarf-shipping-ready.jpg"
+      alt: "Women's royal purple cashmere wrap scarf packed in hard covered boxes ready for shipping with Fed-Ex."
+      width: 600
+      height: 600
+  swatches:
+    pa_available-colors:
+      ref: "../../swatches/pa_available-colors.md"
+      terms: ["brown-sugar-colno-177", "henna-colno-169", "raspberry-colno-195", "rustic-brick-colno-180d", "tyrian-deep-purple-colno-47d", "black-color-option", "off-white-color-option", "baby-yellow-colno-2", "yellow-colno-5", "chartreuse-colno-7", "pastel-green-colno-8", "eucalyptus-colno-11d", "hunter-green-colno-13", "patina-green-colno-16", "forest-green-colno-17d", "baby-pink-colno-18l", "pastel-pink-colno-19", "hot-pink-colno-22", "red-colno-24", "burgundy-colno-27", "lilac-colno-28", "light-purple-colno-31", "purple-colno-31d", "light-silver-colno-32l", "silver-colno-34", "rhino-colno-36", "lavender-colno-38", "aubergine-colno-41", "royal-purple-colno-42d", "persian-pink-colno-44", "tyrian-purple-colno-47", "baby-blue-colno-48", "blue-colno-50", "persian-blue-colno-53", "dark-blue-colno-54d", "shea-butter-colno-57", "honey-colno-60", "carrot-colno-61", "vibrant-orange-colno-62d", "teal-blue-colno-66", "slate-blue-colno-69", "navy-colno-70d", "celeste-colno-71l", "turquoise-colno-72", "wheat-colno-73", "ginger-colno-76", "pumpkin-colno-78", "peppermint-orange-colno-81", "tan-hide-colno-83", "petrol-blue-colno-90l", "aquamarine-colno-91", "algae-colno-95", "fuchsia-colno-98", "dark-fuchsia-colno-100d", "walnut-colno-108", "beaver-colno-110", "chocolate-colno-113", "rose-brown-colno-116", "dark-rose-brown-colno-120", "indigo-carmine-colno-122", "aniline-blue-colno-123", "shadow-colno-134d", "ivory-colno-136", "golden-brown-colno-138", "nugget-gold-colno-142", "carrot-orange-colno-144", "mauve-colno-145", "wine-berry-colno-147d", "basil-colno-152", "fiery-orange-colno-154", "costa-del-sol-colno-160", "pistachio-colno-161", "butterscotch-colno-165", "olive-colno-168", "sacramento-colno-174", "blue-teal-colno-187", "pink-colno-201", "royal-pink-colno-203", "scarlet-colno-242", "garnet-colno-242d", "plum-colno-245", "deep-navy-colno-266", "deep-purple-colno-323", "green-teal-colno-395", "orange-brick-colno-403", "dark-olive-colno-405", "dark-burgundy-colno-406"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Cashmere Wrap Scarf Womens 100% Cashmere Wedding Wrap, Winter Scarf, & Travel Wrap Scarf 80+ Colors

@@ -14,9 +14,39 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2020/07/three-season-chalk-stripes-suit.jpg"
+    alt: "Men's dark grey chalk stripe suit, custom-made in Super 120s merino wool-cashmere, single-breasted with canvas front, full front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/three-season-chalk-stripes-suit-jacket-full-view.jpg"
+      alt: "Men's chalk stripe suit jacket, dark grey merino wool-cashmere, sharp shoulder line and vertical stripe that reads authority, front view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/three-season-chalk-stripes-suit-jacket-full-back-view.jpg"
+      alt: "Men's chalk stripe suit jacket back view, two side vents and clean chalk stripe drape, dark grey merino wool-cashmere"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/three-season-chalk-stripes-suit-pants-full-front-view.jpg"
+      alt: "Men's chalk stripe suit trousers front view, flat front with acetate lining to the knee, dark grey merino wool-cashmere"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/three-season-chalk-stripes-suit-pants-full-back-view.jpg"
+      alt: "Men's chalk stripe suit trousers back view, clean drape and hand-stitched hem, dark grey merino wool-cashmere"
+      width: 860
+      height: 1318
+  swatches:
+    pa_wool-wool-cash-stripe-fabric:
+      ref: "../../../swatches/pa_wool-wool-cash-stripe-fabric.md"
+      terms: ["af-lsr1-9503-5-black-chalk-st", "1f-lsr1-9503-3-dark-grey-chal", "ee-lsr1-9503-2-grey-chalk-str", "50-lsr1-9503-1-light-grey-cha", "19-lsr1-9503-4-navy-chalk-str"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Men's Chalk Stripe Suit, Custom Made in Super 120s Merino Wool-Cashmere

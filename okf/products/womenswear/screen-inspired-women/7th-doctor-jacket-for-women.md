@@ -14,9 +14,57 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2025/09/womens-stone-utility-jacket-7th-doctor-who.jpg"
+    alt: "Women's stone wool gabardine utility jacket inspired by the 7th Doctor, one button with four flap pockets, front view"
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/womens-stone-utility-jacket-7th-doctor-who-side-view.jpg"
+      alt: "Women's tan utility jacket in stone gabardine showing the chest and hip flap pockets and sleeve button, side view"
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2025/09/womens-stone-utility-jacket-7th-doctor-who-back-view.jpg"
+      alt: "Women's stone utility jacket with a buttoned half belt across the back, a double vent blazer back view"
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/womens-7th-doctor-utility-jacket-test-jacket-front-view.jpg"
+      alt: "Customer at home in a women's 7th Doctor utility jacket test jacket in cotton, checking the fit open, front view"
+      width: 736
+      height: 920
+    - url: "https://baronboutique.com/wp-content/uploads/2026/10/womens-7th-doctor-utility-jacket-test-jacket-back-view.jpg"
+      alt: "Customer's cotton test jacket for the women's 7th Doctor utility jacket, showing the half belt and vents, back view"
+      width: 736
+      height: 920
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/stone-gabardine-wool.jpg"
+      alt: "Close-up of stone wool gabardine cloth for a women's 7th Doctor utility jacket, fine twill weave, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/khaki-gabardine-wool.jpg"
+      alt: "Close-up of khaki wool gabardine for a women's tan utility jacket, showing the diagonal twill, fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/dark-brown-gabardine-wool.jpg"
+      alt: "Close-up of dark brown wool gabardine for a women's tailored utility jacket, close twill fabric view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/navy-blue-gabardine-wool.jpg"
+      alt: "Close-up of navy blue wool gabardine for a women's utility blazer for work, fabric view"
+      width: 400
+      height: 400
+  swatches:
+    pa_gabardine-wool-fabric:
+      ref: "../../../swatches/pa_gabardine-wool-fabric.md"
+      terms: ["black-gabardine-wool", "burgundy-gabardine-wool", "dark-brown-gabardine-wool", "dark-grey-gabardine-wool", "grey-gabardine-wool", "khaki-gabardine-wool", "navy-blue-gabardine-wool", "olive-gabardine-wool", "purple-gabardine-wool", "red-gabardine-wool", "stone-gabardine-wool"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # Women's 7th Doctor Inspired Utility Jacket in Stone Wool Gabardine

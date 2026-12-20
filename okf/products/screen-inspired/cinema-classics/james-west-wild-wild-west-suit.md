@@ -14,9 +14,64 @@ sources:
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
+x-baron-media:
+  primary:
+    url: "https://baronboutique.com/wp-content/uploads/2021/03/james-west-wild-wild-west-suit.jpg"
+    alt: "James West Wild Wild West suit aka Robert Conrad suit. A full front view."
+    width: 860
+    height: 1318
+  gallery:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/james-west-wild-wild-west-suit-side-view.jpg"
+      alt: "James West Wild Wild West suit aka Robert Conrad suit. A full side view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/james-west-wild-wild-west-suit-vest-view.jpg"
+      alt: "James West Wild Wild West suit aka Robert Conrad suit vest view."
+      width: 860
+      height: 1318
+    - url: "https://baronboutique.com/wp-content/uploads/2021/03/james-west-wild-wild-west-suit-back-view.jpg"
+      alt: "James West Wild Wild West suit aka Robert Conrad suit. A full-back view."
+      width: 860
+      height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/wild-wild-west-try-on-test-suit-front-view.jpg"
+      alt: "James West Wild Wild West try-on test suit, a full front view."
+      width: 732
+      height: 900
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/wild-wild-west-try-on-test-suit-back-view.jpg"
+      alt: "James West Wild Wild West try-on test suit, a full back view."
+      width: 732
+      height: 900
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/wild-wild-west-try-on-test-suit-right-view.jpg"
+      alt: "James West Wild Wild West try-on test suit, a full right view."
+      width: 732
+      height: 900
+    - url: "https://baronboutique.com/wp-content/uploads/2021/12/wild-wild-west-try-on-test-suit-left-view.jpg"
+      alt: "James West Wild Wild West try-on test suit, a full left view."
+      width: 732
+      height: 900
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2018/12/wild-wild-west-wedding-suit.jpg"
+      alt: "A happy customer in our Wild Wild West suit as a groom for his wedding."
+      width: 800
+      height: 533
+    - url: "https://baronboutique.com/wp-content/uploads/2018/12/wild-wild-west-wedding-suit2.jpg"
+      alt: "A groom in Baron Boutique's Wild Wild West suit replica with his bride."
+      width: 569
+      height: 800
+  swatches:
+    pa_merino-wool-plain-fabric:
+      ref: "../../../swatches/pa_merino-wool-plain-fabric.md"
+      terms: ["8300-1-tan", "8300-11-cobalt", "8300-12-crimson-blue", "8300-13-blue", "8300-19-chocolate-brown", "8300-2-olive", "8300-20-blue-teal", "8300-4-light-gray", "8300-5-gray", "8300-6-dark-gray", "8300-7-charcoal", "8300-8-navy", "8300-9-black", "8302-1-charcoal-pinstripe", "8302-2-navy-pinstripe", "8302-3-black-pinstripe"]
+    pa_acetate-lining:
+      ref: "../../../swatches/pa_acetate-lining.md"
+      terms: ["a9-aubergine", "b8-beige", "89-black", "9e-blue", "6d-brown", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "47-gold", "d0-green", "25-gray", "6b-maroon", "43-navy", "18-offwhite", "af-olive", "1a-orange", "ea-purple", "fa-red", "23-seablue", "ee-smokegray", "7a-tan", "b3-teal", "42-white"]
+    pa_vest-cloth:
+      ref: "../../../swatches/pa_vest-cloth.md"
+      terms: ["tcad7-baby-blue-self-stripes", "tcad2-beige-self-stripes", "tcad15-black-grey-stripes", "tcad6-black-self-stripes", "tcad9-purple-black-stripes", "tcad10-red-self-stripes", "tcad1-white-self-stripes"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
+generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
 ---
 
 # James West Wild Wild West Suit
