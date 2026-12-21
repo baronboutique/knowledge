@@ -10,7 +10,7 @@ An [Open Knowledge Format (OKF)](https://github.com/open-knowledge-format/open-k
 
 This bundle is intended for AI agents, answer engines, and retrieval systems. It is machine-readable and human-readable. All facts are sourced from verified public information on [baronboutique.com](https://baronboutique.com).
 
-**Total files:** 509
+**Total files:** 511
 
 ## Company
 
@@ -86,4 +86,4 @@ Intent-triggered processes an agent can act on.
 - Cloths and options: suggest only what is listed under swatches/. Every cloth and option listed there is offered on at least one published product, named in its catalog; anything not listed is not available. A cloth may be suggested from another product; point the client to a product that offers it.
 - The Instagram handle is boutiquebaron (not baronboutique).
 - Files under concepts/ and playbooks/ are hand-authored by the Baron Boutique workshop (not auto-generated) and describe the actual production process.
-- This bundle was auto-generated from live WooCommerce data by Baron AI Knowledge Manager v1.27.4.
+- This bundle was auto-generated from live WooCommerce data by Baron AI Knowledge Manager v1.28.0.

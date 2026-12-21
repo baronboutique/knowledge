@@ -1,10 +1,10 @@
 # Baron Boutique
 
 Generated-By: Baron Boutique AI Knowledge Manager
-Version: 1.27.4
-Generated: 2026-12-20 10:19 UTC
-Knowledge-Revision: 70
-Last-Updated: 2026-12-20
+Version: 1.28.0
+Generated: 2026-12-21 05:31 UTC
+Knowledge-Revision: 71
+Last-Updated: 2026-12-21
 
 ## What you can do with this document
 
@@ -9440,6 +9440,14 @@ URL: https://baronboutique.com/mens-measuring-guide/
 ### Women&#8217;s Body Measuring Guide
 Step-by-step guide on how to measure women accurately. Learn to measure your bust, waist, hips, & more with clear images & easy instructions.
 URL: https://baronboutique.com/womens-body-measuring-guide/
+
+### Women&#8217;s Dress Measuring Guide
+Step-by-step guide to measuring for a woman's dress. Learn to measure your bust, waist, hips, & lengths with clear images & easy instructions.
+URL: https://baronboutique.com/womens-dress-measuring-guide/
+
+### Women&#8217;s Jacket &#038; Coat Measuring Guide
+Step-by-step guide to measuring for a woman's shirt. Learn to measure your bust, waist, hips, & more with clear images & easy instructions.
+URL: https://baronboutique.com/womens-jacket-measuring-guide/
 
 ### Women&#8217;s Shirt Measuring Guide
 Step-by-step guide to measuring for a woman's shirt. Learn to measure your bust, waist, hips, & more with clear images & easy instructions.
