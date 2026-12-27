@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: human:baron-boutique, at: 2026-12-25T08:27:53Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-27T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T03:00:04Z }
 ---
 
 # Dinner Jackets
@@ -88,17 +88,17 @@ Every adjustment is applied, then your jacket is cut on a canvas front with sati
 
 ## Products
 
-- [11th Doctor Inspired White Pool Party Tuxedo Jacket](../../products/screen-inspired/doctor-collection/11th-doctor-tuxedo-jacket.md)
-- [Black Mohair Tuxedo, Made to Your Measurements](../../products/menswear/tuxedos/essential-black-mohair-wool-tuxedo-2-button.md)
-- [Black Velvet Shawl Collar Tuxedo Jacket](../../products/menswear/dinner-jackets/slim-fit-black-velvet-jacket.md)
-- [Burgundy Velvet Dinner Jacket With Black Silk Satin Peak Lapels](../../products/menswear/dinner-jackets/slim-fit-burgundy-velvet-jacket.md)
-- [Men's Blue Velvet Dinner Jacket, Custom Made with Canvas Front](../../products/menswear/dinner-jackets/slim-fit-blue-velvet-jacket.md)
-- [Men's Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made](../../products/menswear/tuxedos/stylish-dinner-jacket.md)
-- [Mens Burgundy Flannel Tuxedo](../../products/menswear/tuxedos/light-weight-all-season-wool-flannel-tuxedo-suit.md)
-- [Mens Velvet Smoking Jacket Burgundy Frogging Button](../../products/menswear/dinner-jackets/mens-velvet-smoking-jacket.md)
-- [Off White Dinner Jacket](../../products/menswear/dinner-jackets/iconic-wool-dinner-jacket.md)
-- [One Button Notch Lapel Tuxedo](../../products/menswear/tuxedos/one-button-merino-wool-tuxedo.md)
-- [Shawl Collar Dinner Jacket White](../../products/menswear/dinner-jackets/iconic-wool-dinner-jacket-with-shawl-collar.md)
+- [11th Doctor Inspired White Tuxedo Jacket, Double-Breasted](../../products/screen-inspired/doctor-collection/11th-doctor-tuxedo-jacket.md)
+- [Men's Black Mohair Tuxedo with Silk Satin Notch Lapels](../../products/menswear/tuxedos/black-mohair-tuxedo.md)
+- [Men's Black Velvet Tuxedo Jacket with Silk Satin Shawl Collar](../../products/menswear/dinner-jackets/black-velvet-tuxedo-jacket.md)
+- [Men's Blue Velvet Dinner Jacket, Custom Made with Canvas Front](../../products/menswear/dinner-jackets/blue-velvet-dinner-jacket.md)
+- [Men's Burgundy Flannel Tuxedo with Silk Satin Shawl Collar](../../products/menswear/tuxedos/light-weight-all-season-wool-flannel-tuxedo-suit.md)
+- [Men's Burgundy Velvet Dinner Jacket with Black Silk Satin Peak Lapels](../../products/menswear/dinner-jackets/burgundy-velvet-dinner-jacket.md)
+- [Men's Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made](../../products/menswear/tuxedos/houndstooth-dinner-jacket.md)
+- [Men's Off White Dinner Jacket in Wool with Peak Lapels](../../products/menswear/dinner-jackets/off-white-dinner-jacket.md)
+- [Men's One Button Tuxedo with Silk Satin Notch Lapel](../../products/menswear/tuxedos/one-button-tuxedo.md)
+- [Men's Velvet Smoking Jacket in Burgundy with Braid and Frogs](../../products/menswear/dinner-jackets/mens-velvet-smoking-jacket.md)
+- [Men's White Shawl Collar Dinner Jacket in Tropical Wool](../../products/menswear/dinner-jackets/white-shawl-collar-dinner-jacket.md)
 
 **Related terms:** men's dinner jackets, custom smoking jacket, white dinner jacket, velvet evening jacket, black tie jackets, bespoke dinner jacket, mens evening jacket
 

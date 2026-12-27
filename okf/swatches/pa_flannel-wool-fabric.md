@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T03:00:05Z }
 ---
 
 # Fabric Swatches: Flannel Wool Fabric
@@ -34,7 +34,7 @@ Every Flannel Wool Fabric option that a published Baron Boutique product offers,
 
 - [12th Doctor Blue Coat with Red Lining](../products/menswear/12th-doctor-wool-coat.md)
 - [James Bond Navy Blue Coat Spectre](../products/menswear/navy-bond-coat-spectre.md)
-- [Mens Burgundy Flannel Tuxedo](../products/menswear/tuxedos/light-weight-all-season-wool-flannel-tuxedo-suit.md)
+- [Men’s Burgundy Flannel Tuxedo with Silk Satin Shawl Collar](../products/menswear/tuxedos/light-weight-all-season-wool-flannel-tuxedo-suit.md)
 - [Men’s Cubana Coat](../products/menswear/mens-cubana-coat.md)
 - [Men’s Grey Flannel Trousers in Wool Flannel](../products/menswear/mens-gray-wool-flannel-pants.md)
 - [Men’s Navy Flannel Pants in Super 120s Wool Flannel](../products/menswear/mens-navy-wool-flannel-suit-pant.md)

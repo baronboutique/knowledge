@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T18:23:09Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T18:23:09Z }
+  - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-27T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T03:00:04Z }
 ---
 
 # Wedding Suits
@@ -89,17 +89,17 @@ Before any final cloth is cut, we build a test suit in a low-cost fabric to your
 
 ## Products
 
-- [Black Mohair Tuxedo, Made to Your Measurements](../../products/menswear/tuxedos/essential-black-mohair-wool-tuxedo-2-button.md)
-- [Blue Linen Suit for Men, Made to Your Measurements](../../products/menswear/grooms-linen-suits-for-wedding/linen-suits-for-men.md)
-- [Destination Wedding Suit with Cape, Custom Made in Fresco Wool](../../products/menswear/destination-wedding-suits/destination-wedding-suit.md)
-- [Linen Wedding Suit for Grooms, Custom Made](../../products/menswear/grooms-linen-suits-for-wedding/grooms-linen-suit-for-wedding.md)
-- [Men's Linen Frock Coat Summer Wedding Tailored Dress Coat](../../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
-- [Men's Navy Herringbone Tuxedo with Black Satin Peak Lapels](../../products/menswear/tuxedos/mens-navy-herringbone-wool-tuxedo.md)
-- [Mens Burgundy Flannel Tuxedo](../../products/menswear/tuxedos/light-weight-all-season-wool-flannel-tuxedo-suit.md)
-- [One Button Notch Lapel Tuxedo](../../products/menswear/tuxedos/one-button-merino-wool-tuxedo.md)
+- [Groom's Linen Suit for a Wedding, Three-Piece, Custom Made](../../products/menswear/grooms-linen-suits-for-wedding/grooms-linen-suit-for-wedding.md)
+- [Linen Groomsmen Suit, Three-Piece, Custom Made for Each Man](../../products/menswear/grooms-linen-suits-for-wedding/linen-groomsmen-suits.md)
+- [Men's Black Mohair Tuxedo with Silk Satin Notch Lapels](../../products/menswear/tuxedos/black-mohair-tuxedo.md)
+- [Men's Blue Linen Suit, Half Lined and Custom Made](../../products/menswear/grooms-linen-suits-for-wedding/blue-linen-suit-for-men.md)
+- [Men's Burgundy Flannel Tuxedo with Silk Satin Shawl Collar](../../products/menswear/tuxedos/light-weight-all-season-wool-flannel-tuxedo-suit.md)
+- [Men's Linen Frock Coat, Tailored for Summer Weddings](../../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
+- [Men's Navy Herringbone Tuxedo with Black Satin Peak Lapels](../../products/menswear/tuxedos/navy-herringbone-tuxedo.md)
+- [Men's One Button Tuxedo with Silk Satin Notch Lapel](../../products/menswear/tuxedos/one-button-tuxedo.md)
+- [Men's Wedding Suit with Cape in Fresco Wool, Tunic and Trousers](../../products/menswear/destination-wedding-suits/wedding-suit-with-cape.md)
 - [Pirate Frock Coat in Velvet, Custom Made](../../products/menswear/frock-coats-for-men/pirate-frock-coat.md)
 - [Slate Blue Sharkskin Suit](../../products/menswear/wedding-suits/sharkskin-wedding-suit.md)
-- [The Linen Ceremonial Suit](../../products/menswear/grooms-linen-suits-for-wedding/wedding-party-linen-suit.md)
 - [Velvet Groomsmen Blazer – Handmade for Weddings](../../products/menswear/velvet-groomsmen-blazer-handmade-weddings.md)
 - [Western Frock Coat in Wool, Custom Made](../../products/menswear/mens-frock-coat.md)
 

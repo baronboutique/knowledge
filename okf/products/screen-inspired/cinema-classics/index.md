@@ -76,7 +76,7 @@ Your finished garment ships by FedEx, DHL, or UPS with full tracking, Your test 
 
 - [Cary Grant North By Northwest Inspired Suit](cary-grants-north-by-northwest-suit.md)
 - [Count Dooku Cape and Tunic Star Wars](count-dooku-cape-and-tunic-from-star-wars.md)
-- [Dryden Vos Costume Solo: A Star Wars Story Inspired Cosplay](dryden-vos-costumes-solo.md)
+- [Dryden Vos Inspired Costume: Jacket, Side Cape, Trousers and Silk Shirt](dryden-vos-costumes-solo.md)
 - [Fantastic Beasts Percival Graves Black Coat](percival-graves-black-coat.md)
 - [Hei Trench Coat from Darker Than Black, Custom Made in Wool](hei-trench-coat-darker-than-black.md)
 - [Hunter Coat Bloodborne Cosplay](bloodborne-hunter-cosplay-coat.md)

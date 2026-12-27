@@ -65,7 +65,7 @@ Before we cut your final fabric, we build a test version in a low-cost cloth to 
 
 ## Products
 
-- [Destination Wedding Suit with Cape, Custom Made in Fresco Wool](destination-wedding-suit.md)
+- [Men's Wedding Suit with Cape in Fresco Wool, Tunic and Trousers](wedding-suit-with-cape.md)
 
 ## Related
 

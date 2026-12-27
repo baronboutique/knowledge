@@ -75,12 +75,12 @@ Every adjustment is applied, then your suit is cut in your chosen linen and colo
 
 ## Products
 
-- [Blue Linen Suit for Men, Made to Your Measurements](linen-suits-for-men.md)
-- [Cotton Linen Blazer Mens Patch Pocket Jacket](linen-blazer-with-patch-pocket-details.md)
-- [Linen Wedding Suit for Grooms, Custom Made](grooms-linen-suit-for-wedding.md)
-- [Men's Unlined Linen Jacket, Unstructured 2-Button in 18 Colors](2button-linen-jacket.md)
-- [The Linen Ceremonial Suit](wedding-party-linen-suit.md)
-- [White Linen Suit With Vest, Custom Made Three-Piece in 18 Colors](white-linen-suit-with-vest.md)
+- [Groom's Linen Suit for a Wedding, Three-Piece, Custom Made](grooms-linen-suit-for-wedding.md)
+- [Linen Groomsmen Suit, Three-Piece, Custom Made for Each Man](linen-groomsmen-suits.md)
+- [Men's Blue Linen Suit, Half Lined and Custom Made](blue-linen-suit-for-men.md)
+- [Men's Patch Pocket Blazer in Cotton Linen, Custom Made](cotton-linen-patch-pocket-blazer.md)
+- [Men's Unlined Linen Jacket, Unstructured With Bound Seams](mens-unlined-linen-jacket.md)
+- [White Linen Suit With Vest, Three-Piece, Custom Made for Men](white-linen-suit-with-vest.md)
 
 ## Related
 

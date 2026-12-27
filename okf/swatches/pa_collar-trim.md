@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 ---
 
 # Collar Trim Fabric Swatches
@@ -46,7 +46,7 @@ Every Collar Trim Fabric option that a published Baron Boutique product offers, 
 - [Camel Topcoat In Melton Wool](../products/menswear/mens-coats-and-overcoats/mens-camel-melton-wool-topcoat.md)
 - [Fourth Doctor Horror Of Fang Baker Coat](../products/menswear/frock-coats-for-men/fourth-doctor-baker-coat.md)
 - [James Bond Navy Blue Coat Spectre](../products/menswear/navy-bond-coat-spectre.md)
-- [Men’s Linen Frock Coat Summer Wedding Tailored Dress Coat](../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
+- [Men’s Linen Frock Coat, Tailored for Summer Weddings](../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
 - [Men’s Navy Topcoat With Velvet Collar](../products/menswear/velvet/mens-navy-flannel-topcoat.md)
 - [Tristan Thorn Stardust Coat Replica](../products/screen-inspired/cinema-classics/tristan-thorn-stardust-coat-replica.md)
 - [Women’s Leather-Trimmed Sharkskin Blazer, Custom Made](../products/womenswear/suits-blazers-for-women/womens-sharkskin-jacket.md)

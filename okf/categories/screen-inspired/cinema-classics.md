@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-25T08:27:53Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T03:00:05Z }
 ---
 
 # Cinema Classics
@@ -103,7 +103,7 @@ Your finished garment ships by FedEx, DHL, or UPS with full tracking, Your test 
 - [Allan Quatermain Long Coat League of Extraordinary Gentlemen](../../products/menswear/sean-connery-long-coat-from-league-of-extraordinary-gentlemen.md)
 - [Cary Grant North By Northwest Inspired Suit](../../products/screen-inspired/cinema-classics/cary-grants-north-by-northwest-suit.md)
 - [Count Dooku Cape and Tunic Star Wars](../../products/screen-inspired/cinema-classics/count-dooku-cape-and-tunic-from-star-wars.md)
-- [Dryden Vos Costume Solo: A Star Wars Story Inspired Cosplay](../../products/screen-inspired/cinema-classics/dryden-vos-costumes-solo.md)
+- [Dryden Vos Inspired Costume: Jacket, Side Cape, Trousers and Silk Shirt](../../products/screen-inspired/cinema-classics/dryden-vos-costumes-solo.md)
 - [Fantastic Beasts Percival Graves Black Coat](../../products/screen-inspired/cinema-classics/percival-graves-black-coat.md)
 - [Good Omens Season 02 Crowley Black Blazer](../../products/screen-inspired/crowley-good-omens-s02-black-blazer.md)
 - [Hei Trench Coat from Darker Than Black, Custom Made in Wool](../../products/screen-inspired/cinema-classics/hei-trench-coat-darker-than-black.md)

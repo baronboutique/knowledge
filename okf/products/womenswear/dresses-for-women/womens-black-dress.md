@@ -50,8 +50,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "89-black", "9e-blue", "6d-brown", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "47-gold", "d0-green", "25-gray", "6b-maroon", "43-navy", "18-offwhite", "af-olive", "1a-orange", "ea-purple", "fa-red", "23-seablue", "ee-smokegray", "7a-tan", "b3-teal", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 ---
 
 # Women's Black Dress With Leather Trim, Sleeveless Sheath in Wool
@@ -215,7 +215,7 @@ Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years crea
 
 Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
-Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+Our clients come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
 ---
 

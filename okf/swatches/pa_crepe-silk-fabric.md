@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T03:00:05Z }
 ---
 
 # Fabric Swatches: Crepe Silk Fabric
@@ -38,7 +38,7 @@ Every Crepe Silk Fabric option that a published Baron Boutique product offers, w
 
 ## Offered on
 
-- [Dryden Vos Costume Solo: A Star Wars Story Inspired Cosplay](../products/screen-inspired/cinema-classics/dryden-vos-costumes-solo.md)
+- [Dryden Vos Inspired Costume: Jacket, Side Cape, Trousers and Silk Shirt](../products/screen-inspired/cinema-classics/dryden-vos-costumes-solo.md)
 - [Women’s Crepe Silk Shirt Dress With Tie Waist](../products/womenswear/shirts-for-women/womens-tie-waist-crepe-silk-tailored-blouse.md)
 - [Women’s Crepe Silk Shirt With Chest Pockets](../products/womenswear/shirts-for-women/womens-crepe-silk-shirt.md)
 - [Women’s Silk Tunic Dress in Crepe Silk, Long Sleeves](../products/womenswear/dresses-for-women/womens-crepe-silk-tunic-dress.md)

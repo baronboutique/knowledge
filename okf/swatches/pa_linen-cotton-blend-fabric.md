@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 ---
 
 # Fabric Swatches: Linen Cotton Blend Fabric
@@ -33,8 +33,8 @@ Every Linen Cotton Blend Fabric option that a published Baron Boutique product o
 
 ## Offered on
 
-- [Cotton Linen Blazer Mens Patch Pocket Jacket](../products/menswear/grooms-linen-suits-for-wedding/linen-blazer-with-patch-pocket-details.md)
 - [Men’s Linen-Cotton Shirt, Short Sleeves, Custom Made](../products/menswear/shirts/mens-dark-blue-linen-cotton-shirt.md)
+- [Men’s Patch Pocket Blazer in Cotton Linen, Custom Made](../products/menswear/grooms-linen-suits-for-wedding/cotton-linen-patch-pocket-blazer.md)
 - [Women’s Oversized Linen Shirt With Mao Collar](../products/womenswear/shirts-for-women/womens-oversized-by-design-linen-shirt.md)
 
 ## Related

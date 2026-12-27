@@ -71,14 +71,14 @@ All products are made to order by human tailors after an order is confirmed. No 
 - [House of Velvet](menswear/velvet/index.md) — 2 products
 - [Frock Coats](menswear/frock-coats-for-men/index.md) — 5 products
 - [Coats & Overcoats](menswear/mens-coats-and-overcoats/index.md) — 6 products
+- [Linen Wedding Suits](menswear/grooms-linen-suits-for-wedding/index.md) — 6 products
+- [Pants](menswear/mens-pants/index.md) — 9 products
 - [Tuxedos](menswear/tuxedos/index.md) — 6 products
 - [Dinner Jackets](menswear/dinner-jackets/index.md) — 6 products
-- [Linen Wedding Suits](menswear/grooms-linen-suits-for-wedding/index.md) — 6 products
-- [Destination Wedding Suits](menswear/destination-wedding-suits/index.md) — 1 products
-- [Pants](menswear/mens-pants/index.md) — 9 products
 - [Shirts](menswear/shirts/index.md) — 9 products
 - [Vests](menswear/vests/index.md) — 2 products
 - [Accessories](menswear/mens-accessories/index.md) — 1 products
+- [Destination Wedding Suits](menswear/destination-wedding-suits/index.md) — 1 products
 - [Wedding Suits](menswear/wedding-suits/index.md) — 1 products
 
 ## [Handcrafted Cashmere](handmade-cashmere-collection/index.md)

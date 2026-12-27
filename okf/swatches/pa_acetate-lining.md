@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-26T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-26T03:00:05Z }
 ---
 
 # Lining Swatches: Lining Fabric
@@ -68,7 +68,7 @@ Every Lining Fabric option that a published Baron Boutique product offers, with 
 - [5th Doctor Cosplay Beige Frock Coat](../products/screen-inspired/5th-doctor-red-piping-frock-coat.md)
 - [6 Button Double Breasted Suit, Custom Made in Super 120s Wool](../products/menswear/mens-suits-blazers/mens-double-breasted-suit.md)
 - [7th Doctor Who Jacket](../products/screen-inspired/doctor-collection/7th-doctor-who-jacket.md)
-- [11th Doctor Inspired White Pool Party Tuxedo Jacket](../products/screen-inspired/doctor-collection/11th-doctor-tuxedo-jacket.md)
+- [11th Doctor Inspired White Tuxedo Jacket, Double-Breasted](../products/screen-inspired/doctor-collection/11th-doctor-tuxedo-jacket.md)
 
 ## Related
 

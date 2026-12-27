@@ -1,7 +1,7 @@
 ---
 type: Product
-title: "White Linen Suit With Vest, Custom Made Three-Piece in 18 Colors"
-description: "A white linen suit with vest is the most unforgiving three-piece combination you can wear. White hides nothing, linen amplifies every fit error, and three pieces must all fit the same body."
+title: "White Linen Suit With Vest, Three-Piece, Custom Made for Men"
+description: "A white linen suit with vest, made white all the way in: white lining, and a canvas front covered with white cloth, so nothing dark shows through in the sun."
 resource: https://baronboutique.com/white-linen-suit-with-vest/
 tags: [men, suit, three-piece-suit, linen, white, vest, summer, wedding, bespoke, made-to-order]
 sources:
@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/white-linen-suit-with-vest/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:09Z
+    last_modified: 2026-12-25T07:37:13Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -17,30 +17,59 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-suit-with-vest.jpg"
-    alt: "Men's white linen three-piece suit with vest, full front view, canvas front construction and notch lapel detail"
+    alt: "Men's white linen suit with vest, two-button jacket, grey striped shirt, blue tie and tan suede shoes, front view"
     width: 860
     height: 1318
   gallery:
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-suit-with-vest-jacket-full-view.jpg"
-      alt: "Men's white linen suit jacket full front view, single-breasted two-button, handpick stitching on notch lapel"
+      alt: "Men's white linen suit jacket with notch lapels and flap pockets over a blue checked shirt, close front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-suit-with-vest-jacket-full-side-view.jpg"
-      alt: "Men's white linen suit jacket full side view, two side vents and hand-stitched sleeve buttons visible"
+      alt: "Men's white linen suit jacket from the side, with flap pocket, sleeve buttons and side vent, side view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-suit-with-vest-jacket-full-back-view.jpg"
-      alt: "Men's white linen suit jacket full back view, two side vents and clean linen drape, back view"
+      alt: "Back of a men's white linen suit jacket with a center seam and two side vents, full back view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-vest.jpg"
-      alt: "Men's white linen waistcoat with five buttons and piped waist pockets, over a striped shirt and chambray tie, front view"
+      alt: "Men's white linen vest with five buttons, two waist pockets and a pointed hem over a striped shirt, front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-vest-full-back-view.jpg"
-      alt: "Men's white linen waistcoat back view, white satin back with a strap and buckle at the waist, waistcoat back view"
+      alt: "Back of a men's white linen vest in white satin with a waist strap and metal buckle, back view"
       width: 860
       height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/white-linen.jpg"
+      alt: "White cloth for a men's linen suit with vest, 100% linen swatch showing the weave and color, close-up view"
+      width: 401
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/off-white-linen.jpg"
+      alt: "Off White cloth for a men's linen suit with vest, 100% linen swatch showing the weave and color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/natural-linen.jpg"
+      alt: "Natural cloth for a men's linen suit with vest, 100% linen swatch showing the weave and color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/soft-tan-linen.jpg"
+      alt: "Soft Tan cloth for a men's linen suit with vest, 100% linen swatch showing the weave and color, close-up view"
+      width: 401
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/light-blue-linen.jpg"
+      alt: "Light Blue cloth for a men's linen suit with vest, 100% linen swatch showing the weave and color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/grey-linen.jpg"
+      alt: "Grey cloth for a men's linen suit with vest, 100% linen swatch showing the weave and color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/black-linen.jpg"
+      alt: "Black cloth for a men's linen suit with vest, 100% linen swatch showing the weave and color, close-up view"
+      width: 400
+      height: 400
   swatches:
     pa_linen-fabric:
       ref: "../../../swatches/pa_linen-fabric.md"
@@ -49,12 +78,12 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T07:37:13Z }
 ---
 
-# White Linen Suit With Vest, Custom Made Three-Piece in 18 Colors
+# White Linen Suit With Vest, Three-Piece, Custom Made for Men
 
 **SKU:** 1700001  
 **URL:** https://baronboutique.com/white-linen-suit-with-vest/  
@@ -70,169 +99,180 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-A white linen suit with vest is the most unforgiving three-piece combination you can wear. White hides nothing, linen amplifies every fit error, and three pieces must all fit the same body. Every suit on this page is cut to your measurements in 100% linen, with jacket, vest, and trousers fitted individually. Your order includes a free test suit so all three pieces are confirmed before we cut your cloth.
+A white linen suit with vest, made white all the way in: white lining, and a canvas front covered with white cloth, so nothing dark shows through in the sun. Jacket, vest and trousers in 100% linen, cut from your own body measurements. All three pieces come to you first as a free test suit in cotton, so the vest, the waist and the lengths are right before we cut the white. $869 in every color, vest included.
 
-The White Linen Suit With Vest
+The Suit
 
-## The White Linen Suit With Vest That Fits All Three Pieces to Your Body
+## A White Linen Suit with Vest
 
-A white linen suit with vest is the most unforgiving three-piece combination you can wear. Every millimeter of misfit is visible. White fabric hides nothing. Linen amplifies a bad shoulder or a pulling chest more than any other cloth. And three pieces means three separate garments that must fit the same body, at the same time, on the most photographed day of your life.
+At a Glance
 
-Here is the problem most buyers do not think about until they are standing in a fitting room the week before the wedding: off-the-rack three-piece suits are cut to a single size. The jacket, vest, and trousers come in the same size because they are sold as a set. If your chest is a 42 and your waist is a 34, one of those pieces will be wrong. Usually the vest. The vest sits over the shirt and under the jacket, with nowhere to hide. A vest that gaps at the button stand or pulls across the back does not look like a relaxed linen suit. It looks like it does not fit.
+| Pieces | Jacket, vest and trousers |
+| --- | --- |
+| Cloth | 100% linen, pre-washed, 250 to 280 gsm |
+| Inside | White throughout, with the canvas covered in white cloth |
+| Trousers | Lined in front to the knee; full lining or none on request |
+| Vest | Five buttons, white satin back with strap and buckle |
+| First step | A free test suit in cotton |
 
-Every suit on this page is cut to your measurements — jacket, vest, and trousers as three individually fitted pieces in 100% linen. And before we cut your white linen, we send you a free test suit to confirm the fit of all three pieces at home.
+White is the one color where the inside of a suit matters as much as the outside. A grey canvas, a dark pocket or a colored label will show through white linen the first time the sun is behind you. That is why a white linen suit for men is harder to make than a dark one.
 
-100% Linen  
- Three-Piece: Jacket, Vest & Trousers  
- Canvas Front  
- 18 Colors  
- Free Test Suit  
- Made to Your Measurements
+So we make this white linen suit white all the way in. The canvas that shapes the chest is covered with white cloth, the lining is white, and the linen itself has some weight, 250 to 280 gsm. It is a linen three piece suit made for people who will be looked at from every side, in daylight.
 
----
-
-The Fit Guarantee
-
-## Free Test Suit — All Three Pieces Fitted Before We Cut Your Linen
-
-Every Baron order begins with a test suit in a plain fabric, shipped to you by trackable courier. You try on the jacket, vest, and trousers at home. You check each piece separately — chest, shoulders, sleeve length, vest stance, trouser break — and tell us what needs adjusting.
-
-This matters more on a three-piece linen suit than on almost any other garment. A single-piece wool blazer bought for the office can carry a minor fit issue. An all-white linen suit with vest worn at your wedding, in photographs that will exist for decades, cannot. The test suit ensures every piece is right before your linen is cut.
-
-The test suit is yours to keep at no extra charge once your order is complete.
+100% linen  
+ White inside  
+ Canvas front  
+ Vest included  
+ Free test suit
 
 ---
 
-Who This Is For
+Free Test Suit
 
-## Who This Suit Is For
+## Three Pieces, Three Chances to Get It Wrong
 
-The Groom Who Wants to Look Right in Every Photo
+Jacket, vest and trousers have to agree with one another. If the vest is short, a strip of shirt appears above the trousers. If the trousers sit low, the same thing happens. On a dark suit it is a small fault. On white, a strip of blue shirt is the first thing you see.
 
-Not just the ceremony shot. The candids. The speeches. The end of the reception. A white linen suit with vest made to your measurements looks the same at 11pm as it did at 4pm — because it was cut for your body, not adjusted to approximate it.
-
-The Man Who Has Never Worn a Three-Piece and Doesn’t Know What Fit Looks Like on Him
-
-Most men who order a three-piece for the first time have no reference point for how a vest should sit. The test suit solves this completely. You try it at home with no clock running and no salesperson involved. You figure out what feels right before anything is cut.
-
-The Destination Wedding Groom
-
-Beach ceremony. Rooftop reception. Outdoor dinner in July. You need a suit that works in heat and humidity for six hours. 100% linen with a canvas front and acetate-lined trousers is the construction specifically built for that environment. Polyester blends are not.
-
-The Father of the Bride Who Wants to Stand Out Without Standing Out
-
-A white linen three-piece suit reads as dressed with intention — neither trying too hard nor underdressed. In 18 colors from white to navy to burgundy, it works as a statement piece or as the suit you match to a theme without looking like you tried to match a theme.
-
----
-
-How Your Order Works
-
-## How It’s Made
-
-A three-piece linen suit made to your measurements follows a precise sequence. Here is every step from your order to the suit arriving at your door.
+We therefore send all three pieces in cotton first. Button everything, lift your arms and look at the waist in the mirror. Then sit, and see whether the vest stays down. Clients often ask us to set the jacket buttons slightly lower, which shows more of the vest, and we leave a little more room than we would in wool.
 
 1
 
-### You Enter Your Measurements
-
-Chest, waist, hips, sleeve length, jacket back length, inseam, and trouser waist. All entered directly on this product page. No appointment, no emails required.
+**Order the suit.** Choose the linen and send your measurements, now or after checkout.
 
 2
 
-### We Build and Ship Your Test Suit
-
-Before your white linen is touched, we build a test suit — jacket, vest, and trousers — in a plain fabric and ship it by trackable courier. You try all three pieces at home.
+**Check it at home.** Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
 
 3
 
-### You Confirm the Fit
+**Get the white one.** Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
 
-Check each piece individually: jacket chest and shoulders, vest button stance and back, trouser waist and break. Tell us any adjustments. We apply every change before cutting your linen. Nothing goes to production until all three pieces are right.
-
-4
-
-### We Cut and Construct Your Suit
-
-Jacket built on a canvas front with hand-stitched armholes and hand-finished buttonholes. Vest in matching linen with acetate lining and hand-finished buttonholes. Trousers acetate-lined to the front knee. Every seam checked before the suit leaves the workshop.
-
-5
-
-### It Ships to You
-
-Your completed three-piece linen suit ships worldwide by trackable courier. The test suit is yours to keep.
-
-**Fabric:** 100% linen **Pieces:** Jacket, vest, trousers **Colors:** 18, same price **Construction:** Canvas front, hand-stitched throughout **Fit guarantee:** Free test suit before production
+Practical for a white suit: spill something on the test suit and not on the linen. You keep it, and it has no lining.
 
 ---
 
-White Linen Suit Construction Detail
+What Shows Through
 
-## Full Specifications
+## What You Can See Through White Linen
 
-### Jacket
+We would sooner tell you this now than have you notice it at the party.
 
-| Fabric | 100% linen |
+| Jacket front | Nothing. Linen, white cloth, canvas, white lining |
 | --- | --- |
-| Fabric weight | Suit-weight linen typically runs 200 to 280 gsm (about 6 to 8 oz per square yard) |
-| Colors available | 18: Black, Blue, Brown, Burgundy, Charcoal, Cornflower, Dark Blue, Grey, Herringbone Natural, Khaki, Lavender, Light Blue, Natural, Off White, Pink, Soft Tan, Turquoise, White |
-| Construction | Canvas front |
-| Buttons | Two-button, normal stance |
-| Lapel | Medium-width notch, 2.75 to 3.25 inches |
-| Lapel stitching | Handpick stitching on collar, lapel, and pockets |
-| Buttonholes | Hand-finished buttonholes |
-| Pockets | Horizontal hip pockets with flap, chest welt pocket |
+| Jacket back and sleeves | Nothing. Fully lined in white |
+| Trousers in front | Very little. The lining runs down to the knee |
+| Trousers at the back | The pocket bags can make a light shadow in strong sun |
+| Below the knee | The outline of the leg when the light is behind you, as in any pale linen |
+
+Some clients do not mind the back pockets at all. Some ask us to line the back of the trousers too, and then the shadow is gone and the trousers are a little warmer. Others want no lining anywhere because they are getting married in serious heat. Tell us which of the three you are.
+
+From the side
+
+The flap pocket and the vent stay crisp because the layers beneath them are white.
+
+From the back
+
+One center seam, two vents, and no lines from the inside.
+
+---
+
+The Vest
+
+## The White Linen Vest
+
+The vest gives a white suit some order. A white suit vest has to lie flat, though, because white shows every pull. It adds a row of buttons, it holds the tie, and when the jacket is over a chair you are still dressed.
+
+Front
+
+Five buttons, a V neck, two waist pockets and a pointed hem. Leave the last button open.
+
+Back
+
+White satin with a strap and a buckle adjuster. Tighten it standing up, then sit down once to check.
+
+If you like the vest and already own a suit, it exists on its own as our [linen waistcoat](https://baronboutique.com/linen-5-button-vest/).
+
+---
+
+How to Wear It
+
+## A White Suit With Waistcoat, From Shirt to Shoes
+
+| Shirt | A fine stripe or a small check in blue or grey |
+| --- | --- |
+| Tie | Something with texture, in blue. A dark smooth tie looks like office wear |
+| Shoes | Tan suede or light brown leather |
+| Belt | The same brown as the shoes, or none |
+| Pocket square | White, folded flat, or left out |
+| For an all-white evening | White shirt, no tie, and an open collar |
+
+---
+
+White or Off White
+
+## White, Off White and the Other Linens
+
+White is what most people look for on this page. Hold it against the dress or the setting before you decide, because the neighbors in the selector are close.
+
+White
+
+The suit in the pictures. Clear and bright, with a hint of blue in the shade.
+
+Off White
+
+Softer. Take it if the dress is ivory or your skin is pale.
+
+Natural
+
+For a man who likes the idea of white but plans to sit on the grass.
+
+Soft Tan
+
+Between white and beige. Easy for a guest.
+
+Light Blue
+
+Close to white from a distance, and more relaxed near the sea.
+
+Grey
+
+The same three pieces for town, and better at hiding creases.
+
+Black
+
+The opposite of this page. A summer evening suit in linen.
+
+The other linens are in the fabric selector at the same price. If you are looking for one that is not there, ask with the form below the Add to Cart button.
+
+---
+
+Full Spec
+
+## White Linen Suit Specification
+
+| Fabric | 100% linen, pre-washed, 250 to 280 gsm |
+| --- | --- |
+| Pieces | Jacket, vest and trousers |
+| Jacket | Canvas front covered with white cloth, single-breasted, two buttons |
+| Lapel | Notch, 2.75 to 3.25 inches |
+| Stitching | Handpick stitching on the collar, lapels and pockets |
+| Outside pockets | Two hip pockets with flaps, one chest welt |
 | Interior pockets | Three |
-| Lining | Fully lined in acetate |
-| Armholes | Hand-stitched |
-| Shoulder | Hand-stitched shoulder pads |
-| Sleeve buttons | 4 buttons, vented cuff, kissing-button stance |
-| Vents | Two side vents |
-| Front hem | Rounded |
-| Jacket buttons | White horn buttons, hand-stitched and reinforced |
-
-### Vest
-
-| Fabric | 100% linen, front; lining fabric, back |
-| --- | --- |
-| Buttons | Five-button fastening |
+| Jacket lining | Fully lined in white satin; 30+ lining options |
+| Back | Two side vents |
+| Cuffs | Four kissing buttons, vented |
+| Shoulders and armholes | Hand-stitched |
+| Vest | Five buttons, V neck, pointed hem, darted front |
+| Vest pockets | Two piped pockets at the waist, one inside on the left |
+| Vest back | Satin, split at the hem, with strap and buckle |
+| Trousers | Flat front, zip fly, extended pointed tab, belt loops |
+| Trouser pockets | Two slanted in front, two at the back with buttons |
+| Trouser lining | Lined to the front knee; complete lining on request at no additional cost |
+| Buttons | White, hand-stitched and reinforced |
 | Buttonholes | Hand-finished buttonholes |
-| Neckline | V neckline, no back collar |
-| Pockets | Piped waist pockets; single interior left pocket |
-| Lining | Fully lined in acetate |
-| Front hem | Pointed bottom, darted front |
-| Back | Split back, belt and buckle adjuster, lining fabric belt |
-
-### Trousers
-
-| Fabric | 100% linen |
-| --- | --- |
-| Front | Flat front, zipper fly, extended pointed button tab |
-| Pockets | Slanted front pockets; two back pockets with button and buttonhole |
-| Lining | Acetate-lined to the front knee |
-| Waistband | Grip-enforced waistband, 1.75-inch belt loops, skirt lining |
-| Hem | Hand-stitched trouser hem |
-| Buttonholes | Hand-finished buttonholes |
-
-| Pricing | Same price regardless of color |
-| --- | --- |
-| Measurements | Entered on this product page when you order, or sent after checkout |
+| Test suit | Three pieces in cotton, free, yours to keep |
 | Care | Dry clean |
-
----
-
-Where Our Linen Suit Fits
-
-## Baron vs. Off the Rack
-
-| | Baron Boutique | Off the Rack |
-| --- | --- | --- |
-| Fit | Jacket, vest, and trousers each cut to your measurements | One size covers all three pieces — two usually compromise |
-| White fabric | Fit errors corrected in the test suit before production | White hides nothing — every misfit is visible in photos |
-| The vest | Fitted separately to your torso | Sized to match the jacket — rarely right for a different body shape |
-| Construction | Canvas front, hand-finished buttonholes throughout | Fused front; machine-finished details |
-| Fabric | 100% linen | Often linen-cotton or linen-polyester blend |
-| Fit risk | Zero — confirmed before we cut your cloth | Returns, alterations, and compromises at your cost and your timeline |
-| Color range | 18 colors, same price | White and occasionally beige; seasonal availability |
+| Price | $869 in every color, vest included |
 
 ---
 
@@ -240,55 +280,69 @@ About Baron
 
 ## About Baron Boutique
 
-## About Baron Boutique
-
 Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years creating bespoke garments with a focus on artisanal craftsmanship, dramatic design, and collector-quality tailoring. From cinematic-inspired coats and formalwear to handcrafted cashmere pieces, every garment is made with precision, individuality, and attention to detail.
 
 Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
-Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+Our clients come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
 ---
 
-Questions & Answers
+Questions and Answers
 
-## Frequently Asked Questions
+## Questions About White Linen Suits
 
-### Why is a white linen suit with vest harder to get right off the rack than a regular suit?
+### Is a white linen suit see-through?
 
-Because white shows every flaw, linen has no structure to hide a poor cut, and a vest must fit a different part of your body than the jacket. Three reasons compound on each other. First, white fabric is merciless — there is no dark color to minimize the visual impact of a shoulder that sits wide or a chest that pulls. Second, linen amplifies fit issues because its drape is entirely dependent on how the garment was cut; unlike structured wool, linen has nothing internal to compensate for a bad fit. Third, the vest in a three-piece must fit a different part of your body than the jacket — your torso length, your chest-to-waist ratio, your shoulder width — and off-the-rack sets are sized as one unit. The result is almost always a vest that is visibly wrong even when the jacket looks acceptable.
+Less than people fear, at this weight. The linen is 250 to 280 gsm, the inside of the jacket is white and the canvas is covered with white cloth, so nothing dark sits behind the fabric. The trousers are lined in front to the knee. At the back, the pocket bags can throw a faint shadow in strong sun.
 
-### How does the free test suit work for a three-piece?
+### What should I wear under white linen trousers?
 
-We build a full three-piece test suit in plain fabric, you try it on at home, and only then do we cut your linen. You enter your measurements on the product page when you order, or send them after checkout. We build a complete three-piece test suit — jacket, vest, and trousers — in a plain fabric and ship it by trackable courier. You try on all three pieces at home. You check each one: jacket chest and shoulders, vest button stance and back fit, trouser waist and break. You tell us anything that needs adjusting — even small details like a quarter-inch on the trouser hem or a centimeter on the vest length. We apply every change before cutting your linen. The test suit is yours to keep once your commission is complete.
+Plain underwear close to the color of your skin, without a printed waistband. White underwear shows more than people expect, because it is brighter than the skin around it. If you want to stop thinking about it, ask us to line the back of the trousers too.
 
-### Is this suit available in colors other than white?
+### Can I have the trousers fully lined, or not lined at all?
 
-Yes. The same three-piece construction is available in 18 colors: Black, Blue, Brown, Burgundy, Charcoal, Cornflower, Dark Blue, Grey, Herringbone Natural, Khaki, Lavender, Light Blue, Natural, Off White, Pink, Soft Tan, Turquoise, and White. All colors are the same price. The product is listed as the white linen suit with vest because white is the most searched version, but every color option is identical in construction.
+Both. The standard is a lining in front to the knee. Some clients ask us to line the back as well, for cover, and some want no lining, for air. Write your choice in the comment box on the measurement form. Complete lining is at no additional cost.
 
-### Is the vest included in the price or is it an additional charge?
+### Can a groom wear a white linen suit?
 
-The vest is included. This is a true three-piece commission — jacket, vest, and trousers — at one price. No additional charge for the waistcoat.
+Yes. It suits a beach, a garden or a hot city in the daytime. Put it next to the dress before you order. A pure white suit beside an ivory dress makes the dress look yellow, and in that case Off White is the better linen.
 
-### Will linen wrinkle during a long event?
+### Can this suit be made as a white linen tuxedo?
 
-Yes. Linen creases naturally — that is part of the fabric’s character. What matters is whether those creases look intentional or accidental. Suit-weight linen, typically 200 to 280 gsm, is heavier than the 120 to 160 gsm used for shirts, and heavier linen tends to crease in larger, fewer folds. A well-fitted linen suit creases naturally along the lines of your body, giving it a relaxed and considered appearance.
+Yes. We add silk satin details, such as the lapels and a stripe down the side of the trousers, and the white linen suit becomes a white linen tuxedo. Tell us how much satin you want and ask with the form below the Add to Cart button. We confirm the details and the price before you order.
 
-### Does the fit affect how much a linen suit wrinkles?
+### Should a wedding guest wear a white suit?
 
-Yes. Fit plays an important role in how linen creases. A linen suit and vest cut to your measurements will generally crease along the natural lines of your body, while a poorly fitting suit can create uneven or random creasing. Proper fit helps linen maintain a clean, natural appearance even as it develops the characteristic wrinkles that come with wearing the fabric.
+Only if the couple has asked for white. An all-white party is one thing, a wedding is another. As a guest choose Natural, Light Blue or Grey, which are cut the same way and cost the same.
 
-### How far in advance should I order for a wedding?
+### What is a good white suit combination for men?
 
-We recommend ordering as early as you can before your event. This allows time for the test suit to reach you, for any fit adjustments to be confirmed, and for your final linen suit to be made and shipped. If your timeline is tighter, contact us before ordering and we will confirm what is possible.
+A shirt with some color or a fine stripe, so that the white suit vest stands out, and tan shoes. In the pictures the shirt is a grey stripe with a blue tie, and a blue check with a paisley tie. For an all white linen suit outfit take a white shirt too, in a smoother cloth than the vest.
 
-### Where do you ship, and what does delivery look like?
+### What shoes do you wear with a white linen suit?
 
-We ship worldwide by trackable courier. Your test suit and your final suit each arrive 5 to 10 days after dispatch. You will receive tracking information as soon as your package ships.
+Tan or light brown, in suede or leather. They keep the look relaxed and warm. Black shoes make a hard edge at the hem. White shoes can work on a beach and seldom anywhere else.
 
-### Can the jacket be ordered without the vest?
+### Is the vest part of the price?
 
-Yes. If you want a two-piece white linen suit — jacket and trousers only — we offer that separately. Contact us before placing your order and we will confirm pricing and availability.
+Yes. $869 is for the jacket, the vest and the trousers. If you want only the white linen suit jacket and trousers, write to us before you order and we will confirm the price for two pieces.
+
+### Can I wear the vest without the jacket?
+
+Yes. With white linen trousers and rolled sleeves the vest is an outfit of its own, and at a summer party most people end up there. The front is the same linen as the suit, with two pockets. The back is white satin with a strap and buckle, so it lies flat over the shirt and can be tightened.
+
+### How do you keep a white linen suit clean?
+
+Dry clean it, all three pieces together, so that they stay the same white. On the day, carry a clean handkerchief to sit on, and blot a stain with cold water without rubbing. Take the suit to the cleaner within a day or two.
+
+### Does white linen wrinkle more than other colors?
+
+No, but light and shadow show the creases more on white than on a mixed color. A heavier linen helps, and so does the right size. If creases worry you, Grey and Charcoal hide them better.
+
+### How long does a white linen three piece suit take?
+
+Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Order as early as you can if there is a date.
 
 ## Categories
 

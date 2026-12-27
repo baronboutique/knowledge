@@ -82,8 +82,8 @@ x-baron-media:
       ref: "../../../swatches/pa_raw-silk-fabric.md"
       terms: ["aqua-green-raw-silk", "blood-red-raw-silk", "brown-raw-silk", "gold-raw-silk", "grey-raw-silk", "hot-pink-raw-silk", "natural-raw-silk", "orange-raw-silk", "petrol-blue-raw-silk", "pink-raw-silk", "red-raw-silk", "steel-grey-raw-silk", "unprocessed-raw-silk", "yellow-raw-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 ---
 
 # Men's Gray Raw Silk Shirt, Short Sleeves, Custom Made
@@ -273,7 +273,7 @@ Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years crea
 
 Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
-Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+Our clients come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
 ---
 

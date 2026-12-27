@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 ---
 
 # Spy Tailoring
@@ -83,7 +83,7 @@ Try on the test garment and note anything that needs adjusting — jacket length
 
 - [Charcoal Grey Pinstripe Suit James Bond Skyfall](../../products/screen-inspired/spy-tailoring/james-bond-charcoal-stripe-suit-from-skyfall.md)
 - [James Bond Casino Royale Final Scene Inspired 3 Piece Suit](../../products/screen-inspired/james-bond-casino-royale-3pcs-pinstripe-suit.md)
-- [James Bond Linen Suit The World Is Not Enough](../../products/screen-inspired/spy-tailoring/james-bond-linen-suit-from-the-world-is-not-enough.md)
+- [James Bond Linen Suit, Inspired by The World Is Not Enough](../../products/screen-inspired/spy-tailoring/james-bond-linen-suit-from-the-world-is-not-enough.md)
 - [James Bond Morocco Matchless Suede Jacket Spectre](../../products/screen-inspired/spy-tailoring/james-bond-matchless-suede-jacket-from-spectre.md)
 - [James Bond Navy Blue Coat Spectre](../../products/menswear/navy-bond-coat-spectre.md)
 - [James Bond No Time To Die Beige Corduroy Suit](../../products/screen-inspired/spy-tailoring/no-time-to-die-beige-corduroy-suit-james-bond.md)

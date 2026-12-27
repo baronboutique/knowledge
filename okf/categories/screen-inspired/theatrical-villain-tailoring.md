@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: human:baron-boutique, at: 2026-12-25T08:27:53Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T03:00:05Z }
 ---
 
 # Theatrical Villain
@@ -88,7 +88,7 @@ Both the test garment and the final piece ship by FedEx, DHL, or UPS with full t
 - [1989 Joker Inspired Purple Tailcoat, Evening Cut with Tails](../../products/screen-inspired/theatrical-villain-tailoring/1989-joker-purple-tailcoat.md)
 - [2008 Joker Inspired Purple Trench Coat in Melton Wool](../../products/screen-inspired/theatrical-villain-tailoring/2008-joker-trench-coat.md)
 - [2019 Joker Inspired Burgundy Suit, Three-Piece with Gold Waistcoat](../../products/screen-inspired/theatrical-villain-tailoring/2019-joker-burgundy-suit.md)
-- [Dryden Vos Costume Solo: A Star Wars Story Inspired Cosplay](../../products/screen-inspired/cinema-classics/dryden-vos-costumes-solo.md)
+- [Dryden Vos Inspired Costume: Jacket, Side Cape, Trousers and Silk Shirt](../../products/screen-inspired/cinema-classics/dryden-vos-costumes-solo.md)
 - [Men's Long Black Leather Coat in Full-Grain Nappa, 2008 Joker Inspired Cut](../../products/screen-inspired/theatrical-villain-tailoring/mens-long-black-leather-coat.md)
 - [The Collateral Suit, Single-Button Light Grey Worsted Wool](../../products/menswear/mens-suits-blazers/collateral-suit-grey-worsted-wool.md)
 

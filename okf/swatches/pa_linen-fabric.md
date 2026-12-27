@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 ---
 
 # Fabric Swatches: Linen Fabric
@@ -40,18 +40,18 @@ Every Linen Fabric option that a published Baron Boutique product offers, with i
 
 ## Offered on
 
-- [Blue Linen Suit for Men, Made to Your Measurements](../products/menswear/grooms-linen-suits-for-wedding/linen-suits-for-men.md)
-- [James Bond Linen Suit The World Is Not Enough](../products/screen-inspired/spy-tailoring/james-bond-linen-suit-from-the-world-is-not-enough.md)
-- [Linen Wedding Suit for Grooms, Custom Made](../products/menswear/grooms-linen-suits-for-wedding/grooms-linen-suit-for-wedding.md)
-- [Men’s Linen Frock Coat Summer Wedding Tailored Dress Coat](../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
+- [Groom’s Linen Suit for a Wedding, Three-Piece, Custom Made](../products/menswear/grooms-linen-suits-for-wedding/grooms-linen-suit-for-wedding.md)
+- [James Bond Linen Suit, Inspired by The World Is Not Enough](../products/screen-inspired/spy-tailoring/james-bond-linen-suit-from-the-world-is-not-enough.md)
+- [Linen Groomsmen Suit, Three-Piece, Custom Made for Each Man](../products/menswear/grooms-linen-suits-for-wedding/linen-groomsmen-suits.md)
+- [Men’s Blue Linen Suit, Half Lined and Custom Made](../products/menswear/grooms-linen-suits-for-wedding/blue-linen-suit-for-men.md)
+- [Men’s Linen Frock Coat, Tailored for Summer Weddings](../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
 - [Men’s Linen Pants for a Beach Wedding](../products/menswear/linen-pants.md)
 - [Men’s Linen Waistcoat in Pure Pre-Washed Linen](../products/menswear/vests/linen-5-button-vest.md)
 - [Men’s Tailored Linen Pants in Dark Blue](../products/menswear/tailored-fit-dark-blue-linen-pants.md)
 - [Men’s Tailored Linen Shirt for Weddings and Summer, Custom Made](../products/menswear/shirts/tailored-linen-shirts.md)
-- [Men’s Unlined Linen Jacket, Unstructured 2-Button in 18 Colors](../products/menswear/grooms-linen-suits-for-wedding/2button-linen-jacket.md)
-- [The Linen Ceremonial Suit](../products/menswear/grooms-linen-suits-for-wedding/wedding-party-linen-suit.md)
+- [Men’s Unlined Linen Jacket, Unstructured With Bound Seams](../products/menswear/grooms-linen-suits-for-wedding/mens-unlined-linen-jacket.md)
 - [Tristan Thorn Stardust Coat Replica](../products/screen-inspired/cinema-classics/tristan-thorn-stardust-coat-replica.md)
-- [White Linen Suit With Vest, Custom Made Three-Piece in 18 Colors](../products/menswear/grooms-linen-suits-for-wedding/white-linen-suit-with-vest.md)
+- [White Linen Suit With Vest, Three-Piece, Custom Made for Men](../products/menswear/grooms-linen-suits-for-wedding/white-linen-suit-with-vest.md)
 - [Women’s Sleeveless Linen Maxi Dress, Custom Made](../products/womenswear/dresses-for-women/womens-linen-long-dress.md)
 - [Women’s Straight Leg Linen Trousers in Pure Linen](../products/womenswear/pants-for-women/womens-warm-weather-linen-pants.md)
 - [Women’s Unlined Linen Duster Coat](../products/womenswear/linen-dress-jacket-with-notch-collar.md)

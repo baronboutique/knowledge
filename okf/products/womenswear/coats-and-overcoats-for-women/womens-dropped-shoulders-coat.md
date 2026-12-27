@@ -47,8 +47,8 @@ x-baron-media:
       ref: "../../../swatches/pa_wool-cashmere-fabric.md"
       terms: ["a7-woolcashmereblack", "43-woolcashmerebrown", "a9-woolcashmerecamel", "d2-woolcashmerecharcoal", "c6-woolcashmerecoffeebrown", "79-woolcashmerenavy"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 ---
 
 # Women's Oversized Wool Cashmere Coat, Drop Shoulder
@@ -188,7 +188,7 @@ Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years crea
 
 Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
-Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+Our clients come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
 ---
 

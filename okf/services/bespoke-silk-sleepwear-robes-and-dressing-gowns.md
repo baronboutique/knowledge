@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/bespoke-silk-sleepwear-robes/
     title: "Bespoke Silk Sleepwear, Robes and Dressing Gowns"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-11T13:11:03Z
+    last_modified: 2026-12-23T05:18:31Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-17T06:03:28Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-17T06:03:28Z }
+  - { by: human:baron-boutique, at: 2026-12-23T05:18:31Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-24T03:00:06Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-23T05:18:31Z }
 ---
 
 Baron Boutique drafts a pattern for each client and makes silk robes, dressing gowns and piped pajama sets for men and women in 100% mulberry silk charmeuse, 22 momme. Clients measure themselves with a guide, receive a free test garment to confirm the fit, and the silk is cut only after the fit is approved. French seams, reinforced stress points and mother-of-pearl buttons are standard. Repairs and alterations are free year after year, with shipping charged, and each client's pattern is kept on file for reorders.
@@ -376,7 +376,7 @@ Our four house colors are navy, champagne, ivory and burgundy, each with a contr
 
 #### How is your silk sleepwear constructed?
 
-Every Baron Boutique silk garment has French seams throughout, so no raw edge is exposed, reinforced stress points at pocket corners, belt loops and the trouser crotch, and mother-of-pearl buttons as standard. Seam allowances are left in so the garment can be let out or taken in later.
+Every Baron Boutique silk sleepwear garment has French seams throughout, so no raw edge is exposed, reinforced stress points at pocket corners, belt loops and the trouser crotch, and mother-of-pearl buttons as standard. Seam allowances are left in so the garment can be let out or taken in later.
 
 #### Why do ready-made silk pajamas tear, and how is yours different?
 

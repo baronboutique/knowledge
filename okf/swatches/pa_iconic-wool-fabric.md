@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-27T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T03:00:04Z }
 ---
 
 # Fabric Swatches: Iconic Wool Fabric
@@ -35,9 +35,9 @@ Every Iconic Wool Fabric option that a published Baron Boutique product offers, 
 
 ## Offered on
 
-- [11th Doctor Inspired White Pool Party Tuxedo Jacket](../products/screen-inspired/doctor-collection/11th-doctor-tuxedo-jacket.md)
-- [Off White Dinner Jacket](../products/menswear/dinner-jackets/iconic-wool-dinner-jacket.md)
-- [Shawl Collar Dinner Jacket White](../products/menswear/dinner-jackets/iconic-wool-dinner-jacket-with-shawl-collar.md)
+- [11th Doctor Inspired White Tuxedo Jacket, Double-Breasted](../products/screen-inspired/doctor-collection/11th-doctor-tuxedo-jacket.md)
+- [Men’s Off White Dinner Jacket in Wool with Peak Lapels](../products/menswear/dinner-jackets/off-white-dinner-jacket.md)
+- [Men’s White Shawl Collar Dinner Jacket in Tropical Wool](../products/menswear/dinner-jackets/white-shawl-collar-dinner-jacket.md)
 - [The Pink Wool Blazer](../products/menswear/mens-suits-blazers/pink-melange-blazer.md)
 - [Women’s Slim Tailored Bootcut Trousers in Super 140s Wool](../products/womenswear/pants-for-women/womens-iconic-wool-pants.md)
 - [Women’s Tailored Mini Dress in Cobalt Blue Wool, Elbow Sleeves](../products/womenswear/dresses-for-women/womens-mayalu-cobalt-dress.md)

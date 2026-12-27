@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-01T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-12-01T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-25T08:27:53Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T03:00:05Z }
 ---
 
 # Tuxedos
@@ -91,12 +91,12 @@ Your finished tuxedo ships from Dubai by trackable courier, Your test suit takes
 
 ## Products
 
-- [Black Mohair Tuxedo, Made to Your Measurements](../../products/menswear/tuxedos/essential-black-mohair-wool-tuxedo-2-button.md)
-- [Men's Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made](../../products/menswear/tuxedos/stylish-dinner-jacket.md)
-- [Men's Navy Herringbone Tuxedo with Black Satin Peak Lapels](../../products/menswear/tuxedos/mens-navy-herringbone-wool-tuxedo.md)
-- [Mens Burgundy Flannel Tuxedo](../../products/menswear/tuxedos/light-weight-all-season-wool-flannel-tuxedo-suit.md)
-- [One Button Notch Lapel Tuxedo](../../products/menswear/tuxedos/one-button-merino-wool-tuxedo.md)
-- [The Peak Lapel Tuxedo](../../products/menswear/tuxedos/mens-navy-wool-tuxedo.md)
+- [Men's Black Mohair Tuxedo with Silk Satin Notch Lapels](../../products/menswear/tuxedos/black-mohair-tuxedo.md)
+- [Men's Burgundy Flannel Tuxedo with Silk Satin Shawl Collar](../../products/menswear/tuxedos/light-weight-all-season-wool-flannel-tuxedo-suit.md)
+- [Men's Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made](../../products/menswear/tuxedos/houndstooth-dinner-jacket.md)
+- [Men's Navy Herringbone Tuxedo with Black Satin Peak Lapels](../../products/menswear/tuxedos/navy-herringbone-tuxedo.md)
+- [Men's Navy Peak Lapel Tuxedo in Super 140s Tropical Wool](../../products/menswear/tuxedos/peak-lapel-tuxedo.md)
+- [Men's One Button Tuxedo with Silk Satin Notch Lapel](../../products/menswear/tuxedos/one-button-tuxedo.md)
 
 **Related terms:** custom tuxedos online, made to measure tuxedo, wedding tux, colored tuxedos, slim fit tuxedo
 

@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T03:00:05Z }
 ---
 
 # Fabric Swatches: Houndstooth Wool Fabric
@@ -19,13 +19,13 @@ Every Houndstooth Wool Fabric option that a published Baron Boutique product off
 
 | Option | Code | Slug | Cloth ID | Same cloth in | Products | Color | Image | Width | Height | Alt text |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Beige and Black | VBC-6342211 | 13-vbc-6342211 | [cloth-40549](cloths.md#cloth-40549) |  | 1 |  | https://baronboutique.com/wp-content/uploads/2020/01/tan-and-black.jpg | 400 | 400 | Super 140s’ 100% worsted wool tan and black in houndstooth weave. |
-| Black and White | VBC-4863939 | 1c-vbc-4863939 | [cloth-40548](cloths.md#cloth-40548) |  | 1 |  | https://baronboutique.com/wp-content/uploads/2020/01/black-and-white.jpg | 400 | 400 | Super 140s’ 100% worsted wool black and white in houndstooth weave. |
-| Blue and White | VBC-6342212 | 8a-vbc-6342212 | [cloth-40550](cloths.md#cloth-40550) |  | 1 |  | https://baronboutique.com/wp-content/uploads/2020/01/blue-and-white.jpg | 400 | 400 | Super 140s’ 100% worsted wool blue and white in houndstooth weave. |
+| Beige and Black | VBC-6342211 | 13-vbc-6342211 | [cloth-40549](cloths.md#cloth-40549) |  | 1 |  | https://baronboutique.com/wp-content/uploads/2020/01/tan-and-black.jpg | 400 | 400 | Beige and black houndstooth wool for a men's dinner jacket, Super 140s worsted cloth swatch, close-up view |
+| Black and White | VBC-4863939 | 1c-vbc-4863939 | [cloth-40548](cloths.md#cloth-40548) |  | 1 |  | https://baronboutique.com/wp-content/uploads/2020/01/black-and-white.jpg | 400 | 400 | Black and white houndstooth wool for a men's dinner jacket, Super 140s worsted cloth swatch, close-up view |
+| Blue and White | VBC-6342212 | 8a-vbc-6342212 | [cloth-40550](cloths.md#cloth-40550) |  | 1 |  | https://baronboutique.com/wp-content/uploads/2020/01/blue-and-white.jpg | 400 | 400 | Blue and white houndstooth wool for a men's dinner jacket, Super 140s worsted cloth swatch, close-up view |
 
 ## Offered on
 
-- [Men’s Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made](../products/menswear/tuxedos/stylish-dinner-jacket.md)
+- [Men’s Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made](../products/menswear/tuxedos/houndstooth-dinner-jacket.md)
 
 ## Related
 

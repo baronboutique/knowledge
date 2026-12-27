@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T03:00:05Z }
 ---
 
 # Fabric Swatches: Mohair Wool Fabric
@@ -29,7 +29,7 @@ Every Mohair Wool Fabric option that a published Baron Boutique product offers, 
 ## Offered on
 
 - [13th Doctor Pants Men Jodie Whittaker Cosplay](../products/screen-inspired/doctor-collection/13th-doctor-pants-for-men.md)
-- [Black Mohair Tuxedo, Made to Your Measurements](../products/menswear/tuxedos/essential-black-mohair-wool-tuxedo-2-button.md)
+- [Men’s Black Mohair Tuxedo with Silk Satin Notch Lapels](../products/menswear/tuxedos/black-mohair-tuxedo.md)
 - [Men’s Gray Mohair Pants in Merino Wool and Mohair](../products/menswear/flat-front-gray-pants-in-mohair-wool.md)
 - [Men’s Mohair Wool Dress Pants](../products/menswear/mens-pants/slim-fit-mohair-wool-pants.md)
 - [Mohair Wool Suit](../products/menswear/mens-suits-blazers/mohair-kid-wool-suit.md)

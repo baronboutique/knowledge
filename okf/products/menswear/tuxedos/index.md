@@ -70,12 +70,12 @@ Your finished tuxedo ships from Dubai by trackable courier, Your test suit takes
 
 ## Products
 
-- [Black Mohair Tuxedo, Made to Your Measurements](essential-black-mohair-wool-tuxedo-2-button.md)
-- [Men's Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made](stylish-dinner-jacket.md)
-- [Men's Navy Herringbone Tuxedo with Black Satin Peak Lapels](mens-navy-herringbone-wool-tuxedo.md)
-- [Mens Burgundy Flannel Tuxedo](light-weight-all-season-wool-flannel-tuxedo-suit.md)
-- [One Button Notch Lapel Tuxedo](one-button-merino-wool-tuxedo.md)
-- [The Peak Lapel Tuxedo](mens-navy-wool-tuxedo.md)
+- [Men's Black Mohair Tuxedo with Silk Satin Notch Lapels](black-mohair-tuxedo.md)
+- [Men's Burgundy Flannel Tuxedo with Silk Satin Shawl Collar](light-weight-all-season-wool-flannel-tuxedo-suit.md)
+- [Men's Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made](houndstooth-dinner-jacket.md)
+- [Men's Navy Herringbone Tuxedo with Black Satin Peak Lapels](navy-herringbone-tuxedo.md)
+- [Men's Navy Peak Lapel Tuxedo in Super 140s Tropical Wool](peak-lapel-tuxedo.md)
+- [Men's One Button Tuxedo with Silk Satin Notch Lapel](one-button-tuxedo.md)
 
 ## Related
 

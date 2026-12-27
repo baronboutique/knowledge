@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/collateral-suit-grey-worsted-wool/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:10Z
+    last_modified: 2026-12-24T06:59:46Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -17,42 +17,76 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2026/07/collateral-suit-mens-light-grey-worsted-wool-jacket-mannequin-front.jpg"
-    alt: "Collateral suit jacket in light grey worsted wool on mannequin, single-button closure and piped pockets, front view"
+    alt: "Men's Collateral suit jacket in light gray worsted wool, one button and piped pockets, on a mannequin, front view"
     width: 860
     height: 1318
   gallery:
     - url: "https://baronboutique.com/wp-content/uploads/2026/07/collateral-suit-mens-light-grey-worsted-wool-jacket-trousers-waistband-detail.jpg"
-      alt: "Collateral suit in light grey worsted wool on mannequin, trouser waistband with side-tab adjusters and back pockets visible, detail view"
+      alt: "Men's Collateral suit trousers in light gray wool, buttoned side tabs and back pocket, folded over the jacket, detail view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/07/collateral-suit-mens-light-grey-worsted-wool-jacket-trousers-side-tab-detail.jpg"
-      alt: "Cruise Collateral suit in light grey worsted wool on mannequin, trouser side-tab adjuster and flat-front waistband construction, detail view"
+      alt: "Men's Collateral suit trousers in light gray wool, side tab adjuster and flat front waistband without belt loops, detail view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/07/collateral-suit-mens-light-grey-worsted-wool-full-suit-trouser-back-pocket-detail.jpg"
-      alt: "Collateral suit in light grey worsted wool on mannequin, trouser back pockets with button closure and flat-front construction, detail view"
+      alt: "Men's Collateral suit trousers in light gray worsted wool, back pocket with button and side tab waistband, detail view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/07/collateral-suit-mens-light-grey-worsted-wool-full-suit-mannequin-front.jpg"
-      alt: "Collateral suit in light grey worsted wool on mannequin, jacket and trousers displayed together showing full suit construction, front view"
+      alt: "Men's Collateral suit in light gray worsted wool, trousers folded over the single-button jacket on a mannequin, front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/07/collateral-suit-mens-light-grey-worsted-wool-jacket-front-open.jpg"
-      alt: "Collateral suit jacket in light grey worsted wool, single-button open, piped chest pocket, front view"
+      alt: "Men's Collateral suit jacket in light gray worsted wool, worn open over a black T-shirt with jeans, front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/07/collateral-suit-mens-light-grey-worsted-wool-jacket-side-right.jpg"
-      alt: "Collateral suit jacket in light grey worsted wool, piped hip pocket and sleeve cuff button visible, right side view"
+      alt: "Men's Collateral suit jacket in light gray wool worn with jeans, flapless hip pocket and one cuff button, side view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/07/collateral-suit-mens-light-grey-worsted-wool-jacket-side-left.jpg"
-      alt: "Collateral suit jacket in light grey worsted wool, clean side silhouette and rounded hem visible, left side view"
+      alt: "Men's Collateral suit jacket in light gray worsted wool, rounded front hem and clean sleeve, worn, left side view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/07/collateral-suit-mens-light-grey-worsted-wool-jacket-double-vent-back.jpg"
-      alt: "Collateral suit jacket in light grey worsted wool, double vents and sleeve cuff button detail, back view"
+      alt: "Back of a men's light gray Collateral suit jacket, double vents and one button at the sleeve cuff, back view"
       width: 860
       height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/collateral-inspired-test-suit-front-view.jpg"
+      alt: "Client's cotton test jacket for his men's Collateral inspired suit, single button fastened, checked at home, front view"
+      width: 765
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/collateral-inspired-test-suit-left-side-view.jpg"
+      alt: "Client's cotton test suit for his men's Collateral inspired suit, tight sleeve and long rounded hem, left side view"
+      width: 765
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/collateral-inspired-test-suit-right-side-view.jpg"
+      alt: "Client's cotton test suit for his men's Collateral inspired suit, folds at the upper sleeve and shoulder, right side view"
+      width: 765
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/collateral-inspired-test-suit-back-view.jpg"
+      alt: "Client's cotton test jacket for his men's Collateral inspired suit, pulling across the shoulder blades, two side vents, back view"
+      width: 517
+      height: 676
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-1-Light-Grey.jpg"
+      alt: "Light gray tropical wool cloth for the men's Collateral suit, Super 140s worsted, soft yarn variation, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-13-Gray.jpg"
+      alt: "Mid gray tropical wool cloth for the men's Collateral suit, Super 140s worsted in a plain weave, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-12-Melange.jpg"
+      alt: "Pale melange tropical wool cloth for the men's Collateral suit, Super 140s worsted with warm undertone, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/79000-5-Charcoal-Grey.jpg"
+      alt: "Charcoal tropical wool cloth for the men's Collateral suit, Super 140s worsted, dark and even surface, close-up view"
+      width: 400
+      height: 400
   swatches:
     pa_tropical-wool-fabric:
       ref: "../../../swatches/pa_tropical-wool-fabric.md"
@@ -61,9 +95,9 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 ---
 
 # The Collateral Suit, Single-Button Light Grey Worsted Wool
@@ -82,7 +116,7 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-This is the Collateral suit: the clean grey single-button tailoring Vincent wears on screen, recreated as a suit you can actually wear. It works because it disappears. Light grey Super 140s worsted wool, narrow notch lapels, piped pockets, no belt, all cut to your measurements over a canvas front. We build it as a proper suit, not a costume, so it holds its line for years. Because a suit this clean shows every fitting error, we send you a free test suit to confirm the fit before we cut your final cloth, and it is yours to keep. From $729, test suit made in 3 to 4 weeks, final suit 3 to 4 weeks after you confirm the fit, shipped worldwide.
+The Collateral suit is the light gray, single-button suit Vincent wears in the film, made here as a suit for everyday life: Super 140s worsted wool, narrow notch lapels, flapless pockets, double vents and trousers without a belt, cut from your measurements over a canvas front. A suit this plain shows every fitting error, so you first receive a free cotton test suit to try at home and keep. We correct the pattern from your notes, then cut your wool. From $729.
 
 ## Summary
 
@@ -90,140 +124,148 @@ Men's single-button light grey Collateral suit in Super 140s worsted wool, with 
 
 The Suit
 
-## The Collateral Suit: Built to Look Like Any Grey Suit. Constructed So It Isn’t.
+## The Collateral Suit: Light Gray, One Button, Nothing Extra
 
-The most memorable grey suit in modern crime cinema had a single brief: look good and go unnoticed. The idea was simple. Could a man in this suit walk into a room and not be remembered? The answer is the same reason most grey suits fail. The ones that try to look expensive advertise it, and the ones that do not bother look exactly like that. This suit sits in neither category. Single-button closure. Narrow notch lapels at 2.75 to 3.25 inches. Three piped pockets, no flap. Double vents. Flat-front trousers with side-tab adjusters. No belt. Light grey Super 140s worsted wool at 8 ounces, structured enough to hold a silhouette, light enough to move without restriction. A person with a trained eye recognizes it immediately. Everyone else does not notice it at all. That tension is the design.
+At a Glance
 
-Baron builds this suit to your measurements. Canvas front construction, hand-finished buttonholes, hand-stitched armholes, grey acetate lining. Before we cut the final suit, we send you a free test suit to confirm fit. Super 140s worsted wool is exacting cloth. Fit that is slightly off does not hide. We do not leave the fit to chance.
+| Cloth | Super 140s worsted wool, 8 oz, light gray; other colors in the selector |
+| --- | --- |
+| Jacket | One button, narrow notch lapels, flapless piped pockets, double vents, rounded front |
+| Trousers | Flat front, side tabs, no belt loops |
+| Inside | Canvas front, satin lining of your choice, three interior pockets |
+| Care | Dry clean only |
+| First step | A free cotton test suit, yours to keep |
+
+Vincent’s suit in [Collateral](https://en.wikipedia.org/wiki/Collateral_%28film%29) was meant to look good and leave no memory of itself. That is why it still gets noticed. There is one button, no flaps, no belt and no pattern, so the whole suit is a line from the shoulder to the shoe.
+
+Often searched as the Tom Cruise Collateral suit, it looks like the easiest suit in the world to copy. For a tailor it is one of the harder ones. A patterned suit forgives a half inch. A plain light gray one shows it from across the room, which is why most copies disappoint in the shoulders and sleeves and not in the color. We cut ours from your measurements and prove the fit on a test suit first.
 
 Screen-inspired  
- Super 140s worsted wool, 12 colors  
- Canvas front construction  
- Free test suit included  
- Made to your measurements
+ Super 140s worsted wool  
+ Canvas front  
+ Beltless trousers  
+ Free test suit
+
+This is Baron Boutique’s own suit, inspired by the film and by Vincent. It is not an exact replica of the film garment, and it is not official, licensed or studio-authorized.
 
 ---
 
 Free Test Suit
 
-## Free Test Suit: Because Super 140s Worsted Wool Does Not Forgive a Poor Fit
+## One Client’s Test Suit, and What He Changed
 
-The Collateral suit is a study in precision. There are no decorative details to draw the eye away from the line of the jacket. No flap pockets breaking the front. No belt on the trousers. The silhouette is the whole point. A shoulder that sits even slightly forward, or a chest that pulls across the button, becomes the entire suit’s story. There is nothing else to look at.
+Here is what the test suit is for, shown on a real order. This client measured himself at home, tried on his cotton test suit and wrote back. His first line was “First, the pants are perfect.” The jacket was close, but not there yet.
 
-Before we cut your suit in Super 140s worsted wool, we build a complete test suit in a lighter cotton fabric to your measurements and ship it to you via trackable courier. You try it on. You check the shoulder line, the jacket length, the break of the trousers. You send us your adjustment notes. We correct every note in the pattern before we touch your final cloth. The test suit is yours to keep.
+**Photos sent to us by the client.** This is his test suit in cotton, before any wool was cut. It is unlined and left plain inside, and its only job is to show where the pattern has to move.
 
-The Collateral suit depends entirely on fit. There is no decorative detail to absorb an error. The test suit is how we make sure there are none.
+Front
 
----
+Fasten the button and look for pulling. The front closed cleanly here; the chest still needed more room to move.
 
-Who It’s For
+Left side
 
-## Who This Suit Is For
+The folds along the upper sleeve say the armhole and the biceps are too close.
 
-The Cinephile Who Wants the Look, Done Properly
+Right side
 
-You know this grey suit is not incidental to the character who made it famous. The understatement is the whole idea. You want it built the way a suit like this should be built: in real worsted wool, to your body, with construction that does what tailoring is supposed to do. Made as a proper suit, not a costume.
+The same folds on the other arm. When both sides agree, it is the pattern and not the way he was standing.
 
-The Man Who Is Done With Interesting Suits
+Back
 
-You have owned suits with personality. Peak lapels. Bold chalk stripes. Strong shoulder. You know what a well-dressed man looks like and you are not trying to announce it anymore. The Collateral suit is for the stage after that. Single button. Narrow notch. Piped pockets. Light grey. This is the suit worn by a man who does not need the suit to do the talking. That is a specific kind of authority and it takes more confidence than the alternative.
+We asked for this one. The lines running across the back showed that it needed width.
 
-The Cosplayer Who Refuses to Look Like a Cosplayer
-
-You are going to an event as the character. You know the difference between showing up in a grey polyester approximation and showing up in a suit that passes. The Collateral suit in a cheap fabric reads as costume immediately. The construction details are visible. The drape is wrong. In Super 140s worsted wool with canvas front and hand-finished buttonholes, the suit passes at every distance. People who know the reference will recognize it. People who do not will assume you dress well.
-
-The Man Who Has Never Owned a Suit That Actually Fits
-
-The Collateral suit is a difficult cut to find off the rack. The single button sits low, the lapels are narrow, the trousers have no belt loops. Most retailers do not make it, and the ones who do make it in a generic size that does not land the silhouette correctly. This is the suit built to your measurements, with a free test before we cut the final. If you have been waiting to find the right grey suit, this is the reason the right grey suit has not existed yet.
-
-This suit is not appropriate for a one-night occasion. Canvas front, Super 140s worsted wool, and hand-finished buttonholes are built for people who plan to wear it repeatedly and want it to look correct every time.
-
----
-
-How It Works
-
-## How Your Collateral Suit Is Made
+He asked for the shoulder slope to drop by an inch and for more room in the armholes, the upper sleeves, the shoulders, the chest and the back. We redrew the jacket to those notes, left the trousers alone, and cut the wool. He asked for nothing further after that.
 
 1
 
-**Choose your color and enter your measurements**  
- Light grey is the screen-inspired default. Twelve worsted wool colors are available at the same price. Enter your measurements directly on the product page, or send them after checkout. No emails, no back-and-forth.
+**Order and measure.** Choose your color and lining, then enter your measurements or send them after checkout.
 
 2
 
-**We build your free test suit**  
- A complete test suit in cotton, the full pattern including the jacket and trousers, is built to your measurements and shipped via trackable courier.
+**Test suit in cotton.** Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Try it on and send photos from the front, sides and back.
 
 3
 
-**You try it and send us your notes**  
- Check the shoulder line, jacket length, trouser break, and chest fit. Most customers send two to four adjustment notes. No detail is too small for this suit.
-
-4
-
-**We build your final suit**  
- Your adjustments are applied to the final pattern. The Super 140s worsted wool is cut and sewn by hand, canvas front, hand-stitched armholes, hand-finished buttonholes, grey acetate lining, side-tab trouser adjusters, hand-stitched trouser hem.
-
-5
-
-**Your suit ships worldwide**  
- The finished suit ships via trackable courier. The test suit is already yours, no return needed.
-
-6
-
-**We answer if anything needs attention**  
- We are reachable by email and we reply. Our customers come back because the fit is right and we answer emails. Every suit is made by a tailor whose name we know.
-
-**Starting price:** $729 **Production time:** 3 to 4 weeks for the test suit, 3 to 4 weeks for the final suit **Care:** Dry clean only
+**Your final suit.** Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
 
 ---
 
-Specification
+Screen and Ours
+
+## The Vincent Collateral Suit and Ours, Side by Side
+
+People who love the Collateral movie suit know its details, so it is fair to say which ones we follow and where we chose differently.
+
+| Followed | Single button set low, slim notch lapels, narrow chest pocket, straight hip pockets without flaps, long double vents, one working button at the cuff, no belt loops |
+| --- | --- |
+| Changed: waist | Vincent’s trousers have no way to adjust them. Ours have side tabs, because a waist does not stay the same for ten years. |
+| Changed: pockets | Screen references show trousers without pockets. Ours have slanted front pockets and two buttoned back pockets. If you prefer the bare version, write it on the measurement form. |
+| Your choice | Sleeve room. The film sleeves are cut loose for movement. Tell us whether you want look or comfort, and we set the sleeve on the test suit. |
+
+---
+
+How to Wear It
+
+## The Collateral Outfit, and Three Other Ways
+
+| As Vincent | White shirt with French cuffs, light gray tie, black derbies. Later in the film the tie is gone and the collar is open. |
+| --- | --- |
+| At work | Pale blue shirt, navy knitted tie, dark brown shoes. Nobody will think of a film. |
+| In summer | A fine polo or a plain white T-shirt under the jacket, with suede loafers. |
+| Broken up | The jacket over a black T-shirt with dark jeans, as in our photos. |
+
+Keep the shirt collar plain and the shoes quiet. The Vincent suit loses its effect as soon as one item asks for attention.
+
+---
+
+The Cloth
+
+## Light Gray Worsted, and the Colors Next to It
+
+Light gray needs a clean surface, so we use a fine worsted: Super 140s, 8 oz, smooth, with enough body to hang straight from the shoulder. A heavier flannel would blur the edges of this suit, and a thinner cloth would show every fold.
+
+Light gray
+
+The shade from the film, with a natural variation in the yarn.
+
+Gray
+
+A step darker. Easier in winter and easier to keep clean.
+
+Melange
+
+Pale and warm, for summer and daytime.
+
+Charcoal
+
+Keeps the cut and drops the film. The office version.
+
+---
+
+Full Spec
 
 ## Full Specification
 
-| Fabric | Super 140s 8oz 100% worsted wool, 12 colors available |
+| Fabric | 100% worsted wool, Super 140s, 8 oz |
 | --- | --- |
-| Default color | Light grey |
-| Jacket construction | Canvas front |
+| Default color | Light gray |
+| Construction | Canvas front, hand-stitched armholes and shoulder pads |
 | Fastening | Single button, single-breasted |
-| Lapels | Narrow notch lapels, 2.75 to 3.25 inches |
-| Pockets | Chest piped pocket, piped hip pockets (no flap) |
-| Vents | Double vents back |
-| Hem | Rounded jacket front hem |
-| Sleeve cuffs | 1-button working sleeve cuff |
+| Lapels | Narrow notch, 2.75 to 3.25 inches |
+| Outside pockets | Piped chest pocket, piped hip pockets, no flaps |
 | Interior pockets | Three |
-| Lining | Grey acetate throughout |
-| Armholes | Hand-stitched |
-| Buttons | Buttons stitched and reinforced by hand |
+| Vents and front | Double vents, rounded front hem |
+| Sleeve cuffs | One working button |
+| Lining | Satin, 30+ lining options |
+| Buttons | Hand-stitched and reinforced |
 | Buttonholes | Hand-finished buttonholes |
-| Shoulder pads | Hand-stitched |
-| Jacket seam allowances | Ample throughout for future alteration |
-| Trouser front | Flat front |
-| Trouser fly | Zipper fly with button tab closure |
-| Trouser waistband | Side-tab adjusters, no belt loops |
-| Trouser pockets | Slanted front pockets, two back pockets with button and loop closure |
-| Trouser lining | Acetate-lined to the front knee |
-| Trouser hem | Hand-stitched |
-| Trouser seam allowances | Ample throughout for future alteration |
+| Trousers | Flat front, zipper fly, button tab, side tabs, slanted front pockets, two buttoned back pockets, hand-stitched hem |
+| Trouser lining | Lined to the front knee; complete lining on request at no additional cost |
+| Seam allowance | Ample in jacket and trousers for later alteration |
 | Care | Dry clean only |
+| Price | $729, the same in every color |
 
----
-
-comparison
-
-## Bespoke vs. Off the Rack
-
-| | Off the Rack | Baron Boutique |
-| --- | --- | --- |
-| Fit | S / M / L. The single-button stance and narrow lapels magnify any fit issue. | Built to your measurements. Silhouette lands correctly on your specific frame. |
-| Fit guarantee | No guarantee. What you ordered is what arrives. | Free test suit confirms fit before final suit is cut |
-| Fabric | Polyester or low-grade wool, drapes poorly, reads as cheap | Super 140s 8oz worsted wool, structured and light, correct drape |
-| Construction | Fused front, collapses with dry cleaning, bubbles after wear | Canvas front, holds its silhouette over years of wear |
-| Buttonholes | Machine-cut | Hand-finished buttonholes |
-| Trouser details | Belt loops are standard on off-the-rack suits. The beltless side-tab style is rarely available. | Side-tab adjusters, no belt loops |
-| Design accuracy | Generic single-button suits miss the piped-pocket configuration and trouser details | Screen-inspired pattern: correct piped pocket layout, double vents, rounded hem, and beltless trouser construction |
-| Colors | Black or light grey only in most cases. The specific cut rarely appears in other colors. | 12 worsted wool colors at the same price |
+Want the same quiet approach in a darker suit? See our [gray pinstripe suit](https://baronboutique.com/gray-pinstripe-suit/) or the [North by Northwest inspired suit](https://baronboutique.com/cary-grants-north-by-northwest-suit/), the gray suit that this film is often compared with.
 
 ---
 
@@ -235,49 +277,61 @@ Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years crea
 
 Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
-Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+Our clients come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
 ---
 
-Questions & Answers
+Questions and Answers
 
 ## Questions About the Collateral Suit
 
-### What makes the Collateral suit different from a standard single-button grey suit?
+### What suit does Vincent wear in Collateral?
 
-Several details mark this suit as specific to the Collateral character rather than a generic single-button suit. The lapels are narrow, between 2.75 and 3.25 inches, which was unusual at the time and remains distinctive. All three pockets are piped with no flap, giving the front a very clean line. The trouser waistband uses side-tab adjusters with no belt loops, a detail that most off-the-rack single-button suits do not carry. The double vents, rounded jacket hem, and single working sleeve cuff complete the construction. Taken together these details produce a suit that a knowledgeable observer recognizes immediately and everyone else simply reads as exceptionally well-dressed.
+Vincent wears a light gray, single-button, notch-lapel suit with slim flapless pockets, two side vents and trousers with no belt loops, over a white shirt and first with a gray tie. The film wanted a man who looks good and is not remembered, so the suit has nothing on it to describe. Our Collateral suit follows that idea in light gray worsted wool, cut from your measurements.
 
-### Why does canvas front construction matter for this specific suit?
+### Is this an exact replica of the suit in the film?
 
-A fused front jacket uses adhesive to bond the facing to the outer fabric. Over time and dry cleaning, the adhesive breaks down and the fabric bubbles. You will not know it has happened until it has happened, and it cannot be corrected. A canvas front uses a layer of woven horsehair canvas floating between the outer fabric and the lining. It molds to the wearer’s chest over time and holds its shape indefinitely. For the Collateral suit specifically, where the entire aesthetic depends on a clean, flat jacket front with no visual interruption, a fused front that eventually bubbles destroys the suit. Canvas front is not a luxury upgrade here. It is the correct construction for a suit that is supposed to last.
+No. It is Baron Boutique’s own screen-inspired version, and it is not official, licensed or studio-authorized. We kept the single button, the narrow notch lapels, the flapless pockets, the double vents and the beltless waist. We added side tabs and back pockets to the trousers, because a suit you wear for years needs both.
 
-### Can I wear this as an everyday suit rather than a screen reference?
+### What color is the Collateral suit, light gray or silver?
 
-Yes, and this is increasingly the reason people order it. The Collateral suit is a study in restraint. Single button, narrow notch lapels, no decorative pockets, clean front, beltless trousers. In light grey, it reads as a very well-made minimalist suit to anyone who does not recognize the reference. In any of the other 11 available colors it moves further from the character association and closer to a distinctive everyday suit. It works for formal business settings, events where a suit is required, occasions where you want to be well-dressed without making a statement about it. The construction is built for repeated wear.
+Light gray. The wool has a slight natural variation in the yarn, which gives the surface depth and keeps it from being a flat, painted gray. Light gray is the default in the fabric selector, and every other color costs the same.
 
-### How does the free test suit process work?
+### Why does a plain suit need a test suit?
 
-You enter your measurements on the product page when you order, or send them after checkout through the link we email you. We build a complete test suit in cotton to your measurements, jacket and trousers, and ship it to you via trackable courier. You try it on and check the shoulder line, chest fit, jacket length, and trouser break. You send us your adjustment notes. We correct every note in the final pattern before cutting the Super 140s worsted wool. The test suit is yours to keep. For a suit like this, where the silhouette depends entirely on fit with no decorative detail to draw the eye away from any issue, this step is not optional. It is the reason the final suit looks right.
+Because there is nothing on it to hide behind. A flap, a pattern or a belt draws the eye away from a tight armhole; this jacket has none of them. The cotton test suit lets you find the tight places at home, and we correct the pattern before your wool is cut.
 
-### What colors are available?
+### What usually changes after the test suit?
 
-Twelve worsted wool colors: Light Grey (screen-inspired default), Grey, Melange, Charcoal Grey, Black, Navy, Oxford Blue, Blue, Brown, Tan, Beige, and White. All are the same price. Light grey is the classic choice for the look. The other colors are popular for people who want the cut and construction of the Collateral suit as an everyday piece in a color that suits their wardrobe.
+On this suit it is the upper half: shoulder slope, armholes, upper sleeve and back. The client in the photos above kept his trousers exactly as they were and asked for more room in the jacket. Your changes will be your own, so send photos from the front, both sides and the back with the button fastened.
 
-### How long does the whole process take?
+### Can I wear it to work or to a wedding?
 
-Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a specific event date, tell us when you order and we will confirm honestly whether we can meet it.
+Yes to both. Clients who reviewed this suit say they came for the film and now wear it to meetings and on ordinary days. For a daytime wedding, light gray is an easy choice with a white shirt and a gray or navy tie. It is not black tie; for that, choose a tuxedo.
 
-### Do you ship internationally?
+### What do I wear with it for the full Collateral outfit?
 
-Yes, both the test suit and the final suit ship worldwide via trackable courier. Delivery times vary by destination. We ship to every country we are aware of buyers ordering from.
+A plain white shirt with French cuffs, a light gray tie a shade darker than the suit, black derby shoes and gray socks. Leave the tie off and open the collar for the look from later in the film. Skip a belt; the trousers are cut to sit without one.
 
-### Can I get allergy-friendly lining?
+### Can I wear the jacket with jeans?
 
-Yes. If you have sensitivities to standard acetate lining, we can accommodate this. Note it when you order or contact us before placing your order and we will confirm the available options at no additional charge.
+Yes, and our own photos show it that way, over a black T-shirt with blue jeans. The rounded front and the flapless pockets keep the jacket relaxed when it is worn open. If you plan to wear it mostly like this, tell us on the measurement form and we can discuss a slightly shorter length.
 
-### Is this suit appropriate for a wedding or formal event?
+### Is Super 140s wool strong enough for regular wear?
 
-For most formal occasions, yes. The Collateral suit is a single-button suit in lightweight worsted wool and works well for smart-formal events, cocktail occasions, and business formal settings. It is not appropriate for black tie. The minimal construction and clean lines make it one of the more versatile formal suits, and the side-tab beltless trouser sits better under a jacket at a formal event than a belted trouser does.
+It is a fine, 8 oz cloth, comfortable through most of the year, and it recovers well when it rests between wears. The honest limit is friction: a heavy shoulder bag or a rough chair wears any fine wool faster than a coarse one. Give it a day on a shaped hanger after each wear and it will last far longer.
+
+### Can I have it in another color?
+
+Yes. Every tropical wool color in the fabric selector is the same price, including charcoal, navy and black. Light gray is the shade from the film. For a color you do not see there, ask with the form below the Add to Cart button.
+
+### Can I change the pockets, cuffs or lapels?
+
+Yes. Write the change in the comment box on the measurement form when you order, or email us with your order number. Flap pockets, belt loops, more sleeve buttons or a wider lapel are all possible. We will tell you if a change moves the suit away from the look you came for.
+
+### How long does it take?
+
+Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. That is 6 to 8 weeks in total for the making, so if there is a date, tell us before you order and order as early as you can.
 
 ## Customer Reviews
 

@@ -1,7 +1,7 @@
 ---
 type: Product
-title: "Mens Burgundy Flannel Tuxedo"
-description: "Burgundy is having a genuine moment in menswear — runway-validated, worn by men who know the difference between a statement and a mistake."
+title: "Men's Burgundy Flannel Tuxedo with Silk Satin Shawl Collar"
+description: "A flannel tuxedo for fall and winter evenings: burgundy Super 120s wool, 10 oz, with a shawl collar in black silk satin, one covered button and trousers that need no belt."
 resource: https://baronboutique.com/light-weight-all-season-wool-flannel-tuxedo-suit/
 tags: [men, tuxedo, dinner-jacket, burgundy, flannel, wool, shawl-collar, canvas-front, wedding, bespoke, made-to-order]
 sources:
@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/light-weight-all-season-wool-flannel-tuxedo-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:02Z
+    last_modified: 2026-12-25T09:43:10Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -17,26 +17,51 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2020/07/all-season-wool-flannel-suit-tuxedo-image1.jpg"
-    alt: "Men's burgundy flannel tuxedo full front view, Super 120s wool flannel, matte texture, silk satin shawl collar, single button stance, bespoke canvas front construction"
+    alt: "Men's burgundy flannel tuxedo with black silk satin shawl collar, one covered button and matching trousers, front view"
     width: 860
     height: 1318
   gallery:
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/all-season-wool-flannel-suit-tuxedo-image2.jpg"
-      alt: "Men's burgundy flannel tuxedo jacket front view, bespoke tailoring, silk satin shawl collar detail with matte flannel contrast, satin-piped hip pocket, chest welt pocket"
+      alt: "Men's burgundy tuxedo jacket in wool flannel, black silk satin shawl collar and piped flap pockets, close-up front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/all-season-wool-flannel-suit-tuxedo-image3.jpg"
-      alt: "Men's burgundy flannel tuxedo jacket back view, two side vents, bespoke tailored silhouette, Super 120s wool flannel drape, full back view"
+      alt: "Back of a men's burgundy flannel tuxedo jacket, black satin collar, two side vents and covered cuff buttons, back view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/all-season-wool-flannel-suit-tuxedo-pants-image4.jpg"
-      alt: "Men's burgundy flannel tuxedo trousers front view, flat front bespoke tailoring, buckle side adjusters, no belt loops, acetate-lined to front knee"
+      alt: "Men's burgundy flannel tuxedo trousers, flat front, clean waistband with buckle side adjusters and slanted pockets, front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/all-season-wool-flannel-suit-tuxedo-pants-image5.jpg"
-      alt: "Men's burgundy flannel tuxedo trousers back view, piped back pockets with button closure, hand-stitched hem, bespoke made-to-measure wool flannel trousers"
+      alt: "Back of men's burgundy flannel tuxedo trousers, two buttoned piped pockets and buckle side adjusters, back view"
       width: 860
       height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2024/08/FLA-17-Burgundy.jpg"
+      alt: "Burgundy wool flannel for a men's tuxedo, Super 120s brushed cloth swatch, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-21-Black.jpg"
+      alt: "Black wool flannel for a men's tuxedo, Super 120s brushed cloth swatch, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-23-Charcoal.jpg"
+      alt: "Charcoal wool flannel for a men's tuxedo, Super 120s brushed cloth swatch, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-19-Blue.jpg"
+      alt: "Blue wool flannel for a men's tuxedo, Super 120s brushed cloth swatch, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-29-Chocolate-Brown.jpg"
+      alt: "Chocolate brown wool flannel for a men's tuxedo, Super 120s brushed cloth swatch, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/07/FLA-26-Grey.jpg"
+      alt: "Grey wool flannel for a men's tuxedo, Super 120s brushed cloth swatch, close-up view"
+      width: 400
+      height: 400
   swatches:
     pa_flannel-wool-fabric:
       ref: "../../../swatches/pa_flannel-wool-fabric.md"
@@ -45,11 +70,11 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-26T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T09:43:10Z }
 ---
 
-# Mens Burgundy Flannel Tuxedo
+# Men's Burgundy Flannel Tuxedo with Silk Satin Shawl Collar
 
 **SKU:** 1600013  
 **URL:** https://baronboutique.com/light-weight-all-season-wool-flannel-tuxedo-suit/  
@@ -65,162 +90,157 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Burgundy is having a genuine moment in menswear — runway-validated, worn by men who know the difference between a statement and a mistake. The problem is that almost every burgundy tuxedo available is polyester, and polyester turns burgundy from wine-dark and deliberate into something that reads under event lighting like a costume. Flannel is the fabric that makes the color credible. This mens burgundy flannel tuxedo is made to your measurements in Super 120s wool flannel with a silk satin shawl collar and a canvas front. Before we cut yours, we send a free test tuxedo so the fit is confirmed at home first.
+A flannel tuxedo for fall and winter evenings: burgundy Super 120s wool, 10 oz, with a shawl collar in black silk satin, one covered button and trousers that need no belt. The cloth is matte, so the satin does the shining. Cut from your body measurements over a canvas front. Try it in cotton first, for free, and change what you like: peak lapel, black trousers or a softer shoulder. $789.
+
+The Tuxedo
+
+## A Flannel Tuxedo in Burgundy for Winter Evenings
+
+At a Glance
+
+| Cloth | Super 120s wool flannel, 10 oz, 100% wool |
+| --- | --- |
+| Collar | Shawl, faced in black silk satin; peak at no extra cost |
+| Jacket | One covered button, two side vents, flap hip pockets |
+| Trousers | Flat front, buckle side adjusters, no belt loops |
+| Season | Fall to early spring |
+| First step | A free test tuxedo in cotton |
+
+Two questions stop people before they buy a tux like this one. Is flannel formal enough, and will burgundy look like a costume? The honest answers are “almost always” and “only in the wrong cloth.”
+
+Wool flannel is brushed until the weave disappears. It has no shine of its own, so the only shine on this burgundy tuxedo is the black silk satin on the collar, the buttons and the pocket piping. Polyester has a shine of its own, and under a flash it shows.
+
+We cut it from your body measurements on a canvas front, and you try a cotton version at home first.
+
+Super 120s wool flannel  
+ Black silk shawl collar  
+ One button  
+ Side adjusters  
+ Free test tuxedo
 
 ---
 
-Made to Your Measurements
+Free Test Tuxedo
 
-## The Mens Burgundy Flannel Tuxedo That Makes the Color Work
+## Three Things Clients Change on the Burgundy Flannel Tuxedo
 
-Burgundy has runway validation right now. Gucci and Prada dressed their Fall/Winter collections in it. Menswear writers called it the new neutral — versatile enough to read at a gala, a wedding, a film premiere, a private dinner. The problem is the execution. Almost every burgundy tuxedo being sold is polyester, and polyester holds a hard synthetic sheen that turns the color theatrical in the wrong way. The color is correct. The fabric is not.
+The cotton test tuxedo is there for the fit, and it is also the moment to change your mind. On this model, the same three requests come back again and again.
 
-Flannel fixes this at the source. Wool flannel absorbs light rather than reflecting it. On burgundy, that matte quality makes the color read as wine-dark and considered — the kind of burgundy associated with private dining rooms and velvet smoking jackets, not rental suits. The shawl collar faced in black silk satin creates a texture contrast the fabric itself earns: matte body, satin accent. This mens burgundy flannel tuxedo is built on a canvas front, hand-finished buttonholes, and hand-stitched armholes. The trousers are flat-front with buckle side adjusters. Every element is made to your measurements.
+A peak lapel
 
----
+The shawl is the standard. A peak looks sharper and lifts the shoulders. Same price.
 
-The Fit Guarantee
+Black trousers
 
-## Why Flannel Makes the Test Tuxedo Non-Negotiable
+The jacket stays burgundy and the trousers go black. It is calmer, and closer to classic black tie.
 
-A flannel tuxedo is unforgiving of fit in a way a wool suit is not. Flannel is denser, heavier, and drapes with more conviction, meaning it follows the body’s shape with less room for error. A shoulder that sits a quarter-inch too wide is visible. A chest that pulls is obvious. This is not a fabric you want to receive in the wrong fit.
+A soft shoulder
 
-Before we cut your burgundy flannel tuxedo, we make a complete test version in your measurements. You try it on at home, note what works and what needs adjustment, and send it back. We correct the fit, then cut the final flannel piece. The test tuxedo is yours to keep.
+No padding, so the flannel lies on your own shoulder. Relaxed, and good with a knit later on.
 
-This step is not optional. It is built into the process. By the time the real garment is made, the fit has already been confirmed.
-
-**Fabric:** Super 120s 100% wool flannel **Collar:** Silk satin shawl collar **Construction:** Canvas front **Price:** $789
-
----
-
-Who This Tuxedo Is For
-
-## Four Buyers Who Know What They Are Looking For
-
-The groom who is done with black
-
-Black tuxedos are correct. They are also invisible. If the photographs of your wedding are going to last a lifetime, the suit should read as a decision, not a default. Burgundy flannel does that without reading as theatrical.
-
-The musician who performs in formal wear regularly
-
-Orchestra players, jazz musicians, and conductors wear a tuxedo 40 or more times a year. Standard rental polyester was never designed for the range of motion a performer needs, and it shows over time. A bespoke flannel tuxedo built to your measurements moves differently from the first wearing, and lasts across seasons rather than a single event.
-
-The man who photographs his life
-
-Anyone who has stood under event lighting or camera flash in a synthetic tuxedo knows what it looks like in the photographs. Flannel’s matte surface does not glare. The color reads with depth rather than flatness. If the event will be documented, the fabric choice is part of the result.
-
-The man who wants to wear it again
-
-A tuxedo that fits precisely does not stay in the wardrobe bag. The burgundy flannel jacket wears as an evening blazer separate with dark wool trousers or flannel trousers in charcoal or camel. The investment case for bespoke is that the garment earns multiple uses — not a single event it was rented for.
-
----
-
-Also at This Wedding
-
-## Dress the Whole Wedding, Not Just the Groom
-
-If you are the groom, these are options for your wedding party, your guests, and the people standing beside you. If you are still deciding on your own attire, each of these is a different expression of the same ceremonial intent — made to measure, built for the occasion.
-
-[The Groom in a Classic Tuxedo](https://baronboutique.com/mens-navy-herringbone-wool-tuxedo/)
-
-A Super 130s herringbone wool tuxedo in navy with black silk satin peak lapels — the same formal tuxedo register in a color that holds its character under every lighting condition. Canvas front, made to your measurements. [View this garment →](https://baronboutique.com/mens-navy-herringbone-wool-tuxedo/)
-
-[The Groom in a Cape Suit](https://baronboutique.com/destination-wedding-suit/)
-
-A floor-length cape over a Mandarin-collar tunic and tailored trousers in Super 130s Fresco wool — a different ceremonial silhouette for the groom who wants his statement to move with him. [View this garment →](https://baronboutique.com/destination-wedding-suit/)
-
-[The Guest in a Velvet Frock Coat](https://baronboutique.com/pirate-frock-coat/)
-
-A premium poly-cotton velvet frock coat with a red satin silk stand-up collar — for guests at a theatrical, winter, or candlelit ceremony who want something more distinctive than a standard suit. [View this garment →](https://baronboutique.com/pirate-frock-coat/)
-
-[The Guest at an Outdoor Ceremony](https://baronboutique.com/mens-linen-frock-coat-summer-wedding/)
-
-A 100% linen frock coat in 18 colors — canvas front, horn buttons, princess seam back. For guests at a warm-weather or outdoor ceremony who want something formal, tailored, and built for heat. [View this garment →](https://baronboutique.com/mens-linen-frock-coat-summer-wedding/)
-
----
-
-How Your Tuxedo Is Made
-
-## Six Steps From Measurements to Finished Flannel
+Flannel is thicker than evening worsted, so leave it a little air. If the cotton feels tight when you cross your arms, the wool will feel tighter. Tell us, and we will open the back or the armhole before cutting your cloth. You keep the test tuxedo, and it costs you nothing.
 
 1
 
-**Choose your fabric color and lining**  
- Ten flannel color options including the signature TC650017 burgundy, plus a full lining selection. Price does not vary by color.
+**Order.** Choose the flannel and the lining. Give us your measurements now or after checkout.
 
 2
 
-**We build your free test tuxedo**  
- We cut a complete test version in your measurements (jacket and trousers) before a single yard of your flannel is touched.
+**Test.** Your test tuxedo takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Tell us about the fit, the collar, the shoulder and the trousers.
 
 3
 
-**You try it on and send your notes**  
- Try the test tuxedo at home. Note what fits well and what needs adjustment. Return it with your feedback.
-
-4
-
-**We cut the final flannel tuxedo**  
- Your corrections are applied. The final jacket and trousers are cut in Super 120s wool flannel with every construction detail completed by hand.
-
-5
-
-**Your tuxedo ships worldwide**  
- Delivered via trackable courier. The test tuxedo is yours to keep. No return required for the final garment.
-
-6
-
-**We are here after delivery**  
- If anything needs attention when the garment arrives, contact us. We answer.
+**Finish.** Once you confirm the fit, your final tuxedo takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
 
 ---
 
-Full Construction Detail
+Is It Formal?
 
-## Full Spec
+## When to Wear a Flannel Tux, and When Not To
 
-| Fabric | Super 120s 100% wool flannel |
+| Wear it | Your own wedding from October to March, winter galas, holiday dinners, concerts, a stage |
 | --- | --- |
-| Construction | Canvas front, hand-basted |
-| Collar | Silk satin shawl collar, slim width (2 to 2.5 inches) |
-| Closure | Single button, normal stance |
-| Buttonholes | Hand-finished buttonholes throughout |
-| Buttons | Handmade satin silk-covered buttons, reinforced by hand |
-| Shoulder pads | Hand-stitched |
-| Armholes | Hand-stitched |
-| Lapel and collar stitching | Handpick stitching around collar, lapel, and pockets |
-| Pockets (exterior) | Satin-piped hip pocket with flap, chest welt pocket |
-| Lapel buttonhole | None |
+| Think twice | Another couple’s black tie wedding. Black is the polite choice for a guest |
+| Leave it at home | Strict black tie, or any event outdoors in summer |
+
+For strict black tie we would point you to the [black mohair tuxedo](https://baronboutique.com/black-mohair-tuxedo/). If you like the color but want a jacket and not a suit, there is the [burgundy velvet dinner jacket](https://baronboutique.com/burgundy-velvet-dinner-jacket/).
+
+---
+
+The Flannels
+
+## Burgundy Flannel, and the Other Colors
+
+All of the colors are the same Super 120s cloth at the same price. These are the ones we would put in a tuxedo first; the rest are in the fabric selector.
+
+Burgundy
+
+The tuxedo in our photos. For fall and winter weddings.
+
+Black
+
+The formal end of the range, and the one for contrast trousers.
+
+Charcoal
+
+A quiet choice beside a black collar.
+
+Blue
+
+For a groom who wants color without red.
+
+Chocolate Brown
+
+Country houses, barns and candlelight.
+
+Grey
+
+Softer, and easy to wear again as a suit with another shirt.
+
+Is your color missing? Please ask with the form below the Add to Cart button.
+
+---
+
+Back and Trousers
+
+## Built to Be Worn Without a Belt
+
+The jacket back
+
+Two side vents, so the skirt of the jacket falls straight when you sit or dance.
+
+The waist
+
+Buckle side adjusters take the waist in or out during a long dinner. No loops, no belt.
+
+The back pockets
+
+Two piped pockets that button shut, so they stay flat under the jacket.
+
+---
+
+Full Spec
+
+## Specification
+
+| Fabric | Super 120s wool flannel, 100% wool, 10 oz |
+| --- | --- |
+| Construction | Canvas front, hand-basted; hand-stitched armholes and shoulder pads |
+| Fastening | One button, single-breasted |
+| Collar | Shawl, black silk satin, 2 to 2.5 inches |
+| Stitching | Handpick stitching on collar and pockets |
+| Pockets | Chest welt pocket, satin-piped hip pockets with flaps |
 | Interior pockets | Three |
 | Vents | Two side vents |
-| Sleeve cuff | Four-button vented cuff, kissing button stance |
-| Jacket lining | Fully lined in acetate |
-| Trouser front | Flat front, no belt loops |
-| Trouser waist | Buckle side adjusters, grip-enforced waistband |
-| Trouser fly | Zipper |
-| Trouser pockets | Slanted front pockets, two back pockets with piped openings and button closure |
-| Trouser lining | Acetate-lined to the front knee |
-| Trouser hem | Hand-stitched |
-| Fabric colors | 10 options including burgundy, camel, grey, dark grey, charcoal, blue, black, chocolate brown, red, light grey |
-| Lining colors | 30+ lining options |
+| Sleeve cuffs | Four kissing buttons |
+| Buttons | Covered in silk satin, hand-stitched and reinforced |
+| Buttonholes | Hand-finished buttonholes |
+| Jacket lining | Fully lined in satin, 30+ lining options |
+| Trousers | Flat front, zipper fly, buckle side adjusters, grip inside the waistband, slanted front pockets, two buttoned back pockets, hand-stitched hem |
+| Side stripe | None as standard; silk satin on request at no additional cost |
+| Trouser lining | Lined to the front knee; complete lining on request at no additional cost |
 | Care | Dry clean |
-| Measurements | Entered on the product page when you order, or sent after checkout |
-| Price | $789, does not vary by color |
-
----
-
-Where This Tuxedo Fits
-
-## Mens Burgundy Flannel Tuxedo vs. Off the Rack
-
-| | Off the Rack | Baron Boutique |
-| --- | --- | --- |
-| Fabric | Polyester or polyester blend, shines under light | Super 120s wool flannel: matte, dense, light-absorbing |
-| Fit | Cut for an average body; altered after the fact | Cut to your measurements from scratch. No alteration needed |
-| Construction | Fused front: stiffens, bubbles after cleaning | Canvas front: moves with the body, maintains drape for years |
-| Shawl collar | Fused or glued facing, separates over time | Pure silk satin, correctly faced and stitched by hand |
-| Fit guarantee | None. You own it as-is | Free test tuxedo before the real garment is cut |
-| Color options | Limited to what is in stock | 10 flannel colors, 30+ lining options, made to your spec |
+| Price | $789 in every color |
 
 ---
 
@@ -232,49 +252,65 @@ Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years crea
 
 Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
-Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+Our clients come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
 ---
 
-Questions & Answers
+Questions and Answers
 
-## FAQ
+## Questions About Flannel and Burgundy Tuxedos
 
-### How long does a well-made wool flannel tuxedo last if worn a few times a year for formal events?
+### Is a flannel tuxedo less formal than a worsted one?
 
-A wool flannel tuxedo worn four to six times a year for formal occasions will last 15 to 20 years with correct care. Flannel’s milled surface is more resilient than it appears: the fibers are tightly packed, which resists pilling and wear better than a lighter worsted. The construction that determines longevity is the front: a canvas front moves with the body over time, while a fused front delaminates after repeated dry cleaning and cannot be repressed. Baron Boutique flannel tuxedos are built on a canvas front, which is why the jacket maintains its drape across years of wear rather than stiffening and separating at the chest.
+Slightly, on paper. Traditional black tie means a smooth cloth in black or midnight blue. Flannel is brushed, so it looks softer, but the satin collar, covered buttons and clean waistband are the same. At a winter wedding, a gala or a holiday dinner nobody will count it against you.
 
-### Which measurements matter most when ordering a bespoke flannel tuxedo?
+### Is a burgundy tuxedo appropriate for a wedding?
 
-The chest measurement is the most critical: flannel is a heavier, denser fabric than worsted wool, and a chest that is even a half-inch off shows immediately in the way the jacket sits across the shoulders and at the front button. You enter all measurements on the product page when you order, or after checkout through the link we email you, with a guide field for each measurement. If the chest is accurate, the rest of the jacket adjusts well. The free test tuxedo confirms everything before the flannel is cut. If any measurement is slightly off, it is corrected before the final garment is made.
+Yes, for a groom at almost any evening wedding, and for a guest when the couple has asked for creative or black tie optional dress. If you are a guest at a strict black tie wedding, wear black and leave the color to the groom.
 
-### Is this tuxedo made to my specific measurements or does it come in standard sizes?
+### How do I style a burgundy tuxedo?
 
-Every tuxedo is made to your measurements. There are no standard sizes, no S/M/L, and no stock garments. The jacket and trousers are cut from your numbers, which matters particularly for a flannel tuxedo because flannel’s weight and drape behave differently on different bodies. A fit that is adequate in a lightweight worsted reads as wrong in a denser flannel. The made-to-measure process, combined with the free test tuxedo step, is what eliminates that risk.
+White shirt, black silk bow tie, polished black shoes, white pocket square. The collar is black, so repeat black and nothing else. Skip a burgundy tie: matching it to the cloth is what makes a color look like a costume.
 
-### What makes a flannel tuxedo different from a standard wool tuxedo?
+### Should the trousers be black or burgundy?
 
-The difference is surface texture and weight. A standard wool tuxedo uses worsted wool, a tightly twisted yarn that produces a smooth, lightly lustrous surface. Flannel uses a looser-spun yarn that is then milled and brushed, producing a soft, matte surface with more visual depth. In a tuxedo context, that matte surface contrasts directly against the silk satin collar and trim, creating a texture play that a worsted tuxedo cannot achieve. Flannel is also heavier, which gives the jacket a more substantial drape and silhouette: it hangs with more authority than a lighter worsted.
+Both are right. Matching trousers make one long line and look like a tuxedo. Black trousers calm the color and sit closer to classic black tie. It is one of the changes our clients ask for most, so tell us on the measurement form and we will cut them in the black flannel.
 
-### Can a flannel tuxedo jacket be worn as a separate, not as a full tuxedo set?
+### Is a maroon tuxedo the same as a burgundy tuxedo?
 
-A well-fitted tuxedo jacket in a rich color like burgundy works as an evening blazer separate with dark wool trousers, flannel trousers in charcoal or camel, or even with dark jeans for less formal evening occasions. The shawl collar and silk satin facing hold the formal register even when the jacket is worn outside the full tuxedo context. The key requirement is fit: a jacket worn as a separate needs to fit precisely on its own, which is exactly what the made-to-measure process and free test garment step are designed to deliver.
+People search for both, and shops mix the names. Maroon is a brown red. Burgundy, named after the wine, has some purple in it. Ours is burgundy. The selector also has a red for anyone who wants something brighter.
 
-### Does this tuxedo only come in burgundy, or are other flannel colors available?
+### Will I be too hot in flannel?
 
-Ten flannel colors are available: burgundy, camel, grey, dark grey, charcoal, blue, black, chocolate brown, red, and light grey. All ten are the same Super 120s wool flannel, and the price does not vary by color. The construction (canvas front, silk satin shawl collar, hand-finished buttonholes) is identical across all colors. You select the flannel color and your lining color on the product page at time of order.
+In a heated ballroom in December, no. Outdoors in July, yes. The cloth is 10 oz, a middle weight for flannel, and we would use it from fall to early spring. For summer, look at the [peak lapel tuxedo](https://baronboutique.com/peak-lapel-tuxedo/) in 8 oz tropical wool.
 
-### What color tuxedo should a groom wear for a formal autumn or winter wedding?
+### What are good tuxedo colors for a fall or winter wedding?
 
-For a formal autumn or winter wedding, burgundy, deep navy, and charcoal are the strongest options. They read as intentional and formal without disappearing into the background of a black-tie event. Burgundy specifically works well for autumn ceremonies because the color resonates with the season and photographs with warmth and depth under natural and candlelight. A wool flannel in burgundy deepens that effect further: the matte, dense surface makes the color look considered rather than costume-like, which is the risk with burgundy in the wrong fabric.
+Burgundy, navy, charcoal and black all work after dark. Burgundy sits well with candles, dark wood and greenery. If the bridesmaids already wear burgundy, choose charcoal or black, so that the groom does not look like part of the group.
 
-### Does the front canvas of a tuxedo actually affect how it looks after a few years?
+### Can I have a peak lapel instead of the shawl collar?
 
-Yes, and it is one of the most visible differences between a tuxedo that holds up and one that does not. A fused front is bonded with adhesive. It feels crisp and structured when new, but repeated dry cleaning breaks down the adhesive, causing the outer fabric and the fusing to separate. The result is a chest that bubbles, cannot be pressed flat, and eventually looks permanently wrinkled even on a clean garment. A canvas front is not adhesive: it is a layer of woven horsehair canvas that is stitched in and moves with the body through every wearing and every cleaning. It cannot delaminate because there is no adhesive to fail.
+Yes, at no extra cost, and many clients do. A shawl is softer and rounder. A peak points up and makes the shoulders look wider, which helps a slim or short man. You can decide after you have tried the test tuxedo.
 
-### How long does it take to receive a made-to-measure tuxedo from Baron Boutique?
+### What is an unstructured shoulder, and should I ask for one?
 
-Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final tuxedo takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Both ship by trackable courier. For time-sensitive orders (a wedding, an event), contact us before ordering so we can confirm the timeline honestly.
+It has little or no padding, so the sleeve falls from your own shoulder. Flannel suits it, and clients ask us for it. It feels like a cardigan and looks relaxed. Keep the padded shoulder if yours are sloping, or if you want a sharper line.
+
+### Do the trousers have a satin stripe?
+
+Not as standard. The burgundy runs clean from waist to hem. If you prefer the classic stripe in silk satin, write it in the comment box and we will add it at no additional cost.
+
+### Can I wear the flannel jacket on its own?
+
+Yes, and flannel does it better than a smooth cloth because it is less shiny. Wear it with black or charcoal trousers and a dark knit or a white shirt. The satin collar still says evening, so save it for dinners and parties.
+
+### Where does wool flannel wear out first?
+
+At the seat, the inner thighs and the cuffs, where cloth rubs on cloth. The brushed surface goes smooth there before anything tears. Give the trousers a day of rest between wearings, brush them, and dry clean only when needed.
+
+### How long does it take?
+
+Your test tuxedo takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final tuxedo takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. For a December wedding, that means starting as early as you can.
 
 ## Categories
 

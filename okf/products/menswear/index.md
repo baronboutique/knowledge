@@ -54,14 +54,14 @@ All products made to order. Every bespoke order includes a complimentary cotton 
 - [House of Velvet](velvet/index.md) — 2 products
 - [Frock Coats](frock-coats-for-men/index.md) — 5 products
 - [Coats & Overcoats](mens-coats-and-overcoats/index.md) — 6 products
+- [Linen Wedding Suits](grooms-linen-suits-for-wedding/index.md) — 6 products
+- [Pants](mens-pants/index.md) — 9 products
 - [Tuxedos](tuxedos/index.md) — 6 products
 - [Dinner Jackets](dinner-jackets/index.md) — 6 products
-- [Linen Wedding Suits](grooms-linen-suits-for-wedding/index.md) — 6 products
-- [Destination Wedding Suits](destination-wedding-suits/index.md) — 1 products
-- [Pants](mens-pants/index.md) — 9 products
 - [Shirts](shirts/index.md) — 9 products
 - [Vests](vests/index.md) — 2 products
 - [Accessories](mens-accessories/index.md) — 1 products
+- [Destination Wedding Suits](destination-wedding-suits/index.md) — 1 products
 - [Wedding Suits](wedding-suits/index.md) — 1 products
 
 ## Related

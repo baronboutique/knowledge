@@ -15,8 +15,8 @@ sources:
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-27T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T03:00:04Z }
 ---
 
 # Destination Wedding Suits
@@ -90,12 +90,12 @@ Before we cut your final fabric, we build a test version in a low-cost cloth to 
 - [2008 Joker Inspired Purple Trench Coat in Melton Wool](../../../products/screen-inspired/theatrical-villain-tailoring/2008-joker-trench-coat.md)
 - [2019 Joker Inspired Burgundy Suit, Three-Piece with Gold Waistcoat](../../../products/screen-inspired/theatrical-villain-tailoring/2019-joker-burgundy-suit.md)
 - [Charcoal Grey Pinstripe Suit James Bond Skyfall](../../../products/screen-inspired/spy-tailoring/james-bond-charcoal-stripe-suit-from-skyfall.md)
-- [Destination Wedding Suit with Cape, Custom Made in Fresco Wool](../../../products/menswear/destination-wedding-suits/destination-wedding-suit.md)
 - [Fantastic Beasts Percival Graves Black Coat](../../../products/screen-inspired/cinema-classics/percival-graves-black-coat.md)
 - [James Bond No Time To Die Beige Corduroy Suit](../../../products/screen-inspired/spy-tailoring/no-time-to-die-beige-corduroy-suit-james-bond.md)
 - [James West Wild Wild West Suit](../../../products/screen-inspired/cinema-classics/james-west-wild-wild-west-suit.md)
 - [Matrix Reloaded Inspired Neo Coat in Black Wool, Custom Made](../../../products/screen-inspired/cyberpunk-trench-coats/matrix-reloaded-coat.md)
 - [Men's Long Black Leather Coat in Full-Grain Nappa, 2008 Joker Inspired Cut](../../../products/screen-inspired/theatrical-villain-tailoring/mens-long-black-leather-coat.md)
+- [Men's Wedding Suit with Cape in Fresco Wool, Tunic and Trousers](../../../products/menswear/destination-wedding-suits/wedding-suit-with-cape.md)
 
 **Related terms:** destination wedding groom suit, cape suit for wedding, statement wedding coat, cinematic wedding suit
 

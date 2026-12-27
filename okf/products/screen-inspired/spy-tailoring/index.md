@@ -61,7 +61,7 @@ Try on the test garment and note anything that needs adjusting — jacket length
 ## Products
 
 - [Charcoal Grey Pinstripe Suit James Bond Skyfall](james-bond-charcoal-stripe-suit-from-skyfall.md)
-- [James Bond Linen Suit The World Is Not Enough](james-bond-linen-suit-from-the-world-is-not-enough.md)
+- [James Bond Linen Suit, Inspired by The World Is Not Enough](james-bond-linen-suit-from-the-world-is-not-enough.md)
 - [James Bond Morocco Matchless Suede Jacket Spectre](james-bond-matchless-suede-jacket-from-spectre.md)
 - [James Bond No Time To Die Beige Corduroy Suit](no-time-to-die-beige-corduroy-suit-james-bond.md)
 - [James Bond Skyfall Grey Suit](james-bond-gray-sharkskin-suit-skyfall.md)

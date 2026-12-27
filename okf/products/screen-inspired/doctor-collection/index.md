@@ -73,7 +73,7 @@ Your finished garment ships by FedEx, DHL, or UPS with full tracking, Your test 
 
 ## Products
 
-- [11th Doctor Inspired White Pool Party Tuxedo Jacket](11th-doctor-tuxedo-jacket.md)
+- [11th Doctor Inspired White Tuxedo Jacket, Double-Breasted](11th-doctor-tuxedo-jacket.md)
 - [13th Doctor Pants Men Jodie Whittaker Cosplay](13th-doctor-pants-for-men.md)
 - [1st Doctor Black Dress Coat](first-doctor-who-coat.md)
 - [4th Doctor Jacket Rust/Oxblood Corduroy Tom Baker Cosplay](fourth-doctor-12th-season-corduroy-coat.md)

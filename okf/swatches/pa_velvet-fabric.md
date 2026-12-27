@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-27T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T03:00:04Z }
 ---
 
 # Fabric Swatches: Velvet
@@ -37,12 +37,12 @@ Every Velvet option that a published Baron Boutique product offers, with its swa
 - [12th Doctor Black Velvet Frock Coat Peter Capaldi Cosplay](../products/menswear/12th-doctor-black-velvet-frock-coat.md)
 - [12th Doctor Maroon Red Velvet Coat](../products/menswear/12th-doctor-burgundy-velvet-coat.md)
 - [12th Doctor Navy Blue Velvet Coat Peter Capaldi Cosplay](../products/menswear/12th-doctors-navy-velvet-coat-for-men.md)
-- [Black Velvet Shawl Collar Tuxedo Jacket](../products/menswear/dinner-jackets/slim-fit-black-velvet-jacket.md)
-- [Burgundy Velvet Dinner Jacket With Black Silk Satin Peak Lapels](../products/menswear/dinner-jackets/slim-fit-burgundy-velvet-jacket.md)
 - [Fourth Doctor Tom Baker’s Wine Velvet Frock Coat](../products/screen-inspired/4th-doctor-tom-baker-wine-velvet-frockcoat.md)
 - [Green Velvet Frock Coat](../products/menswear/green-velvet-frock-coat.md)
-- [Mens Velvet Smoking Jacket Burgundy Frogging Button](../products/menswear/dinner-jackets/mens-velvet-smoking-jacket.md)
-- [Men’s Blue Velvet Dinner Jacket, Custom Made with Canvas Front](../products/menswear/dinner-jackets/slim-fit-blue-velvet-jacket.md)
+- [Men’s Black Velvet Tuxedo Jacket with Silk Satin Shawl Collar](../products/menswear/dinner-jackets/black-velvet-tuxedo-jacket.md)
+- [Men’s Blue Velvet Dinner Jacket, Custom Made with Canvas Front](../products/menswear/dinner-jackets/blue-velvet-dinner-jacket.md)
+- [Men’s Burgundy Velvet Dinner Jacket with Black Silk Satin Peak Lapels](../products/menswear/dinner-jackets/burgundy-velvet-dinner-jacket.md)
+- [Men’s Velvet Smoking Jacket in Burgundy with Braid and Frogs](../products/menswear/dinner-jackets/mens-velvet-smoking-jacket.md)
 - [Pirate Frock Coat in Velvet, Custom Made](../products/menswear/frock-coats-for-men/pirate-frock-coat.md)
 - [Velvet Groomsmen Blazer – Handmade for Weddings](../products/menswear/velvet-groomsmen-blazer-handmade-weddings.md)
 - [Women’s 12th Doctor Black Velvet Frock Coat](../products/womenswear/screen-inspired-women/12th-doctor-black-velvet-frock-coat-for-women.md)

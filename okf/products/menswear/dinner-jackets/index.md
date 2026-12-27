@@ -67,12 +67,12 @@ Every adjustment is applied, then your jacket is cut on a canvas front with sati
 
 ## Products
 
-- [Black Velvet Shawl Collar Tuxedo Jacket](slim-fit-black-velvet-jacket.md)
-- [Burgundy Velvet Dinner Jacket With Black Silk Satin Peak Lapels](slim-fit-burgundy-velvet-jacket.md)
-- [Men's Blue Velvet Dinner Jacket, Custom Made with Canvas Front](slim-fit-blue-velvet-jacket.md)
-- [Mens Velvet Smoking Jacket Burgundy Frogging Button](mens-velvet-smoking-jacket.md)
-- [Off White Dinner Jacket](iconic-wool-dinner-jacket.md)
-- [Shawl Collar Dinner Jacket White](iconic-wool-dinner-jacket-with-shawl-collar.md)
+- [Men's Black Velvet Tuxedo Jacket with Silk Satin Shawl Collar](black-velvet-tuxedo-jacket.md)
+- [Men's Blue Velvet Dinner Jacket, Custom Made with Canvas Front](blue-velvet-dinner-jacket.md)
+- [Men's Burgundy Velvet Dinner Jacket with Black Silk Satin Peak Lapels](burgundy-velvet-dinner-jacket.md)
+- [Men's Off White Dinner Jacket in Wool with Peak Lapels](off-white-dinner-jacket.md)
+- [Men's Velvet Smoking Jacket in Burgundy with Braid and Frogs](mens-velvet-smoking-jacket.md)
+- [Men's White Shawl Collar Dinner Jacket in Tropical Wool](white-shawl-collar-dinner-jacket.md)
 
 ## Related
 

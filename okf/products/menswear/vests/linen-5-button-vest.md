@@ -17,7 +17,7 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-vest.jpg"
-    alt: "Men's white linen waistcoat with five buttons and piped waist pockets, over a striped shirt and chambray tie, front view"
+    alt: "Men's white linen vest with five buttons, two waist pockets and a pointed hem over a striped shirt, front view"
     width: 860
     height: 1318
   gallery:
@@ -26,7 +26,7 @@ x-baron-media:
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/white-linen-vest-full-back-view.jpg"
-      alt: "Men's white linen waistcoat back view, white satin back with a strap and buckle at the waist, waistcoat back view"
+      alt: "Back of a men's white linen vest in white satin with a waist strap and metal buckle, back view"
       width: 860
       height: 1318
   description:
@@ -110,8 +110,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 ---
 
 # Men's Linen Waistcoat in Pure Pre-Washed Linen
@@ -342,7 +342,7 @@ Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years crea
 
 Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
-Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+Our clients come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
 ---
 

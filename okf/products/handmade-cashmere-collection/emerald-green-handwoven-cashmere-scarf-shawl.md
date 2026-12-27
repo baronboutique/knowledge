@@ -47,9 +47,9 @@ x-baron-media:
       ref: "../../swatches/pa_available-colors.md"
       terms: ["emerald-green-colno395"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 ---
 
 # Emerald Green Handwoven Cashmere Scarf Shawl
@@ -218,7 +218,7 @@ Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years crea
 
 Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
-Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+Our clients come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
 ---
 

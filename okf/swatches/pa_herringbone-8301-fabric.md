@@ -32,7 +32,7 @@ Every 8301 Herringbone Fabric option that a published Baron Boutique product off
 ## Offered on
 
 - [Men’s Navy Blue Tuxedo Pants in Herringbone Wool](../products/menswear/mens-navy-herringbone-wool-tuxedo-pants.md)
-- [Men’s Navy Herringbone Tuxedo with Black Satin Peak Lapels](../products/menswear/tuxedos/mens-navy-herringbone-wool-tuxedo.md)
+- [Men’s Navy Herringbone Tuxedo with Black Satin Peak Lapels](../products/menswear/tuxedos/navy-herringbone-tuxedo.md)
 
 ## Related
 

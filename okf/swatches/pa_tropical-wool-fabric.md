@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T03:00:05Z }
 ---
 
 # Fabric Swatches: Tropical Wool Fabric
@@ -47,7 +47,7 @@ Every Tropical Wool Fabric option that a published Baron Boutique product offers
 - [Men’s Black Slim Fit Pants in Super 130s Wool](../products/menswear/mens-pants/crimson-black-slim-fit-pants.md)
 - [Men’s Gray Melange Dress Pants in Tropical Wool](../products/menswear/mens-pants/gray-melange-dress-pants.md)
 - [Men’s Navy Dress Pants in Super 140s Tropical Wool](../products/menswear/mens-navy-wool-tuxedo-pants.md)
-- [Never The Sinner Suit](../products/screen-inspired/cinema-classics/never-the-sinner-suit.md)
+- [Men’s Navy Peak Lapel Tuxedo in Super 140s Tropical Wool](../products/menswear/tuxedos/peak-lapel-tuxedo.md)
 
 ## Related
 

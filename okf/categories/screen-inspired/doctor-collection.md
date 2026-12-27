@@ -15,8 +15,8 @@ sources:
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.26.1, at: 2026-12-20T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-26T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-26T03:00:05Z }
 ---
 
 # Doctor Collection
@@ -94,7 +94,7 @@ Your finished garment ships by FedEx, DHL, or UPS with full tracking, Your test 
 
 ## Products
 
-- [11th Doctor Inspired White Pool Party Tuxedo Jacket](../../products/screen-inspired/doctor-collection/11th-doctor-tuxedo-jacket.md)
+- [11th Doctor Inspired White Tuxedo Jacket, Double-Breasted](../../products/screen-inspired/doctor-collection/11th-doctor-tuxedo-jacket.md)
 - [12th Doctor Black Velvet Frock Coat Peter Capaldi Cosplay](../../products/menswear/12th-doctor-black-velvet-frock-coat.md)
 - [12th Doctor Blue Coat with Red Lining](../../products/menswear/12th-doctor-wool-coat.md)
 - [12th Doctor Maroon Red Velvet Coat](../../products/menswear/12th-doctor-burgundy-velvet-coat.md)

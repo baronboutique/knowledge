@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 ---
 
 # Linen Wedding Suits
@@ -96,14 +96,14 @@ Every adjustment is applied, then your suit is cut in your chosen linen and colo
 
 ## Products
 
-- [Blue Linen Suit for Men, Made to Your Measurements](../../../products/menswear/grooms-linen-suits-for-wedding/linen-suits-for-men.md)
-- [Cotton Linen Blazer Mens Patch Pocket Jacket](../../../products/menswear/grooms-linen-suits-for-wedding/linen-blazer-with-patch-pocket-details.md)
-- [James Bond Linen Suit The World Is Not Enough](../../../products/screen-inspired/spy-tailoring/james-bond-linen-suit-from-the-world-is-not-enough.md)
-- [Linen Wedding Suit for Grooms, Custom Made](../../../products/menswear/grooms-linen-suits-for-wedding/grooms-linen-suit-for-wedding.md)
-- [Men's Linen Frock Coat Summer Wedding Tailored Dress Coat](../../../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
-- [Men's Unlined Linen Jacket, Unstructured 2-Button in 18 Colors](../../../products/menswear/grooms-linen-suits-for-wedding/2button-linen-jacket.md)
-- [The Linen Ceremonial Suit](../../../products/menswear/grooms-linen-suits-for-wedding/wedding-party-linen-suit.md)
-- [White Linen Suit With Vest, Custom Made Three-Piece in 18 Colors](../../../products/menswear/grooms-linen-suits-for-wedding/white-linen-suit-with-vest.md)
+- [Groom's Linen Suit for a Wedding, Three-Piece, Custom Made](../../../products/menswear/grooms-linen-suits-for-wedding/grooms-linen-suit-for-wedding.md)
+- [James Bond Linen Suit, Inspired by The World Is Not Enough](../../../products/screen-inspired/spy-tailoring/james-bond-linen-suit-from-the-world-is-not-enough.md)
+- [Linen Groomsmen Suit, Three-Piece, Custom Made for Each Man](../../../products/menswear/grooms-linen-suits-for-wedding/linen-groomsmen-suits.md)
+- [Men's Blue Linen Suit, Half Lined and Custom Made](../../../products/menswear/grooms-linen-suits-for-wedding/blue-linen-suit-for-men.md)
+- [Men's Linen Frock Coat, Tailored for Summer Weddings](../../../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
+- [Men's Patch Pocket Blazer in Cotton Linen, Custom Made](../../../products/menswear/grooms-linen-suits-for-wedding/cotton-linen-patch-pocket-blazer.md)
+- [Men's Unlined Linen Jacket, Unstructured With Bound Seams](../../../products/menswear/grooms-linen-suits-for-wedding/mens-unlined-linen-jacket.md)
+- [White Linen Suit With Vest, Three-Piece, Custom Made for Men](../../../products/menswear/grooms-linen-suits-for-wedding/white-linen-suit-with-vest.md)
 
 **Related terms:** linen wedding suit for groom, beach wedding suit, summer groom linen suit, linen frock coat wedding, mens linen suits for weddings, mens linen suit wedding, linen suit wedding, groom linen suit wedding
 

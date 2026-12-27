@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-27T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T03:00:04Z }
 ---
 
 # Cape Fabric Swatches
@@ -36,7 +36,7 @@ Every Cape Fabric option that a published Baron Boutique product offers, with it
 ## Offered on
 
 - [Count Dooku Cape and Tunic Star Wars](../products/screen-inspired/cinema-classics/count-dooku-cape-and-tunic-from-star-wars.md)
-- [Destination Wedding Suit with Cape, Custom Made in Fresco Wool](../products/menswear/destination-wedding-suits/destination-wedding-suit.md)
+- [Men’s Wedding Suit with Cape in Fresco Wool, Tunic and Trousers](../products/menswear/destination-wedding-suits/wedding-suit-with-cape.md)
 
 ## Related
 

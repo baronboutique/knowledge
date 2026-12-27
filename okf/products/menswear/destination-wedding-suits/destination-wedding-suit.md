@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/destination-wedding-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-08T12:49:55Z
+    last_modified: 2026-12-24T07:00:32Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -55,8 +55,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 ---
 
 # Destination Wedding Suit with Cape, Custom Made in Fresco Wool
@@ -156,9 +156,9 @@ A 100% linen frock coat in 18 colors — canvas front, horn buttons, princess se
 
 A Super 120s wool flannel tuxedo in burgundy — for the groom whose destination wedding moves into a formal candlelit reception and wants something that holds that register precisely. [View this garment →](https://baronboutique.com/light-weight-all-season-wool-flannel-tuxedo-suit/)
 
-[The Wedding Party in a Classic Tuxedo](https://baronboutique.com/mens-navy-herringbone-wool-tuxedo/)
+[The Wedding Party in a Classic Tuxedo](https://baronboutique.com/navy-herringbone-tuxedo/)
 
-A navy herringbone wool tuxedo for groomsmen and guests who want to complement the groom’s statement piece with something formally precise: a different visual register, equally made to your measurements. [View this garment →](https://baronboutique.com/mens-navy-herringbone-wool-tuxedo/)
+A navy herringbone wool tuxedo for groomsmen and guests who want to complement the groom’s statement piece with something formally precise: a different visual register, equally made to your measurements. [View this garment →](https://baronboutique.com/navy-herringbone-tuxedo/)
 
 ---
 
@@ -250,7 +250,7 @@ Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years crea
 
 Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
-Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+Our clients come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
 ---
 

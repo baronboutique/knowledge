@@ -1,7 +1,7 @@
 ---
 type: Product
-title: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat"
-description: "Most men's frock coats online are Halloween costumes in polyester. If you want the real garment, in 100% linen with a canvas front and hand-carved horn buttons, made to your exact measurements, this i…"
+title: "Men's Linen Frock Coat, Tailored for Summer Weddings"
+description: "A linen frock coat for a summer wedding, in 100% linen with a canvas front, a full satin lining and the collar trim you choose. It is cut from your own body measurements."
 resource: https://baronboutique.com/mens-linen-frock-coat-summer-wedding/
 tags: [men, frock-coat, linen, summer-wedding, wedding, canvas-front, horn-buttons, dress-coat, victorian-style, bespoke, made-to-order]
 sources:
@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-linen-frock-coat-summer-wedding/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:13Z
+    last_modified: 2026-12-25T05:21:17Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -17,45 +17,94 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-linen-frock-coat-summer-wedding-tailored-dress-coat-front-view.jpg"
-    alt: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat Full Front View."
+    alt: "Men's linen frock coat in khaki, two rows of buttons, brown velvet collar and piped wing lapels, front view"
     width: 860
     height: 1318
   gallery:
     - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-linen-frock-coat-summer-wedding-tailored-dress-coat-side-view.jpg"
-      alt: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat Full Side View."
+      alt: "Men's linen frock coat in khaki for a summer wedding, piped cuff and pocket flap, skirt from the waist, side view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-linen-frock-coat-summer-wedding-tailored-dress-coat-interior-view.jpg"
-      alt: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat Interior View."
+      alt: "Inside of a men's khaki linen frock coat, blue satin lining and two piped breast pockets, open front, interior view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-linen-frock-coat-summer-wedding-tailored-dress-coat-lining-view.jpg"
-      alt: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat Lining View."
+      alt: "Inside of a men's linen frock coat turned out to show blue satin lining down to the hem, lining view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-linen-frock-coat-summer-wedding-tailored-dress-coat-pocket-view.jpg"
-      alt: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat Pocket View."
+      alt: "Men's khaki linen frock coat with the piped pocket flap at the waist and the full skirt, pocket view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2021/12/mens-linen-frock-coat-summer-wedding-tailored-dress-coat-back-view.jpg"
-      alt: "Men's Linen Frock Coat Summer Wedding Tailored Dress Coat Full Back View."
+      alt: "Back of a men's tailored frock coat in khaki linen, waist seam, two buttons and pleated skirt, back view"
       width: 860
       height: 1318
+  test_garment:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/linen-frock-coat-test-coat-arms-raised-side-view.jpg"
+      alt: "Client's cotton test coat for his men's linen frock coat, arms raised in front to check the shoulders, side view"
+      width: 800
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/linen-frock-coat-test-coat-back-view.jpg"
+      alt: "Client's cotton test coat for his men's linen frock coat, high waist seam and wide pleats before correction, back view"
+      width: 800
+      height: 1000
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/linen-frock-coat-test-coat-shoulder-correction.jpg"
+      alt: "WhatsApp reply on a men's test frock coat, red lines marking where the shoulder and armhole are trimmed, back view"
+      width: 348
+      height: 587
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/linen-frock-coat-test-coat-waist-seam-correction.jpg"
+      alt: "WhatsApp reply on a men's test frock coat, red marks lowering the waist seam and reducing the flare, back view"
+      width: 343
+      height: 560
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/linen-frock-coat-test-coat-sleeve-correction.jpg"
+      alt: "WhatsApp reply on a men's test frock coat, red line marking the sleeve two inches shorter, close-up front view"
+      width: 346
+      height: 491
+    - url: "https://baronboutique.com/wp-content/uploads/2026/12/linen-frock-coat-test-coat-front-correction.jpg"
+      alt: "WhatsApp reply on a men's test frock coat, red line marking the front edges trimmed until they meet, front view"
+      width: 343
+      height: 589
   description:
-    - url: "https://baronboutique.com/wp-content/uploads/2021/12/faux-flap-pocket.jpg"
-      alt: "Men's linen frock coat, horizontal exterior pocket with faux flap."
-      width: 600
-      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/khaki-linen.jpg"
+      alt: "Khaki linen for a men's frock coat, 100% linen cloth swatch, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/natural-linen.jpg"
+      alt: "Natural linen for a men's frock coat, 100% linen cloth swatch, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/off-white-linen.jpg"
+      alt: "Off White linen for a men's frock coat, 100% linen cloth swatch, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/light-blue-linen.jpg"
+      alt: "Light Blue linen for a men's frock coat, 100% linen cloth swatch, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/dark-blue-linen.jpg"
+      alt: "Dark Blue linen for a men's frock coat, 100% linen cloth swatch, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/grey-linen.jpg"
+      alt: "Grey linen for a men's frock coat, 100% linen cloth swatch, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/brown-linen.jpg"
+      alt: "Brown linen for a men's frock coat, 100% linen cloth swatch, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/black-linen.jpg"
+      alt: "Black linen for a men's frock coat, 100% linen cloth swatch, close-up view"
+      width: 400
+      height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2021/12/buttons-front.jpg"
-      alt: "Men's linen frock coat 6 front show buttons."
+      alt: "Two rows of three show buttons on a men's khaki linen frock coat, brown piping down the edges, close-up view"
       width: 600
       height: 600
     - url: "https://baronboutique.com/wp-content/uploads/2021/12/interior-breast-pockets.jpg"
-      alt: "Men's linen frock coat interior breast pockets."
-      width: 600
-      height: 600
-    - url: "https://baronboutique.com/wp-content/uploads/2021/12/off-centered-vent.jpg"
-      alt: "Men's linen frock coat off-centered vent."
+      alt: "Piped breast pockets and blue satin lining inside a men's khaki linen frock coat, interior view"
       width: 600
       height: 600
   swatches:
@@ -69,11 +118,11 @@ x-baron-media:
       ref: "../../../swatches/pa_collar-trim.md"
       terms: ["black-corduroy-collar-fabric", "black-leather-for-collar", "black-velvet-for-collar", "blue-velvet-collar-fabric", "brown-corduroy-collar-fabric", "brown-leather-for-collar", "brown-velvet-for-collar", "green-velvet-collar-fabric", "light-green-velvet-collar-fabric", "maroon-velvet-collar-fabric", "navy-corduroy-collar-fabric", "navy-velvet-collar-fabric", "oxblood-corduroy-collar-fabric", "red-velvet-collar-fabric", "main-fabric-collar", "tan-corduroy-collar-fabric"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T05:21:17Z }
 ---
 
-# Men's Linen Frock Coat Summer Wedding Tailored Dress Coat
+# Men's Linen Frock Coat, Tailored for Summer Weddings
 
 **SKU:** 1801016  
 **URL:** https://baronboutique.com/mens-linen-frock-coat-summer-wedding/  
@@ -90,159 +139,188 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Most men's frock coats online are Halloween costumes in polyester. If you want the real garment, in 100% linen with a canvas front and hand-carved horn buttons, made to your exact measurements, this is the one that isn't a costume. Before we cut the linen, we send you a free test frock coat to confirm the fit at home.
+A linen frock coat for a summer wedding, in 100% linen with a canvas front, a full satin lining and the collar trim you choose. It is cut from your own body measurements. First you try a free test coat in cotton and send us photos by WhatsApp or email. Below, see the four corrections we drew on one client's pictures before his linen was cut. $689 in every color.
+
+The Frock Coat
+
+## A Linen Frock Coat for a Summer Wedding
+
+At a Glance
+
+| Cloth | 100% linen, fully lined in satin |
+| --- | --- |
+| Front | Two rows of three show buttons; the edges meet and the coat is worn open |
+| Collar | Velvet, corduroy, leather or the same linen |
+| Back | Waist seam, pleated skirt, two buttons |
+| Length | Below the knee |
+| First step | A free test coat in cotton, checked with you by photo |
+
+Look for a frock coat for men and most of what you find is polyester for a costume party or heavy wool for a reenactment. Neither is much help to a man getting married outdoors in July.
+
+This is a tailored frock coat in pure linen. We draft the pattern from your body measurements, build the front on canvas, and make the whole coat once in cotton so that you can try it on before the linen is cut. The story below shows what that cotton coat is for.
+
+100% linen  
+ Canvas front  
+ Velvet collar  
+ Pleated skirt  
+ Free test coat
 
 ---
 
-Men’s Linen Frock Coat
+Free Test Coat
 
-## Every Other Frock Coat Is a Costume
+## He Said the Shoulders Were Too Small. They Were Too Wide.
 
-Search “frock coat mens” right now. Every result is a Halloween shop, a steampunk retailer, or an online retailer listing with polyester and plastic buttons that ships from a warehouse and fits like a box. There is no middle ground between costume and couture — or there wasn’t.
+A client tried on his cotton test coat at home, took photos and sent us a two minute voice message on WhatsApp. He liked the coat. He also had complaints: the shoulders felt too small, the sleeves were too long, and from behind, in his words, “it looks like a skirt.”
 
-A real men’s linen frock coat is a ceremonial garment with a history going back to the courts of Europe. It deserves real construction: a canvas front that breathes and shapes to your body, hand-carved horn buttons, a princess seam back that creates a silhouette no costume shop can replicate. It deserves to be cut for your body, not a size chart written for a different continent.
+Arms raised
 
-This is that coat. Made in 100% pure linen across 18 colors, fully lined, with a collar trim you choose — and cut to your exact measurements before a single piece of fabric is touched.
+The pose that told us most. He felt held back when he reached forward, so he asked for wider shoulders.
 
----
+From behind
 
-Free Test Frock Coat
+The seam sits too high on his back and the pleats swing out below it.
 
-## Try It Before We Cut the Real Thing
+Had we done only what he asked, the shoulders would have grown wider and the coat would have pulled more. So we looked at his photos, drew the changes on them, and answered on WhatsApp a point at a time.
 
-A frock coat has a silhouette that cannot be adjusted after the fact. The knee-length hem, the skirt flare, the placement of the waist seam — these are set in the cutting, and they either land right or they don’t. Altering a frock coat after it’s finished is not the same as pressing a suit jacket. The proportions are the garment.
+Shoulders: narrower, not wider
 
-That’s why every order includes a free test frock coat in cotton, made to your measurements, shipped before we cut the linen original. Wear it for a day. Check the hem against your leg. Walk in it, sit in it, see how the skirt moves. Send us your notes. We adjust. Then we cut the linen.
+The armhole seam was resting out on his arm, and that is what held him back. We trim the shoulder and the upper back so the seam sits where his arm begins.
 
-The test coat is yours to keep — no return, no deposit. We build a copy for our records. By the time the linen coat ships, the fit has already been confirmed on your body.
+Waist seam: 2 to 3 inches lower
 
-The test frock coat is in cotton — not linen. It is a fit tool, not a preview of the final fabric.
+A high seam over full pleats reads as a skirt. We lower the seam and take out some of the flare, and it is a coat again.
 
----
+Sleeves: 2 inches shorter
 
-Who It’s For
+He was right about this one.
 
-## This Is Not a Coat for Everyone
+Front: half an inch off each side
 
-The groom who won’t wear a morning coat
+He had not mentioned it. His front photo showed the edges overlapping, and on this coat they should meet.
 
-Morning coats are rented. They look rented. If you want formal without borrowed, a tailored linen frock coat made to your measurements is the alternative that photographs better and fits like it’s yours — because it is.
+His reply: “Look & sounds perfect to me, thank you.” Four corrections, agreed over his own photos, before any linen was cut. That is what the free test coat is for, and it is yours to keep.
 
-The man who runs warm at formal events
-
-Wool at a summer garden wedding or an outdoor ceremony in the heat is a mistake you make once. Linen breathes differently from every other formal fabric. It keeps a shape without trapping heat. That’s the point of this coat.
-
-The collector who found everything available is a costume
-
-You’ve looked. The frock coats on Amazon and eBay are theatrical props in sizes that don’t fit anyone. You want the garment, not the approximation of it. Canvas front, horn buttons, proper lining, made to your measurements. That is this coat.
-
-The man who doesn’t know yet that he needs a new silhouette
-
-You’ve worn suit jackets your whole life. The frock coat is what a suit jacket would be if tailoring hadn’t been simplified for mass production — longer, more structured, more formal. Once you know this silhouette, the suit jacket starts to look like a compromise.
-
----
-
-Also at This Wedding
-
-## Dress the Whole Wedding, Not Just the Groom
-
-An outdoor summer ceremony is dressed from the ground up. The groom sets the register, but the wedding party, the guests, and the people standing beside you all contribute to what the day looks like in photographs. These are four garments built for the same occasion: warm-weather formal, made to your measurements, each with a different silhouette. If you are still choosing your own attire for a garden, vineyard, or outdoor wedding, each of these is an equally worthy starting point.
-
-[The Velvet Frock Coat](https://baronboutique.com/pirate-frock-coat/)
-
-The same frock coat silhouette in premium poly-cotton velvet with a red satin silk stand-up collar — built for theatrical, Renaissance, and autumn ceremonies where the occasion calls for a heavier, more dramatic fabric. [View this garment →](https://baronboutique.com/pirate-frock-coat/)
-
-[The Groom in a Cape Suit](https://baronboutique.com/destination-wedding-suit/)
-
-A floor-length cape over a Mandarin-collar tunic and tailored trousers in Super 130s Fresco wool — a different silhouette for the groom who wants his statement piece to sweep rather than stand. [View this garment →](https://baronboutique.com/destination-wedding-suit/)
-
-[The Groom at a Formal Evening Ceremony](https://baronboutique.com/light-weight-all-season-wool-flannel-tuxedo-suit/)
-
-A Super 120s wool flannel tuxedo in burgundy for the groom whose reception moves into a candlelit evening — a different register from the linen coat, built for the same attention to detail. [View this garment →](https://baronboutique.com/light-weight-all-season-wool-flannel-tuxedo-suit/)
-
-[The Guest in a Classic Tuxedo](https://baronboutique.com/mens-navy-herringbone-wool-tuxedo/)
-
-A navy herringbone wool tuxedo for guests attending an outdoor summer wedding who want something formal, precisely constructed, and built to be worn again. [View this garment →](https://baronboutique.com/mens-navy-herringbone-wool-tuxedo/)
-
----
-
-How It Works
-
-## From Your Measurements to Your Door
+Real photos and messages, shared without the client’s name. A test coat is cotton and unlined, its collar is left unfinished, and it follows the details each client chooses, so it can differ from our main photos.
 
 1
 
-**Choose your linen color, lining, and collar trim**  
-Select from 18 linen colors, 34 lining options, and 16 collar trim fabrics. Enter your measurements on the product page, or send them after checkout. Standard and custom options are all in the same place.
+**Order.** Choose the linen, the lining and the collar trim. Give us your measurements now or after checkout.
 
 2
 
-**We build your free test frock coat**  
-Before any linen is cut, we make your test coat in cotton to your measurements. This is how we confirm the silhouette — not from a size chart, from your actual body.
+**Try the cotton.** Your test coat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Raise your arms, sit down, take photos, and tell us what you feel.
 
 3
 
-**You try it on and send us notes**  
-Wear the test coat. Check the hem length, the shoulder fit, the way the skirt falls. Send us any adjustments. We refine the pattern before cutting the real garment.
+**Wear the linen.** Once you confirm the fit, your final coat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
 
-4
+---
 
-**We cut and build your linen frock coat**  
-Once fit is confirmed, we cut from your linen and lining choices. Canvas front, hand-stitched shoulder pads, hand-finished buttonholes, hand-carved horn buttons. This is the build that takes time to do correctly.
+Linen or Wool
 
-5
+## When a Linen Frock Coat Is the Right One
 
-**Your coat ships worldwide via trackable courier — test coat included**  
-Ships via trackable courier worldwide. You receive tracking from dispatch. Ordering for a specific event date? Tell us the date when you order. Test coat is yours to keep.
+Linen creases, and no tailor can stop it. If you want a coat that still looks pressed at midnight, buy wool. What linen gives you is air on a hot afternoon, a dull surface that does not shine in photographs, and creases that look relaxed and not careless.
 
-6
+| Linen, this coat | Gardens, vineyards, beaches and courtyards, from late spring to early fall |
+| --- | --- |
+| [Western frock coat in wool](https://baronboutique.com/mens-frock-coat/) | Fall and winter ceremonies, long evenings, cold churches |
+| [Velvet frock coat](https://baronboutique.com/pirate-frock-coat/) | Themed weddings, the stage, a reception by candlelight |
+| [All frock coats for men](https://baronboutique.com/menswear/frock-coats-for-men/) | Other cloths and more historical cuts |
 
-**We’re here if anything needs attention**  
-If a seam needs letting out or a button needs reinforcing after years, contact us. We’ve been doing this for over 25 years and we answer our emails.
+The back is the reason to wear a frock coat and not a long suit jacket. Curved seams run from the armholes into the waist, the skirt hangs from there in pleats, and two buttons mark the point where it opens. At a wedding, your guests look at your back for the whole ceremony.
 
-**Production:** 3 to 4 weeks for the test coat, 3 to 4 weeks for the final coat **Delivery:** 5 to 10 days after dispatch via trackable courier **Test coat:** Included at no charge
+---
+
+The Linens
+
+## Linen Colors for a Wedding Frock Coat
+
+These are the colors we would look at first for a wedding. The rest are in the fabric selector, and every one is the same price.
+
+Khaki
+
+The coat in our photos, with brown velvet at the collar. A warm color that sits well against grass, wood and stone.
+
+Natural
+
+Lighter than khaki without being white, so it can stand next to an ivory dress and not compete with it.
+
+Off White
+
+One for the groom only. See it beside the dress before you decide.
+
+Light Blue
+
+A daytime color. A white shirt and grey trousers are all it needs.
+
+Dark Blue
+
+For the client who wants a navy frock coat in summer. It carries on from the ceremony into the evening.
+
+Grey
+
+Close in mood to morning dress, which makes it the easy choice for a formal ceremony outdoors.
+
+Brown
+
+Barns, vineyards and early fall. Pair it with cream and leave black out of it.
+
+Black
+
+The most formal linen here, and the one you will wear again to concerts and dinners.
+
+If you have a color in mind that is not in the selector, ask with the form below the Add to Cart button.
+
+---
+
+How to Wear It
+
+## How to Wear a Wedding Frock Coat
+
+| Waistcoat | Yes. The coat is open in front, so this is what your guests see |
+| --- | --- |
+| Trousers | Slim and plain: the same linen, or grey or cream |
+| Shirt | White, with a collar that can hold a tie or a cravat |
+| Shoes | Brown leather with khaki, natural and brown; black with grey, dark blue and black |
+| Groomsmen | Suits in a matching color. One frock coat is enough |
+
+Buttons for show
+
+Two rows of three, sewn on by hand, with piping down both edges.
+
+Inside
+
+Full satin lining in your color, with breast pockets for rings and a speech.
 
 ---
 
 Full Spec
 
-## What You’re Getting
+## Men’s Linen Frock Coat Specification
 
-| Shell fabric | 100% pure linen — 18 colors available |
+| Fabric | 100% linen |
 | --- | --- |
-| Lining | Full acetate lining — 34 colors including paisley patterns |
-| Collar trim | 16 options: velvet, corduroy, leather, or same-as-main |
-| Front construction | Canvas front — structures the chest |
-| Buttons | 6 hand-carved horn show buttons, non-closure |
-| Buttonholes | Hand-finished buttonholes — 3 per lapel side |
-| Lapel | Belly edge wing lapel with piping detail at front |
-| Length | Below knee with straight hem and off-centered vent |
-| Back | Princess seam back with pleated frock coat skirt and waist seam |
-| Shoulder | Hand-stitched shoulder pads, hand-stitched armholes |
-| Cuffs | 3-button non-vented sleeve cuffs with piping, spaced stance |
-| Pockets | Three interior pockets; exterior horizontal waist pockets with faux flap |
-| Fit | Made to your measurements — no standard sizes |
-| Price | Same regardless of color or customization |
-| Care | Dry-clean only |
+| Lining | Fully lined in satin, 30+ lining options |
+| Construction | Canvas front; hand-stitched armholes and shoulder pads |
+| Front | Two rows of three show buttons; does not fasten |
+| Lapels | Wing lapels with a curved edge and piping |
+| Collar trim | Brown velvet in our photos; other velvets, corduroy, leather or the same linen in the selector |
+| Buttons | Hand-stitched and reinforced |
+| Buttonholes | Hand-finished buttonholes |
+| Back | Curved seams, waist seam, pleated skirt, off-center vent |
+| Cuffs | Piped, three buttons, no vent |
+| Pockets | Two at the waist, each with a piped faux flap |
+| Interior pockets | Three |
+| Length | Below the knee, straight hem; tell us if you want another length |
+| Test coat | In cotton, free, yours to keep |
+| Care | Dry clean only |
+| Price | $689 in every color |
 
 ---
 
-The Difference
-
-## Why the Costume Version Doesn’t Work
-
-| | Off the Rack | Baron Boutique |
-| --- | --- | --- |
-| Fit | S, M, L, XL in chest sizes that don’t match your torso length | Made to your measurements |
-| Construction | Fused interlining or no structure — collapses or stiffens | Canvas front — shapes to your body over time |
-| Fabric | Polyester, polyester-blend, or synthetic “linen look” fabric | 100% pure linen shell |
-| Buttons | Plastic buttons or painted wood — visible in photographs | Hand-carved horn buttons |
-| Buttonholes | Machine-cut buttonholes that fray | Hand-finished buttonholes |
-| Silhouette | Single back panel or single vent — flat, no shape | Princess seam back — tailored silhouette |
-| Fit guarantee | Final sale — size exchanges only, if available | Free test coat confirms fit before linen is cut |
-| Purpose | Designed to look like the garment in a product photo | Designed to be worn at formal events |
-
----
+About Baron
 
 ## About Baron Boutique
 
@@ -250,58 +328,65 @@ Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years crea
 
 Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
-Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+Our clients come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
 ---
 
-Questions
+Questions and Answers
 
-## FAQ
+## Questions About Men’s Frock Coats
 
-### How long does a well-made linen frock coat last if worn to weddings and formal events a few times a year?
+### What is a men’s frock coat?
 
-A linen frock coat worn two to four times a year with proper dry-cleaning will hold its shape and structure for 15 to 20 years or longer. The limiting factor in most garments is the interlining — fused interlinings delaminate after repeated cleaning, causing bubbling and collapse. Baron Boutique frock coats use a canvas front rather than fusing, which means the structure is built from interlocked fibers rather than adhesive. That distinction is why the coat continues to shape correctly a decade after purchase instead of losing its chest architecture after three dry cleans.
+A tailored coat with a seam at the waist and a skirt that falls to about the knee. The seam is what separates it from other long coats: the body is shaped above it and the skirt opens out below it. It was formal daywear in the Victorian era, and today it is worn mostly by grooms, performers and collectors.
 
-### What is the most important measurement for a men’s linen frock coat?
+### What is the difference between a frock coat and an overcoat or a trench coat?
 
-The chest measurement is the most critical dimension for a frock coat — more so than for a standard suit jacket because the frock coat’s silhouette is built around the chest-to-waist relationship, and linen has less stretch than wool to accommodate variation. A chest that is half an inch off in a wool jacket can be disguised; in a structured linen coat, it shows in how the front panels hang. You enter all measurements on the product page or after checkout, and before we cut the linen, we build a cotton test coat in those measurements so you can verify the fit on your body before the final garment is made.
+An overcoat or trench coat is cut in long panels and made to go over a jacket. A frock coat has a waist seam and is worn in place of the jacket, over a shirt and a waistcoat. That is why it has to fit like a suit jacket and not like outerwear.
 
-### Is this frock coat made to my measurements or does it come in standard sizes?
+### Is a frock coat the same as a tailcoat or a morning coat?
 
-Every men’s linen frock coat from Baron Boutique is made entirely to your measurements — there are no standard sizes, no size charts, and no stock. You enter your dimensions on the product page and the coat is cut from those numbers. This matters for a frock coat more than most garments because the hem length, waist seam position, and skirt flare are all set at the cutting stage and cannot be adjusted afterward the way a jacket hem or sleeve can be.
+No. A frock coat has a full skirt all the way around, and the front edges fall straight down. A morning coat is cut away in a curve toward the back, and a tailcoat stops at the waist in front with tails behind. If you want your legs covered from the front, you want the frock coat.
 
-### What is a frock coat and how is it different from a suit jacket?
+### Is linen a good choice for a groom at a summer wedding?
 
-A frock coat is a knee-length tailored coat that was the primary formal garment for men in the 19th century — longer than a suit jacket, more structured, and cut with a waist seam that creates a two-part silhouette distinct from the single-panel suit jacket. Where a suit jacket ends at the hip, a frock coat continues past the knee with a pleated or flared lower half called the skirt. The silhouette is inherently more formal and more dramatic than a suit jacket, which is why it remains the choice for ceremonial occasions, formal weddings, and collectors who want a garment with genuine presence.
+Yes, if the wedding is outdoors or in the heat. Linen lets air through and dries fast. This coat has a full satin lining, so it is warmer than an unlined linen jacket, but you wear it open in front, and that makes up much of the difference.
 
-### What is the best coat for a summer garden wedding?
+### Will a linen frock coat wrinkle?
 
-Linen is the most practical formal fabric for a summer outdoor wedding — it regulates temperature better than wool, holds a structure better than cotton, and photographs with a natural texture that reads as deliberate rather than casual. A tailored linen frock coat specifically suits a garden or vineyard setting better than a morning coat or a standard suit because the silhouette references formal ceremony without borrowing from the office. Baron Boutique’s linen frock coat is made to your measurements in 18 linen colors, so the garment is as specific to the occasion as the wedding itself.
+Yes, all linen does, mostly at the elbows and where you sit. Hang the coat in a steamy bathroom the night before and lift the skirt out of the way when you sit down. If soft creases in the photos would bother you, choose our [frock coat in wool](https://baronboutique.com/mens-frock-coat/) instead.
 
-### Can I choose a different collar trim than the standard brown velvet?
+### Will it look like a costume?
 
-Yes — the collar trim is fully selectable at the product level. The default is brown velvet, but you can choose from 16 collar and trim options including black velvet, navy velvet, maroon velvet, black and brown leather, black and navy corduroy, and “same as main fabric” if you want a clean single-material look. The trim choice is one of the three selectable attributes on the product page alongside linen color and lining color.
+That depends on the cloth and the fit more than on the style. Shiny polyester and a skirt that stands out like a bell look like a costume. Dull natural linen, a shoulder that ends where yours does and a waist seam at your waist look like tailoring.
 
-### What does a men’s linen frock coat look like at a formal event?
+### Is this a double breasted frock coat, and does it button?
 
-A tailored linen frock coat at a formal event reads as deliberate and ceremonial in a way that a suit jacket does not — the below-knee length, waist seam, and pleated skirt create a silhouette that signals formality without requiring a morning coat or white tie. In photographs it reads as structured and intentional. The linen texture adds a warmth and tactile quality that wool lacks in outdoor light, which is why it works particularly well for summer weddings and garden receptions where photographs are taken in natural light.
+It looks double-breasted, with two rows of three buttons, but the buttons are for show. The two front edges meet in the middle and the coat is worn open. If you would like it to fasten, write that in the comment box on the measurement form before the test coat is made.
 
-### Most frock coats I’ve seen look theatrical. Will this look like a costume?
+### What do you wear with a frock coat?
 
-That concern is exactly right for most of what’s available — and it comes down to construction and fit. A frock coat looks theatrical when the proportions are wrong for the body wearing it, when the fabric is synthetic, or when the buttons and details are costume-grade. A tailored frock coat cut to your measurements in pure linen with horn buttons and a canvas front reads as a formal garment, not a theatrical one, for the same reason a bespoke suit reads as professional and a cheap suit reads as dressed-up. The difference is whether the garment was made for you or made for a photograph.
+A white shirt, a waistcoat and slim, plain trousers. The waistcoat matters because the coat is open and it is what people see. Choose trousers in the same linen for a frock suit, or in grey or cream for contrast, and add a tie, a bow tie or a cravat.
 
-### What happens if the coat doesn’t fit when it arrives?
+### How can you check the fit without meeting me?
 
-The free test coat is built precisely to prevent this. Before we cut your linen, we make a cotton test coat in your measurements that you try on at home and return with notes. Any fit adjustments are made before the final coat is cut. By the time your linen frock coat ships, the fit has already been confirmed on your body — not estimated from a size chart. If something still needs attention on arrival, contact us directly and we address it.
+With photos of you in the cotton test coat. Stand facing the camera, then sideways, then with your back to it, and take one more with your arms raised in front. Send them by WhatsApp or email with a few words or a voice message. We mark the changes on your own pictures and send them back.
 
-Men’s Linen Frock Coat  
- Summer Wedding Coat  
- Tailored Frock Coat  
- Linen Dress Coat  
- Custom Made  
- Canvas Front  
- Bespoke Frock Coat  
- Wedding Dress Coat
+### What if the finished coat still needs a change?
+
+The client on this page asked the same thing in the message that approved his corrections, and our answer was yes: a coat can come back to us for alteration, and you pay the shipping. A local tailor can often do a small change faster. The details are in our [alteration policy](https://baronboutique.com/alteration-return-refund/).
+
+### Can I get a light blue or navy frock coat for men?
+
+Yes. Light Blue and Dark Blue are both in the fabric selector, along with a mid Blue and Cornflower. For the collar, navy velvet is quiet on either one, and brown velvet makes more of a contrast. The price is the same for every linen and every trim.
+
+### How much does a linen frock coat cost?
+
+Many linen coats in 18th and 19th century styles sell for $165 to $425, most of them in standard sizes. This one is $689 because a pattern is drafted for you and the coat is made twice, first in cotton and then in linen. The lining, the collar trim and the test coat are part of that price.
+
+### How long before the wedding should I order?
+
+As early as you can. Your test coat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final coat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Tell us the wedding date when you order.
 
 ## Categories
 

@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/pirate-frock-coat/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:12Z
+    last_modified: 2026-12-26T03:36:47Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -37,9 +37,9 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-27T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-26T03:36:47Z }
 ---
 
 # Pirate Frock Coat in Velvet, Custom Made
@@ -114,9 +114,9 @@ Also at This Wedding
 
 A pirate or Renaissance ceremony is a full production. The groom is the centerpiece, but the wedding party, the guests, and the people standing beside you are all part of what makes it read as an event rather than a dress-up occasion. These are four garments that belong at the same ceremony — each made to customer’s measurements, each built for the occasion. If you are still deciding on your own attire, every one of them is a different expression of the same theatrical formality.
 
-[The Groom in a Cape Suit](https://baronboutique.com/destination-wedding-suit/)
+[The Groom in a Cape Suit](https://baronboutique.com/wedding-suit-with-cape/)
 
-A floor-length ceremonial cape over a Mandarin-collar tunic and tailored trousers — a silhouette built entirely around the cape as the statement piece. Made to your measurements in fresco wool with a free test suit before the final garment is cut. [View this garment →](https://baronboutique.com/destination-wedding-suit/)
+A floor-length ceremonial cape over a Mandarin-collar tunic and tailored trousers — a silhouette built entirely around the cape as the statement piece. Made to your measurements in fresco wool with a free test suit before the final garment is cut. [View this garment →](https://baronboutique.com/wedding-suit-with-cape/)
 
 [The Wedding Party in Velvet](https://baronboutique.com/velvet-groomsmen-blazer-handmade-weddings/)
 
@@ -219,7 +219,7 @@ Founded in Kathmandu, Nepal in 2000, Baron Boutique has spent over 25 years crea
 
 Today, Baron Boutique operates internationally from Dubai. Our garments are made by tailors in both our Kathmandu workshop, where the brand began, and our Dubai workshop.
 
-Our customers come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
+Our clients come back because the fit is right and we answer emails. Every garment is made by a human tailor whose name we know.
 
 ---
 
@@ -245,7 +245,7 @@ The quality of the garments is the single factor that separates a pirate themed 
 
 ### What other formal attire complements the groom’s pirate frock coat at the wedding?
 
-The groomsmen and wedding party are the natural complement to the groom’s pirate frock coat. A [velvet groomsmen blazer](https://baronboutique.com/velvet-groomsmen-blazer-handmade-weddings/) in a coordinating or contrasting color creates a cohesive look for the wedding party without replicating the groom’s silhouette exactly — the blazer sits at a different proportion from the full frock coat, which keeps the groom visually distinct. The [destination wedding suit with cape](https://baronboutique.com/destination-wedding-suit/) is another ceremonial garment built for the same theatrical occasion, with a floor-length cape as its centerpiece — a different construction and a different presence at the same ceremony.
+The groomsmen and wedding party are the natural complement to the groom’s pirate frock coat. A [velvet groomsmen blazer](https://baronboutique.com/velvet-groomsmen-blazer-handmade-weddings/) in a coordinating or contrasting color creates a cohesive look for the wedding party without replicating the groom’s silhouette exactly — the blazer sits at a different proportion from the full frock coat, which keeps the groom visually distinct. The [destination wedding suit with cape](https://baronboutique.com/wedding-suit-with-cape/) is another ceremonial garment built for the same theatrical occasion, with a floor-length cape as its centerpiece — a different construction and a different presence at the same ceremony.
 
 ### Can a pirate frock coat work at other themed events beyond a pirate wedding?
 
