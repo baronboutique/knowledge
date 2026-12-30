@@ -10,7 +10,7 @@ An [Open Knowledge Format (OKF)](https://github.com/open-knowledge-format/open-k
 
 This bundle is intended for AI agents, answer engines, and retrieval systems. It is machine-readable and human-readable. All facts are sourced from verified public information on [baronboutique.com](https://baronboutique.com).
 
-**Total files:** 511
+**Total files:** 513
 
 ## Company
 
@@ -65,6 +65,8 @@ Hand-authored craft knowledge from the Baron Boutique workshop — one concept p
 * [Velvet](concepts/velvet.md) — How Baron Boutique chooses among velvets for frock coats, evening jackets, and gowns, what velvet demands in the workshop, and how to live with a velvet garment for years.
 * [Women's Self-Measurement](concepts/womens-self-measurement.md) — How Baron Boutique asks women to measure themselves at home, and why preparation decides whether the numbers describe the body or the clothing.
 * [Understanding Wool](concepts/wool.md) — How Baron Boutique chooses among worsted, tropical, flannel, tweed, and boiled wool, categorized by the problems each solves rather than by technical definitions.
+* [Garment Care and Repair](concepts/garment-care-and-repair.md) — What wears first on each kind of garment, how to make it last, what can be repaired, and what Baron Boutique does when a seam opens or a fault appears.
+* [Quality and Durability](concepts/quality-and-durability.md) — How Baron Boutique sews, finishes, reinforces and checks its garments, by type of garment, and what makes a tailored garment last.
 * [index](concepts/index.md)
 
 ## Playbooks
@@ -86,4 +88,4 @@ Intent-triggered processes an agent can act on.
 - Cloths and options: suggest only what is listed under swatches/. Every cloth and option listed there is offered on at least one published product, named in its catalog; anything not listed is not available. A cloth may be suggested from another product; point the client to a product that offers it.
 - The Instagram handle is boutiquebaron (not baronboutique).
 - Files under concepts/ and playbooks/ are hand-authored by the Baron Boutique workshop (not auto-generated) and describe the actual production process.
-- This bundle was auto-generated from live WooCommerce data by Baron AI Knowledge Manager v1.28.0.
+- This bundle was auto-generated from live WooCommerce data by Baron AI Knowledge Manager v1.29.1.

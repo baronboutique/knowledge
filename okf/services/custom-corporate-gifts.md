@@ -9,14 +9,14 @@ sources:
     resource: https://baronboutique.com/custom-corporate-gifts/
     title: "Custom Corporate Gifts"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:16Z
+    last_modified: 2026-12-30T05:35:09Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T05:35:09Z }
 ---
 
 Baron Boutique produces branded corporate cashmere gifts to order: scarves, shawls, wraps and pashminas, hand-knitted beanies, gloves and socks, throws, and boxed gift sets. Grade A cashmere is handwoven and hand-knitted in Nepal, Pantone color-matched from over 350 hand-dyed colors using Azo-free dyes, and branded with an embroidered logo, a custom woven label, or a pattern woven into the cloth. A concept illustration and mockup are approved before anything is produced. Minimum order is 6 pieces. Production takes 3 to 4 weeks at 6 pieces and 45 to 50 days up to 200 pieces, with larger programs agreed individually. Delivered gift-ready worldwide with tracking, typically 4 to 6 days in transit. Quotes are returned within 24 hours.
@@ -27,7 +27,7 @@ Baron Boutique produces branded corporate cashmere gifts to order: scarves, shaw
 
 For companies that want to give a gift no one puts in a drawer. Baron Boutique makes branded corporate cashmere, handwoven in Nepal, matched to your brand colors, finished with your logo, and delivered gift-ready anywhere in the world. Scarves and wraps, knitted accessories, throws, and full gift sets. Today our corporate range is cashmere. It is growing.
 
-**In one line:** Baron Boutique corporate gifts are bespoke, branded cashmere pieces (scarves, wraps and pashminas, knitted beanies, gloves and socks, throws, and gift sets) handwoven in Nepal, personalized with your Pantone-matched colors and an embroidered logo, woven label, or custom woven pattern. You approve a design proof before we make anything, orders start from 6 pieces, prices start from $45 per piece, and everything ships gift-ready worldwide. Quotes answered within 24 hours.
+**In one line:** Baron Boutique corporate gifts are bespoke, branded cashmere pieces (scarves, wraps and pashminas, knitted beanies, gloves and socks, throws, and gift sets) handwoven in Nepal, personalized with your Pantone-matched colors and an embroidered logo, woven label, or custom woven pattern. You approve a design proof before we make anything, orders start from 6 pieces, prices start from $65 per piece, and everything ships gift-ready worldwide. Quotes answered within 24 hours.
 
 ## Why Cashmere Works as a Corporate Gift
 
@@ -165,7 +165,7 @@ Whether you are gifting 6 board members or 200 clients at year-end, the process 
 | Design proof | Concept illustration and mockup approved before production |
 | Samples | Reference cashmere piece available at cost |
 | Minimum order | From 6 pieces |
-| Starting prices | Socks from $45, beanies from $65, gloves from $70, scarves, wraps and throws from $209 per piece. Gift sets priced to contents |
+| Starting prices | Socks from $65, beanies from $85, gloves from $90, scarves from $209, wraps and throws from $299 per piece. |
 | Proof and sample time | About 3 to 4 weeks, depending on the design |
 | Production time | About 3 to 4 weeks for 6 pieces. 45 to 50 days for larger orders up to 200 pieces. Above 200 pieces agreed with you directly |
 | Transit time | 4 to 6 days by tracked courier after dispatch |
@@ -183,7 +183,7 @@ Corporate orders start from 6 pieces. The same made-to-order service works for a
 
 ### How much do corporate cashmere gifts cost?
 
-Starting prices per piece are $45 for knitted socks, $65 for beanies, $70 for gloves, and $209 for scarves, shawls, wraps, pashminas, and throws. These apply to both 100% cashmere and cashmere-silk blends. Gift sets are priced to their contents. Your final quote depends on the customization, the quantity, and the finish, and shipping is quoted separately. Send your brief and we will return a firm figure within 24 hours.
+Starting prices per piece are socks from $65, beanies from $85, gloves from $90, scarves from $209, shawls, wraps, pashminas, and throws from $299. These apply to both 100% cashmere and cashmere-silk blends. Gift sets are priced to their contents. Your final quote depends on the customization, the quantity, and the finish, and shipping is quoted separately. Send your brief and we will return a firm figure within 24 hours.
 
 ### How long does a corporate order take?
 

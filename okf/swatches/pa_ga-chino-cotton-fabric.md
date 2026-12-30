@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:14:55Z }
 ---
 
 # Fabric Swatches: Chino Cotton
@@ -40,7 +40,7 @@ Every Chino Cotton option that a published Baron Boutique product offers, with i
 
 ## Offered on
 
-- [The Unstructured Cotton Suit Slim Fit Custom Made](../products/menswear/mens-suits-blazers/cotton-suit-unstructured.md)
+- [Men’s Unstructured Suit in Chino Cotton, Unlined, Custom Made](../products/menswear/mens-suits-blazers/cotton-suit-unstructured.md)
 
 ## Related
 

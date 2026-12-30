@@ -9,14 +9,14 @@ sources:
     resource: https://baronboutique.com/alteration-return-refund/
     title: "Alteration, Return & Refund Policy"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T06:34:48Z
+    last_modified: 2026-12-30T06:11:26Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:11:26Z }
 ---
 
 # Alteration, Return, and Refund
@@ -52,7 +52,7 @@ If there is any issue with fit or workmanship, we will work with you to resolve 
 You may cancel your order free of charge within 24 hours of placing it. After this window, production or fabric sourcing may have already begun, and the following applies:
 
 - Cancellations made after 24 hours but before the test garment is dispatched may be subject to a partial charge to cover materials already used.
-- Orders cannot be cancelled once the test garment has been shipped, as the final garment will already be in production.
+- Orders cannot be cancelled once the test garment has been shipped. By then we have drafted your pattern and bought the fabric and trims for your final garment, so that we can start tailoring as soon as we receive your feedback.
 
 To request a cancellation, please email [customerservice@baronboutique.com](mailto:customerservice@baronboutique.com) with your order number as soon as possible.
 

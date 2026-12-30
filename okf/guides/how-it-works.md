@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/how-it-works/
     title: "How It Works"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-09-27T09:28:02Z
+    last_modified: 2026-12-30T06:11:18Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T13:30:02Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T13:30:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:11:18Z }
 ---
 
 # How It Works — Ordering Process
@@ -27,9 +27,9 @@ A bespoke order at Baron Boutique follows a defined, step-by-step process. Each 
 ## Steps
 
 1. **Browse and select.** Choose from product categories on baronboutique.com — Menswear, Womenswear, Screen Inspired, or Cashmere.
-2. **Customize.** Select fabric, lining, and style options where available. Add to cart.
-3. **Enter measurements.** In the cart, use the Add Measurements tab to enter body measurements manually or select from predefined sizes with adjustments. A comment box accepts special tailoring instructions.
-4. **Checkout.** Available as a guest or with a registered account. Registered accounts save measurement history for future orders.
+2. **Customize.** On the product page, choose the fabric, the lining and other options where available.
+3. **Fit and measurements.** Still on the product page, before adding to the cart: choose the preferred fit, then either send the measurements after checkout (recommended: a private link comes by email right after the order) or enter them now in the Measurement studio. A comment box accepts special tailoring instructions.
+4. **Add to cart and check out.** Checkout is available as a guest or with a registered account. Registered accounts save measurement history for future orders.
 5. **Pay.** Full payment in advance via PayPal. No PayPal account required — direct card payment available. See [Payment Policy](../policies/payment-policy.md).
 6. **Pattern drafting.** Baron Boutique tailors draft an individual pattern from the submitted measurements, informed by 25+ years of tailoring data.
 7. **Test garment production and shipping.** A cotton test garment (toile / fitting garment) is made and shipped. Your test garment takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
@@ -71,7 +71,7 @@ Rush service is available upon request at no additional cost, subject to product
 **A:** Tell us in the comment field when you order, and again with your test garment photos. One shoulder lower than the other, a longer arm on one side, a fuller seat, a curved back: these are ordinary, and they are precisely what a pattern cut for one person can handle and a size on a rail cannot. The test garment photos are where we see it, so photograph yourself standing naturally rather than holding a corrected posture.
 
 **Q:** How do I send my test garment photos and feedback?  
-**A:** Have someone take clear photos of you wearing the test garment from the front, back and both sides, for each garment in the order. Email them with your written feedback to customerservice@baronboutique.com. Plain daylight, a plain background, arms down and a natural stance are worth more than a good camera. The more specific your feedback, the more precisely we can adjust.
+**A:** Have someone take clear photos of you wearing the test garment from the front, back and both sides, for each garment in the order. Email them with your written feedback to contact@baronboutique.com. Plain daylight, a plain background, arms down and a natural stance are worth more than a good camera. The more specific your feedback, the more precisely we can adjust.
 
 **Q:** How long does the whole process take?  
 **A:** The test garment takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. The final garment takes 3 to 4 weeks to make, counted from the day we receive your feedback, and arrives 5 to 10 days after dispatch. The part in between is yours, and the clock stops while we wait for your photos, so a fast reply shortens the whole order.
@@ -89,16 +89,16 @@ Rush service is available upon request at no additional cost, subject to product
 **A:** By international air courier, FedEx, DHL or UPS, with tracking emailed once your parcel is dispatched. A signature is required on delivery, so if you are out during the day an office address is usually easier. We cannot deliver to PO boxes or to APO and FPO military addresses.
 
 **Q:** Can I change or cancel my order after placing it?  
-**A:** You can cancel free of charge within 24 hours of ordering. After that, fabric sourcing or production may have begun, and a partial charge may apply to cover materials already used. Once the test garment has been dispatched the order cannot be cancelled, because the final garment is already in production. For any change, email customerservice@baronboutique.com with your order number as early as you can.
+**A:** You can cancel free of charge within 24 hours of ordering. After that, fabric sourcing or production may have begun, and a partial charge may apply to cover materials already used. Once the test garment has been dispatched the order cannot be cancelled, because the final garment is already in production. For any change, email contact@baronboutique.com with your order number as early as you can.
 
 **Q:** Can I return a bespoke garment if I change my mind?  
 **A:** No, and we would rather be clear about that before you order than after. A bespoke garment is cut to your body and cannot be resold to anyone else, so custom-made pieces are not returnable or refundable once production has begun. What you get instead is the test garment stage, which catches fit problems before your fabric is cut, and alteration support afterwards. Non-tailored accessories are different: those can be returned within 30 days, unworn and unaltered.
 
 **Q:** What if the final garment still needs alterations?  
-**A:** All garments are made with extra seam allowance for that reason. Take it to a local tailor and we reimburse reasonable costs up to USD $50 for a suit, $35 for a jacket or blazer, $15 for trousers, and $10 for a shirt or a vest. Send the completed alterations form and your tailor's receipt to customerservice@baronboutique.com. A garment altered locally cannot then be returned, which is worth knowing before you go. See our Alteration and Refund Policy.
+**A:** All garments are made with extra seam allowance for that reason. Take it to a local tailor and we reimburse reasonable costs up to USD $50 for a suit, $35 for a jacket or blazer, $15 for trousers, and $10 for a shirt or a vest. Send the completed alterations form and your tailor's receipt to contact@baronboutique.com. A garment altered locally cannot then be returned, which is worth knowing before you go. See our Alteration and Refund Policy.
 
 **Q:** What if my garment arrives damaged or with a fault?  
-**A:** Email customerservice@baronboutique.com within 7 days of delivery with your order number and photographs of the problem. In that case you choose either a full refund or a replacement garment at no cost, and we cover the return shipping. This is separate from a change of mind, and it is not limited by the custom-made rule.
+**A:** Email contact@baronboutique.com within 7 days of delivery with your order number and photographs of the problem. In that case you choose either a full refund or a replacement garment at no cost, and we cover the return shipping. This is separate from a change of mind, and it is not limited by the custom-made rule.
 
 **Q:** If I order again later, do I need another test garment?  
 **A:** Often not. We keep your pattern on file and update it with every correction, so if your measurements have not changed a repeat order can usually skip the test garment stage or need only a small adjustment. That also makes a second order considerably faster than the first.

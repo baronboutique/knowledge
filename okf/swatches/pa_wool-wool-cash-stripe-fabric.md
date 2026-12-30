@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:14:55Z }
 ---
 
 # Fabric Swatches: Merino Wool Cashmere Chalk Stripes
@@ -28,7 +28,7 @@ Every Merino Wool Cashmere Chalk Stripes option that a published Baron Boutique 
 ## Offered on
 
 - [Men’s Chalk Stripe Merino Wool Dress Pants](../products/menswear/merino-wool-dress-pants.md)
-- [Men’s Chalk Stripe Suit, Custom Made in Super 120s Merino Wool-Cashmere](../products/menswear/mens-suits-blazers/merino-wool-cashmere-three-season-chalk-stripes-suit.md)
+- [Men’s Grey Chalk Stripe Suit in Merino Wool and Cashmere, Custom Made](../products/menswear/mens-suits-blazers/grey-chalk-stripe-suit.md)
 
 ## Related
 

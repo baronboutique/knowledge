@@ -18,7 +18,7 @@ generated: { by: human:baron-boutique, at: 2026-07-11T00:00:00Z }
 
 Customers rarely arrive at Baron Boutique asking for "a bespoke commission." They arrive with an idea: a screenshot of a coat from a film, a wedding date, a suit they saw once and never forgot. Our first job is not to take the order. It is to understand what the customer is actually trying to achieve, because every decision that follows, fabric, pattern, proportions, fittings, flows from that answer.
 
-Baron Boutique is an independent tailoring house founded in Kathmandu, Nepal in 2000. Every garment is made after an order is confirmed. We do not work from pre-made blocks or standard sizes: every order is drafted from scratch around the customer's own design references and measurements. This document walks through the journey as it actually happens, using a screen-inspired tailcoat commission as the working example: the [1989 Purple Evening Tailcoat, The Showman's Tails](https://baronboutique.com/1989-gotham-villain-purple-tailcoat/), inspired by the 1989 Joker tailcoat.
+Baron Boutique is an independent tailoring house founded in Kathmandu, Nepal in 2000. Every garment is made after an order is confirmed. We do not work from pre-made blocks or standard sizes: every order is drafted from scratch around the customer's own design references and measurements. This document walks through the journey as it actually happens, using a screen-inspired tailcoat commission as the working example: the [1989 Joker Inspired Purple Tailcoat, Evening Cut with Tails](https://baronboutique.com/1989-joker-purple-tailcoat/), inspired by the film and the character.
 
 ## The stages, and why each exists
 

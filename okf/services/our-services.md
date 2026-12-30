@@ -1,7 +1,7 @@
 ---
 type: Service
 title: "Our Services"
-description: "Baron Boutique operates as a made-to-order tailoring house. Every garment is cut after it is ordered, to one person's measurements, in the fabric they chose, and no ready-made stock is held. Bespoke tailoring includes a hand-cut pattern and a fitting prototype. Garments made to your measurements use a pattern built from scratch with a free test fit and post-delivery alteration support at no extra cost. Cut, make and trim covers client-supplied designs, patterns or fabric. Prototype development has no minimum. Small-batch production starts at 5 pieces per style. Alterations are accepted on garments bought anywhere, with the client covering shipping in both directions. Everything is made in the company's own atelier in Kathmandu and shipped worldwide through FedEx, DHL or UPS with tracking. Timelines are quoted per project rather than published, because they depend on complexity, material availability and how quickly measurements are returned."
+description: "Baron Boutique operates as a made-to-order tailoring house. Every garment is cut after it is ordered, to one person's measurements, in the fabric they chose, and no ready-made stock is held. Bespoke tailoring includes a hand-cut pattern and a fitting prototype. Garments made from ready measurements use a pattern drafted from the measurements the client sends, or from a garment the client sends to be measured, without a test garment and with post-delivery alteration support at no extra cost. The client pays to ship that garment to the workshop, and it is returned with the order. Cut, make and trim covers client-supplied designs, patterns or fabric. Prototype development has no minimum. Small-batch production starts at 5 pieces per style. Alterations are accepted on garments bought anywhere, with the client covering shipping in both directions. Everything is made in the company's own ateliers in Kathmandu and Dubai and shipped worldwide through FedEx, DHL or UPS with tracking. Timelines are quoted per project rather than published, because they depend on complexity, material availability and how quickly measurements are returned."
 resource: https://baronboutique.com/our-services/
 tags: [our-services, bespoke-tailoring, made-to-measure, cmt, prototype-development, small-batch-production, alterations, guide]
 sources:
@@ -9,18 +9,18 @@ sources:
     resource: https://baronboutique.com/our-services/
     title: "Our Services"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:12Z
+    last_modified: 2026-12-30T06:11:21Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:11:21Z }
 ---
 
-Baron Boutique operates as a made-to-order tailoring house. Every garment is cut after it is ordered, to one person's measurements, in the fabric they chose, and no ready-made stock is held. Bespoke tailoring includes a hand-cut pattern and a fitting prototype. Garments made to your measurements use a pattern built from scratch with a free test fit and post-delivery alteration support at no extra cost. Cut, make and trim covers client-supplied designs, patterns or fabric. Prototype development has no minimum. Small-batch production starts at 5 pieces per style. Alterations are accepted on garments bought anywhere, with the client covering shipping in both directions. Everything is made in the company's own atelier in Kathmandu and shipped worldwide through FedEx, DHL or UPS with tracking. Timelines are quoted per project rather than published, because they depend on complexity, material availability and how quickly measurements are returned.
+Baron Boutique operates as a made-to-order tailoring house. Every garment is cut after it is ordered, to one person's measurements, in the fabric they chose, and no ready-made stock is held. Bespoke tailoring includes a hand-cut pattern and a fitting prototype. Garments made from ready measurements use a pattern drafted from the measurements the client sends, or from a garment the client sends to be measured, without a test garment and with post-delivery alteration support at no extra cost. The client pays to ship that garment to the workshop, and it is returned with the order. Cut, make and trim covers client-supplied designs, patterns or fabric. Prototype development has no minimum. Small-batch production starts at 5 pieces per style. Alterations are accepted on garments bought anywhere, with the client covering shipping in both directions. Everything is made in the company's own ateliers in Kathmandu and Dubai and shipped worldwide through FedEx, DHL or UPS with tracking. Timelines are quoted per project rather than published, because they depend on complexity, material availability and how quickly measurements are returned.
 
 **URL:** https://baronboutique.com/our-services/
 
@@ -30,17 +30,17 @@ Baron Boutique is a made-to-order tailoring house. Every garment is cut after it
 
 ## Services at a Glance
 
-The short version, so you can find your service without reading six sections. Every one of them ends at the same place: a garment cut for one person, by our own tailors, in our own atelier.
+The short version, so you can find your service without reading six sections. Every one of them ends at the same place: a garment cut for one person, by our own tailors, in our own ateliers.
 
 | Bespoke tailoring | Pattern hand-cut to your posture and proportions. A fitting prototype is included in the process |
 | --- | --- |
-| Made to your measurements | Pattern built from scratch, never from a template. A free test fit is included, and post-delivery alteration support at no extra cost |
+| Made from your ready measurements | You send measurements you trust, or a garment that fits you well. No test garment is needed. Post-delivery alteration support at no extra cost |
 | Cut, make and trim | You supply the design, pattern or fabric. We check the pattern, cut, sew and finish |
 | Prototype development | No minimum. One sample is a valid order |
 | Small-batch production | From 5 pieces per style |
 | Alterations | Accepted on garments you did not buy from us. You cover shipping both ways |
 | Ready-made stock | None. Nothing is made before it is ordered, so nothing sits on a shelf |
-| Made in | Our own atelier in Kathmandu, by our own tailors |
+| Made in | In our own ateliers in Kathmandu and Dubai, by our own tailors |
 | Where we work | Worldwide, shipped with FedEx, DHL or UPS. Tracking is provided once your order leaves us |
 | Timelines | Quoted with your project. They depend on complexity, material availability and how quickly measurements come back to us |
 
@@ -69,27 +69,31 @@ Because each garment is made for one person, it cannot be resold or repurposed. 
 
 Request Bespoke Consultation
 
-## Garments Made to Your Measurements
+## Made from Your Ready Measurements
 
-**Bespoke-level precision, faster and for less**  
+**You already know what fits. We cut the new garment to it.**  
 
- Your pattern is built from scratch using your measurements, never from a pre-made template. That gets you an accurate fit without the prototype fitting stage, which is where most of the time and cost sits.
+ Choose this service when you already have measurements you trust. Measure the garment that fits you best and send us the numbers, or send us the garment itself and we take the measurements from it. We draft your pattern from those measurements and go straight to your final cloth, without a test garment. That saves time and cost.
+
+If you send us a garment, you pay for the shipping to us, and we send it back to you together with your order.
+
+If you want to improve the fit, or you are unsure of your measurements, choose bespoke: a free test garment in cotton is included.
 
 ### What you get
 
-- A custom pattern built from scratch, not a graded standard size
+- A pattern drafted from your ready measurements, not a graded standard size
+- Your choice: send the measurements, or send the garment
 - Hundreds of fabric and design combinations
-- A guided measurement process, with a free test fit included
+- No test garment stage, so it is faster and costs less than bespoke
 - Post-delivery alteration support at no extra cost
-- The same craftsmanship as bespoke, at a lower price
 
 ### Who it suits
 
-- Professionals who want the fit without the fitting appointments
-- Grooms and groomsmen
+- Clients who own a garment that fits the way they want
+- Weddings, for brides, grooms and their parties, when everyone has reliable measurements
 - Anyone after silk pajamas, a robe or a dressing gown that fits, through our [bespoke silk sleepwear](https://baronboutique.com/bespoke-silk-sleepwear-robes/) service
 - Cosplayers working to a deadline
-- Retailers ordering for a named customer
+- Retailers ordering for a named client
 
 Start Your Order
 
@@ -201,9 +205,9 @@ Tell us what you want made, roughly when you need it, and anything you already k
 
 ## Frequently Asked Questions
 
-### What is the difference between bespoke and made to your measurements?
+### What is the difference between bespoke and made from your ready measurements?
 
-Both start from a pattern cut for you rather than a standard size. Bespoke adds a fitting prototype, a test garment made up before your real cloth is touched, so the shape can be corrected on your body. That takes longer and costs more. Made to your measurements skips the prototype stage and uses a free test fit instead, which is accurate enough for most garments and noticeably faster. If the garment is complicated, or your posture is unusual, bespoke is worth the extra step.
+Both start from a pattern drafted for one person, not a standard size. Bespoke starts with new measurements of your body and includes a free test garment in cotton, so the fit is corrected before your final cloth is cut. Made from your ready measurements copies the fit of a garment you already own, so no test garment is needed. It is faster and costs less. If you want a better fit than the clothes you own now, choose bespoke.
 
 ### Do you sell ready-made clothing?
 
@@ -211,7 +215,7 @@ No, and we never have. Nothing is cut before it is ordered. Every garment on thi
 
 ### Is there a minimum order?
 
-Not for individuals. Bespoke, made to your measurements, CMT and alterations are all single-garment services. Prototype development also has no minimum. Small-batch production starts at 5 pieces per style, because a production run has setup costs that a single piece cannot carry.
+Not for individuals. Bespoke, made from your ready measurements, CMT and alterations are all single-garment services. Prototype development also has no minimum. Small-batch production starts at 5 pieces per style, because a production run has setup costs that a single piece cannot carry.
 
 ### How long will my garment take?
 
@@ -243,7 +247,7 @@ We ship worldwide through FedEx, DHL and UPS. Delivery estimates vary with your 
 
 ### What if I need alterations after delivery and I live abroad?
 
-Bespoke and made-to-your-measurements orders include a complimentary test fit, which is there precisely to avoid this. If a minor adjustment is still needed, a sleeve or a trouser length, a trusted local tailor is faster and cheaper than shipping. For anything significant, contact us and we will work it out with you.
+Bespoke orders include a free test garment, which is there precisely to avoid this. Garments made from your ready measurements follow the fit of the garment you chose. If a minor adjustment is still needed, a sleeve or a trouser length, a trusted local tailor is faster and cheaper than shipping. For anything significant, contact us and we will work it out with you.
 
 ### Will you alter a garment I bought somewhere else?
 
@@ -255,7 +259,7 @@ Yes. We have photographs of garments made for clients worldwide through our onli
 
 ### Where are the garments actually made?
 
-In our own atelier in Kathmandu, by our own tailors. Nothing is subcontracted, so if a quality problem appears it is ours to fix and there is no third party for either of us to chase.
+In our own ateliers in Kathmandu and Dubai, by our own tailors. Nothing is subcontracted, so if a quality problem appears it is ours to fix and there is no third party for either of us to chase.
 
 **Related terms:** tailoring services list, custom clothing services, what is CMT manufacturing, bespoke vs made to measure
 

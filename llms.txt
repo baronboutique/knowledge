@@ -51,6 +51,11 @@ Links below point to plain markdown wherever a markdown version exists, and to t
 
 - [The Bespoke Commission Process](https://baronboutique.com/okf/concepts/bespoke-commission-process.md): How a Baron Boutique bespoke commission works from first inquiry to delivered garment, and the thinking behind each stage of the journey.
 
+## Quality and Care
+
+- [Garment Care and Repair](https://baronboutique.com/okf/concepts/garment-care-and-repair.md): What wears first on each kind of garment, how to make it last, what can be repaired, and what Baron Boutique does when a seam opens or a fault appears.
+- [Quality and Durability](https://baronboutique.com/okf/concepts/quality-and-durability.md): How Baron Boutique sews, finishes, reinforces and checks its garments, by type of garment, and what makes a tailored garment last.
+
 ## Playbooks
 
 - [Choose Your Fabric](https://baronboutique.com/okf/playbooks/choose-your-fabric.md): Walks a customer (or an agent acting for one) through Baron Boutique's fabric decision, from objective to free swatches.

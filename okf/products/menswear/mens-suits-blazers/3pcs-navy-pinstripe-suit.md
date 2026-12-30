@@ -1,15 +1,15 @@
 ---
 type: Product
 title: "Men's Navy Pinstripe Suit, Three-Piece in Worsted Wool"
-description: "A men's navy pinstripe suit in three pieces, with the stripe you choose: 10 worsted wool cloths from a hairline pinstripe to a bold chalk stripe, shown up close below."
+description: "A men's navy pinstripe suit in three pieces, with the stripe you choose, from a quiet dotted line to a bold chalk stripe."
 resource: https://baronboutique.com/3pcs-navy-pinstripe-suit/
-tags: [men, suit, three-piece-suit, vest, wool, navy, pinstripe, workwear, formalwear, bespoke, made-to-order]
+tags: [men, suit, three-piece, vest, waistcoat, wool, navy, pinstripe, chalk-stripe, business, wedding, formalwear, bespoke, made-to-order]
 sources:
   - id: canonical-page
     resource: https://baronboutique.com/3pcs-navy-pinstripe-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-28T05:42:57Z
+    last_modified: 2026-12-30T04:08:15Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -17,69 +17,61 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2025/08/mens-3pcs-navy-pinstripe-suit.jpg"
-    alt: "Man wearing a men's navy pinstripe three-piece suit with a single-breasted two-button jacket, five-button waistcoat and flat-front trousers, full-length front view"
+    alt: "Man wearing a men's navy pinstripe three-piece suit with a two-button jacket, vest and flat-front trousers, full front view"
     width: 860
     height: 1318
   gallery:
     - url: "https://baronboutique.com/wp-content/uploads/2025/08/mens-3pcs-navy-pinstripe-suit-jacket-full-view.jpg"
-      alt: "Close front view of a navy pinstripe suit jacket with notch lapels, flap pockets and a pocket square, worn over the matching waistcoat"
+      alt: "Men's navy pinstripe suit jacket with notch lapels and flap pockets over the matching vest and tie, close front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2025/08/mens-3pcs-navy-pinstripe-suit-jacket-full-back-view.jpg"
-      alt: "Back view of a men's navy pinstripe suit jacket showing the vertical stripe running cleanly across the back"
+      alt: "Men's navy pinstripe suit jacket from behind with the stripes running straight down a shaped back, full back view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2025/08/mens-3pcs-navy-pinstripe-suit-vest-full-front-view.jpg"
-      alt: "Man wearing a navy pinstripe five-button waistcoat over a white dress shirt and tie, with the waistcoat covering the trouser waistband"
+      alt: "Men's navy pinstripe suit vest with five buttons over a white dress shirt and a red patterned tie, front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2025/08/mens-3pcs-navy-pinstripe-suit-pants-full-view.jpg"
-      alt: "Front view of navy pinstripe flat-front suit trousers with belt loops, slanted pockets and a straight leg"
+      alt: "Men's navy pinstripe suit trousers with a flat front, belt loops, slanted pockets and black shoes, front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2025/08/mens-3pcs-navy-pinstripe-suit-pants-full-back-view.jpg"
-      alt: "Back view of navy pinstripe suit trousers showing two single-welt back pockets with buttons and belt loops"
+      alt: "Men's navy pinstripe suit trousers from behind with two buttoned welt pockets and belt loops, back view"
       width: 860
       height: 1318
   description:
-    - url: "https://baronboutique.com/wp-content/uploads/2021/01/79107-4.jpg"
-      alt: "Close-up of navy worsted wool suit cloth with fine light blue chalk stripes"
-      width: 400
-      height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2025/04/606130-blue-grey-stripes.jpg"
-      alt: "Close-up of medium blue worsted wool suit cloth with faint gray pinstripes"
-      width: 400
-      height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2025/04/606142-dusk-blue-bold-stripes.jpg"
-      alt: "Close-up of powder blue worsted wool suit cloth with bold, widely spaced white stripes"
-      width: 400
-      height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2025/04/606143-navy-red-white-dotted-stripes.jpg"
-      alt: "Close-up of dark navy worsted wool suit cloth with alternating red and white pinstripes"
-      width: 400
-      height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2021/01/8302-2.jpg"
-      alt: "Close-up of navy brushed worsted wool suit cloth with fine dotted stripes"
-      width: 400
-      height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2021/01/9502-4.jpg"
-      alt: "Close-up of navy brushed worsted wool suit cloth with narrow, closely spaced chalk stripes"
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/FLGV-9-2.jpg"
+      alt: "Dark navy with dotted stripes, worsted wool cloth for a men's pinstripe suit, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2021/01/FLGV-5-5.jpg"
-      alt: "Close-up of dark navy worsted wool suit cloth with fine white pinstripes"
+      alt: "Dark navy with chalk stripes, worsted wool cloth for a men's pinstripe suit, close-up view"
       width: 400
       height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2021/01/FLGV-9-2.jpg"
-      alt: "Close-up of dark navy worsted wool suit cloth with faint dotted pinstripes"
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/79107-4.jpg"
+      alt: "Navy with blue chalk stripes, worsted wool cloth for a men's pinstripe suit, close-up view"
       width: 400
       height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2025/04/lsr-8310-5.jpg"
-      alt: "Close-up of powder blue worsted wool suit cloth in a plaid with a gray overcheck"
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/8302-2.jpg"
+      alt: "Navy with dotted stripes, worsted wool cloth for a men's pinstripe suit, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/01/9502-4.jpg"
+      alt: "Navy with narrow chalk stripes, worsted wool cloth for a men's pinstripe suit, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/606143-navy-red-white-dotted-stripes.jpg"
+      alt: "Navy with red and white dotted stripes, worsted wool cloth for a men's pinstripe suit, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2025/04/606130-blue-grey-stripes.jpg"
+      alt: "Blue with grey stripes, worsted wool cloth for a men's pinstripe suit, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2022/11/Stripe-D6106-3-Navy-1.jpg"
-      alt: "Close-up of navy worsted wool suit cloth with bold white chalk stripes"
+      alt: "Navy with bold stripes, worsted wool cloth for a men's pinstripe suit, close-up view"
       width: 400
       height: 400
   swatches:
@@ -90,8 +82,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:42:57Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T04:08:15Z }
 ---
 
 # Men's Navy Pinstripe Suit, Three-Piece in Worsted Wool
@@ -110,195 +102,186 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-A men's navy pinstripe suit in three pieces, with the stripe you choose: 10 worsted wool cloths from a hairline pinstripe to a bold chalk stripe, shown up close below. The jacket, waistcoat and trousers are cut together to your measurements, so the waistcoat covers the waistband with no shirt showing. Canvas front, three interior pockets, hand-stitched buttons. Free test suit first. $839, or $759 as a two-piece on request through the "Ask a question about this piece" form below.
+A men's navy pinstripe suit in three pieces, with the stripe you choose, from a quiet dotted line to a bold chalk stripe. Jacket, vest and trousers are cut together to your measurements, so the vest covers the waistband with no shirt showing. Free cotton test suit first, so the shape is right before we cut the stripes. $839, or $759 as a two-piece on request. Ask with the form below.
 
-Choose Your Stripe
+The Suit
 
 ## A Men’s Navy Pinstripe Suit in Three Pieces, in the Stripe You Choose
 
-Most men shopping for a navy blue pinstripe suit find one stripe on offer, in one width, and a waistcoat that is either missing or sold in a size that does not match the trousers. Here you choose the stripe first. There are 10 worsted wool cloths on this page, from a hairline pinstripe you only notice up close to a bold chalk stripe that reads from across the room, and all three pieces are cut to your measurements from the same cloth.
+At a Glance
 
-The suit in the photos is a fine white pinstripe on dark navy: a single-breasted two-button jacket with notch lapels, a five-button waistcoat and flat-front trousers. Before we cut your cloth, we send you a free test suit to try on at home.
+| Pieces | Jacket, vest and trousers |
+| --- | --- |
+| Stripe | You choose it, from a dotted line to a bold stripe |
+| Cloth | 100% worsted wool, Super 130s or Super 150s |
+| Weight | 8 to 9 oz |
+| Jacket | Two buttons, notch lapel, two side vents |
+| Vest | Five buttons, pointed front, buckle at the back |
+| Begin with | A free test suit in cotton, vest included |
+| Price | $839 |
 
-10 Stripe Cloths  
- Super 130s and 150s Worsted Wool  
- Jacket, Waistcoat, Trousers  
- Canvas Front  
- Free Test Suit  
- Made to Your Measurements
+Most men shopping for a navy blue pinstripe suit find one stripe on offer, in one width, and a vest that is missing or does not match the trousers. Here you choose the stripe first, and all three pieces are cut to your measurements from the same cloth.
+
+The photos show a dark navy pinstripe suit with a fine stripe: a single-breasted two-button jacket with notch lapels, a five-button vest and flat-front trousers. With a white dress shirt and a dark tie it is a navy pinstripe business suit. Change the tie and it goes to a wedding.
+
+Navy pinstripe  
+ Three-piece  
+ Super 130s and 150s wool  
+ Canvas front  
+ Free test suit
 
 ---
 
-Stripe Types
+Free Test Suit
 
-## Pinstripe, Chalk Stripe, Dotted Stripe or Bold Stripe: What’s the Difference?
+## Shape First, Stripes Second
 
-From a distance, every striped suit looks alike. Up close, the width of the line, how sharp it is and how far apart the lines sit change the whole character of the suit. The narrower and closer the stripe, the more formal and quiet it reads.
+Most customers who order this suit want the same thing: shape. Close at the waist, clean down the back, no tent. Shape is good. Too much of it is a problem, and pinstripes are the first to report it, because a straight line bends wherever the cloth is pulled.
 
-| Pinstripe | A very thin, sharp line, about the width of a pin. The most formal and conservative stripe, the classic choice for business and ceremony. |
-| --- | --- |
-| Dotted (beaded) stripe | A pinstripe made of tiny dots instead of a solid line. Just as formal, with a little more texture up close. |
-| Chalk stripe | A wider, softer line with blurred edges, like a tailor’s chalk mark, usually on a brushed cloth. Still businesslike, a little warmer and more relaxed. |
-| Bold stripe | A wide, clearly spaced line that stands out from across a room. Confident and less formal, best when you want the stripe to be the statement. |
+So the first suit we make for you has no stripes at all. It is plain cotton, without lining, and all three pieces are there. It shows how close the jacket can go before it starts to fight you, and it shows it while the navy wool is still uncut. You keep it afterward.
 
-Vertical stripes draw the eye up and down, so any of these makes the figure look longer. For a quiet, all-occasion suit, choose a pinstripe or dotted stripe. For more presence, choose a chalk or bold stripe.
+Dress completely, with the shirt and the shoes you will wear, and check it in this order.
+
+1
+
+**Close the top button.** Look at the cloth around it. A soft fold is fine. Lines that spread like an X mean that the waist is too tight, and in a pinstripe you would see each of them bend.
+
+2
+
+**Turn around.** Ask for a photo of your back. The jacket should follow you in at the waist and fall straight over the seat. If it hangs like a box, pinch the spare cloth at the waist and tell us how much it is. Tight lines across the seat mean that it needs more room there. Loose folds in the small of the back mean that the back is too long for you.
+
+3
+
+**Look at your wrists.** The sleeve should stop at the wrist bone and leave a strip of shirt below it. A sleeve that runs onto the hand spoils the shape, however good the waist is.
+
+4
+
+**Look at your shoes.** The trousers may touch them and break once, lightly. If the leg piles up, it is too long, and a stripe turns into a zigzag there. Fold it up and measure the fold.
+
+5
+
+**Sit down and reach.** If shirt comes out between vest and trousers, look which one moved. Did the vest ride up, or did the trousers slide down? That tells us what to change.
+
+Then write to us. Say what you like as well, so that we leave it alone. A shaped suit is a matter of small steps, half an inch in here, a little out there, and we take them on the pattern before we take them in wool.
 
 ---
 
 The Cloths
 
-## The 10 Cloths, Up Close
+## Navy Pinstripe Suit Cloths, Close Up
 
-These are close-up photos of the actual cloths, all 100% worsted wool. Pick one in the fabric selector above, and your jacket, waistcoat and trousers are all cut from it.
+Photos of the real cloths, all 100% worsted wool. Tap or click a photo to see it larger. Start with the two dark navy ones.
 
-Navy with Chalk Stripes
+Dark navy with dotted stripes
 
-Super 130s. Soft, evenly spaced chalk lines on navy. The most versatile choice here.
+Super 130s. The quietest one. From two steps away it is a plain dark suit.
 
-Blue with Gray Pinstripes
+Dark navy with chalk stripes
 
-Super 150s. A brighter blue with a quiet tonal stripe.
+Super 130s. The name says chalk, but the line is fine and crisp, closest to the suit in the photos. For a dark blue pinstripe suit, take this one.
 
-Powder Blue with Bold Stripes
+Navy with blue chalk stripes
 
-Super 150s. Wide white stripes on a lighter blue. The boldest stripe on this page.
+Super 130s. Soft lines, evenly spaced. Easy to wear, if you cannot decide.
 
-Navy with Red and White Stripes
+Navy with dotted stripes
 
-Super 150s. Alternating red and white lines on dark navy, a traditional detail that shows up close.
+Super 130s, brushed. Soft in the hand, for fall and winter offices.
 
-Navy with Dotted Stripes
+Navy with narrow chalk stripes
 
-Super 130s, brushed. A subtle dotted stripe with a soft hand.
+Super 130s, brushed. Lines close together, a denser striped look.
 
-Navy with Narrow Chalk Stripes
+Navy with red and white dotted stripes
 
-Super 130s, brushed. Closely spaced chalk lines for a denser striped look.
+Super 150s. Two colors that show only up close. Good with a burgundy tie.
 
-Dark Navy with Chalk Stripes
+Blue with grey stripes
 
-Super 130s. A deep navy with a crisp, fine stripe, closest to the suit in the photos.
+Super 150s. A brighter blue with a calm stripe, friendly by day.
 
-Dark Navy with Dotted Stripes
+Navy with bold stripes
 
-Super 130s. The quietest stripe here, visible only up close.
+Super 130s. Wide white lines. For the man who likes to be seen coming.
 
-Powder Blue Plaid with Gray Overcheck
-
-Super 130s. Not a stripe but a check, for those who want the same three-piece in a softer pattern.
-
-Navy with Bold Stripes
-
-Super 130s. Wide white stripes on navy for a suit with real presence.
+The selector above holds a powder blue with bold stripes and a powder blue plaid as well. For gray grounds, look at our [gray pinstripe suit](https://baronboutique.com/gray-pinstripe-suit/).
 
 ---
 
-The Waistcoat
+Stripe Types
 
-## A Waistcoat That Covers the Waistband
+## Pinstripe, Chalk Stripe, Dotted Stripe or Bold Stripe?
 
-The most common fault in a three-piece suit is a strip of shirt, or the trouser waistband and belt, showing between the bottom of the waistcoat and the top of the trousers. It happens when the waistcoat and trousers come in separate standard sizes: the waistcoat is too short for your torso, or the trousers sit too low for the waistcoat.
+From across the street every striped suit looks alike. Up close, the width of the line, how sharp it is and how far apart the lines are change the character of the suit.
 
-Because all three pieces are made to your measurements together, we set the waistcoat length and the trouser rise as a pair, so the waistcoat point covers the waistband when you stand, sit and reach. The back has a belt and buckle adjuster, so you can fine-tune the fit through the day. Leave the bottom button undone: the waistcoat is cut to sit that way.
-
----
-
-Belt or Braces
-
-## Why a Belt Doesn’t Belong Under a Waistcoat
-
-A belt buckle under a waistcoat makes a bump right where the waistcoat should lie flat. The trousers come with an extended square button tab and a grip-lined waistband, so they stay put without much help from a belt. If you plan to wear the waistcoat most of the time, ask for side adjusters or brace buttons instead of belt loops in the comment box on the measurement form. Both come at no extra cost.
-
----
-
-Construction
-
-## The Jacket
-
-| Construction | Canvas front, molds to your body with wear |
+| Pinstripe | A thin, sharp line, about the width of a pin. The most formal one, for business and ceremony |
 | --- | --- |
-| Silhouette | Single-breasted, two-button closure, rounded front |
-| Lapel | Medium-width notch, 2.75 to 3.25 inches, with a lapel buttonhole |
-| Stitching | Pick-stitching by hand around collar, lapels and pockets; hand-stitched armholes and shoulder pads |
-| Pockets | Flap hip pockets, chest welt pocket, three interior pockets |
-| Sleeves | Five-button cuffs with kissing buttons |
-| Vents | Two side vents |
+| Dotted stripe | A pinstripe made of tiny dots. Just as formal, with more texture up close |
+| Chalk stripe | A wider, softer line with blurred edges, like a mark from tailor’s chalk |
+| Bold stripe | A wide, clearly spaced line. Confident and less formal |
+
+Vertical stripes lead the eye up and down, so all of them make you look a little taller. For a subtle, faint pinstripe, take a dotted or a fine stripe.
+
+---
+
+The Vest
+
+## A Pinstripe Suit with Vest, Cut Together
+
+The common fault in a 3 piece pinstripe suit is a strip of shirt between the vest and the trousers. It happens when both come in separate standard sizes. The vest is too short for your body, or the trousers sit too low for the vest.
+
+We set the vest length and the trouser rise as a pair, so the points of the vest cover the waistband when you stand, sit and reach. A small belt and buckle at the back lets you adjust it during the day. Another vest style, a lapel or a double-breasted front is possible. For your own vest design an additional cost may apply, depending on how complex it is and how much fabric it needs.
+
+The belt in this photo is for wearing the trousers without the vest. Under a vest the buckle makes a bump exactly where the vest should lie flat. If you plan to wear all three pieces most of the time, ask for side adjusters or brace buttons in place of belt loops. They cost nothing extra.
+
+---
+
+Shirt and Tie
+
+## Navy Blue Pinstripe Suit: Shirt and Tie Combinations
+
+| Business, as in the photos | White dress shirt, red patterned necktie, black shoes |
+| --- | --- |
+| Interview or board meeting | White shirt, plain navy tie, black shoes |
+| Wedding | White shirt, burgundy or silver tie, white handkerchief |
+| Every day | Light blue shirt, navy tie, dark brown shoes |
+| Striped shirt | Only with stripes clearly narrower or wider than those of the suit, and a plain tie |
+| No tie | White shirt, vest and trousers, jacket over the chair |
+
+One pattern at a time is the safe rule. The suit has a pattern already, so the shirt can rest.
+
+---
+
+Full Spec
+
+## Men’s Navy Pinstripe Suit, Specification
+
+| Fabric | 100% worsted wool, Super 130s or Super 150s by cloth, 8 to 9 oz |
+| --- | --- |
+| Jacket | Single-breasted, two buttons, rounded front, two side vents |
+| Lapel | Notch, 2.75 to 3.25 inches, with a lapel buttonhole |
+| Construction | Canvas front |
+| By hand | Pick stitching on collar, lapels and pockets, armholes, shoulder pads, trouser hem |
+| Jacket pockets | Two with flaps, one chest welt |
+| Interior pockets | Three |
+| Cuffs | Five kissing buttons |
+| Vest | Single-breasted, five buttons, V neck, pointed front, darts |
+| Vest pockets | Two welts at the waist, one inside |
+| Vest back | Lining fabric, with belt and buckle in the suit cloth |
+| Trousers | Flat front, zip fly, extended square button tab, grip inside the waistband |
+| Trouser pockets | Slanted at the front, two single-welt back pockets with buttons |
+| Belt loops | 1.75 inches, or side adjusters or brace buttons on request |
+| Trouser lining | Lined to the front knee, complete lining at no additional cost |
 | Lining | Satin, 30+ lining options |
-| Buttonholes | Hand-finished |
+| Fit | Slim, standard, relaxed or athletic, see the [suit fit guide](https://baronboutique.com/mens-suit-fit-guide/) |
+| Buttonholes | Hand-finished buttonholes |
 | Buttons | Hand-stitched and reinforced |
+| Making time | 3 to 4 weeks for the test suit, 3 to 4 weeks for the wool suit |
+| Delivery | Each arrives 5 to 10 days after dispatch |
+| Care | Dry clean only |
+| Price | $839 for the three-piece, $759 for the two-piece |
 
-### The Waistcoat
-
-| Front | Single-breasted, five buttons, V neckline, no collar, darted |
-| --- | --- |
-| Pockets | Two welt waist pockets, one interior pocket |
-| Bottom | Pointed |
-| Back | Lining fabric with a belt and buckle adjuster in the suit cloth |
-| Lining | Fully lined |
-
-### The Trousers
-
-| Front | Flat front, zip fly |
-| --- | --- |
-| Waistband | Extended square button tab, grip-lined to keep your shirt tucked, waistband lining |
-| Pockets | Slanted front pockets, two single-welt back pockets with button closure |
-| Belt loops | 1.75 inches; side adjusters or brace buttons on request |
-| Lining | Lined to the front knee |
-| Hem | Hand-stitched |
-| Buttonholes | Hand-finished |
-
-Want a ticket pocket, peak lapels, a single vent or any other change? Write it in the comment box on the measurement form and we will confirm before we start. Prefer it without the waistcoat? The two-piece suit is $759: email us, or send your request through the “Ask a question about this piece” form below the Add to Cart button, and we will set up your order. Need only the jacket? The pinstripe suit jacket can be ordered on its own in any of the 10 cloths: send your request the same way and we will confirm the price. Need only the trousers? Our [chalk stripe pants](https://baronboutique.com/mens-navy-chalk-stripe-wool-suit-pant/) come in two of the same navy cloths.
-
----
-
-How Your Order Works
-
-## Free Test Suit Before We Cut Your Cloth
-
-1
-
-Choose your stripe and lining
-
-Pick one of the 10 cloths and a lining, enter your measurements on this page, and write any changes in the comment box.
-
-2
-
-We make your test suit
-
-We make a test suit to your measurements and ship it to your door.
-
-3
-
-You check the fit at home
-
-Sit, stand and reach in it. Check that the waistcoat covers the waistband, and send us your notes and the requested photos.
-
-4
-
-We make your final suit
-
-Your notes go into the pattern, and your jacket, waistcoat and trousers are cut from your chosen cloth and shipped worldwide with tracking.
-
-Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
-
-**Price:** $839 for the three-piece, $759 for the two-piece **Production time:** 3 to 4 weeks for the test suit, 3 to 4 weeks for the final suit **Delivery:** 5 to 10 days after dispatch **Care:** Dry clean only
-
-Not sure how to measure yourself? Our [men’s measuring guide](https://baronboutique.com/mens-measuring-guide/) walks through each measurement, and the [men’s suit fit guide](https://baronboutique.com/mens-suit-fit-guide/) shows how a suit should fit.
-
----
-
-Where We Fit
-
-## Custom vs. Off the Rack
-
-| | Off the Rack | Baron Boutique |
-| --- | --- | --- |
-| Stripe | One stripe, take it or leave it | 10 cloths, from pinstripe to bold stripe |
-| Waistcoat | Often missing, or sized apart from the trousers | Length and trouser rise set together |
-| Fit | Standard sizes | All three pieces cut to your measurements |
-| Waistband | Belt loops only | Belt loops, side adjusters or brace buttons |
-| Fit check | Returns or paid alterations | Free test suit before your cloth is cut |
-| Cloth | Often polyester blends | 100% worsted wool, Super 130s and 150s |
+A ticket pocket, peak lapels, a single vent, silk satin to make it a tuxedo: write it in the comment box on the measurement form and we confirm before we start. The [measuring guide](https://baronboutique.com/mens-measuring-guide/) explains each measurement.
 
 ---
 
@@ -314,61 +297,61 @@ Our clients come back because the fit is right and we answer emails. Every garme
 
 ---
 
-Questions & Answers
+Questions and Answers
 
-## Questions About This Navy Pinstripe Three-Piece Suit
+## Navy Pinstripe Suit Questions
+
+### Will a navy pinstripe suit make me look like a banker?
+
+It can, if everything else says bank too: a contrast collar, a shiny red tie, a gold watch. With a quiet stripe, a plain shirt and a knitted tie, a navy pinstripe suit looks like a good navy suit with some life in it. The thinner the stripe, the less anybody thinks of Wall Street.
 
 ### What is the difference between a pinstripe and a chalk stripe?
 
-A pinstripe is a very thin, sharp line, about the width of a pin. A chalk stripe is wider and softer at the edges, like a line drawn with tailor’s chalk, and usually sits on a brushed cloth. Pinstripes read more formal; chalk stripes read a little warmer and more relaxed.
+A pinstripe is a thin, sharp line, about the width of a pin. A chalk stripe is wider and softer at the edges, like a line drawn with tailor’s chalk. Pinstripes look more formal, chalk stripes a little warmer. If you prefer chalk in a two-piece, see our [navy chalk stripe suit](https://baronboutique.com/navy-chalk-stripe-suit/).
 
 ### Which stripe is the most formal?
 
-A fine pinstripe or dotted stripe on dark navy is the most formal, and works for business, interviews and weddings. Chalk stripes sit in the middle, and bold, widely spaced stripes are the least formal and most eye-catching.
+A fine line on a dark ground. Among our cloths take Dark navy with chalk stripes, which is fine in spite of its name, or Dark navy with dotted stripes. Both work for business, for interviews and for ceremonies. Softer chalk lines sit in the middle. Bold, widely spaced stripes are the least formal and the first thing people see.
 
-### Is a navy pinstripe 3-piece suit appropriate for a wedding?
+### Can I wear a navy pinstripe suit to a wedding?
 
-Yes. A navy pinstripe three-piece is a classic choice for a groom, the father of the bride or groom, or a guest at a formal daytime wedding. For the most formal look, choose a fine pinstripe or dotted stripe on dark navy.
+Yes, but take the business out of it. Choose one of the two dark navy cloths, a white shirt, and a tie in burgundy or silver. The vest helps, because it makes the suit look like an occasion. For the groom and the fathers, a navy pinstripe three-piece is a classic daytime choice.
 
-### Should the waistcoat cover the trouser waistband?
+### What color shirt and tie go with a navy blue pinstripe suit?
 
-Yes. The waistcoat should cover the waistband completely, with no shirt showing between them when you stand or move. We set the waistcoat length and the trouser rise together to your measurements, and you can check it on the free test suit before we cut your cloth.
+White or light blue for the shirt, plain. For the tie, burgundy, navy, silver gray or dark green, plain or with a small pattern. If you like a striped shirt, make sure its stripes are clearly narrower or wider than those of the suit. Two stripes of the same width flicker.
 
-### Do you button the bottom button of a waistcoat?
+### Can I wear a pinstripe suit with no tie?
 
-No. The bottom button of a single-breasted waistcoat is traditionally left undone, and the pointed front is cut to sit that way. Fastening it pulls the cloth and causes creasing across the front.
+You can. The vest makes an open neck look intended. Leave the jacket in the closet and wear vest and trousers with a white shirt, and it is dressed down already.
 
-### Can I wear a belt with a three-piece suit?
+### Should the vest cover the trouser waistband?
 
-You can, but the buckle shows as a bump under the waistcoat. The trousers have an extended button tab and a grip-lined waistband, and you can ask for side adjusters or brace buttons instead of belt loops in the comment box on the measurement form.
+Yes, completely, with no shirt showing between them when you stand, sit or reach. We set the length of the vest and the rise of the trousers together, from your measurements, and you check it on the free test suit.
 
-### Can I buy the suit without the waistcoat?
+### Do I button the bottom button of the vest?
 
-Yes. The two-piece suit, jacket and trousers without the waistcoat, is $759. To order it, email us or send your request through the “Ask a question about this piece” form below the Add to Cart button, and we will set up your order. The three-piece is $839.
+No. The pointed front is cut to stay open there. If you close it, the cloth pulls and creases across the front as soon as you sit down.
 
-### Can I buy only the pinstripe suit jacket?
+### Can I wear a belt with a three-piece pinstripe suit?
 
-Yes. The men’s pinstripe suit jacket can be made on its own, to your measurements, in any of the 10 cloths on this page. Email us or send your request through the “Ask a question about this piece” form below the Add to Cart button, and we will confirm the price and set up your order.
+It is better without one. The buckle makes a bump under the vest. The trousers have an extended button tab and a grip inside the waistband, and you can have side adjusters or brace buttons in place of belt loops at no additional cost. Ask in the comment box on the measurement form.
 
-### Can I buy only the pinstripe trousers?
+### Can I order the suit without the vest, or only the jacket?
 
-Yes. Our [chalk stripe pants](https://baronboutique.com/mens-navy-chalk-stripe-wool-suit-pant/) are made to your measurements on their own, including two of the same navy cloths used for this suit.
+Both. The two-piece navy pinstripe suit is $759. For that, or for the jacket alone, ask with the form below the Add to Cart button or email us. We confirm the price of the jacket and set up the order. For trousers alone, our [chalk stripe pants](https://baronboutique.com/mens-navy-chalk-stripe-wool-suit-pant/) are made in navy too.
 
-### What shirt and tie go with a navy pinstripe suit?
+### Can you make it with three buttons or a double-breasted jacket?
 
-A white or light blue shirt is the safest choice, because it lets the stripe stand out without competing with it. Pair it with a solid or small-patterned tie in burgundy, pink, silver, gray or navy. Avoid a striped shirt with stripes the same width as the suit.
+Yes. A 3 button pinstripe suit, a peak lapel, a double-breasted front or a single vent can be made. Write it in the comment box on the measurement form, and email us a picture if you have one. We confirm the details, and the price if it changes.
 
-### What does Super 130s or 150s mean?
+### What does Super 130s or Super 150s mean?
 
-The Super number describes how fine the wool fibers are: the higher the number, the finer and softer the cloth. Super 130s is a durable, everyday fine wool; Super 150s feels a little lighter and smoother. All 10 cloths here are 100% worsted wool.
+The number tells you how fine the wool is. Super 130s is fine and still sturdy enough for regular wear. Super 150s feels smoother and wants more rest between two wears. All the stripe cloths here are 100% worsted wool, 8 to 9 oz.
 
-### How much does this suit cost?
+### How much does it cost, and how long does it take?
 
-The three-piece suit is $839 and the two-piece is $759, in any of the 10 cloths and 30+ linings. The price includes a free test suit so the fit is confirmed before your cloth is cut.
-
-### How long does it take to receive my suit, and do you ship internationally?
-
-Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Both ship worldwide with tracking, and if you need your suit by a date, order as early as you can.
+$839 for jacket, vest and trousers, in every stripe, with the test suit included. Count 6 to 8 weeks of making in total: 3 to 4 weeks for the cotton pieces and 3 to 4 weeks for the wool. Each parcel arrives 5 to 10 days after dispatch.
 
 ## Customer Reviews
 
@@ -384,7 +367,7 @@ very positive The staff took great care to see that the suit fit right. It came 
 
 - Men › Suits & Blazers
 
-**Related terms:** three piece pinstripe suit, navy striped suit with vest, banker suit three piece, power suit with waistcoat, 1920s style suit, Devil Wears Prada pinstripe suit, navy pinstripe suit
+**Related terms:** three-piece pinstripe suit, navy striped suit with vest, navy business suit, dark navy pinstripe suit, custom pinstripe suit
 
 ## Related
 

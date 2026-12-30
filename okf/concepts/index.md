@@ -30,3 +30,8 @@ Hand-authored craft knowledge from the Baron Boutique workshop, one concept per 
 
 * [The Bespoke Commission Process](bespoke-commission-process.md) — How a Baron Boutique bespoke commission works from first inquiry to delivered garment, and the thinking behind each stage of the journey.
 
+## Quality and Care
+
+* [Garment Care and Repair](garment-care-and-repair.md) — What wears first on each kind of garment, how to make it last, what can be repaired, and what Baron Boutique does when a seam opens or a fault appears.
+* [Quality and Durability](quality-and-durability.md) — How Baron Boutique sews, finishes, reinforces and checks its garments, by type of garment, and what makes a tailored garment last.
+

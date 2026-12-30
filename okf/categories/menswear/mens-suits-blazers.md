@@ -15,8 +15,8 @@ sources:
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-29T09:58:50Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T19:01:37Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:14:55Z }
 ---
 
 # Suits & Blazers
@@ -107,9 +107,11 @@ Your finished suit ships from Dubai by trackable courier, Your test suit takes 3
 - [Men's Blue Velvet Dinner Jacket, Custom Made with Canvas Front](../../products/menswear/dinner-jackets/blue-velvet-dinner-jacket.md)
 - [Men's Burgundy Flannel Tuxedo with Silk Satin Shawl Collar](../../products/menswear/tuxedos/light-weight-all-season-wool-flannel-tuxedo-suit.md)
 - [Men's Burgundy Velvet Dinner Jacket with Black Silk Satin Peak Lapels](../../products/menswear/dinner-jackets/burgundy-velvet-dinner-jacket.md)
-- [Men's Chalk Stripe Suit, Custom Made in Super 120s Merino Wool-Cashmere](../../products/menswear/mens-suits-blazers/merino-wool-cashmere-three-season-chalk-stripes-suit.md)
 - [Men's Dark Grey Three-Piece Suit in Super 160s Wool, Custom Made](../../products/menswear/mens-suits-blazers/dark-grey-three-piece-suit.md)
+- [Men's Essential Navy Blazer in Wool and Mohair, Custom Made](../../products/menswear/mens-suits-blazers/essential-navy-blazer.md)
 - [Men's Gray Pinstripe Suit in Merino Wool](../../products/menswear/mens-suits-blazers/gray-pinstripe-suit.md)
+- [Men's Grey Chalk Stripe Suit in Merino Wool and Cashmere, Custom Made](../../products/menswear/mens-suits-blazers/grey-chalk-stripe-suit.md)
+- [Men's Grey Flannel Suit in Super 120s Wool Flannel, Custom Made](../../products/menswear/mens-suits-blazers/grey-flannel-suit.md)
 - [Men's Grey Tropical Wool Suit for Summer, Custom Made](../../products/menswear/mens-suits-blazers/mens-gray-tropical-wool-suit.md)
 - [Men's Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made](../../products/menswear/tuxedos/houndstooth-dinner-jacket.md)
 - [Men's Merino Wool Cashmere Blend Suit, Two-Button, Custom Made](../../products/menswear/mens-suits-blazers/merino-wool-cashmere-blend-suit.md)
@@ -123,12 +125,14 @@ Your finished suit ships from Dubai by trackable courier, Your test suit takes 3
 - [Men's Off White Dinner Jacket in Wool with Peak Lapels](../../products/menswear/dinner-jackets/off-white-dinner-jacket.md)
 - [Men's One Button Tuxedo with Silk Satin Notch Lapel](../../products/menswear/tuxedos/one-button-tuxedo.md)
 - [Men's Patch Pocket Blazer in Cotton Linen, Custom Made](../../products/menswear/grooms-linen-suits-for-wedding/cotton-linen-patch-pocket-blazer.md)
+- [Men's Pink Blazer in Super 140s Wool, Custom Made](../../products/menswear/mens-suits-blazers/mens-pink-blazer.md)
 - [Men's Raw Silk Blazer in 100% Silk, Custom Made](../../products/menswear/mens-silk-suits-shirts-ties-scarves/raw-silk-blazer.md)
 - [Men's Silk and Wool Suit, Two-Button, Custom Made](../../products/menswear/mens-silk-suits-shirts-ties-scarves/mens-silk-and-wool-suit.md)
 - [Men's Silk Blazer in Dupioni Silk, One-Button, Custom Made](../../products/menswear/mens-silk-suits-shirts-ties-scarves/dupioni-silk-blazer.md)
 - [Men's Slate Blue Suit in Sharkskin Wool, Custom Made](../../products/menswear/wedding-suits/slate-blue-suit.md)
 - [Men's Super 160s Wool Suit in Pure New Wool, Custom Made](../../products/menswear/mens-suits-blazers/super-160s-wool-suit.md)
 - [Men's Unlined Linen Jacket, Unstructured With Bound Seams](../../products/menswear/grooms-linen-suits-for-wedding/mens-unlined-linen-jacket.md)
+- [Men's Unstructured Suit in Chino Cotton, Unlined, Custom Made](../../products/menswear/mens-suits-blazers/cotton-suit-unstructured.md)
 - [Men's Velvet Smoking Jacket in Burgundy with Braid and Frogs](../../products/menswear/dinner-jackets/mens-velvet-smoking-jacket.md)
 - [Men's White Shawl Collar Dinner Jacket in Tropical Wool](../../products/menswear/dinner-jackets/white-shawl-collar-dinner-jacket.md)
 - [Never the Sinner Suit, 1920s Belted Suit with Built-In Vest](../../products/screen-inspired/cinema-classics/never-the-sinner-suit.md)
@@ -137,10 +141,6 @@ Your finished suit ships from Dubai by trackable courier, Your test suit takes 3
 - [Smith Shetland Tweed Blazer,  W. Bill 100% Pure New Wool](../../products/screen-inspired/smith-shetland-tweed-blazer-jacket.md)
 - [The Black Dupioni Silk Suit for Men - 3 Button Roll to 2](../../products/menswear/mens-silk-suits-shirts-ties-scarves/black-dupioni-silk-suit-3-roll-2.md)
 - [The Collateral Suit, Single-Button Light Grey Worsted Wool](../../products/menswear/mens-suits-blazers/collateral-suit-grey-worsted-wool.md)
-- [The Essential Navy Blazer](../../products/menswear/mens-suits-blazers/essential-navy-blazer.md)
-- [The Grey Flannel Suit](../../products/menswear/mens-suits-blazers/iconic-hollywood-gray-flannel-suit.md)
-- [The Pink Wool Blazer](../../products/menswear/mens-suits-blazers/pink-melange-blazer.md)
-- [The Unstructured Cotton Suit Slim Fit Custom Made](../../products/menswear/mens-suits-blazers/cotton-suit-unstructured.md)
 - [Tropical Wool Suit](../../products/menswear/mens-suits-blazers/2-button-tropical-wool-suit.md)
 - [Velvet Groomsmen Blazer – Handmade for Weddings](../../products/menswear/velvet-groomsmen-blazer-handmade-weddings.md)
 - [Vintage Sharkskin Suit](../../products/menswear/mens-suits-blazers/versatile-all-purpose-suit-in-vintage-sharkskin.md)

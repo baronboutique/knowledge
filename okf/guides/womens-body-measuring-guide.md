@@ -16,8 +16,8 @@ sources:
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:14:55Z }
 ---
 
 # Women’s Body Measuring Guide
@@ -228,7 +228,7 @@ That is exactly why we send a free test garment. Give us your best measurements,
 
 **Measurements taken?** Browse [women’s bespoke tailoring](https://baronboutique.com/womenswear/), or [message us](https://baronboutique.com/contact-baron/) with your numbers and any questions. We build the free test garment first to confirm the fit on your body, and it is yours to keep.
 
-Measurements are entered during checkout. A comment box is available for special tailoring instructions.
+Measurements are entered on the product page before adding to the cart, or sent after checkout through a private link (recommended). A comment box is available for special tailoring instructions.
 
 **Related terms:** how to measure for a dress, women's measurement guide, bust waist hip measurements, measure yourself for tailoring, rise measurement, sleeve length measurement female
 

@@ -16,8 +16,8 @@ sources:
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:14:55Z }
 ---
 
 # Men’s Measuring Guide
@@ -185,7 +185,7 @@ Take your measurements as close to the date as you can, and if your size shifts 
 
 You can absolutely do it alone. Most measurements are straightforward to take on yourself with the videos above, and only a few, like across the back and shoulders, are simply easier with a friend holding the tape. Either way, the free test garment is the real check: whatever you measure, you confirm the fit on your body before anything final is made.
 
-Measurements are entered during checkout. A comment box is available for special tailoring instructions.
+Measurements are entered on the product page before adding to the cart, or sent after checkout through a private link (recommended). A comment box is available for special tailoring instructions.
 
 **Related terms:** how to measure for a suit, men's measurement guide, take body measurements at home, suit measurement chart
 

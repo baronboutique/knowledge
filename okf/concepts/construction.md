@@ -10,8 +10,8 @@ sources:
     title: "Baron Boutique workshop practice"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-07-11T00:00:00Z }
-generated: { by: human:baron-boutique, at: 2026-07-11T00:00:00Z }
+  - { by: human:baron-boutique, at: 2026-12-23T00:00:00Z }
+generated: { by: human:baron-boutique, at: 2026-12-23T00:00:00Z }
 ---
 
 # Construction
@@ -55,7 +55,7 @@ A bespoke garment is only as good as the materials hidden inside it, so the unse
 - **Linings** are chosen by climate, breathability, durability, and intended use: Bemberg cupro, acetate, viscose, silk, cotton, or a premium polyester when durability or the customer's preference calls for it. The question is never "which lining is best" but "which lining suits this garment's life."
 - **Canvas and interlinings** are natural-fiber, matched to the weight and behavior of the outer fabric.
 - **Thread** is primarily premium polyester for its strength, longevity, and color stability, with specialty threads selected for individual hand operations.
-- **Buttons** are the customer's choice: genuine horn, corozo (vegetable ivory), mother-of-pearl, metal, wood, premium resin, or fabric-covered. Historical reproductions often require custom button sourcing, because on a replica the wrong button is the first thing an enthusiast notices.
+- **Buttons** are hand-stitched and reinforced. Historical reproductions often require custom button sourcing, because on a replica the wrong button is the first thing an enthusiast notices.
 - **Fabrics** come from mills worldwide, alongside specialty textiles customers supply under the CMT model (see [How We Choose Fabric](fabric-selection.md) and [The Bespoke Commission Process](bespoke-commission-process.md)). The cashmere collection uses 100% Grade A cashmere sustainably sourced from the Tibetan Plateau and handcrafted in Nepal.
 
 ## Time and hands

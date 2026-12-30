@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/terms-and-conditions/
     title: "Terms & Conditions"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-09-27T08:50:12Z
+    last_modified: 2026-12-30T06:11:30Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:11:30Z }
 ---
 
 # Terms & Conditions
@@ -74,7 +74,7 @@ To the fullest extent permitted by law, Baron Boutique shall not be liable for a
 
 ## Contact
 
-If you have any questions about these Terms & Conditions, please contact us at [customerservice@baronboutique.com](mailto:customerservice@baronboutique.com).
+If you have any questions about these Terms & Conditions, please contact us at [contact@baronboutique.com](mailto:contact@baronboutique.com).
 
 ## Related Policies
 

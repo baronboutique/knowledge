@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T15:36:52Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:14:55Z }
 ---
 
 # Fabric Swatches: Mohair Wool Fabric
@@ -30,11 +30,11 @@ Every Mohair Wool Fabric option that a published Baron Boutique product offers, 
 
 - [13th Doctor Pants Men Jodie Whittaker Cosplay](../products/screen-inspired/doctor-collection/13th-doctor-pants-for-men.md)
 - [Men’s Black Mohair Tuxedo with Silk Satin Notch Lapels](../products/menswear/tuxedos/black-mohair-tuxedo.md)
+- [Men’s Essential Navy Blazer in Wool and Mohair, Custom Made](../products/menswear/mens-suits-blazers/essential-navy-blazer.md)
 - [Men’s Gray Mohair Pants in Merino Wool and Mohair](../products/menswear/flat-front-gray-pants-in-mohair-wool.md)
 - [Men’s Mohair Suit in Wool and Mohair, Two-Button, Custom Made](../products/menswear/mens-suits-blazers/mens-mohair-suit.md)
 - [Men’s Mohair Wool Dress Pants](../products/menswear/mens-pants/slim-fit-mohair-wool-pants.md)
 - [Screen-Inspired Thirteenth Doctor Teal Cropped Pants](../products/womenswear/screen-inspired-women/13th-doctor-pants.md)
-- [The Essential Navy Blazer](../products/menswear/mens-suits-blazers/essential-navy-blazer.md)
 - [Women’s Dress Pants with Back Pockets in Mohair Wool](../products/womenswear/pants-for-women/womens-warm-weather-wool-pants.md)
 - [Women’s Gray Pencil Skirt in Mohair and Wool](../products/womenswear/skirts-for-women/womens-mohair-pencil-skirt.md)
 - [Women’s Mohair Suit in Mohair and Wool, Two-Button](../products/womenswear/suits-blazers-for-women/womens-mohair-suit.md)

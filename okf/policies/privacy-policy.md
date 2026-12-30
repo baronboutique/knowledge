@@ -9,20 +9,22 @@ sources:
     resource: https://baronboutique.com/privacy-policy/
     title: "Privacy Policy"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-08-20T14:16:03Z
+    last_modified: 2026-12-30T06:11:23Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-11-17T05:17:45Z }
-generated: { by: baron-ai-knowledge-manager/1.25.0, at: 2026-11-17T05:17:45Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:11:23Z }
 ---
 
 Customer's privacy is very important to us. To better protect your privacy, we provide this privacy policy explaining our online information practices.
 
 # Privacy Policy
+
+*Last updated: December 30, 2026*
 
 At Baron Boutique, your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information when you use our website.
 
@@ -45,7 +47,17 @@ We do not sell your personal information to third parties.
 
 ## Third-Party Services
 
-We use trusted third-party services to operate our business, including payment processing and website hosting. For example, payments are securely processed through PayPal. These providers handle your information according to their own privacy policies.
+We use trusted third-party services to operate our business, including payment processing, website hosting and AI services. For example, payments are securely processed through PayPal. These providers handle your information according to their own privacy policies.
+
+## Our AI shopping assistant (“Ask the tailor”)
+
+Our website offers an AI assistant that answers questions about our garments, fabrics and services. When you use it, we receive the messages you type, the page you are on and the products discussed.
+
+We may store chat history to improve our answers, our website and our products. Stored chats carry a random reference, not your name, email address or IP address. The chat removes body measurements, card numbers, email addresses and phone numbers when it recognizes them. Please do not type personal details in the chat; your measurements belong in the Measurement studio.
+
+Stored chats are deleted automatically after 90 days. Pressing “Start over” in the chat deletes the current chat. Findings from chats, without names or contact details, can stay in our internal reports for up to 12 months, also after you press Start over.
+
+AI answers can contain mistakes. If the assistant cannot help, or you would rather speak with us, you can reach our workshop on WhatsApp or by email from the chat. Our workshop confirms prices, fit and timing before any order is made.
 
 ## Cookies
 
@@ -75,7 +87,7 @@ If you receive marketing emails from us, you may opt out at any time by followin
 
 ## Contact Us
 
-If you have any questions about this Privacy Policy, please contact us at [customerservice@baronboutique.com](mailto:customerservice@baronboutique.com).
+If you have any questions about this Privacy Policy, please contact us at [contact@baronboutique.com](mailto:contact@baronboutique.com).
 
 ## Related
 
