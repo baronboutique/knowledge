@@ -20,12 +20,12 @@ name: Sync OKF bundle from baronboutique.com
 #           Baron Boutique AI -> OKF Generator (value after token= only).
 #   3) Replace .github/workflows/sync-okf.yml with this file (branch main).
 #   4) Run it:  Actions tab -> "Sync OKF bundle from baronboutique.com"
-#        -> Run workflow.  After this it also runs automatically every Sunday.
+#        -> Run workflow.  After this it also runs automatically every night.
 
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: '0 9 * * 0'   # every Sunday 09:00 UTC
+    - cron: '40 22 * * *' # every night, 22:40 UTC (02:40 in Dubai); the shop chat reads this copy at 23:25 UTC
 
 permissions:
   contents: write
@@ -51,7 +51,7 @@ jobs:
             echo "::error::OKF_MANIFEST_TOKEN secret is not set."; exit 1
           fi
           curl -sf --retry 3 --retry-delay 5 \
-            "${SITE}/wp-json/bbaikm/v1/okf-manifest?token=${OKF_TOKEN}" -o manifest.json
+            "${SITE}/wp-json/bbaikm/v1/okf-manifest?token=${OKF_TOKEN}&cb=$(date +%s)" -o manifest.json
           test -s manifest.json
           # Rebuild okf/ from scratch so additions, updates AND deletions all
           # sync. llms files are only replaced when the manifest carries them
