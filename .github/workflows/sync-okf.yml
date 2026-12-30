@@ -25,7 +25,7 @@ name: Sync OKF bundle from baronboutique.com
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: '40 22 * * *' # every night, 22:40 UTC (02:40 in Dubai); the shop chat reads this copy at 23:25 UTC
+    - cron: '40 22 * * *' # every night, 22:40 UTC (02:40 in Dubai)
 
 permissions:
   contents: write
