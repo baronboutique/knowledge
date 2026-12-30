@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-gingham-ruffle-hem-midi-dress/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:07Z
+    last_modified: 2026-12-27T06:19:25Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -51,8 +51,8 @@ x-baron-media:
       ref: "../../../swatches/pa_gingham-cotton-fabric.md"
       terms: ["admiral-gingham", "dear-sea-gingham", "emerald-gingham", "haze-gingham", "midnight-gingham", "scotch-gingham", "slate-gingham", "tiger-gingham", "true-gingham"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:25Z }
 ---
 
 # Women's Gingham Ruffle Hem Midi Dress in Cotton Poplin

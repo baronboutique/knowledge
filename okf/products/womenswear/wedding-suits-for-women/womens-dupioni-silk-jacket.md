@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-dupioni-silk-jacket/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:09Z
+    last_modified: 2026-12-29T06:49:08Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -67,8 +67,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T10:00:55Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T06:49:08Z }
 ---
 
 # Women's Dupioni Silk Blazer, Inset Peak Lapels
@@ -184,7 +184,7 @@ The Details
 | Single-layer canvas front | A lighter canvas than our wool blazers, so the silk keeps its crispness without feeling stiff. |
 | Center vent | As the center vent suit jacket back view shows, the vent lets the jacket sit cleanly over the hips and move when you sit. |
 
-Many ask whether this is part of a dupioni silk suit, and women can ask for matching trousers or a skirt in the same silk through the Ask a question about this piece form. A long silk jacket for ladies who prefer more length only needs that length entered on the measurement form. Worn with matching trousers it becomes a women’s suit jacket for evening. For a softer sheen in a full suit see our **[women’s wool and silk suit](https://baronboutique.com/boutique-tailored-silk-and-wool-suit/)**, and for a wool blazer our **[women’s merino wool blazer](https://baronboutique.com/womens-merino-wool-blazer/)**.
+Many ask whether this is part of a dupioni silk suit, and women can ask for matching trousers or a skirt in the same silk through the Ask a question about this piece form. A long silk jacket for ladies who prefer more length only needs that length entered on the measurement form. Worn with matching trousers it becomes a women’s suit jacket for evening. For a softer sheen in a full suit see our **[women’s wool and silk suit](https://baronboutique.com/womens-wool-and-silk-suit/)**, and for a wool blazer our **[women’s merino wool blazer](https://baronboutique.com/womens-merino-wool-blazer/)**.
 
 ---
 

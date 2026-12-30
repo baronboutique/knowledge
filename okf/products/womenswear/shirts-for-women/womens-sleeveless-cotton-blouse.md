@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-sleeveless-cotton-blouse/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:07Z
+    last_modified: 2026-12-28T06:47:54Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -67,8 +67,8 @@ x-baron-media:
       ref: "../../../swatches/pa_egyptian-cotton-fabric.md"
       terms: ["black-egyptian-cotton", "blue-egyptian-cotton", "lavender-egyptian-cotton", "light-blue-egyptian-cotton", "light-purple-egyptian-cotton", "pink-egyptian-cotton", "sky-blue-egyptian-cotton", "white-egyptian-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T06:47:54Z }
 ---
 
 # Women's Sleeveless Collared Blouse in Egyptian Cotton
@@ -94,7 +94,7 @@ The Blouse
 
 A sleeveless blouse with a collar keeps the polish of a shirt and loses the heat of the sleeves. This one is shaped with princess seams on the front and back, which curve over the bust and down to the waist, and a flat-felled seam across the waist that gives it a slightly vintage line. Below the waist it opens into a long tailed hem, shorter at the sides and longer at the back.
 
-It is cut to your measurements in 100% Egyptian cotton, which has a natural stretch and irons easily, with a classic business collar, a clean French front and no yoke. White is shown in our photos; the same cloth comes in black, pink, lavender, light purple, blue, light blue and sky blue. Want sleeves? Add them with the free customizer.
+It is cut to your measurements in 100% Egyptian cotton, which has a natural stretch and irons easily, with a classic business collar, a clean French front and no yoke. White is shown in our photos; the same cloth comes in black, pink, lavender, light purple, blue, light blue and sky blue. Want sleeves? Tell us in the order notes and we will add them.
 
 Most sleeveless collared shirts for women are cut like a shirt with the sleeves left off, which is why a sleeveless button down shirt women buy ready-made so often gapes at the armholes and hangs straight. This one is designed sleeveless from the start, so the armhole and the princess seams are cut to sit close.
 
@@ -217,7 +217,7 @@ Full Spec
 | --- | --- |
 | Cloth | 100% Egyptian cotton, natural stretch, easy to iron |
 | Colors | White in the photos; black, pink, lavender, light purple, blue, light blue and sky blue in the selector |
-| Sleeves | None; add sleeves with the free customizer |
+| Sleeves | None as standard; sleeves can be added on request |
 | Collar | Classic business collar |
 | Front | French front, button front |
 | Shaping | Princess seams front and back |
@@ -258,7 +258,7 @@ Long shaped seams running from the armhole over the bust to the hem. They shape 
 
 ### Can I add sleeves?
 
-Yes. Add short or long sleeves with the free customizer on the product page.
+Yes, short or long. Write it in the order notes at checkout, send it through the product contact form below the Add to Cart button, or email it to us with your order number.
 
 ### Is a sleeveless collared blouse appropriate for work?
 

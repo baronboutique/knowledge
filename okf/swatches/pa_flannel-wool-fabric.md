@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T15:36:52Z }
 ---
 
 # Fabric Swatches: Flannel Wool Fabric
@@ -34,13 +34,13 @@ Every Flannel Wool Fabric option that a published Baron Boutique product offers,
 
 - [12th Doctor Blue Coat with Red Lining](../products/menswear/12th-doctor-wool-coat.md)
 - [James Bond Navy Blue Coat Spectre](../products/menswear/navy-bond-coat-spectre.md)
+- [Master Inspired Burgundy Wool Coat, Custom Made](../products/screen-inspired/doctor-collection/master-inspired-burgundy-coat.md)
 - [Men’s Burgundy Flannel Tuxedo with Silk Satin Shawl Collar](../products/menswear/tuxedos/light-weight-all-season-wool-flannel-tuxedo-suit.md)
-- [Men’s Cubana Coat](../products/menswear/mens-cubana-coat.md)
 - [Men’s Grey Flannel Trousers in Wool Flannel](../products/menswear/mens-gray-wool-flannel-pants.md)
 - [Men’s Navy Flannel Pants in Super 120s Wool Flannel](../products/menswear/mens-navy-wool-flannel-suit-pant.md)
+- [Men’s Navy Flannel Suit in Wool Flannel, Two-Button, Custom Made](../products/menswear/mens-suits-blazers/navy-flannel-suit.md)
 - [Men’s Slim Flannel Dress Pants in Burgundy Wool Flannel](../products/menswear/light-weight-all-season-wool-flannel-pants-slim-fit.md)
-- [Navy Flannel Suit](../products/menswear/mens-suits-blazers/mens-navy-wool-flannel-suit.md)
-- [Sacha Dhawan Master Coat Doctor Series 12](../products/screen-inspired/doctor-collection/sacha-dhawan-master-coat.md)
+- [Men’s Wool Coat with Epaulettes in Flannel](../products/menswear/mens-wool-coat-with-epaulettes.md)
 - [The Grey Flannel Suit](../products/menswear/mens-suits-blazers/iconic-hollywood-gray-flannel-suit.md)
 - [Western Frock Coat in Wool, Custom Made](../products/menswear/mens-frock-coat.md)
 - [Women’s 12th Doctor Blue Coat With Red Lining](../products/womenswear/screen-inspired-women/12th-doctor-wool-coat-for-women.md)

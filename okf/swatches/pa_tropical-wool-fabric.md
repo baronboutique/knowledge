@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T10:00:55Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T10:00:55Z }
 ---
 
 # Fabric Swatches: Tropical Wool Fabric
@@ -38,14 +38,14 @@ Every Tropical Wool Fabric option that a published Baron Boutique product offers
 
 28 published products offer these options. The first 10 by name:
 
-- [2 Button Solid Navy Wool Suit](../products/menswear/mens-suits-blazers/2-button-solid-navy-wool-suit.md)
 - [5th Doctor Cosplay Beige Frock Coat](../products/screen-inspired/5th-doctor-red-piping-frock-coat.md)
-- [1960s Mod Four-Button Suit with Velvet Collar](../products/menswear/1960s-mod-suit-jacket-velvet-collar.md)
+- [1960s Mod Suit with Velvet Collar, Four-Button, Custom Made](../products/menswear/1960s-mod-suit-jacket-velvet-collar.md)
 - [Fantastic Beasts Percival Graves Black Coat](../products/screen-inspired/cinema-classics/percival-graves-black-coat.md)
-- [Grey Tropical Wool Suit](../products/menswear/mens-suits-blazers/mens-gray-tropical-wool-suit.md)
 - [Hei Trench Coat from Darker Than Black, Custom Made in Wool](../products/screen-inspired/cinema-classics/hei-trench-coat-darker-than-black.md)
 - [Men’s Black Slim Fit Pants in Super 130s Wool](../products/menswear/mens-pants/crimson-black-slim-fit-pants.md)
+- [Men’s Blue Frock Coat with Contrast Piping](../products/menswear/blue-frock-coat.md)
 - [Men’s Gray Melange Dress Pants in Tropical Wool](../products/menswear/mens-pants/gray-melange-dress-pants.md)
+- [Men’s Grey Tropical Wool Suit for Summer, Custom Made](../products/menswear/mens-suits-blazers/mens-gray-tropical-wool-suit.md)
 - [Men’s Navy Dress Pants in Super 140s Tropical Wool](../products/menswear/mens-navy-wool-tuxedo-pants.md)
 - [Men’s Navy Peak Lapel Tuxedo in Super 140s Tropical Wool](../products/menswear/tuxedos/peak-lapel-tuxedo.md)
 

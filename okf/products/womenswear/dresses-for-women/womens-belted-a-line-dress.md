@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-belted-a-line-dress/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:08Z
+    last_modified: 2026-12-27T06:19:25Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -51,8 +51,8 @@ x-baron-media:
       ref: "../../../swatches/pa_twill-cotton-chino-fabric.md"
       terms: ["black-chino-twill-cotton", "blue-chino-twill-cotton", "brown-chino-twill-cotton", "burgundy-chino-twill-cotton", "green-chino-twill-cotton", "grey-chino-twill-cotton", "hunter-green-twill-cotton", "khaki-chino-twill-cotton", "light-grey-chino-twill-cotton", "navy-chino-twill-cotton", "olive-green-chino-twill-cotton", "purple-chino-twill-cotton", "red-chino-twill-cotton", "sky-blue-chino-twill-cotton", "tan-chino-twill-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:25Z }
 ---
 
 # Women's Belted V-Neck Shift Dress in Cotton Twill, With Pockets

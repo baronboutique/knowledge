@@ -71,7 +71,7 @@ Your finished velvet piece ships from Dubai by trackable courier, Your test garm
 ## Products
 
 - [3rd Doctor Green Jacket Velvet](third-doctor-green-velvet-smoking-jacket.md)
-- [Men's Navy Topcoat With Velvet Collar](mens-navy-flannel-topcoat.md)
+- [Men's Navy Topcoat with Velvet Collar in Wool Cashmere](navy-topcoat-with-velvet-collar.md)
 
 ## Related
 

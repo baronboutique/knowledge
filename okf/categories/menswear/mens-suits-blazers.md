@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-27T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-29T09:58:50Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T19:01:37Z }
 ---
 
 # Suits & Blazers
@@ -93,50 +93,50 @@ Your finished suit ships from Dubai by trackable courier, Your test suit takes 3
 
 ## Products
 
-- [1960s Mod Four-Button Suit with Velvet Collar](../../products/menswear/1960s-mod-suit-jacket-velvet-collar.md)
-- [2 Button Silk and Wool Suit](../../products/menswear/mens-silk-suits-shirts-ties-scarves/2button-silk-and-wool-suit.md)
-- [2 Button Solid Navy Wool Suit](../../products/menswear/mens-suits-blazers/2-button-solid-navy-wool-suit.md)
-- [6 Button Double Breasted Suit, Custom Made in Super 120s Wool](../../products/menswear/mens-suits-blazers/mens-double-breasted-suit.md)
+- [1960s Mod Suit with Velvet Collar, Four-Button, Custom Made](../../products/menswear/1960s-mod-suit-jacket-velvet-collar.md)
 - [Cary Grant North By Northwest Inspired Suit](../../products/screen-inspired/cinema-classics/cary-grants-north-by-northwest-suit.md)
-- [Grey Tropical Wool Suit](../../products/menswear/mens-suits-blazers/mens-gray-tropical-wool-suit.md)
 - [Groom's Linen Suit for a Wedding, Three-Piece, Custom Made](../../products/menswear/grooms-linen-suits-for-wedding/grooms-linen-suit-for-wedding.md)
 - [James Bond Casino Royale Final Scene Inspired 3 Piece Suit](../../products/screen-inspired/james-bond-casino-royale-3pcs-pinstripe-suit.md)
 - [Linen Groomsmen Suit, Three-Piece, Custom Made for Each Man](../../products/menswear/grooms-linen-suits-for-wedding/linen-groomsmen-suits.md)
 - [Men's 100% Dupioni Silk Suit, Custom Made to Your Measurements](../../products/menswear/mens-silk-suits-shirts-ties-scarves/mens-silk-suit-in-dupioni-silk.md)
+- [Men's 6 Button Double Breasted Suit, Custom Made in Super 120s Wool](../../products/menswear/mens-suits-blazers/mens-double-breasted-suit.md)
 - [Men's Black Mohair Tuxedo with Silk Satin Notch Lapels](../../products/menswear/tuxedos/black-mohair-tuxedo.md)
-- [Men's Black Suit in Super 130s Worsted Wool](../../products/menswear/mens-suits-blazers/mens-essential-black-suit.md)
+- [Men's Black Suit in Super 130s Worsted Wool, Custom Made](../../products/menswear/mens-suits-blazers/mens-essential-black-suit.md)
 - [Men's Black Velvet Tuxedo Jacket with Silk Satin Shawl Collar](../../products/menswear/dinner-jackets/black-velvet-tuxedo-jacket.md)
 - [Men's Blue Linen Suit, Half Lined and Custom Made](../../products/menswear/grooms-linen-suits-for-wedding/blue-linen-suit-for-men.md)
 - [Men's Blue Velvet Dinner Jacket, Custom Made with Canvas Front](../../products/menswear/dinner-jackets/blue-velvet-dinner-jacket.md)
 - [Men's Burgundy Flannel Tuxedo with Silk Satin Shawl Collar](../../products/menswear/tuxedos/light-weight-all-season-wool-flannel-tuxedo-suit.md)
 - [Men's Burgundy Velvet Dinner Jacket with Black Silk Satin Peak Lapels](../../products/menswear/dinner-jackets/burgundy-velvet-dinner-jacket.md)
 - [Men's Chalk Stripe Suit, Custom Made in Super 120s Merino Wool-Cashmere](../../products/menswear/mens-suits-blazers/merino-wool-cashmere-three-season-chalk-stripes-suit.md)
+- [Men's Dark Grey Three-Piece Suit in Super 160s Wool, Custom Made](../../products/menswear/mens-suits-blazers/dark-grey-three-piece-suit.md)
 - [Men's Gray Pinstripe Suit in Merino Wool](../../products/menswear/mens-suits-blazers/gray-pinstripe-suit.md)
+- [Men's Grey Tropical Wool Suit for Summer, Custom Made](../../products/menswear/mens-suits-blazers/mens-gray-tropical-wool-suit.md)
 - [Men's Houndstooth Dinner Jacket with Satin Peak Lapels, Custom Made](../../products/menswear/tuxedos/houndstooth-dinner-jacket.md)
+- [Men's Merino Wool Cashmere Blend Suit, Two-Button, Custom Made](../../products/menswear/mens-suits-blazers/merino-wool-cashmere-blend-suit.md)
+- [Men's Mohair Suit in Wool and Mohair, Two-Button, Custom Made](../../products/menswear/mens-suits-blazers/mens-mohair-suit.md)
+- [Men's Navy Chalk Stripe Suit, Two-Button, Custom Made](../../products/menswear/mens-suits-blazers/navy-chalk-stripe-suit.md)
+- [Men's Navy Flannel Suit in Wool Flannel, Two-Button, Custom Made](../../products/menswear/mens-suits-blazers/navy-flannel-suit.md)
 - [Men's Navy Herringbone Tuxedo with Black Satin Peak Lapels](../../products/menswear/tuxedos/navy-herringbone-tuxedo.md)
 - [Men's Navy Peak Lapel Tuxedo in Super 140s Tropical Wool](../../products/menswear/tuxedos/peak-lapel-tuxedo.md)
 - [Men's Navy Pinstripe Suit, Three-Piece in Worsted Wool](../../products/menswear/mens-suits-blazers/3pcs-navy-pinstripe-suit.md)
+- [Men's Navy Worsted Wool Suit, Two-Button, Custom Made](../../products/menswear/mens-suits-blazers/navy-worsted-wool-suit.md)
 - [Men's Off White Dinner Jacket in Wool with Peak Lapels](../../products/menswear/dinner-jackets/off-white-dinner-jacket.md)
 - [Men's One Button Tuxedo with Silk Satin Notch Lapel](../../products/menswear/tuxedos/one-button-tuxedo.md)
 - [Men's Patch Pocket Blazer in Cotton Linen, Custom Made](../../products/menswear/grooms-linen-suits-for-wedding/cotton-linen-patch-pocket-blazer.md)
-- [Men's Pure New Wool Suit, Custom Made in Super 160s VBC Wool](../../products/menswear/mens-suits-blazers/pure-new-wool-suit-in-year-round-hues.md)
+- [Men's Raw Silk Blazer in 100% Silk, Custom Made](../../products/menswear/mens-silk-suits-shirts-ties-scarves/raw-silk-blazer.md)
+- [Men's Silk and Wool Suit, Two-Button, Custom Made](../../products/menswear/mens-silk-suits-shirts-ties-scarves/mens-silk-and-wool-suit.md)
+- [Men's Silk Blazer in Dupioni Silk, One-Button, Custom Made](../../products/menswear/mens-silk-suits-shirts-ties-scarves/dupioni-silk-blazer.md)
+- [Men's Slate Blue Suit in Sharkskin Wool, Custom Made](../../products/menswear/wedding-suits/slate-blue-suit.md)
+- [Men's Super 160s Wool Suit in Pure New Wool, Custom Made](../../products/menswear/mens-suits-blazers/super-160s-wool-suit.md)
 - [Men's Unlined Linen Jacket, Unstructured With Bound Seams](../../products/menswear/grooms-linen-suits-for-wedding/mens-unlined-linen-jacket.md)
 - [Men's Velvet Smoking Jacket in Burgundy with Braid and Frogs](../../products/menswear/dinner-jackets/mens-velvet-smoking-jacket.md)
 - [Men's White Shawl Collar Dinner Jacket in Tropical Wool](../../products/menswear/dinner-jackets/white-shawl-collar-dinner-jacket.md)
-- [Mens Silk Blazer Dupioni Silk](../../products/menswear/mens-silk-suits-shirts-ties-scarves/dupioni-silk-blazer.md)
-- [Merino Wool Cashmere Blend Suit](../../products/menswear/mens-suits-blazers/merino-wool-cashmere-blend-suit.md)
-- [Mohair Wool Suit](../../products/menswear/mens-suits-blazers/mohair-kid-wool-suit.md)
-- [Navy Chalk Stripe Suit](../../products/menswear/mens-suits-blazers/mens-navy-chalk-stripe-wool-suit.md)
-- [Navy Flannel Suit](../../products/menswear/mens-suits-blazers/mens-navy-wool-flannel-suit.md)
-- [Never The Sinner Suit](../../products/screen-inspired/cinema-classics/never-the-sinner-suit.md)
-- [Raw Silk Blazer, Made to Your Measurements](../../products/menswear/mens-silk-suits-shirts-ties-scarves/raw-silk-blazer.md)
+- [Never the Sinner Suit, 1920s Belted Suit with Built-In Vest](../../products/screen-inspired/cinema-classics/never-the-sinner-suit.md)
 - [Silk Nehru Jacket James Bond Dr. No](../../products/screen-inspired/spy-tailoring/dr-no-silk-jacket.md)
 - [Silver Dupioni Silk Suit - Bespoke Single-Breasted Tailored Menswear](../../products/menswear/mens-silk-suits-shirts-ties-scarves/silver-dupioni-silk-suit.md)
-- [Slate Blue Sharkskin Suit](../../products/menswear/wedding-suits/sharkskin-wedding-suit.md)
 - [Smith Shetland Tweed Blazer,  W. Bill 100% Pure New Wool](../../products/screen-inspired/smith-shetland-tweed-blazer-jacket.md)
 - [The Black Dupioni Silk Suit for Men - 3 Button Roll to 2](../../products/menswear/mens-silk-suits-shirts-ties-scarves/black-dupioni-silk-suit-3-roll-2.md)
 - [The Collateral Suit, Single-Button Light Grey Worsted Wool](../../products/menswear/mens-suits-blazers/collateral-suit-grey-worsted-wool.md)
-- [The Dark Grey Three-Piece Suit](../../products/menswear/mens-suits-blazers/100-percent-wool-suit-for-all-season.md)
 - [The Essential Navy Blazer](../../products/menswear/mens-suits-blazers/essential-navy-blazer.md)
 - [The Grey Flannel Suit](../../products/menswear/mens-suits-blazers/iconic-hollywood-gray-flannel-suit.md)
 - [The Pink Wool Blazer](../../products/menswear/mens-suits-blazers/pink-melange-blazer.md)

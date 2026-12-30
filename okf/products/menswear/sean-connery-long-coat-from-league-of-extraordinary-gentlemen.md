@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/sean-connery-long-coat-from-league-of-extraordinary-gentlemen/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:09Z
+    last_modified: 2026-12-28T06:37:39Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -44,8 +44,8 @@ x-baron-media:
       ref: "../../swatches/pa_sleeves-lining.md"
       terms: ["french-blue", "navy", "red", "tan", "black", "black-paisley", "brown", "burgundy-paisley", "off-white", "white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T06:37:39Z }
 ---
 
 # Allan Quatermain Long Coat League of Extraordinary Gentlemen

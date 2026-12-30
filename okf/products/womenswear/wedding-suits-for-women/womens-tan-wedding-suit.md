@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-tan-wedding-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:05Z
+    last_modified: 2026-12-28T05:43:44Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -45,8 +45,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:43:44Z }
 ---
 
 # Women's Tan Wedding Suit in Tropical Wool, Single Button
@@ -65,7 +65,7 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-A women's tan wedding suit in Super 140s tropical wool, light enough for an outdoor summer wedding: a single-button jacket with a ticket pocket over tapered trousers. Cut to your measurements on a canvas front and fitted first in a free cotton test suit, well before the date. Super 140s tropical wool, 100% worsted Single button at the waist, ventless back Ticket pocket, brown horn buttons Tapered flat front trousers Free test suit in cotton, yours to keep
+A women's tan wedding suit in Super 140s tropical wool, light enough for an outdoor summer wedding: a single-button jacket with a ticket pocket over tapered trousers. Cut to your measurements on a canvas front and fitted first in a free cotton test suit, well before the date. Super 140s tropical wool, 100% worsted Single button at the waist, ventless back Ticket pocket, brown buttons Tapered flat front trousers Free test suit in cotton, yours to keep
 
 The Suit
 
@@ -174,7 +174,7 @@ The Cut
 | --- | --- |
 | Ticket pocket | A small extra pocket above the hip pocket, a tailoring detail that sets the jacket apart from a plain blazer. |
 | Ventless back | One clean line down the back, which photographs well from behind at the altar. |
-| Notch lapels, brown horn buttons | Medium width lapels and warm horn buttons that suit the tan. |
+| Notch lapels, brown buttons | Medium width lapels and warm brown buttons that suit the tan. |
 | Tapered trousers | Flat front, slanted pockets, belt loops and a leg that narrows gently to the ankle. |
 
 Prefer a women’s wedding tux? See our **[women’s tuxedo suit](https://baronboutique.com/iconic-wool-tuxedo/)** with satin stripe trousers. For the same tropical wool in work colors, see our **[women’s tropical wool pantsuit](https://baronboutique.com/womens-performance-tropical-wool-pantsuit/)**.
@@ -191,7 +191,7 @@ Full Spec
 | Jacket build | Canvas front basted by hand, darted front, armholes hand-stitched, hand-finished buttonholes, fully lined |
 | Pockets | Piped hip pockets, ticket pocket, two interior pockets |
 | Back and cuffs | Ventless back; four-button working cuffs with kissing buttons |
-| Buttons | Brown horn, hand-stitched and reinforced |
+| Buttons | Brown, hand-stitched and reinforced |
 | Trousers | Flat front with a gentle taper, button waistband, zip fly, slanted front pockets, plain back, belt loops 1.75 inches tall |
 | Trouser finish | Front lined to the knee, or to the hem on request; grip waistband lined in cotton; 3 inch blind hem stitched by hand |
 | Fit | Slim, standard or relaxed, refined on the test suit |

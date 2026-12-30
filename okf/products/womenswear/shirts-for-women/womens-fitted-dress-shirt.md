@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-fitted-dress-shirt/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:07Z
+    last_modified: 2026-12-27T06:19:27Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -63,8 +63,8 @@ x-baron-media:
       ref: "../../../swatches/pa_egyptian-cotton-fabric.md"
       terms: ["black-egyptian-cotton", "blue-egyptian-cotton", "lavender-egyptian-cotton", "light-blue-egyptian-cotton", "light-purple-egyptian-cotton", "pink-egyptian-cotton", "sky-blue-egyptian-cotton", "white-egyptian-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:27Z }
 ---
 
 # Women's Dress Shirt for Work in Egyptian Cotton

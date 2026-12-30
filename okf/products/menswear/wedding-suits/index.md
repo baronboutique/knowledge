@@ -63,7 +63,7 @@ Before any final cloth is cut, we build a test suit in a low-cost fabric to your
 
 ## Products
 
-- [Slate Blue Sharkskin Suit](sharkskin-wedding-suit.md)
+- [Men's Slate Blue Suit in Sharkskin Wool, Custom Made](slate-blue-suit.md)
 
 ## Related
 

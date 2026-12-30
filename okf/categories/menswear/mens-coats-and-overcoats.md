@@ -15,8 +15,8 @@ sources:
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T19:38:28Z }
 ---
 
 # Coats & Overcoats
@@ -100,36 +100,36 @@ Your finished coat ships from Dubai by trackable courier, Your test coat takes 3
 - [12th Doctor Navy Blue Velvet Coat Peter Capaldi Cosplay](../../products/menswear/12th-doctors-navy-velvet-coat-for-men.md)
 - [12th Doctor Who Series 9 Coat](../../products/menswear/12th-doctor-coat.md)
 - [12th Grey Linen Coat, Capaldi Series 10](../../products/menswear/12th-doctor-grey-linen-coat.md)
-- [3/4 Length Denim-Leather Hybrid Coat](../../products/menswear/handmade-denim-leather-hybrid-coat.md)
-- [All Purpose Black Wool Topcoat](../../products/menswear/mens-coats-and-overcoats/mens-all-purpose-black-topcoat.md)
 - [Allan Quatermain Long Coat League of Extraordinary Gentlemen](../../products/menswear/sean-connery-long-coat-from-league-of-extraordinary-gentlemen.md)
-- [Camel Topcoat In Melton Wool](../../products/menswear/mens-coats-and-overcoats/mens-camel-melton-wool-topcoat.md)
 - [Eleventh Doctor Inspired Green Frock Coat](../../products/menswear/eleventh-doctors-green-coat.md)
 - [Eleventh Doctor's "Snowmen" Frock Coat](../../products/screen-inspired/eleventh-doctor-snowmen-frock-coat-replica.md)
 - [Fantastic Beasts Percival Graves Black Coat](../../products/screen-inspired/cinema-classics/percival-graves-black-coat.md)
 - [Fourth Doctor Tom Baker's Wine Velvet Frock Coat](../../products/screen-inspired/4th-doctor-tom-baker-wine-velvet-frockcoat.md)
-- [Green Velvet Frock Coat](../../products/menswear/green-velvet-frock-coat.md)
 - [James Bond Navy Blue Coat Spectre](../../products/menswear/navy-bond-coat-spectre.md)
 - [Keanu Reeves Trench Coat The Matrix Revolutions](../../products/screen-inspired/cyberpunk-trench-coats/the-matrix-revolutions-coat.md)
-- [Long Melton Wool Greatcoat, Belted and Made to Your Length](../../products/menswear/mens-double-breasted-peacoat.md)
-- [Men's Car Coat In Wool](../../products/menswear/mens-car-coat.md)
-- [Men's Cubana Coat](../../products/menswear/mens-cubana-coat.md)
+- [Master Inspired Burgundy Wool Coat, Custom Made](../../products/screen-inspired/doctor-collection/master-inspired-burgundy-coat.md)
+- [Men's Black Fitted Peacoat with High Collar in Wool Cashmere](../../products/menswear/black-fitted-peacoat.md)
+- [Men's Black Wool Topcoat with Velvet Collar](../../products/menswear/mens-coats-and-overcoats/black-wool-topcoat.md)
+- [Men's Blue Frock Coat with Contrast Piping](../../products/menswear/blue-frock-coat.md)
+- [Men's Camel Topcoat in Melton Wool](../../products/menswear/mens-coats-and-overcoats/camel-topcoat.md)
+- [Men's Car Coat in 100% Wool](../../products/menswear/mens-car-coat.md)
 - [Men's Custom Made Overcoat in Gray Herringbone British Tweed](../../products/menswear/mens-coats-and-overcoats/mens-light-gray-wool-herringbone-topcoat.md)
-- [Men's Debonair Coat](../../products/menswear/mens-coats-and-overcoats/mens-debonair-coat.md)
+- [Men's Debonair Coat in Melton Wool, Shirt Collar](../../products/menswear/mens-coats-and-overcoats/mens-debonair-coat.md)
+- [Men's Green Velvet Frock Coat, Double Breasted with Peak Lapels](../../products/menswear/green-velvet-frock-coat.md)
 - [Men's Herringbone Car Coat in Wool Blend Tweed](../../products/menswear/mens-coats-and-overcoats/mens-herringbone-wool-car-coat.md)
 - [Men's Linen Frock Coat, Tailored for Summer Weddings](../../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
 - [Men's Long Black Leather Coat in Full-Grain Nappa, 2008 Joker Inspired Cut](../../products/screen-inspired/theatrical-villain-tailoring/mens-long-black-leather-coat.md)
-- [Men's Navy Blue Peacoat, Slim Fit in Wool-Cashmere](../../products/menswear/mens-navy-peacoat.md)
-- [Men's Navy Topcoat With Velvet Collar](../../products/menswear/velvet/mens-navy-flannel-topcoat.md)
-- [Men's Wool Flared Zip Tailcoat](../../products/menswear/frock-coats-for-men/mens-wool-flared-zip-tailcoat.md)
-- [Mens Fitted Peacoat Black Quantum Of Solace Ending](../../products/menswear/quantum-of-solace-peacoat.md)
+- [Men's Long Denim Leather Coat](../../products/menswear/denim-leather-coat.md)
+- [Men's Melton Wool Greatcoat with Half-Belted Back, Made to Your Length](../../products/menswear/mens-wool-greatcoat.md)
+- [Men's Navy Peacoat, Slim Fit in Wool Cashmere](../../products/menswear/mens-navy-peacoat.md)
+- [Men's Navy Topcoat with Velvet Collar in Wool Cashmere](../../products/menswear/velvet/navy-topcoat-with-velvet-collar.md)
+- [Men's Wool Coat with Epaulettes in Flannel](../../products/menswear/mens-wool-coat-with-epaulettes.md)
+- [Men's Wool Tailcoat with Gold Zip and Flared Back](../../products/menswear/frock-coats-for-men/mens-wool-flared-zip-tailcoat.md)
 - [Navy Wool Cashmere Dress Overcoat, Cut to Wear Over a Suit](../../products/menswear/mens-wool-cashmere-topcoat-in-navy.md)
 - [Newt Inspired British Herringbone Tweed Coat](../../products/screen-inspired/newt-inspired-herringbone-tweed-coat.md)
-- [Pirate Frock Coat in Velvet, Custom Made](../../products/menswear/frock-coats-for-men/pirate-frock-coat.md)
-- [Sacha Dhawan Master Coat Doctor Series 12](../../products/screen-inspired/doctor-collection/sacha-dhawan-master-coat.md)
+- [Pirate Frock Coat in Velvet with Gold Buttons, Custom Made](../../products/menswear/frock-coats-for-men/pirate-frock-coat.md)
 - [Sherlock Holmes Coat, 2009 Film Inspired Black Corduroy Frock Coat](../../products/menswear/mens-coats-and-overcoats/sherlock-holmes-frock-coat.md)
 - [The Matrix 4 Resurrections Keanu Reeves Neo Coat](../../products/screen-inspired/cyberpunk-trench-coats/matrix-4-resurrections-neo-coat.md)
-- [Time Lord Frock Coat (Oxford Blue)](../../products/menswear/time-lord-frock-coat-oxford-blue.md)
 - [Western Frock Coat in Wool, Custom Made](../../products/menswear/mens-frock-coat.md)
 
 **Related terms:** men's wool overcoats, custom winter coat, tailored topcoat, long coats for men, movie replica coats, frock coat

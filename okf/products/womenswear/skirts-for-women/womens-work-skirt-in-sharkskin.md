@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-work-skirt-in-sharkskin/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:07Z
+    last_modified: 2026-12-28T05:45:27Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -67,8 +67,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:45:27Z }
 ---
 
 # Women's High-Waisted Pencil Skirt in Sharkskin Wool, Custom Made
@@ -198,7 +198,7 @@ The Details
 
 | High waist | The skirt sits at your natural waist, the narrowest point, so it lengthens the leg and keeps a tucked blouse neat. |
 | --- | --- |
-| Waistband | A 1.5 inch plain waistband, lined inside in cotton, closing with a black horn button. Ask for it taller if you prefer, as our client did. |
+| Waistband | A 1.5 inch plain waistband, lined inside in cotton, closing with a black button. Ask for it taller if you prefer, as our client did. |
 | Grip inside the waistband | A grip strip on the inside holds your blouse or shirt in place, so it stays tucked from the first meeting to the last. |
 | Hidden center back zipper | Keeps the front and sides clean and smooth. |
 | Center back vent | Lets you walk and climb stairs in a knee-length skirt without hitching it up. |
@@ -236,7 +236,7 @@ Full Spec
 | Lining | Fully lined in satin, chosen in the selector |
 | Cut | High-waisted pencil skirt, knee length; any length you enter |
 | Waistband | 1.5 inch plain waistband, lined in cotton, grip inside; taller on request |
-| Closure | Hidden center back zipper and black horn button |
+| Closure | Hidden center back zipper and black button |
 | Back | Center back vent |
 | Pockets | None; on request |
 | Hem | Plain skirt hem |

@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/handwoven-black-cashmere-scarf-shawl/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-08T11:38:06Z
+    last_modified: 2026-12-27T06:19:03Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -48,8 +48,8 @@ x-baron-media:
       terms: ["black-color-option"]
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:03Z }
 ---
 
 # Handwoven Black Cashmere Scarf Shawl

@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/royal-blue-essential-wrap-in-diamond-weave-cashmere/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:14Z
+    last_modified: 2026-12-27T06:19:00Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -48,8 +48,8 @@ x-baron-media:
       height: 775
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:00Z }
 ---
 
 # Royal Blue Essential Wrap in Diamond Weave Cashmere

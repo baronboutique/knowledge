@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-silk-tie-pocket-square-set/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:13Z
+    last_modified: 2026-12-27T06:19:07Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -83,8 +83,8 @@ x-baron-media:
       ref: "../../swatches/pa_satin-silk-tie-colors.md"
       terms: ["black", "blood-red-colno-242", "coral-colno-81", "cream-colno-136", "lilac-colno-29", "mustard-colno-142", "navy-colno-70d", "off-white", "pastel-pink-colno-19", "purple-colno-31d", "royal-blue-colno-53", "silver-colno-33"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:07Z }
 ---
 
 # Mens Silk Tie & Pocket Square Set Handmade

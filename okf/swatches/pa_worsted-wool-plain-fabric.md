@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T15:36:52Z }
 ---
 
 # Fabric Swatches: Worsted Wool Plain Fabric
@@ -30,8 +30,8 @@ Every Worsted Wool Plain Fabric option that a published Baron Boutique product o
 
 ## Offered on
 
-- [6 Button Double Breasted Suit, Custom Made in Super 120s Wool](../products/menswear/mens-suits-blazers/mens-double-breasted-suit.md)
 - [Keanu Reeves Trench Coat The Matrix Revolutions](../products/screen-inspired/cyberpunk-trench-coats/the-matrix-revolutions-coat.md)
+- [Men’s 6 Button Double Breasted Suit, Custom Made in Super 120s Wool](../products/menswear/mens-suits-blazers/mens-double-breasted-suit.md)
 - [The Matrix 4 Resurrections Keanu Reeves Neo Coat](../products/screen-inspired/cyberpunk-trench-coats/matrix-4-resurrections-neo-coat.md)
 - [Women’s Long Black Trench Coat, Matrix Inspired](../products/womenswear/screen-inspired-women/the-matrix-revolutions-coat-for-women.md)
 

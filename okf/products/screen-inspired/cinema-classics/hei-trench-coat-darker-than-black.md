@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/hei-trench-coat-darker-than-black/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-15T07:54:44Z
+    last_modified: 2026-12-28T05:46:39Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -45,8 +45,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:46:39Z }
 ---
 
 # Hei Trench Coat from Darker Than Black, Custom Made in Wool
@@ -67,9 +67,9 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Most Hei cosplay coats get the shape roughly right and miss everything else. The wrong fabric, the wrong lining color, buttons that fall off after two conventions. Baron builds Hei's coat from 100% Super 140s worsted wool, to your exact measurements, with screen-accurate green acetate lining, cloth-covered buttons stitched by hand, and the correct stand-up collar with buckle detail. Every order includes a free test coat shipped to you first so the fit is confirmed before we cut the wool. 14 colors. From $679.
+Most Hei cosplay coats get the shape roughly right and miss everything else. The wrong fabric, the wrong lining color, buttons that fall off after two conventions. Baron builds Hei's coat from 100% Super 140s worsted wool, to your exact measurements, with screen-accurate green satin lining, cloth-covered buttons stitched by hand, and the correct stand-up collar with buckle detail. Every order includes a free test coat shipped to you first so the fit is confirmed before we cut the wool. 14 colors. From $679.
 
-Hei’s coat is one of the most recognized silhouettes in anime. The straight collar with buckle detail, the cloth-covered buttons, the flared hem, the mid-calf length – every element is deliberate, and every element is visible from across a convention floor. Most cosplay versions miss the details. Baron builds this coat from 100% Super 140s worsted wool in the correct weight and cut, to your exact measurements, with a screen-accurate green acetate lining. The result is a coat that photographs like the reference, fits like it was made for you, and holds up far beyond a single event.
+Hei’s coat is one of the most recognized silhouettes in anime. The straight collar with buckle detail, the cloth-covered buttons, the flared hem, the mid-calf length – every element is deliberate, and every element is visible from across a convention floor. Most cosplay versions miss the details. Baron builds this coat from 100% Super 140s worsted wool in the correct weight and cut, to your exact measurements, with a screen-accurate green satin lining. The result is a coat that photographs like the reference, fits like it was made for you, and holds up far beyond a single event.
 
 100% Super 140s Worsted Wool  
  Screen-Accurate Green Lining  
@@ -91,7 +91,7 @@ Available in 14 colors. The default and most screen-accurate choice is black. Al
 | Fabric | 100% Super 140s worsted wool, 8 oz weight |
 | --- | --- |
 | Colors | 14 options including black, navy, charcoal, dark grey, medium grey, light grey, oxford blue, blue, brown, white, beige, tan, melange, and more |
-| Lining | Green acetate – screen-accurate to Hei’s coat interior |
+| Lining | Green satin – screen-accurate to Hei’s coat interior |
 | Length | Mid-calf |
 | Silhouette | Single-breasted, straight cut |
 | Closure | 5 cloth-covered buttons with loop fastening |
@@ -156,7 +156,7 @@ We update your pattern with every adjustment. The test coat is yours to keep. No
 
 ### We Build Your Final Coat
 
-Super 140s worsted wool, cut to your corrected pattern. Cloth-covered buttons stitched and reinforced by hand. Hand-finished buttonholes. Green acetate lining. Buckle collar detail. Your final coat takes 3 to 4 weeks to make once you confirm the fit.
+Super 140s worsted wool, cut to your corrected pattern. Cloth-covered buttons stitched and reinforced by hand. Hand-finished buttonholes. Green satin lining. Buckle collar detail. Your final coat takes 3 to 4 weeks to make once you confirm the fit.
 
 6
 
@@ -172,7 +172,7 @@ Your finished coat ships via a trackable courier. Delivery is 5 to 10 days after
 | --- | --- | --- |
 | Fit | Built to your measurements | S / M / L – rarely fits correctly |
 | Fabric | 100% Super 140s worsted wool | Polyester or polyester blend |
-| Lining | Green acetate – screen accurate | Generic black or no lining |
+| Lining | Green satin – screen accurate | Generic black or no lining |
 | Buttons | Cloth-covered, hand-stitched and reinforced | Plastic, loose after first wash |
 | Durability | Built for repeated wear | Often worn once before fraying |
 | Accuracy | Screen-accurate construction and lining | Approximate shape, wrong details |
@@ -193,7 +193,7 @@ Baron Boutique has been building custom garments by hand for over 25 years. The 
 
 ### Is this coat screen-accurate to Hei’s coat in Darker Than Black?
 
-Yes. The key details that make Hei’s coat recognizable are all here: the stand-up straight collar with buckle detail, 5 cloth-covered buttons with loop fastening rather than standard buttonholes, the flared hem with center back vent, mid-calf length, and green acetate lining. The fabric is 100% worsted wool in the correct weight. We build this coat from reference, not from a generic trench coat pattern.
+Yes. The key details that make Hei’s coat recognizable are all here: the stand-up straight collar with buckle detail, 5 cloth-covered buttons with loop fastening rather than standard buttonholes, the flared hem with center back vent, mid-calf length, and green satin lining. The fabric is 100% worsted wool in the correct weight. We build this coat from reference, not from a generic trench coat pattern.
 
 ### Can I wear this coat to a convention all day?
 
@@ -217,7 +217,7 @@ Yes. In black, Hei’s coat is a long, structured wool coat with a dramatic coll
 
 ### What is the lining color and why does it matter?
 
-The lining is green acetate – this is the screen-accurate color for Hei’s coat interior as shown in Darker Than Black. When the coat opens or moves, the lining is visible, and the green is a distinctive detail that separates a proper Hei coat from a generic black trench. The acetate lining also makes the coat easy to put on and take off, and extends the life of the outer fabric.
+The lining is green satin – this is the screen-accurate color for Hei’s coat interior as shown in Darker Than Black. When the coat opens or moves, the lining is visible, and the green is a distinctive detail that separates a proper Hei coat from a generic black trench. The satin lining also makes the coat easy to put on and take off, and extends the life of the outer fabric.
 
 ### Can I order this coat if I’m outside the USA?
 

@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-silk-neckties-solid-color-handmade/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:13Z
+    last_modified: 2026-12-27T06:19:07Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -123,8 +123,8 @@ x-baron-media:
       ref: "../../swatches/pa_satin-silk-tie-colors.md"
       terms: ["aqua-colno-91", "black", "blood-red-colno-242", "brown-col-no-126", "coral-colno-81", "cream-colno-136", "dark-silver-colno-35", "emerald-colno-395", "gold-colno-197", "green-colno-11d", "hot-pink-colno-22", "lavender-colno-43l", "lilac-colno-29", "magenta-colno-47d", "mustard-colno-142", "navy-colno-70d", "off-white", "olive-colno-169", "orange-colno-62", "pastel-pink-colno-19", "purple-colno-31d", "red", "royal-blue-colno-53", "royal-purple-colno-245", "silver-colno-33", "yellow-colno-5"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:07Z }
 ---
 
 # Mens Satin Silk Neckties Solid Color Handmade

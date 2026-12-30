@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/cotton-suit-unstructured/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:03Z
+    last_modified: 2026-12-27T06:19:21Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -115,8 +115,8 @@ x-baron-media:
       ref: "../../../swatches/pa_ga-chino-cotton-fabric.md"
       terms: ["black-chino-cotton-bol-013", "blue-chino-cotton-pal-025", "bright-red-chino-cotton-bol-024", "burgundy-chino-cotton-bol-044", "burnt-orange-khaki-bol-048", "lemon-yellow-chino-cotton-bol-033", "light-blue-chino-cotton-pal-003", "light-grey-chino-cotton-pal-034", "light-pink-chino-cotton-pal-012", "medium-grey-chino-cotton-pal-035", "mustard-chino-cotton-pal-019", "navy-chino-cotton-bol-012", "purple-chino-cotton-pal-024", "sea-blue-chino-cotton-pal-033", "slate-blue-chino-cotton-pal-030", "tan-beige-chino-cotton-pal-032", "teal-chino-cotton-pal-029", "white-chino-cotton-pal-001"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:21Z }
 ---
 
 # The Unstructured Cotton Suit Slim Fit Custom Made

@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T19:01:37Z }
 ---
 
 # Fabric Swatches: Raw Silk Fabric
@@ -37,8 +37,8 @@ Every Raw Silk Fabric option that a published Baron Boutique product offers, wit
 ## Offered on
 
 - [Men’s Gray Raw Silk Shirt, Short Sleeves, Custom Made](../products/menswear/shirts/mens-gray-raw-silk-shirt.md)
+- [Men’s Raw Silk Blazer in 100% Silk, Custom Made](../products/menswear/mens-silk-suits-shirts-ties-scarves/raw-silk-blazer.md)
 - [Men’s Raw Silk Shirt in 100% Silk, Custom Made](../products/menswear/shirts/mens-gold-raw-silk-shirt.md)
-- [Raw Silk Blazer, Made to Your Measurements](../products/menswear/mens-silk-suits-shirts-ties-scarves/raw-silk-blazer.md)
 
 ## Related
 

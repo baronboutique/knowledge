@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/nature-printed-blue-white-cashmere-scarf/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:57:20Z
+    last_modified: 2026-12-27T06:19:01Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -47,8 +47,8 @@ x-baron-media:
       width: 800
       height: 800
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:01Z }
 ---
 
 # Nature-Printed Blue & White Cashmere Scarf

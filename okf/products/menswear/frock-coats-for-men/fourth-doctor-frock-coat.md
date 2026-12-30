@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/fourth-doctor-frock-coat/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-15T07:54:44Z
+    last_modified: 2026-12-28T06:09:23Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -44,8 +44,8 @@ x-baron-media:
       ref: "../../../swatches/pa_collar-trim.md"
       terms: ["black-corduroy-collar-fabric", "blue-velvet-collar-fabric", "brown-corduroy-collar-fabric", "brown-velvet-for-collar", "green-velvet-collar-fabric", "lavender-velvet-for-collar", "light-green-velvet-collar-fabric", "maroon-velvet-collar-fabric", "navy-corduroy-collar-fabric", "navy-velvet-collar-fabric", "oxblood-corduroy-collar-fabric", "red-velvet-collar-fabric", "main-fabric-collar", "tan-corduroy-collar-fabric"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T06:09:23Z }
 ---
 
 # 4th Doctor Beige Frock Coat Tom Baker Inspired
@@ -82,7 +82,7 @@ Super 130s High-Twist Wool
  Free Test Coat Included  
  11 Color Options
 
-Available in beige and 10 additional colors. Choose your collar trim from velvet and corduroy options, and your acetate lining from 34 colors.
+Available in beige and 10 additional colors. Choose your collar trim from velvet and corduroy options, and your satin lining from 34 colors.
 
 ---
 
@@ -126,7 +126,7 @@ How It Works
 
 1
 
-**Choose your fabric, lining, and collar trim.** Beige Super 130s wool is the default. Ten other colors are available. Select your collar trim from velvet and corduroy options — brown velvet is the default collar fabric. Choose your lining from 34 acetate colors.
+**Choose your fabric, lining, and collar trim.** Beige Super 130s wool is the default. Ten other colors are available. Select your collar trim from velvet and corduroy options — brown velvet is the default collar fabric. Choose your lining from 30+ satin colors.
 
 2
 
@@ -156,12 +156,12 @@ Full Spec
 | --- | --- |
 | Front construction | Canvas front |
 | Style | Non-closure single-breasted open front |
-| Buttons | 3×3 show buttons on coat front; handmade black horn buttons, hand-stitched and reinforced |
+| Buttons | 3×3 show buttons on coat front; handmade black buttons, hand-stitched and reinforced |
 | Buttonholes | Hand-finished buttonholes |
 | Collar | Brown velvet contrast collar; 14 collar trim options available |
 | Lapel | Wing-width notch lapel; three lapel holes on each side |
 | Piping | Brown cotton piping details |
-| Lining | Brown acetate; 34 lining colors available |
+| Lining | Brown satin; 30+ lining colors available |
 | Back | Princess seam back; off-center back vent |
 | Hem | Straight front hem; coat length customizable |
 | Pockets | Waist pockets with flap; additional skirt pockets with flap |
@@ -189,7 +189,7 @@ The Doctor’s cosplay community has reviewed every mass-market version of this 
 | Piping | Wrong color or omitted entirely | Brown cotton piping throughout |
 | Fabric | Polyester or unspecified blends — no structure, reads as costume under convention lighting | Super 130s high-twist worsted wool — holds structure, drapes correctly, wears all day |
 | Fit | Standardized size chart — no mechanism to check fit before the coat is made | Made to your measurements; free test coat confirms fit before the final wool is cut |
-| Color options | One or two colors, fixed collar and lining | 11 wool colors, 14 collar trim options, 34 lining colors — same price regardless of choice |
+| Color options | One or two colors, fixed collar and lining | 11 wool colors, 14 collar trim options, 30+ lining colors — same price regardless of choice |
 
 ---
 
@@ -221,7 +221,7 @@ Princess seams run vertically through the back of the coat rather than relying o
 
 ### Can I get this in a color other than beige?
 
-Yes. The coat is available in 11 wool colors including tan, light grey, grey, charcoal, navy, red, brown, black, dark grey, and blue. You can also choose your collar trim from velvet and corduroy options in multiple colors, and your lining from 34 acetate colors. Price does not vary by color or trim choice.
+Yes. The coat is available in 11 wool colors including tan, light grey, grey, charcoal, navy, red, brown, black, dark grey, and blue. You can also choose your collar trim from velvet and corduroy options in multiple colors, and your lining from 30+ satin colors. Price does not vary by color or trim choice.
 
 ### Can I specify a custom coat length?
 

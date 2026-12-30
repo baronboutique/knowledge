@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/shadow-coat/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:55:43Z
+    last_modified: 2026-12-28T06:37:35Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -85,8 +85,8 @@ x-baron-media:
       ref: "../../../swatches/pa_satin-silk-fabric.md"
       terms: ["aqua-green-satin-silk", "baby-blue-satin-silk", "beige-satin-silk", "black-satin-silk", "blood-red-satin-silk", "charcoal-satin-silk", "chocolate-satin-silk", "french-blue-satin-silk", "green-satin-silk", "hot-pink-satin-silk", "navy-satin-silk", "off-white-satin-silk", "olive-green-satin-silk", "orange-brick-satin-silk", "orange-satin-silk", "pink-satin-silk", "red-satin-silk", "royal-purple-satin-silk", "sage-green-satin-silk", "yellow-satin-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T06:37:35Z }
 ---
 
 # Shadow Coat Costume from Alec Baldwin's "The Shadow"

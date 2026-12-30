@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/black-mohair-tuxedo/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-26T03:36:57Z
+    last_modified: 2026-12-27T06:19:11Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -58,8 +58,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "89-black", "9e-blue", "6d-brown", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "47-gold", "d0-green", "25-gray", "6b-maroon", "43-navy", "18-offwhite", "af-olive", "1a-orange", "ea-purple", "fa-red", "23-seablue", "ee-smokegray", "7a-tan", "b3-teal", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-27T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-26T03:36:57Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:11Z }
 ---
 
 # Men's Black Mohair Tuxedo with Silk Satin Notch Lapels

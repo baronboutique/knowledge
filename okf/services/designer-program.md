@@ -1,7 +1,7 @@
 ---
 type: Service
 title: "Designer Program"
-description: "Baron Boutique's Designer Program produces garments for emerging and independent fashion designers with a minimum order of one piece. The single-piece minimum is deliberate: every other Baron Boutique program carries a minimum because production economics require it, and this one does not, so a designer testing an idea does not have to fund a production run to find out whether it works. A prototype is quoted per design and takes about 3 to 4 weeks. Small batches of 10 to 50 pieces take about 4 to 6 weeks and larger runs about 8 to 12 weeks. Patterns are cut from scratch and made up in calico first, so the shape can be corrected before the cloth is cut. Design consultation on feasibility, construction and materials is included. A non-disclosure agreement is signed on request at no cost before designs are shared. Materials include superfine wool, wool-cashmere blends, silk blends, linen and linen blends, and 100% Grade A cashmere, and designers may supply their own cloth. Everything is cut and sewn in Baron Boutique's own atelier in Kathmandu with nothing subcontracted, and export documentation and worldwide shipping are handled in house."
+description: "Baron Boutique's Designer Program produces garments for emerging and independent fashion designers with a minimum order of one piece. The single-piece minimum is deliberate: every other Baron Boutique program carries a minimum because production economics require it, and this one does not, so a designer testing an idea does not have to fund a production run to find out whether it works. A prototype is quoted per design and takes about 3 to 4 weeks. Small batches of 10 to 50 pieces take about 4 to 6 weeks and larger runs about 8 to 12 weeks. Patterns are cut from scratch and made up in calico first, so the shape can be corrected before the cloth is cut. Design consultation on feasibility, construction and materials is included. A non-disclosure agreement is signed on request once the design has been reviewed and confirmed as one the atelier can make. Materials include superfine wool, wool-cashmere blends, silk blends, linen and linen blends, and 100% Grade A cashmere, and designers may supply their own cloth. Everything is cut and sewn in Baron Boutique's own atelier in Kathmandu with nothing subcontracted, and export documentation and worldwide shipping are handled in house."
 resource: https://baronboutique.com/designer-program/
 tags: [designer-program, fashion-designers, prototype-development, sampling, small-batch-production, cmt, service]
 sources:
@@ -9,17 +9,17 @@ sources:
     resource: https://baronboutique.com/designer-program/
     title: "Designer Program"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:12Z
+    last_modified: 2026-12-29T12:36:14Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-11-30T10:58:54Z }
-generated: { by: baron-ai-knowledge-manager/1.25.1, at: 2026-11-30T10:58:54Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T12:36:14Z }
 ---
 
-Baron Boutique's Designer Program produces garments for emerging and independent fashion designers with a minimum order of one piece. The single-piece minimum is deliberate: every other Baron Boutique program carries a minimum because production economics require it, and this one does not, so a designer testing an idea does not have to fund a production run to find out whether it works. A prototype is quoted per design and takes about 3 to 4 weeks. Small batches of 10 to 50 pieces take about 4 to 6 weeks and larger runs about 8 to 12 weeks. Patterns are cut from scratch and made up in calico first, so the shape can be corrected before the cloth is cut. Design consultation on feasibility, construction and materials is included. A non-disclosure agreement is signed on request at no cost before designs are shared. Materials include superfine wool, wool-cashmere blends, silk blends, linen and linen blends, and 100% Grade A cashmere, and designers may supply their own cloth. Everything is cut and sewn in Baron Boutique's own atelier in Kathmandu with nothing subcontracted, and export documentation and worldwide shipping are handled in house.
+Baron Boutique's Designer Program produces garments for emerging and independent fashion designers with a minimum order of one piece. The single-piece minimum is deliberate: every other Baron Boutique program carries a minimum because production economics require it, and this one does not, so a designer testing an idea does not have to fund a production run to find out whether it works. A prototype is quoted per design and takes about 3 to 4 weeks. Small batches of 10 to 50 pieces take about 4 to 6 weeks and larger runs about 8 to 12 weeks. Patterns are cut from scratch and made up in calico first, so the shape can be corrected before the cloth is cut. Design consultation on feasibility, construction and materials is included. A non-disclosure agreement is signed on request once the design has been reviewed and confirmed as one the atelier can make. Materials include superfine wool, wool-cashmere blends, silk blends, linen and linen blends, and 100% Grade A cashmere, and designers may supply their own cloth. Everything is cut and sewn in Baron Boutique's own atelier in Kathmandu with nothing subcontracted, and export documentation and worldwide shipping are handled in house.
 
 **URL:** https://baronboutique.com/designer-program/
 
@@ -42,9 +42,9 @@ Everything you would otherwise have to ask for before you could plan anything. I
 | Materials | Superfine wool, wool-cashmere blends, silk blends, linen and linen blends, and 100% Grade A cashmere. Your own fabric accepted |
 | Categories | Menswear, womenswear, handwoven cashmere, and screen-inspired or theatrical pieces |
 | Design consultation | Included. Technical feedback on feasibility, construction, and materials before anything is cut |
-| Confidentiality | We sign a non-disclosure agreement on request, at no cost, before you share anything |
-| Made in | Our own atelier in Kathmandu. Nothing subcontracted |
-| Where we work | Worldwide. We handle export documentation and shipping |
+| Confidentiality | Your designs are treated as confidential from your first message. Once we have reviewed your design and confirmed we can make it, we sign a non-disclosure agreement on request. |
+| Made in | Our own atelier in Kathmandu and in Dubai. Nothing subcontracted |
+| Where we ship | Worldwide. |
 
 Shipping and import duties are additional and confirmed with your quote. Timings assume your design and any sample are approved.
 
@@ -196,6 +196,8 @@ There’s no risk and no pressure, just a conversation about how Baron Boutique 
 
 ### Start your design journey with Baron Boutique today.
 
+Describe the garment in the form, then send your sketch or photos by email so we can tell you whether we can make it. If you need a non-disclosure agreement, we sign it after that review.
+
 ---
 
 #### Frequently Asked Questions
@@ -242,7 +244,7 @@ Contact us with your design concept, sketches, or ideas. Share your vision, goal
 
 ##### What if I want to keep my designs confidential?
 
-We understand confidentiality is important. We’re happy to discuss non-disclosure agreements (NDAs) if needed. Your designs and concepts are treated professionally and with respect. Many designers work with us on confidential projects, and we maintain strict confidentiality standards.
+Your designs are treated as confidential from your first message. We look at the design first, because we need to know whether we can make it before either side signs anything. A sketch, a reference photo or a short description is enough for that review, as long as it shows the shape and the main construction. You can hold back anything you consider sensitive. Once we have confirmed that we can make your piece, we are happy to sign a non-disclosure agreement (NDA) on request, before pattern work begins.
 
 ##### Can I work with Baron Boutique while keeping my day job?
 

@@ -73,8 +73,8 @@ Your finished frock coat ships from Dubai by trackable courier, Your test coat t
 - [4th Doctor Beige Frock Coat Tom Baker Inspired](fourth-doctor-frock-coat.md)
 - [Fourth Doctor Horror Of Fang Baker Coat](fourth-doctor-baker-coat.md)
 - [Men's Linen Frock Coat, Tailored for Summer Weddings](mens-linen-frock-coat-summer-wedding.md)
-- [Men's Wool Flared Zip Tailcoat](mens-wool-flared-zip-tailcoat.md)
-- [Pirate Frock Coat in Velvet, Custom Made](pirate-frock-coat.md)
+- [Men's Wool Tailcoat with Gold Zip and Flared Back](mens-wool-flared-zip-tailcoat.md)
+- [Pirate Frock Coat in Velvet with Gold Buttons, Custom Made](pirate-frock-coat.md)
 
 ## Related
 

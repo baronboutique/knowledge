@@ -1,15 +1,15 @@
 ---
 type: Product
 title: "The Black Dupioni Silk Suit for Men - 3 Button Roll to 2"
-description: "A black dupioni silk suit with a genuine 3-roll-2 configuration is one of the most demanding garments to get right — the lapel rolls because of canvas construction beneath it, and the fit shows every …"
+description: "A black silk suit for men in 100% dupioni, with a 3-roll-2 lapel on a canvas front. The raised threads run up and down, so the suit looks long, deep and calm."
 resource: https://baronboutique.com/black-dupioni-silk-suit-3-roll-2/
-tags: [men, suit, silk-suit, dupioni-silk, silk, black, single-breasted, wedding, formalwear, bespoke, made-to-order]
+tags: [men, suit, dupioni-silk, black, 3-roll-2, canvas-front, evening, black-tie, wedding, bespoke, made-to-order]
 sources:
   - id: canonical-page
     resource: https://baronboutique.com/black-dupioni-silk-suit-3-roll-2/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-15T07:54:41Z
+    last_modified: 2026-12-29T09:31:53Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -17,43 +17,68 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-men-front-view.jpeg"
-    alt: "Black dupioni silk suit front view with 3-roll-2 lapel roll, vertical slub, and canvas front construction by Baron Boutique"
+    alt: "Men's black silk suit in dupioni with a 3-roll-2 lapel, ticket pocket and checked shirt, front view"
     width: 860
     height: 1318
   gallery:
     - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-men-back-view.jpeg"
-      alt: "Black dupioni silk suit back view showing double vent construction and shoulder tailoring by Baron Boutique"
+      alt: "Men's black dupioni silk suit from behind, with a double vent jacket and straight trousers, back view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-men-side-view.jpeg"
-      alt: "Black dupioni silk suit side profile showing jacket drape and trouser break on bespoke commission by Baron Boutique"
+      alt: "Men's black silk suit in dupioni showing the lapel, hip pocket flap and trouser break, side view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-pant-men-front-view.jpeg"
-      alt: "Black dupioni silk trousers front view with single forward-facing pleat and slanted pockets by Baron Boutique"
+      alt: "Men's black dupioni silk suit trousers with one forward pleat, belt loops and slanted pockets, front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-pant-men-back-view.jpeg"
-      alt: "Black dupioni silk trousers back view with piped back pockets and reinforced seams on bespoke suit by Baron Boutique"
+      alt: "Men's black dupioni silk suit trousers with piped back pockets and a straight leg, back view"
       width: 860
       height: 1318
   test_garment:
     - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-test-garment-front-view-3-roll-2.jpg"
-      alt: "Client's cotton test suit front view showing 3-roll-2 lapel break and jacket fit before final black dupioni silk suit tailoring by Baron Boutique"
+      alt: "Customer's cotton test suit in blue for a men's black dupioni silk suit, jacket buttoned, front view"
       width: 906
       height: 1000
     - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-test-garment-back-view-3-roll-2.jpg"
-      alt: "Client's cotton test suit back view confirming double vent placement and shoulder fit for bespoke black dupioni silk suit by Baron Boutique"
+      alt: "Customer's cotton test suit for a men's black silk suit, showing the shoulders and seat, back view"
       width: 906
       height: 1000
     - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-test-garment-side-view-3-roll-2.jpg"
-      alt: "Client's cotton test suit side profile showing jacket length, trouser drape, and silhouette before final black dupioni silk tailoring by Baron Boutique"
+      alt: "Customer's cotton test suit for a men's black silk suit, showing sleeve and jacket length, side view"
       width: 906
       height: 1000
     - url: "https://baronboutique.com/wp-content/uploads/2026/01/black-dupioni-silk-suit-test-garment-fit-view-3-roll-2.jpg"
-      alt: "Close fit view of 3-roll-2 lapel break on cotton test suit confirming canvas front construction before black dupioni silk suit is cut by Baron Boutique"
+      alt: "Customer holding the button of his cotton test jacket for a men's 3-roll-2 silk suit, fit view"
       width: 906
       height: 1000
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/black-dupioni-silk.jpg"
+      alt: "Black dupioni silk swatch for a men's black silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/blue-dupioni-silk.jpg"
+      alt: "Blue dupioni silk swatch for a men's black silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/chocolate-dupioni-silk.jpg"
+      alt: "Chocolate dupioni silk swatch for a men's black silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/purple-dupioni-silk.jpg"
+      alt: "Purple dupioni silk swatch for a men's black silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/turquoise-dupioni-silk.jpg"
+      alt: "Turquoise dupioni silk swatch for a men's black silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/cream-dupioni-silk.jpg"
+      alt: "Cream dupioni silk swatch for a men's black silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
   swatches:
     pa_dupioni-silk-fabric:
       ref: "../../../swatches/pa_dupioni-silk-fabric.md"
@@ -62,8 +87,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T10:00:55Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T09:31:53Z }
 ---
 
 # The Black Dupioni Silk Suit for Men - 3 Button Roll to 2
@@ -71,7 +96,7 @@ generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
 **SKU:** 1600028  
 **URL:** https://baronboutique.com/black-dupioni-silk-suit-3-roll-2/  
 **Type:** bespoke (made to order)  
-**Price:** USD 699 (verify current price on product page)  
+**Price:** USD 719.00 (verify current price on product page)  
 
 Every garment is made to order after the order is confirmed. No pre-made stock.
 
@@ -82,255 +107,194 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-A black dupioni silk suit with a genuine 3-roll-2 configuration is one of the most demanding garments to get right — the lapel rolls because of canvas construction beneath it, and the fit shows every measurement error because black silk has nowhere to hide. We solve both. Every suit on this page is cut to your exact measurements in 100% pure dupioni silk, and before any silk is touched, we send you a free full cotton test suit to try on and approve at home. The test suit is yours to keep.
+A black silk suit for men in 100% dupioni, with a 3-roll-2 lapel on a canvas front. The raised threads run up and down, so the suit looks long, deep and calm. Black silk shows every fault in the fit, so we do not guess. You wear a free test suit in cotton at home, we correct it with you, and then we cut the silk to your measurements. $719 for jacket and trousers.
 
-When the stakes are too high for a suit that almost fits
+The Suit
 
-## Black Silk Is the Most Unforgiving Fabric You Can Wear — So We Guarantee the Fit Before We Cut It
+## A Black Silk Suit with a Lapel That Rolls
 
-Black dupioni silk hides nothing. A slight pull across the chest, a shoulder seam sitting a quarter-inch too far back, a lapel that lies flat instead of rolling — all of it shows in black silk with a clarity that wool, linen, or any patterned fabric would conceal. That is not a flaw in the fabric. It is what makes a correctly fitted black silk suit so commanding: every line is intentional, every angle deliberate. But it is also why ordering one off the rack or from a brand that guesses at your measurements is a gamble with no upside.
+At a Glance
 
-There is a second problem that most buyers discover only after wearing the suit for an hour. A 3-button roll to 2 configuration is not a visual style choice — it is a construction outcome. The lapel rolls because the canvas beneath it is pad-stitched to hold that precise break point permanently. If the jacket is built with a fused interlining instead of a canvas front, the lapel cannot roll in any meaningful sense. It sits flat, or it creases sharply, and the defining characteristic of the suit does not exist as intended. Most black silk suits sold under the “3-roll-2” label use fused construction. This one does not.
+| Cloth | 100% dupioni silk, slubs running up and down |
+| --- | --- |
+| Jacket | 3-roll-2, canvas front, ticket pocket, double vent |
+| Trousers | One forward pleat, straight leg, belt loops |
+| Look | Deep black with a low glow |
+| Wear it to | Evening weddings, dinners, concerts, black tie with satin lapels |
+| Care | Dry clean only |
+| First step | A free test suit in cotton |
 
-Every black dupioni silk suit we make starts with a cotton test suit cut to your exact measurements. You try it on, confirm the fit, send us photos with any adjustments. Only after you approve the fit do we cut the silk. The test suit is yours to keep. The final suit arrives knowing it will be right.
+Black silk is strict. There is no pattern to look at, so the eye goes to the shoulder, the chest and the lapel. If one of them is wrong, everyone sees it. If all three are right, you need nothing else.
 
-**Fabric:** 100% pure dupioni silk, vertical grain  
- **Lapel:** 3-roll-2, canvas front  
- **Colors:** 22 dupioni silks, 34 acetate linings  
- **Price:** $699
+This bespoke black dupioni silk suit is built around that. The lapel rolls softly to the middle button, the raised threads run up and down to make a long line, and you test the fit in cotton before we touch the silk.
 
----
-
-Try it first. Not a thread of silk is cut until it’s right.
-
-## Your Free Test Suit for Fit Approval Arrives Before We Cut the Silk
-
-Silk with zero stretch and zero give is exactly why fit must be confirmed before it becomes the material. A wool suit can be taken in or let out with reasonable success. A black dupioni silk suit that fits incorrectly looks worse than a poorly fitted wool suit — the sheen catches every misalignment, and black has no pattern or texture complexity to draw the eye away. The test suit process removes this risk entirely.
-
-### What the Test Suit Process Looks Like
-
-You enter your measurements on the product page, or send them after checkout. We cut a full test suit in cotton to those exact measurements — jacket, trousers, same 3-roll-2 construction — and make it in 3 to 4 weeks, then it reaches you 5 to 10 days after dispatch. You try it on. You check the shoulder width, the chest break point where the lapel rolls, the trouser seat and break at the shoe. You send us photos and notes. We make every correction you ask for. Then we cut the black dupioni silk to those confirmed measurements. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a fixed event date, tell us when you order.
-
-The test suit costs you nothing extra. It is included in the $699 price.
-
-**Test suit material:** Cotton  
- **Timeline:** 3 to 4 weeks to make, then 5 to 10 days to your door after dispatch  
- **Cost:** Complimentary, no extra charge  
- **After delivery:** The test suit is yours to keep
+100% dupioni silk  
+ 3-roll-2  
+ Canvas front  
+ Free test suit  
+ Made to your measurements
 
 ---
 
-Actual test suits. Actual clients.
+Free Test Suit
 
-## What the Free Test Suit Looks Like in Practice
+## The Blue Suit That Came Before the Black One
 
-These are photographs submitted by a client during the fitting stage of their black dupioni silk suit commission. The cotton test suit shown here was cut to his measurements before any silk was touched. The front, back, side, and lapel-break views gave us everything we needed to confirm the 3-roll-2 construction was sitting correctly at his chest stance before the final garment was made.
+The man in the black suit wore this blue one first. It is his free test suit, sewn in cotton to the measurements he sent. He put it on at home and took four photos, and we read them before cutting his silk.
 
----
+Front
 
-Not all black silk reads the same under light.
+Do the shoulders end where his shoulders end? Is the jacket long enough?
 
-## What Dupioni Silk Does That Other Silks Cannot
+Back
 
-Dupioni silk is woven from two silk filaments from different cocoons wound together on the same thread. Where they intersect unevenly, the weave produces a natural cross-grain slub — a small ridge of slightly thicker yarn running across the width of the fabric. In most colors, these slubs read as texture. In black, they do something else: they create depth. A plain-woven black fabric reflects light uniformly, producing a flat, matte surface. Black dupioni silk catches and scatters light differently across the slubbed areas, giving the fabric a dimensional quality that photographs with a richness that plain silk, polyester satin, or wool-silk blends cannot replicate.
+The cloth should fall clean from the collar. Folds here mean the back needs work.
 
-The slubs are not imperfections. They are the identifying characteristic of authentic dupioni silk — a direct consequence of the double-filament weaving process. If you receive a silk fabric marketed as dupioni that has no slubs, it is not dupioni. Every yard we use shows them, and they become more subtle and refined as the fabric settles with wear.
+Side
 
-### Why the Vertical Grain Matters for a Suit
+Sleeve and jacket length. These two are what customers change most.
 
-We cut the fiber grain vertically on every jacket and trouser panel. This is not the only way to cut dupioni silk — some makers cut it on the bias or diagonally to reduce cost — but it is the correct way for a suit. The vertical grain aligns the slubs horizontally across the body, which reinforces the structure of the fabric under the canvas and allows the jacket to drape cleanly from the shoulder without torquing or pulling. A black dupioni silk suit cut on the wrong grain will show that decision every time you wear it.
+Button
 
-**Fiber:** 100% pure dupioni silk, double-filament woven  
- **Grain:** Vertical — correct orientation for structured suiting  
- **Characteristic:** Natural cross-grain slubs, consistent throughout  
- **Care:** Professional dry clean only
+He pulls the front together, so we see where the lapel starts to roll and how much room he has.
 
----
-
-22 dupioni silk colors. 34 acetate linings. The black is the default — but it does not have to be the only option.
-
-## Choose Your Color and Lining
-
-This page is built around the black dupioni silk suit because black is the most requested color and the most technically demanding to fit correctly. But the same construction — canvas front, 3-roll-2 configuration, hand-finished buttonholes, double vent, single forward-facing pleat trouser — is available in all 22 dupioni silk colors in our collection. The price does not change by color.
-
-### Deep Classics
-
-Black, Blue, Purple, and Chocolate — the formal anchor colors. Each reads differently in dupioni silk than it would in wool or plain-woven silk. The slub structure adds dimension that keeps these traditionally serious colors from reading as flat or corporate.
-
-Black
-
-Blue
-
-Purple
-
-Chocolate
-
-### Statement Colors
-
-Blood Red, Red, Royal Gold, Orange, Crimson Pink, Royal Pink, and Lime Green. These are the commission colors for clients who know exactly what they want the suit to say. In dupioni silk, these colors carry a luminosity that synthetic fabrics cannot approximate — the sheen shifts with movement and under different lighting conditions.
-
-Blood Red
-
-Red
-
-Royal Gold
-
-Orange
-
-Crimson Pink
-
-Royal Pink
-
-Lime Green
-
-### Cool Spectrum
-
-Aqua, Turquoise, Cream Turquoise, Sea Green, Green, and Light Blue. In dupioni silk, cool tones take on a luminous iridescence that is particularly striking under event lighting — the slub weave catches light differently from different angles, so the color appears to shift as the wearer moves.
-
-Aqua
-
-Turquoise
-
-Cream Turquoise
-
-Sea Green
-
-Green
-
-Light Blue
-
-### Refined Neutrals
-
-Cream, Silver, English Khaki, White, and Yellow. Where the deep classics recede, these advance — they photograph with exceptional clarity and suit destination weddings, evening galas, and formal occasions where the suit is meant to be the visual center of the room.
-
-Cream
-
-Silver
-
-English Khaki
-
-White
-
-Yellow
-
-### The Lining
-
-34 acetate lining colors are available, from solid plains (Black, Navy, Burgundy, Gold) to paisley weaves (Black Paisley TCB2, Burgundy Paisley TC302, Gold Paisley TC322, Navy Blue Paisley TCB1). The lining is the private signature of the suit — visible only to the wearer and to anyone close enough to see the jacket open. Select it at checkout alongside your silk color.
-
----
-
-This suit has a specific client in mind. See if it’s you.
-
-## Who This Suit Is For
-
-The executive who has worn black suits all his career and wants one that actually fits
-
-He has owned a dozen black suits. He knows exactly how a shoulder should sit and how a lapel should roll. He has never found those things in a retail store, and he has given up expecting to. He wants a single suit made correctly to his body — one he does not have to think about when he puts it on.
-
-The groom who will not wear a rental tuxedo
-
-He wants to own what he wears on his wedding day, and he wants to wear it again. A black dupioni silk suit with the right lining is as formal as a dinner jacket at the ceremony and genuinely versatile afterwards. The test suit process means he knows the fit is confirmed weeks before the event, not the morning of.
-
-The client who does not yet know they need a 3-roll-2
-
-He owns two-button suits. He finds them slightly ordinary — not wrong, just unremarkable. He does not know yet that the 3-roll-2 configuration reads differently in a room: the longer lapel line is more authoritative, the higher button stance is more formal, and the roll of the lapel communicates something about the construction beneath it that a flat two-button suit cannot. Once he sees the difference, he does not go back.
-
-The collector who wants a piece that holds its construction
-
-He has read enough about tailoring to know the difference between canvas and fused, between hand-finished and machine-sewn, between a genuine 3-roll-2 and a suit that claims the name. He is buying this because it is built correctly — and because a correctly built canvas-front silk suit improves with wear, conforming to the body over time in a way that no fused garment can.
-
----
-
-Four steps. No guesswork. No risk.
-
-## How the Commission Process Works
-
-Every black dupioni silk suit follows the same four-step process. The silk is not cut until Step 3.
+Send us the same four pictures. If the sleeve is long or the waist pulls, we correct the pattern, not the finished suit. Silk remembers every needle hole, so it is far better to make the changes in cotton.
 
 1
 
-### Place Your Order and Enter Your Measurements
-
-Select your dupioni silk color and acetate lining at checkout. Enter your measurements on the product page using our measuring guide, or send them after checkout; no need to visit a tailor first. We work from the numbers you provide.
+**Choose and measure.** Pick silk and lining, then use the [measuring guide](https://baronboutique.com/mens-measuring-guide/). A second person helps.
 
 2
 
-### Receive and Try On Your Free Test Suit
-
-We cut a full cotton test suit to your measurements — jacket and trousers, 3-roll-2 construction — and make it in 3 to 4 weeks, then ship it by trackable courier to arrive 5 to 10 days after dispatch. Try it on. Check the shoulder, the chest, the lapel break point, the trouser seat and break. Send us photos and written notes with any adjustments.
+**Try the test suit.** Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
 
 3
 
-### We Cut the Silk to Your Confirmed Measurements
-
-Once you approve the fit — or once we have applied your requested adjustments and you confirm — we cut the black dupioni silk to those exact, confirmed measurements. Not to the original numbers. To the numbers that produced a test suit you were satisfied with.
+**Send photos.** Add a word about anything that feels tight.
 
 4
 
-### Your Final Suit Ships
+**We cut the silk.** Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
 
-Once you confirm the fit, your finished black dupioni silk suit takes 3 to 4 weeks to make and ships worldwide by trackable courier, arriving 5 to 10 days after dispatch. The test suit stays with you. If you have a fixed event date, tell us when you order.
+The test suit has no lining. Your lining goes into the silk suit, and the cotton one stays with you.
 
 ---
 
-Every construction detail, listed.
+The 3-Roll-2
 
-## Full Specification
+## What a 3-Roll-2 Suit Is, and Why It Needs Canvas
 
-| Fabric | 100% pure dupioni silk, vertical grain |
+A 3-roll-2 suit has three buttons but closes on the middle one. The lapel folds over the top button in a slow curve. It cannot be ironed in. It comes from the canvas under the silk, stitched so that the front bends at that point.
+
+| Canvas front | The lapel rolls, moves with you and springs back. This is how ours is made. |
 | --- | --- |
-| Front construction | Canvas front |
-| Button configuration | 3-button roll to 2 (3-roll-2) |
-| Lapel | Slightly wide notch lapel, 3 to 3.5 inches |
-| Lapel detail | Handpick stitching around collar, lapel, and pockets |
-| Lapel buttonhole | 1 left lapel buttonhole |
-| Chest pocket | Welt pocket |
-| Hip pockets | Horizontal hip pockets with flap |
-| Ticket pocket | Traditional ticket pocket |
-| Vent | Double vent back |
-| Hem | Slightly cut away bottom |
-| Sleeve cuffs | 4 working sleeve cuffs |
-| Sleeve buttons | Kissing button stance |
+| Fused (glued) front | The lapel is pressed flat, so a natural roll cannot form. It has an edge where a curve should be. |
+| Two-button | A shorter roll and a plainer look. Our [men’s silk suit](https://baronboutique.com/mens-silk-suit-in-dupioni-silk/) has it. |
+| Three-button | Closes higher and hides more of the shirt. |
+
+In side profile you see it at once: the lapel stands a little away from the chest. How to check any jacket: lay it down and push the lapel flat with your hand. If it rises again by itself, there is canvas inside.
+
+---
+
+The Silk
+
+## Black Dupioni Silk, Cut to Run Up and Down
+
+Dupioni silk is woven with double threads from two cocoons, and the thick places in them make small ridges called slubs. Some shops spell it dupion. On most suits they run across the body. On this one we turned the cloth, and they run from shoulder to hem.
+
+In black the difference is easy to like. Lines that run down make the jacket look longer and calmer, and the low glow follows the body. If you prefer them across, tell us. Our [silver dupioni silk suit](https://baronboutique.com/silver-dupioni-silk-suit/) shows how that looks.
+
+Seen from the back, a double vent suit falls straight when you stand and opens when you sit or reach for a pocket. That matters in silk, which has no stretch to help.
+
+Silk is strong and still needs care. Keep it out of the rain, because water leaves marks. Do not press it with a hot iron. And do not make it your office suit, since the elbows and seat will tire before the rest does.
+
+---
+
+When to Wear It
+
+## Where a Black Silk Suit Belongs
+
+| Evening wedding | White shirt, black silk tie, black shoes |
+| --- | --- |
+| Black tie | Satin on the lapels and a bow tie. Ask us before you order |
+| Dinner or theater | Open collar, dark shirt, no tie |
+| Stage or concert | Black shirt. The slubs pick up the light |
+| Daytime office | Leave it at home and wear wool |
+
+Trousers, front
+
+One pleat gives room at the hip and keeps the crease in place.
+
+Trousers, back
+
+Two piped pockets without buttons, and a clean seat.
+
+---
+
+Colors
+
+## The Same Cut in Other Silks
+
+Black is the one in the photos. The cut works in every dupioni silk in the fabric selector, and the price does not change. These six suit a 3-roll-2 jacket well.
+
+Black
+
+The evening color, and the one this page is about.
+
+Blue
+
+As strong as black, and easier to wear in daylight.
+
+Chocolate
+
+Warm and rare. Try it with a cream shirt.
+
+Purple
+
+For a stage, a birthday, or a groom who wants no gray.
+
+Turquoise
+
+If you like a bright suit, or a bright vest under a black jacket.
+
+Cream
+
+The summer version, for evenings by the sea.
+
+The lining comes in 30+ satin options. Black Paisley Satin is a quiet surprise inside a black jacket, and Red Satin is a loud one.
+
+---
+
+Full Spec
+
+## Men’s Black Silk Suit, Specification
+
+| Fabric | 100% dupioni silk, slubs running vertically |
+| --- | --- |
+| Front | Canvas front, slightly cut away at the hem |
+| Buttons | 3-roll-2, hand-stitched and reinforced |
+| Lapel | Notch, 3 to 3.5 inches, with a left buttonhole |
+| Stitching | Handpick stitching on collar, lapel and pockets |
+| Outside pockets | Chest welt pocket, two flap pockets, ticket pocket |
 | Interior pockets | Three |
-| Jacket lining | Fully lined in acetate (34 colors available) |
-| Buttonholes | Hand-finished buttonholes throughout |
+| Vents | Double vent, interior vent belt |
+| Cuffs | Four working buttons, kissing |
+| Buttonholes | Hand-finished buttonholes |
 | Armholes | Hand-stitched |
-| Buttons | Handmade black horn buttons, hand-stitched and reinforced |
-| Seams | Reinforced throughout |
-| Vent belt | Interior vent belt |
-| Trousers | |
-| Fabric | 100% pure dupioni silk, matching the jacket |
-| Fly | Zipper fly front |
-| Waistband closure | Extended square button tab |
-| Pleat | Single forward-facing pleat |
-| Front pockets | Slanted front pockets |
-| Back pockets | Two piped back pockets, no closures |
-| Belt loops | 1.75-inch tall belt loops |
-| Trouser lining | Acetate-lined to the front knee |
-| Waistband lining | Skirt waistband lining with grip-enforced waistband |
-| Hem | Hand-stitched pants hem with heel tap |
-| Trouser seams | Reinforced throughout |
+| Lining | Fully lined in satin, 30+ lining options |
+| Trousers | One forward pleat, zip fly, square button tab |
+| Trouser pockets | Slanted front pockets, two piped back pockets |
+| Waistband | 1.75-inch belt loops, grip inside |
+| Trouser lining | Lined to the front knee, complete lining on request at no additional cost |
+| Hem | Stitched by hand, with heel tape |
+| Test suit | In cotton, free, yours to keep |
+| Production time | 3 to 4 weeks for the test suit, 3 to 4 weeks for the final suit; delivery 5 to 10 days after dispatch |
+| Care | Dry clean only |
+| Price | $719 for jacket and trousers |
 
 ---
 
-Side by side.
-
-## Baron Boutique vs. Department Store
-
-| | Off the Rack | Baron Boutique |
-| --- | --- | --- |
-| Fit | Standard sizing — S, M, L, or chest sizes in fixed proportions | Cut to your exact measurements, confirmed via free test suit |
-| 3-roll-2 construction | Typically fused interlining — lapel sits flat, does not genuinely roll | Canvas front — lapel rolls permanently to the correct break point |
-| Silk quality | Often silk-blend or polyester with a silk-like finish | 100% pure dupioni silk, double-filament woven with natural slubs |
-| Fit guarantee | None — returns policy only, no fit correction | Free test suit sent before any silk is cut — fit confirmed before production |
-| Buttonholes | Machine-cut, sometimes reinforced with thread | Hand-finished buttonholes throughout |
-| Interior pockets | Usually two — phone and card | Three interior pockets |
-| Lining options | One — usually black or cream | 34 acetate lining colors including plains and paisleys |
-| Color options | One to three — typically black, navy, charcoal | 22 dupioni silk colors at the same price |
-| Longevity | Fused construction eventually delaminates — bubbling at lapel and front | Canvas front improves with wear, conforms to the body over time |
-| Price | $300 to $800 for a suit that may not fit and will not last | $699 — includes free test suit, custom measurements, and correct construction |
-
----
+About Baron
 
 ## About Baron Boutique
 
@@ -342,49 +306,49 @@ Our clients come back because the fit is right and we answer emails. Every garme
 
 ---
 
-Questions answered before you ask them.
+Questions and Answers
 
-## Frequently Asked Questions
+## Black Silk Suit Questions
 
-### What is dupioni silk and why does it look different from other black suits?
+### Can I wear a black silk suit instead of a tuxedo?
 
-Dupioni silk is woven from two silk filaments from separate cocoons wound together on the same thread. Where the filaments meet unevenly, the weave produces natural cross-grain slubs — small ridges of thicker yarn running across the fabric width. In black, these slubs scatter light differently from the surrounding weave, giving the fabric a dimensional depth that plain-woven silk, wool, or synthetic alternatives cannot replicate. A black dupioni silk suit reads as intentionally rich rather than simply dark.
+At many evening events, yes. With a white shirt and a black silk tie it is as dressy as most rooms ask for. If the invitation says black tie, we can add silk satin to the lapels and a stripe to the trousers. Please ask with the form below the Add to Cart button for the details and the price.
 
-### What does “3-button roll to 2” actually mean, and why does it matter?
+### What does 3-roll-2 mean?
 
-A 3-roll-2 suit has three buttons on the jacket front, but only two are functional — the middle and bottom. The top button sits above the natural lapel break point and is never fastened. The lapel rolls back to the middle button, creating a longer, more formal V-line than a standard 2-button suit. The roll is not a styling choice you can apply to any jacket. It is a construction outcome determined by how the canvas is pad-stitched beneath the lapel. Without a canvas front, the lapel cannot roll correctly — it sits flat and the defining characteristic of the suit disappears.
+The jacket has three buttons and is worn as a two-button. The top button sits on the back of the lapel, where the cloth rolls over it, and you never fasten it. You button the middle one and leave the last one open.
 
-### Most “3-roll-2” suits I’ve seen have flat lapels. Why?
+### How is a 3-roll-2 different from a two-button suit?
 
-Because most of them are built with fused interlining rather than a canvas front. A fused suit glues the interlining to the face fabric with heat-activated adhesive. This produces a flat, stiff front that cannot hold a genuine roll — the lapel is pressed into a shape rather than built to hold one. Over time, especially with dry cleaning and body heat, the adhesive weakens and the lapel may crease or spring unpredictably. A canvas front is pad-stitched by hand to hold the break at the exact point that works for your chest measurement. That roll is permanent and improves as the canvas softens to your body.
+From a distance they look alike, because both open at about the same height. Up close, the 3-roll-2 has a softer and longer curve in the lapel, and you see one extra buttonhole there. Tailors like it since it only works when the front has a canvas that can bend.
 
-### The fabric has small ridges or marks in it — are those defects?
+### Is black dupioni silk shiny?
 
-No. Those are the slubs — the defining characteristic of authentic dupioni silk. They are caused by the double-filament weaving process and appear throughout every yard of genuine dupioni. A smooth, uniform surface would indicate the fabric is not dupioni. The slubs become more refined and subtle with wear as the silk settles.
+It has a low glow, not a mirror shine. The raised threads break the light into short lines, so the black looks deep and has some texture. Black satin is much brighter, and black wool is flat next to it.
 
-### Does dupioni silk wrinkle easily?
+### Does a black silk suit show wrinkles?
 
-Dupioni is one of the more wrinkle-resistant silks because of its structured, medium-weight hand. Minor creasing from sitting or travel typically falls out within an hour of hanging. For persistent creases, hang the suit in a steamy bathroom — the moisture releases the silk without direct heat. Never iron dupioni silk directly. For travel, fold along the natural seam lines and hang immediately upon arrival.
+It shows creases at the elbows and knees after a few hours, as every pure silk does. In black you notice them less than in pale colors, since there is less shadow to see. Hang it up overnight and steam it lightly from the inside.
 
-### How long does the entire process take, from ordering to receiving the final suit?
+### Will I sweat in a silk suit?
 
-Your free test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you approve the fit and we apply any adjustments, your final black dupioni silk suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a fixed event date, tell us when you order so there is time for any fit refinement without rushing the final garment.
+You can, and pale silk shows it quickly in a hot room. Black hides it better. Wear a cotton undershirt, and choose wool or linen if the party is outdoors in August.
 
-### What if the final suit still doesn’t fit after the test suit process?
+### What should I wear with it?
 
-We stand behind the fit. If the final suit does not match the approved test suit fit — meaning we have made an error in translation between the confirmed measurements and the final garment — we will correct it. The test suit process is specifically designed to eliminate the main source of fit failure, which is guessing at measurements. Once the test suit is approved, the final suit is cut to those exact confirmed numbers, not to the original submitted measurements.
+White shirt and black tie for the evening. A dark red or black shirt without a tie for a club or a concert. The customer in our photos wears a small check and brown loafers, which brings the suit down to a dinner with friends.
 
-### Can I order this suit in a color other than black?
+### Can I order the same cut in another color?
 
-Yes. The same 3-roll-2 construction is available in all 22 dupioni silk colors in the collection — from deep classics like Blue, Chocolate, and Purple to statement colors like Royal Gold, Blood Red, Royal Pink, and Turquoise. The price is the same regardless of color. Select your color and lining at checkout.
+Yes, in every dupioni silk in the fabric selector and at the same price. For a suit with wide lapels and patch pockets, look at the silver one. If your color is missing, ask with the form below the Add to Cart button.
 
-### Do you ship worldwide?
+### Can I add a vest, or change the pockets?
 
-Yes. Both the free test suit and the final black dupioni silk suit ship worldwide via trackable courier. Shipping is included. You will receive tracking information for both shipments.
+Yes. A vest in the same silk is an additional charge. Slanted pockets, no ticket pocket, one vent or flat-front trousers are all possible. Write it in the comment box on the measurement form or email it with your order number, and we confirm it with you.
 
-### Is a vest available to make this a three-piece suit?
+### How much is the suit, and when does it arrive?
 
-A matching dupioni silk vest is available for an additional charge. If you would like to add a vest to your commission, contact us before placing your order so we can confirm the current price and lead time for the three-piece configuration.
+The suit is $719, and that includes the test suit. The whole process takes 6 to 8 weeks in total. If you have a date, write it in the order notes.
 
 ## Customer Reviews
 
@@ -398,7 +362,7 @@ I received the Dupioni silk suit that you kindly made for me. I cannot tell you 
 - Men › Real Silk Eventwear
 - Men › Suits & Blazers
 
-**Related terms:** black raw silk suit, black shantung suit, groom silk suit black, textured silk two piece suit, black-tie alternative silk suit, black silk suit mens
+**Related terms:** black silk suit, 3 roll 2 suit, black dupioni silk, silk evening suit, black wedding suit, custom made silk suit
 
 ## Related
 

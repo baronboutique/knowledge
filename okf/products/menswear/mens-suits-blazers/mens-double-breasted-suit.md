@@ -1,15 +1,15 @@
 ---
 type: Product
-title: "6 Button Double Breasted Suit, Custom Made in Super 120s Wool"
-description: "Most double-breasted suits off the rack are either boxy legacy cuts from a different era or cheap modern versions with fused fronts that collapse after a few wears. Neither looks right."
+title: "Men's 6 Button Double Breasted Suit, Custom Made in Super 120s Wool"
+description: "A 6 button suit for men of every build. It is double breasted and drafted from your measurements, whether you are short, tall, slim or carry some weight."
 resource: https://baronboutique.com/mens-double-breasted-suit/
-tags: [men, suit, double-breasted, worsted-wool, wool, formalwear, workwear, bespoke, made-to-order]
+tags: [men, suit, double-breasted, six-button, 6x2, peak-lapel, worsted-wool, super-120s, office, wedding, big-and-tall, short-men, bespoke, made-to-order]
 sources:
   - id: canonical-page
     resource: https://baronboutique.com/mens-double-breasted-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-15T07:54:43Z
+    last_modified: 2026-12-29T14:28:25Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -17,27 +17,60 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2020/07/mens-double-breasted-suit-slim-fit.jpg"
-    alt: "Mens double-breasted suit slim fit with peak lapel and 6 button front."
+    alt: "Men's 6 button double breasted suit in charcoal wool, worn with a dark turtleneck and brown shoes, front view"
     width: 860
     height: 1318
   gallery:
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/mens-double-breasted-suit-jacket-full-view.jpg"
-      alt: "Mens double-breasted suit jacket full front view."
+      alt: "Men's six button suit jacket in charcoal with wide peak lapels, straight hip pockets and a pocket square, front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/mens-double-breasted-suit-jacket-slim-fit-back-view.jpg"
-      alt: "Mens double-breasted suit jacket full back view."
+      alt: "Men's double breasted suit from behind in charcoal wool, with a center seam and two side vents, back view"
       width: 860
       height: 1318
   test_garment:
     - url: "https://baronboutique.com/wp-content/uploads/2021/10/mens-double-breasted-try-on-suit.jpg"
-      alt: "A male customer in Baron Boutique's double-breasted try-on suit."
+      alt: "Men's double breasted test suit in light cotton with peak lapels, tried on at home, front, back and side view"
       width: 1251
       height: 1000
     - url: "https://baronboutique.com/wp-content/uploads/2021/10/mens-double-breasted-try-on-suit-pant.jpg"
-      alt: "A male customer in Baron Boutique's double-breasted try-on suit pants."
+      alt: "Men's cotton test suit trousers with a flat front, tried on with brown shoes, front, back and side view"
       width: 1899
       height: 1000
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/LSR1-9501-9-charcoal.jpg"
+      alt: "Charcoal Worsted Wool swatch for a men's double breasted suit, showing the weave and color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/LSR1-9501-10-black.jpg"
+      alt: "Black Worsted Wool swatch for a men's double breasted suit, showing the weave and color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/LSR1-9501-6-navy.jpg"
+      alt: "Navy Worsted Wool swatch for a men's double breasted suit, showing the weave and color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/LSR1-9501-8-dark-grey.jpg"
+      alt: "Dark Grey Worsted Wool swatch for a men's double breasted suit, showing the weave and color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/LSR1-9501-3-blue.jpg"
+      alt: "Blue Worsted Wool swatch for a men's double breasted suit, showing the weave and color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/LSR1-9501-7-light-grey.jpg"
+      alt: "Light Grey Worsted Wool swatch for a men's double breasted suit, showing the weave and color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2024/03/LSR1-9501-dark-brown.jpg"
+      alt: "Dark Brown Worsted Wool swatch for a men's double breasted suit, showing the weave and color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2021/02/LSR1-9501-1-lightest-brown.jpg"
+      alt: "Lightest Brown Worsted Wool swatch for a men's double breasted suit, showing the weave and color, close-up view"
+      width: 400
+      height: 400
   swatches:
     pa_worsted-wool-plain-fabric:
       ref: "../../../swatches/pa_worsted-wool-plain-fabric.md"
@@ -46,11 +79,11 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:29:12Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:29:12Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T14:28:25Z }
 ---
 
-# 6 Button Double Breasted Suit, Custom Made in Super 120s Wool
+# Men's 6 Button Double Breasted Suit, Custom Made in Super 120s Wool
 
 **SKU:** 1600026  
 **URL:** https://baronboutique.com/mens-double-breasted-suit/  
@@ -66,143 +99,179 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Most double-breasted suits off the rack are either boxy legacy cuts from a different era or cheap modern versions with fused fronts that collapse after a few wears. Neither looks right. Baron builds the 6x2 double-breasted suit to your measurements in Super 120s worsted wool, with a canvas front, wide peak lapels, and the correct waist suppression that makes this silhouette work. We send a free test suit first so you can confirm the 6x2 stance before we cut the final wool.
+A 6 button suit for men of every build. It is double breasted and drafted from your measurements, whether you are short, tall, slim or carry some weight. Peak lapels, a 6x2 front and Super 120s worsted wool of 9 to 10 oz. You try a free cotton test suit at home first, so we can set the buttons and the waist on you and not on a chart. Then we cut the wool. Jacket and trousers $729.
 
-## The 6 Button Double Breasted Suit: The Silhouette Every Tailor Is Cutting
+The Suit
 
-The skinny suit is finished. Every menswear publication and every serious tailor agrees on this. The suit of the current era has a wider lapel, a fuller trouser, and, increasingly, a 6×2 double-breasted front. This is not a trend from a runway that will not translate to real life. It is happening on the street, in offices, and at events right now, and it looks nothing like the boxy, padded double-breasted suits your father wore to a 1990s conference.
+## The 6 Button Suit, Double Breasted and Cut for Your Build
 
-Most men who have avoided the double-breasted silhouette are avoiding the wrong thing. They are avoiding a memory of stiff, heavily padded construction from a fused-front suit cut with too much fabric at the chest. That suit made men look wide and boxy because it was built wrong, not because the silhouette is wrong. A 6×2 double-breasted suit with a canvas front, correct waist suppression, and wide peak lapels does the opposite. It creates a defined chest, a narrowed waist, and a V-line that makes men look taller and more considered.
+At a Glance
 
-Baron builds this suit to your measurements in Super 120s 100% worsted wool, with a canvas front, wide peak lapels, and the 6×2 configuration that is the modern standard for the DB silhouette. Before we cut the final wool, we send you a free test suit. You try it on, confirm the fit, and then we build the real thing.
+| Front | Six buttons, two of them close (6×2) |
+| --- | --- |
+| Lapel | Wide peak, 3.5 to 4.5 inches |
+| Cloth | Super 120s worsted wool, 9 to 10 oz |
+| Fit | Slim, standard, relaxed or athletic, drafted from your measurements |
+| Wear it to | Office, weddings, dinners, and with a turtleneck |
+| First step | A free test suit in cotton |
+| Price | $729, jacket and trousers |
 
-6 button double breasted suit  
- Super 120s worsted wool  
- Canvas front construction  
- Wide peak lapels  
- Free test suit included  
- 8 colors available
+Many men like the look of a six button suit and are sure it belongs on somebody else. Somebody taller, or thinner, or older.
 
----
+Usually the man was never the problem. He tried a jacket with stuffed shoulders, a front that hung like a box, and buttons placed for a body three inches longer than his. We draft the 6 button double breasted suit from your own numbers, so the buttons, the waist and the hem land where you are. That is all a tailored double breasted suit has to do.
 
-## Real Customer: The Free Try-On Suit in Action
+In the photo it is worn with a turtleneck and no tie. That is the point. It is a suit for normal days too.
 
-Below are photographs from a customer’s double-breasted try-on suit fitting. This is what the complimentary test suit looks like in practice, and why the process works. The customer sees the double-breasted stance, the peak lapel positioning, and the trouser break before a single thread of the final wool is cut.
-
-“Fits wonderfully, the test suit really put my mind at ease. Excellent craftsmanship.” Kieran Prendergast, verified buyer.
-
----
-
-## Free Test Suit: Confirm the Double Breasted Stance Before We Cut the Wool
-
-The double-breasted suit has one fitting challenge that single-breasted suits do not have. The 6×2 front creates a defined overlap and stance, the position of the two fastening buttons relative to your chest and waist. If the stance is slightly off, the entire front reads as misaligned. You cannot pin-correct a double-breasted stance the way you can adjust a single-breasted jacket at a fitting. It has to be right in the pattern.
-
-Before we cut your final suit in Super 120s worsted wool, we make a complete test suit in cotton to your measurements, jacket and trousers, and ship it to you via trackable courier. You wear it. You check the shoulder line, the 6×2 stance, the lapel roll, the trouser break. You send us your notes, and we apply every correction to the final pattern before the wool is touched. The test suit is yours to keep.
-
-This is not standard practice at any other price point. Off-the-rack suits do not offer it. Most made-to-measure services online do not offer it. Baron does, for every order, at no extra charge.
+6×2 front  
+ Peak lapels  
+ Super 120s wool  
+ Canvas front  
+ Free test suit
 
 ---
 
-## Who This Suit Is For
+Free Test Suit
 
-The Man Who Has Written Off the Double Breasted
+## First in Cotton, Because Buttons Are Hard to Move
 
-You tried one once, or you remember them from somewhere, and the memory is unflattering. Boxy, stiff, too much jacket. What you remember is fused construction and over-padded shoulders from a different era. A canvas-front 6×2 with correct waist suppression looks nothing like that. This suit is the reason to revisit the decision.
+On a single breasted jacket a small mistake can be taken in later. Here one side lies over the other, and the button height, the overlap and the waist must agree. Once the wool is cut, moving them is a repair. So we sew the whole suit in cotton first, jacket and trousers, and you keep it.
 
-The Man Who Wants to Be Ahead of the Room
+Button position is one thing customers change once they have worn the cotton suit. The length of the jacket or the sleeves is another, and then the waist, closer for one man and looser for the next. No two lists are the same.
 
-You know the double-breasted is back. You have seen it on the street and in the publications. You want the version that holds up, not a trend piece that looks dated in two seasons, but a well-constructed 6×2 in a classic fabric that will look correct now and in ten years. This suit is that version.
-
-The Man Who Has Never Found a Suit That Fits Both Jacket and Trouser
-
-The double-breasted suit amplifies fit problems more than any other cut. The 6×2 front reads as wrong the moment the jacket does not sit correctly. Off-the-rack sizing makes this almost guaranteed. This suit is made to your measurements, and the free test suit process confirms every element before the final cloth is cut.
-
-The Man Who Treats His Suits as an Investment
-
-You have learned the difference between a suit that lasts and one that does not. Canvas front versus fused front. Horn buttons versus plastic. Hand-finished buttonholes versus machine-cut. This suit has all three. Many customers have bought it. The average is five stars and one specific note: the test suit took the anxiety out of ordering.
-
----
-
-## How Your Double Breasted Suit Is Made
+“Fits wonderfully, the test suit really put my mind at ease.” From a verified buyer of this suit.
 
 1
 
-**Choose your fabric and lining, enter your measurements**  
- Select from 8 Super 120s worsted wool colors and 33 acetate lining colors directly on the product page. Enter your measurements. No emails, no back-and-forth.
+**Measure.** The [measuring guide](https://baronboutique.com/mens-measuring-guide/) shows each point. Add your height and how you like your suits to sit.
 
 2
 
-**We build and send your free test suit**  
- A complete test suit in cotton, jacket and trousers, is made to your measurements and shipped via trackable courier. The 6×2 front, peak lapels, and trouser cut are all in the test.
+**Try the cotton suit.** It takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
 
 3
 
-**You try it and give us your notes**  
- Check the 6×2 stance, shoulder line, lapel roll, and trouser break. Most clients send two to four adjustment notes. The double-breasted front especially needs to be confirmed before we proceed.
+**Button it, sit, reach, take photos.** Tell us if the front pulls, gapes or feels low.
 
 4
 
-**We build your final suit**  
- Every adjustment is applied to the pattern. The Super 120s worsted wool jacket and trousers are cut and sewn with canvas front, hand-finished buttonholes, wide peak lapels, handpick stitching, and acetate lining throughout.
-
-5
-
-**Your suit ships worldwide**  
- The finished two-piece ships via trackable courier. The test suit is already yours, no return needed.
-
-6
-
-**We answer if anything needs attention**  
- We are reachable by email and we reply. Our customers come back because the fit is right and we answer emails. Every suit is made by a tailor whose name we know.
-
-**Fabric colors:** 8 worsted wool options **Lining colors:** 33 acetate options **Care:** Dry clean only
+**Get the wool suit.** We correct the pattern and cut. Again 3 to 4 weeks, then 5 to 10 days on the way.
 
 ---
 
-## Full Specification
+Your Build
 
-| Fabric | Super 120s 100% worsted wool, 8 colors available |
+## Who Can Wear a Double Breasted Suit? Start From Your Build
+
+This is what we would do for different men. It is advice, and you decide.
+
+| Shorter | A jacket that ends higher, buttons set low and near each other, trousers with no cuff |
 | --- | --- |
-| Jacket construction | Canvas front |
-| Button configuration | 6×2 double-breasted (6 buttons, 2 fasten) |
-| Lapels | Wide peak lapels, 3.5 to 4.5 inches, handpick stitched |
-| Lapel buttonhole | 1 left lapel buttonhole |
-| Jacket pockets | Horizontal hip pockets, no flap, chest welt pocket |
-| Jacket lining | Fully lined in acetate, 33 colors available |
+| Heavier | Room at the waist, a dark plain cloth, no pocket flaps. The overlap makes one clean surface |
+| Slim | A slim six button suit adds the chest you may miss, because the front is doubled. Ask for a closer waist |
+| Tall | A longer jacket and the full lapel width. Cuffs on the trousers look good on long legs |
+| Athletic | Chest first, then we take the waist in until it follows you without pulling |
+| Sits all day | A relaxed seat and thigh, or pleats |
+
+Not sure which of slim, standard, relaxed or athletic is yours? The [suit fit guide](https://baronboutique.com/mens-suit-fit-guide/) shows them next to each other.
+
+---
+
+The Buttons
+
+## 6×2, 6×1 or Four Buttons: How the Front Works
+
+The first number counts the buttons you see. The second counts how many can close.
+
+| 6×2 double breasted suit | The most common 6 button suit design. Two can close, you use the upper one of them. The one we make as standard |
+| --- | --- |
+| 6×1, also written 6 x 1 | Only the lowest closes, so the lapel rolls long. Relaxed, a little Eighties |
+| 6×3 | Three close, the opening is small. High and formal, near to a uniform |
+| 4×2 | Four in a square. Simpler, and good on a broad chest |
+
+We can make each of them, in a modern length or an old-fashioned one. If you choose 6×1, say so before the test suit, because the lapel line changes from top to bottom.
+
+---
+
+Where to Wear It
+
+## One Six Button Suit for Office, Wedding and Weekend
+
+| Office | White or pale blue shirt, dark knitted tie, black shoes |
+| --- | --- |
+| Wedding | White shirt, silver or dusty pink tie, a flower on the peak lapel |
+| Dinner | Black shirt or fine turtleneck, nothing in the pocket |
+| Weekend | The jacket alone with gray trousers and loafers |
+
+People see a double breasted suit from behind more often than you think, in every queue and on every staircase. A seam runs down the center of the suit back and follows the spine. Two side vents open when you put a hand in your pocket, so the back side of the jacket stays flat.
+
+---
+
+The Cloths
+
+## Fabrics for Six Button Suits Need Some Body
+
+A thin cloth collapses under a double front. This one is a Super 120s worsted wool of 9 to 10 oz, combed smooth, firm enough to hold the overlap and light enough for an office in May. All colors cost the same.
+
+Charcoal Worsted Wool
+
+The suit in the photo. Serious by day, soft enough for a turtleneck.
+
+Black Worsted Wool
+
+A 6 button suit in black, for evenings, funerals and the stage.
+
+Navy Worsted Wool
+
+If this will be your only suit, take navy.
+
+Dark Grey Worsted Wool
+
+A shade friendlier than charcoal, good with brown shoes.
+
+Blue Worsted Wool
+
+For grooms and guests at a summer wedding.
+
+Light Grey Worsted Wool
+
+Daytime and warm months. It shows the lapels more clearly.
+
+Dark Brown Worsted Wool
+
+Fall, a cream shirt, suede shoes.
+
+Lightest Brown Worsted Wool
+
+The one to split up: jacket with jeans, trousers with a navy knit.
+
+---
+
+Full Spec
+
+## Six Button Double Breasted Suit, Specification
+
+| Fabric | 100% worsted wool, Super 120s, 9 to 10 oz |
+| --- | --- |
+| Buttons on the front | 6×2; other layouts on request |
+| Lapels | Peak, 3.5 to 4.5 inches, hand pick stitching, one left buttonhole |
+| Construction | Canvas front, hand-stitched shoulder pads and armholes |
+| Outside pockets | Two straight hip pockets without flaps, chest welt pocket |
 | Interior pockets | Three |
-| Jacket vents | Two side vents |
-| Jacket hem | Straight bottom |
-| Shoulder construction | Hand-stitched shoulder pads |
-| Armholes | Hand-stitched |
-| Sleeve cuffs | Four-button vented cuffs, kissing stance |
-| Buttonholes | Hand-finished buttonholes throughout |
-| Buttons | Stitched and reinforced by hand |
-| Customizer options | Ticket pocket, extended lining for wool sensitivity, suspender buttons |
-| Trouser cut | Flat front, leg-lengthening silhouette |
-| Trouser fly | Zip fly, extended square button tab closure |
-| Trouser pockets | Slanted front pockets, two piped back pockets with button closure |
-| Trouser lining | Acetate-lined to the front knee |
-| Trouser waistband | Grip-reinforced, 1.75-inch belt loops, skirt lining |
-| Trouser hem | Hand-stitched |
-| Seam allowances | Ample throughout for future alteration |
+| Double breasted suit back | Center seam, two side vents |
+| Hem | Straight |
+| Cuffs | Vented, four kissing buttons |
+| Lining | Fully lined in satin, 30+ lining options |
+| Trousers | Flat front, zip fly, extended square tab, slanted front pockets, two back pockets with buttons |
+| Waistband | Belt loops 1.75 inches tall, grip tape inside |
+| Trouser lining | Lined to the front knee, or all the way down if you ask, at no additional cost |
+| Buttonholes | Hand-finished buttonholes |
+| Buttons | Hand-stitched and reinforced |
+| Inside the seams | Extra cloth, so the suit can be let out later |
 | Care | Dry clean only |
 
 ---
 
-## Bespoke vs. Off the Rack
-
-| | Off the Rack | Baron Boutique |
-| --- | --- | --- |
-| Fit | Generic sizing, 6×2 stance rarely sits correctly on a specific body | Built to your measurements, 6×2 stance confirmed through the free test suit |
-| Fit guarantee | None, returns only | Free test suit confirms jacket and trouser fit before final wool is cut |
-| Construction | Fused interlining, stiff from day one, loses shape quickly | Canvas front, molds to your body over time, improves with wear |
-| Silhouette | Boxy legacy cut or cheap modern version with no waist suppression | Slim 6×2 with correct waist suppression, the modern double-breasted silhouette |
-| Lapels | Narrow or generic width | Wide peak lapels 3.5 to 4.5 inches with handpick stitching, the correct DB lapel width |
-| Buttonholes | Machine-cut | Hand-finished buttonholes throughout |
-| Fabric | Polyester blend or low-grade wool | Super 120s worsted wool, drapes correctly, holds a crease through a full day |
-| Customization | What is in stock is what is available | 8 fabric colors, 33 lining colors, ticket pocket, fit style, all free |
-
----
+About Baron
 
 ## About Baron Boutique
 
@@ -214,72 +283,53 @@ Our clients come back because the fit is right and we answer emails. Every garme
 
 ---
 
-## Questions About the Double Breasted Suit
+Questions and Answers
 
-### Why does the 6×2 double breasted suit look so different from older double breasted suits?
+## Six Button Suit Questions
 
-The boxy, unflattering double-breasted suits most people remember came from a combination of heavy shoulder padding, fused construction, and a high button stance that created a wide, rigid chest. The modern 6×2 has none of those features. The button stance is lower, creating a longer V-line. The construction is canvas front rather than fused, so the jacket drapes and moves rather than holding a fixed shape. The shoulders are natural rather than padded. The waist is suppressed. The result is a suit that elongates rather than widens, and that reads as intentional and contemporary rather than dated.
+### What is a suit with 6 buttons called?
 
-### What does 6×2 mean on a double breasted suit?
+A double breasted suit, most often a 6×2. Six buttons stand on the front in two columns, and two of them can be closed. People also say six button suit, double button suit or full button suit and mean the same jacket. In some countries it is a 6 button coat, or a 6 button coat pant when the trousers belong to it.
 
-6×2 means six buttons arranged in two columns, with only two of them functional fastening buttons. The other four are decorative and define the visual symmetry of the front. The two fastening buttons are typically the middle pair, and the suit is designed to be worn closed at those two points. The 6×2 is the most common modern double-breasted configuration and the one that works best for most body types. A 6×1 configuration fastens at only one point and creates a different, slightly more casual silhouette.
+### Should you button all buttons on a double breasted suit?
 
-### What is a canvas front and why does it matter in a double breasted suit?
+No. Close the middle one on the outside and the small one hidden inside, which keeps the under layer from dropping. The lowest button stays open. When you sit you can keep the jacket closed, because the front falls flat over your lap, or undo the middle button if you want more room.
 
-A canvas front is a layer of woven horsehair canvas hand-stitched into the chest of the jacket, between the outer fabric and the lining. It floats rather than being glued in place. Over the first months of wearing, it molds to your specific chest shape, making the jacket feel increasingly like your own body rather than a rigid structure you are wearing. In a fused jacket, the interlining is glued and holds a fixed shape regardless of your body. Fused construction often causes bubbling and separation over time, especially through dry cleaning. In a double-breasted suit, the canvas front matters more than in a single-breasted suit because the 6×2 front creates a large, unbroken surface that shows every imperfection in construction.
+### Is a double breasted suit flattering on a short man?
 
-### Does a double breasted suit work for my body type?
+It can be, if the jacket is short enough to show your leg and the buttons sit low, so the lapel draws a long line. The trouble starts when a jacket cut for a taller man is only shortened at the hem, because then the buttons and pockets end up in the wrong place. Ours is drafted for your height from the start.
 
-When built correctly, the 6×2 double-breasted suit works for a wide range of body types. The overlapping front adds visual width to the chest, making slimmer frames look more substantial. The defined peak lapels and button stance draw the eye inward and down, creating the appearance of a narrower waist. For taller men, the suit creates a proportionate silhouette. For shorter men, the leg-lengthening trouser cut and lower button stance help elongate the frame. The key is correct fit, which is why the free test suit process matters particularly for the double-breasted silhouette.
+### Can I wear one with a stomach?
 
-### What are the 8 fabric color options?
+Yes, and many men look better in it than in a single breasted jacket. The front covers the shirt, the belt and the point where a tie ends. Ask for a waist with room and pick a dark, plain cloth. We need your stomach measured standing relaxed, not pulled in.
 
-Charcoal, Dark Grey, Light Grey, Black, Navy, Blue, Dark Brown, and Lightest Brown. Charcoal is the most versatile and the most used for the double-breasted silhouette. Black is the most formal. Navy reads as slightly more modern and works well in creative industries or business casual environments. The price is the same for all eight colors.
+### 4 button or 6 button double breasted suit, which should I choose?
 
-### How does the free test suit process work?
+Six buttons look fuller and more classic, and the upper pair widens the chest. Four are plainer and a bit sportier, and they suit a broad chest that needs no help. Tell us if you want four, eight or another layout and we draft it that way.
 
-You enter your measurements on the product page when you order, or send them after checkout through the link we email you. We build a complete test suit, jacket and trousers, in cotton to your measurements and ship it via trackable courier. You try it on, check the 6×2 stance, shoulder line, lapel position, and trouser break, and send us your notes. We apply every adjustment to the final pattern before cutting your Super 120s worsted wool. The test suit is yours to keep. No return required. The whole point is to remove any anxiety about ordering a double-breasted suit online, where the fit is harder to estimate than with a single-breasted jacket.
+### Can I wear the 6 button suit jacket as a blazer?
 
-### Can I add a ticket pocket or other customizations?
+Yes, as a 6 button blazer it works well. Navy, blue or light brown goes with gray trousers or dark jeans. If that is your main plan, tell us, because a blazer likes patch pockets and different buttons. Jacket and trousers from the same cloth look odd when only one half has been worn for a year.
 
-Yes. The free customizer on the product page lets you add a ticket pocket to the jacket, select extended lining if you have wool sensitivity, add suspender buttons to the trousers, and choose from three fit styles: slim, standard, and relaxed. All customizations are included at no extra charge.
+### Do you make it in black, or as a 6 button tuxedo?
 
-### How long does the full process take?
+Black is in the selector. For a tuxedo we face the peak lapels with silk satin and run a satin stripe down the trousers. Please ask with the form below the Add to Cart button, and we send you the details and the price.
 
-Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a specific event or deadline, tell us when you order and we will confirm whether the timeline is workable.
+### Can I open the jacket and leave it open?
 
-### Do you ship internationally?
+For a minute, at a hot dinner table. A double breasted jacket carries a lot of cloth at the front, and open it swings around you. If you like to wear jackets open all day, a single breasted suit such as our [navy worsted suit](https://baronboutique.com/navy-worsted-wool-suit/) will make you happier.
 
-Yes. Both the test suit and your final suit ship worldwide via trackable courier. Delivery times vary by destination.
+### What can I change without paying more?
 
-## Questions & Answers
+Lapel width, pockets, vents, a ticket pocket, brace buttons, and how close or loose the whole suit sits. Write it in the comment box on the measurement form or email us with your order number. A matching vest is possible too, at an additional charge.
 
-**Q:** Why does the 6x2 double breasted suit look so different from older double breasted suits?  
-**A:** The boxy, unflattering double-breasted suits most people remember came from a combination of heavy shoulder padding, fused construction, and a high button stance that created a wide, rigid chest. The modern 6x2 has none of those features. The button stance is lower, creating a longer V-line. The construction is canvas front rather than fused, so the jacket drapes and moves rather than holding a fixed shape. The shoulders are natural rather than padded. The waist is suppressed. The result is a suit that elongates rather than widens, and that reads as intentional and contemporary rather than dated.
+### How much is a bespoke double breasted suit?
 
-**Q:** What does 6x2 mean on a double breasted suit?  
-**A:** 6x2 means six buttons arranged in two columns, with only two of them functional fastening buttons. The other four are decorative and define the visual symmetry of the front. The two fastening buttons are typically the middle pair, and the suit is designed to be worn closed at those two points. The 6x2 is the most common modern double-breasted configuration and the one that works best for most body types. A 6x1 configuration fastens at only one point and creates a different, slightly more casual silhouette.
+This one is $729 for jacket and trousers, whatever the color and whatever your size, with the test suit included. Most suits near $150 to $200 are ready-made. Before you compare, read the cloth label and ask how the chest of the jacket is built.
 
-**Q:** What is a canvas front and why does it matter in a double breasted suit?  
-**A:** A canvas front is a layer of woven horsehair canvas hand-stitched into the chest of the jacket, between the outer fabric and the lining. It floats rather than being glued in place. Over the first months of wearing, it molds to your specific chest shape, making the jacket feel increasingly like your own body rather than a rigid structure you are wearing. In a fused jacket, the interlining is glued and holds a fixed shape regardless of your body. Fused construction often causes bubbling and separation over time, especially through dry cleaning. In a double-breasted suit, the canvas front matters more than in a single-breasted suit because the 6x2 front creates a large, unbroken surface that shows every imperfection in construction.
+### How long does it take?
 
-**Q:** Does a double breasted suit work for my body type?  
-**A:** When built correctly, the 6x2 double-breasted suit works for a wide range of body types. The overlapping front adds visual width to the chest, making slimmer frames look more substantial. The defined peak lapels and button stance draw the eye inward and down, creating the appearance of a narrower waist. For taller men, the suit creates a proportionate silhouette. For shorter men, the leg-lengthening trouser cut and lower button stance help elongate the frame. The key is correct fit, which is why the free test suit process matters particularly for the double-breasted silhouette.
-
-**Q:** What are the 8 fabric color options?  
-**A:** Charcoal, Dark Grey, Light Grey, Black, Navy, Blue, Dark Brown, and Lightest Brown. Charcoal is the most versatile and the most used for the double-breasted silhouette. Black is the most formal. Navy reads as slightly more modern and works well in creative industries or business casual environments. The price is the same for all eight colors.
-
-**Q:** How does the free test suit process work?  
-**A:** You enter your measurements on the product page when you order, or send them after checkout through the link we email you. We build a complete test suit, jacket and trousers, in cotton to your measurements and ship it via trackable courier. You try it on, check the 6x2 stance, shoulder line, lapel position, and trouser break, and send us your notes. We apply every adjustment to the final pattern before cutting your Super 120s worsted wool. The test suit is yours to keep. No return required. The whole point is to remove any anxiety about ordering a double-breasted suit online, where the fit is harder to estimate than with a single-breasted jacket.
-
-**Q:** Can I add a ticket pocket or other customizations?  
-**A:** Yes. The free customizer on the product page lets you add a ticket pocket to the jacket, select extended lining if you have wool sensitivity, add suspender buttons to the trousers, and choose from three fit styles: slim, standard, and relaxed. All customizations are included at no extra charge.
-
-**Q:** How long does the full process take?  
-**A:** Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a specific event or deadline, tell us when you order and we will confirm whether the timeline is workable.
-
-**Q:** Do you ship internationally?  
-**A:** Yes. Both the test suit and your final suit ship worldwide via trackable courier. Delivery times vary by destination.
+6 to 8 weeks in total. Three to four weeks for the cotton suit and three to four for the wool one, and each parcel needs 5 to 10 days after dispatch. Order as early as you can if there is a wedding on the calendar.
 
 ## Customer Reviews
 
@@ -292,7 +342,7 @@ Fits wonderfully, the test suit really put my mind at ease. Excellent craftsmans
 
 - Men › Suits & Blazers
 
-**Related terms:** DB suit, six button double breasted suit, power suit for men, classic business suit, tailored double breasted suit, 6 button suit
+**Related terms:** 6 button double breasted suit, six button suit, 6x2 suit, double breasted suit for short men, double breasted suit for heavier men, custom double breasted suit
 
 ## Related
 

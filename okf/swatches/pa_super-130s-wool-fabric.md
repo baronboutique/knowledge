@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T19:01:37Z }
 ---
 
 # Fabric Swatches: Super 130s Wool Fabric
@@ -42,7 +42,7 @@ Every Super 130s Wool Fabric option that a published Baron Boutique product offe
 
 ## Offered on
 
-- [Men’s Black Suit in Super 130s Worsted Wool](../products/menswear/mens-suits-blazers/mens-essential-black-suit.md)
+- [Men’s Black Suit in Super 130s Worsted Wool, Custom Made](../products/menswear/mens-suits-blazers/mens-essential-black-suit.md)
 
 ## Related
 

@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T15:36:52Z }
 ---
 
 # Fabric Swatches: Chalk Stripe Wool
@@ -32,7 +32,7 @@ Every Chalk Stripe Wool option that a published Baron Boutique product offers, w
 ## Offered on
 
 - [Men’s Navy Chalk Stripe Pants in Merino Wool](../products/menswear/mens-navy-chalk-stripe-wool-suit-pant.md)
-- [Navy Chalk Stripe Suit](../products/menswear/mens-suits-blazers/mens-navy-chalk-stripe-wool-suit.md)
+- [Men’s Navy Chalk Stripe Suit, Two-Button, Custom Made](../products/menswear/mens-suits-blazers/navy-chalk-stripe-suit.md)
 
 ## Related
 

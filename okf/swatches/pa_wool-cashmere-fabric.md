@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T19:38:28Z }
 ---
 
 # Fabric Swatches: Wool Cashmere Fabric
@@ -19,18 +19,18 @@ Every Wool Cashmere Fabric option that a published Baron Boutique product offers
 
 | Option | Code | Slug | Cloth ID | Same cloth in | Products | Color | Image | Width | Height | Alt text |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Black Wool Cashmere | Black Wool Cashmere | a7-woolcashmereblack | [cloth-44973](cloths.md#cloth-44973) |  | 8 |  | https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Black.jpg | 400 | 400 | Black wool-cashmere fabric swatch for men's and women's custom coats, dense 18 oz weave, deep matte tone |
-| Brown Wool Cashmere | Brown Wool Cashmere | 43-woolcashmerebrown | [cloth-44974](cloths.md#cloth-44974) |  | 8 |  | https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Brown.jpg | 400 | 400 | Brown wool-cashmere fabric swatch for men's and women's custom coats, dense 18 oz weave, mid-brown tone |
-| Camel Wool Cashmere | Camel Wool Cashmere | a9-woolcashmerecamel | [cloth-44975](cloths.md#cloth-44975) |  | 8 |  | https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Camel.jpg | 400 | 400 | Camel wool-cashmere fabric swatch for men's and women's custom coat, dense 18 oz weave, warm tan tone |
-| Charcoal Wool Cashmere | Charcoal Wool Cashmere | d2-woolcashmerecharcoal | [cloth-44970](cloths.md#cloth-44970) |  | 8 |  | https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Charcoal-Grey.jpg | 400 | 400 | Charcoal grey wool-cashmere fabric swatch for men's and women's custom coats, dense 18 oz weave, soft slate tone |
-| Coffee Brown Wool Cashmere | Coffee Brown Wool Cashmere | c6-woolcashmerecoffeebrown | [cloth-44971](cloths.md#cloth-44971) |  | 8 |  | https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Coffee-Brown.jpg | 400 | 400 | Coffee brown wool-cashmere fabric swatch for men's and women's custom coat, dense 18 oz weave, deep espresso tone |
-| Navy Wool Cashmere | Navy Wool Cashmere | 79-woolcashmerenavy | [cloth-44972](cloths.md#cloth-44972) |  | 8 |  | https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Navy.jpg | 400 | 400 | Navy blue wool-cashmere fabric swatch for men's and women's custom coats, dense 18 oz weave, dark rich tone |
+| Black Wool Cashmere | Black Wool Cashmere | a7-woolcashmereblack | [cloth-44973](cloths.md#cloth-44973) |  | 8 |  | https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Black.jpg | 400 | 400 | Black wool-cashmere fabric swatch for men's and women's custom coats, 520 grams per meter, deep matte tone |
+| Brown Wool Cashmere | Brown Wool Cashmere | 43-woolcashmerebrown | [cloth-44974](cloths.md#cloth-44974) |  | 8 |  | https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Brown.jpg | 400 | 400 | Brown wool-cashmere fabric swatch for men's and women's custom coats, 520 grams per meter, mid-brown tone |
+| Camel Wool Cashmere | Camel Wool Cashmere | a9-woolcashmerecamel | [cloth-44975](cloths.md#cloth-44975) |  | 8 |  | https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Camel.jpg | 400 | 400 | Camel wool-cashmere fabric swatch for men's and women's custom coat, 520 grams per meter, warm tan tone |
+| Charcoal Wool Cashmere | Charcoal Wool Cashmere | d2-woolcashmerecharcoal | [cloth-44970](cloths.md#cloth-44970) |  | 8 |  | https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Charcoal-Grey.jpg | 400 | 400 | Charcoal grey wool-cashmere fabric swatch for men's and women's custom coats, 520 grams per meter, soft slate tone |
+| Coffee Brown Wool Cashmere | Coffee Brown Wool Cashmere | c6-woolcashmerecoffeebrown | [cloth-44971](cloths.md#cloth-44971) |  | 8 |  | https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Coffee-Brown.jpg | 400 | 400 | Coffee brown wool-cashmere fabric swatch for men's and women's custom coat, 520 grams per meter, deep espresso tone |
+| Navy Wool Cashmere | Navy Wool Cashmere | 79-woolcashmerenavy | [cloth-44972](cloths.md#cloth-44972) |  | 8 |  | https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Navy.jpg | 400 | 400 | Navy blue wool-cashmere fabric swatch for men's and women's custom coats, 520 grams per meter, dark rich tone |
 
 ## Offered on
 
-- [Mens Fitted Peacoat Black Quantum Of Solace Ending](../products/menswear/quantum-of-solace-peacoat.md)
-- [Men’s Navy Blue Peacoat, Slim Fit in Wool-Cashmere](../products/menswear/mens-navy-peacoat.md)
-- [Men’s Navy Topcoat With Velvet Collar](../products/menswear/velvet/mens-navy-flannel-topcoat.md)
+- [Men’s Black Fitted Peacoat with High Collar in Wool Cashmere](../products/menswear/black-fitted-peacoat.md)
+- [Men’s Navy Peacoat, Slim Fit in Wool Cashmere](../products/menswear/mens-navy-peacoat.md)
+- [Men’s Navy Topcoat with Velvet Collar in Wool Cashmere](../products/menswear/velvet/navy-topcoat-with-velvet-collar.md)
 - [Navy Wool Cashmere Dress Overcoat, Cut to Wear Over a Suit](../products/menswear/mens-wool-cashmere-topcoat-in-navy.md)
 - [Women’s Double-Breasted Wool Cashmere Coat, Low Button](../products/womenswear/coats-and-overcoats-for-women/womens-double-breasted-wool-cashmere-coat.md)
 - [Women’s Navy Wool Cashmere Coat, Tailored Single-Breasted](../products/womenswear/coats-and-overcoats-for-women/womens-classic-navy-topcoat.md)

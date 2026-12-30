@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T19:01:37Z }
 ---
 
 # Fabric Swatches: vbc
@@ -30,11 +30,11 @@ Every vbc option that a published Baron Boutique product offers, with its swatch
 ## Offered on
 
 - [Men’s 100 Percent Wool Dress Pants](../products/menswear/mens-pants/100-percent-wool-pants-for-all-season.md)
+- [Men’s Dark Grey Three-Piece Suit in Super 160s Wool, Custom Made](../products/menswear/mens-suits-blazers/dark-grey-three-piece-suit.md)
 - [Men’s Light Gray Dress Pants in Super 160s Wool](../products/menswear/mens-pants/mens-pure-new-wool-gray-suit-pants.md)
-- [Men’s Pure New Wool Suit, Custom Made in Super 160s VBC Wool](../products/menswear/mens-suits-blazers/pure-new-wool-suit-in-year-round-hues.md)
+- [Men’s Super 160s Wool Suit in Pure New Wool, Custom Made](../products/menswear/mens-suits-blazers/super-160s-wool-suit.md)
 - [Men’s Wedding Pants in Super 160s Wool](../products/menswear/mens-pure-new-wool-wedding-pants.md)
 - [Men’s Wool Waistcoat in Super 160s Worsted](../products/menswear/vests/100-percent-wool-vest-for-all-season.md)
-- [The Dark Grey Three-Piece Suit](../products/menswear/mens-suits-blazers/100-percent-wool-suit-for-all-season.md)
 - [Women’s Below the Knee Pencil Skirt With a Tall Waistband](../products/womenswear/skirts-for-women/womens-seasonless-pure-new-wool-skirt.md)
 - [Women’s Business Suit, Tailor Made in Super 160s Wool](../products/womenswear/suits-blazers-for-women/womens-tailored-suit.md)
 - [Women’s Classic Black Sheath Dress in Super 160s Wool](../products/womenswear/dresses-for-women/womens-timeless-black-sheath-dress-in-seasonless-wool.md)

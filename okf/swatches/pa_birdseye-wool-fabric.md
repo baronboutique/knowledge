@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T19:38:28Z }
 ---
 
 # Fabric Swatches: Birdseye Wool Fabric
@@ -34,7 +34,7 @@ Every Birdseye Wool Fabric option that a published Baron Boutique product offers
 
 ## Offered on
 
-- [Men’s Wool Flared Zip Tailcoat](../products/menswear/frock-coats-for-men/mens-wool-flared-zip-tailcoat.md)
+- [Men’s Wool Tailcoat with Gold Zip and Flared Back](../products/menswear/frock-coats-for-men/mens-wool-flared-zip-tailcoat.md)
 
 ## Related
 

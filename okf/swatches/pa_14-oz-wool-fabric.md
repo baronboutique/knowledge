@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T19:38:28Z }
 ---
 
 # Fabric Swatches: 14 Oz Wool Fabric
@@ -28,7 +28,7 @@ Every 14 Oz Wool Fabric option that a published Baron Boutique product offers, w
 
 ## Offered on
 
-- [Men’s Car Coat In Wool](../products/menswear/mens-car-coat.md)
+- [Men’s Car Coat in 100% Wool](../products/menswear/mens-car-coat.md)
 
 ## Related
 

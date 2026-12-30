@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T19:01:37Z }
 ---
 
 # Fabric Swatches: Sharkskin Wool Fabric
@@ -33,7 +33,7 @@ Every Sharkskin Wool Fabric option that a published Baron Boutique product offer
 - [James Bond Skyfall Grey Suit](../products/screen-inspired/spy-tailoring/james-bond-gray-sharkskin-suit-skyfall.md)
 - [Men’s Navy Wool Dress Trousers in a Sharkskin Weave](../products/menswear/mens-pants/new-generation-navy-wool-pants.md)
 - [Men’s Sharkskin Dress Pants in Worsted Wool](../products/menswear/mens-dress-pants-in-sharkskin.md)
-- [Slate Blue Sharkskin Suit](../products/menswear/wedding-suits/sharkskin-wedding-suit.md)
+- [Men’s Slate Blue Suit in Sharkskin Wool, Custom Made](../products/menswear/wedding-suits/slate-blue-suit.md)
 - [The Heist Suit, Grey Sharkskin Single-Button Peak Lapel](../products/screen-inspired/cinema-classics/grey-sharkskin-heist-suit.md)
 - [Vintage Sharkskin Suit](../products/menswear/mens-suits-blazers/versatile-all-purpose-suit-in-vintage-sharkskin.md)
 - [Women’s Asymmetrical Hem Zipper Dress in Sharkskin Wool](../products/womenswear/dresses-for-women/womens-asymmetrical-shift-dress-in-sharksksin.md)

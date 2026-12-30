@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/cary-grants-north-by-northwest-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-15T07:54:45Z
+    last_modified: 2026-12-28T06:09:36Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -59,8 +59,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:29:12Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:29:12Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T06:09:36Z }
 ---
 
 # Cary Grant North By Northwest Inspired Suit
@@ -143,7 +143,7 @@ How It Works
 
 1
 
-**Choose your fabric and lining.** Grey glen plaid is screen-accurate. Five other options are available for the same silhouette in a different palette. Pick any of 34 acetate lining colors.
+**Choose your fabric and lining.** Grey glen plaid is screen-accurate. Five other options are available for the same silhouette in a different palette. Pick any of 30+ satin lining colors.
 
 2
 
@@ -179,7 +179,7 @@ Full Spec
 | Lapel hole | Left lapel hole |
 | Shoulders | Hand-stitched shoulder pads, slightly roped sleeve head |
 | Pockets | Chest welt pocket; piped hip pockets |
-| Lining | Grey acetate; 34 lining colors available |
+| Lining | Grey satin; 30+ lining colors available |
 | Vents | None |
 | Hem | Rounded jacket front hem |
 | Sleeves | 3-button working sleeve cuff; kissing button stance |
@@ -199,7 +199,7 @@ Full Spec
 | Waistband | Buckle side adjusters; skirt waistband lining |
 | Pockets | Slanted front pockets; single right back pocket |
 | Cuffs | Leg cuff turn-up |
-| Lining | Acetate-lined to the front knee |
+| Lining | Lined to the front knee |
 | Hem | Hand-stitched |
 | Seam allowances | Ample, for future alteration |
 
@@ -218,7 +218,7 @@ Every other grey glen plaid suit — off a high-street rail or from a costume sh
 | Trousers | Slim cut or flat-front, worn at the hips — the trouser line collapses the whole silhouette | High-waist double forward pleats worn at the natural waist — the long, vertical line that makes the suit look the way it looks |
 | Fit guarantee | Size chart only — if the proportions are wrong on the body, there is no mechanism to fix them | Free cotton test suit shipped before the final wool is cut — every proportion confirmed on your body first |
 | Fabric | Poly blends or unspecified wool, rarely accurate in weight or weave | Super 130s 100% worsted wool in six options — the cloth behaves correctly under lighting and reads as a real suit |
-| Color options | Grey only, one option | 6 wool colors, 34 lining colors — same price regardless of choice |
+| Color options | Grey only, one option | 6 wool colors, 30+ lining colors — same price regardless of choice |
 
 ---
 

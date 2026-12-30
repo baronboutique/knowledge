@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-27T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T03:00:04Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T19:38:28Z }
 ---
 
 # Fabric Swatches: Velvet
@@ -38,12 +38,12 @@ Every Velvet option that a published Baron Boutique product offers, with its swa
 - [12th Doctor Maroon Red Velvet Coat](../products/menswear/12th-doctor-burgundy-velvet-coat.md)
 - [12th Doctor Navy Blue Velvet Coat Peter Capaldi Cosplay](../products/menswear/12th-doctors-navy-velvet-coat-for-men.md)
 - [Fourth Doctor Tom Baker’s Wine Velvet Frock Coat](../products/screen-inspired/4th-doctor-tom-baker-wine-velvet-frockcoat.md)
-- [Green Velvet Frock Coat](../products/menswear/green-velvet-frock-coat.md)
 - [Men’s Black Velvet Tuxedo Jacket with Silk Satin Shawl Collar](../products/menswear/dinner-jackets/black-velvet-tuxedo-jacket.md)
 - [Men’s Blue Velvet Dinner Jacket, Custom Made with Canvas Front](../products/menswear/dinner-jackets/blue-velvet-dinner-jacket.md)
 - [Men’s Burgundy Velvet Dinner Jacket with Black Silk Satin Peak Lapels](../products/menswear/dinner-jackets/burgundy-velvet-dinner-jacket.md)
+- [Men’s Green Velvet Frock Coat, Double Breasted with Peak Lapels](../products/menswear/green-velvet-frock-coat.md)
 - [Men’s Velvet Smoking Jacket in Burgundy with Braid and Frogs](../products/menswear/dinner-jackets/mens-velvet-smoking-jacket.md)
-- [Pirate Frock Coat in Velvet, Custom Made](../products/menswear/frock-coats-for-men/pirate-frock-coat.md)
+- [Pirate Frock Coat in Velvet with Gold Buttons, Custom Made](../products/menswear/frock-coats-for-men/pirate-frock-coat.md)
 - [Velvet Groomsmen Blazer – Handmade for Weddings](../products/menswear/velvet-groomsmen-blazer-handmade-weddings.md)
 - [Women’s 12th Doctor Black Velvet Frock Coat](../products/womenswear/screen-inspired-women/12th-doctor-black-velvet-frock-coat-for-women.md)
 - [Women’s 12th Doctor Burgundy Velvet Coat](../products/womenswear/screen-inspired-women/12th-doctor-burgundy-velvet-coat-for-women.md)

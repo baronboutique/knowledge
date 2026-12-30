@@ -81,7 +81,7 @@ Your finished garment ships by FedEx, DHL, or UPS with full tracking, Your test 
 - [Hei Trench Coat from Darker Than Black, Custom Made in Wool](hei-trench-coat-darker-than-black.md)
 - [Hunter Coat Bloodborne Cosplay](bloodborne-hunter-cosplay-coat.md)
 - [James West Wild Wild West Suit](james-west-wild-wild-west-suit.md)
-- [Never The Sinner Suit](never-the-sinner-suit.md)
+- [Never the Sinner Suit, 1920s Belted Suit with Built-In Vest](never-the-sinner-suit.md)
 - [Peter B Parker Green Jacket Spider Man Into The Spider Verse](peter-b-parker-coat-spider-man-into-the-spider-verse.md)
 - [Prince Vlad Dracula London Suit](vlad-dracula-london-suit.md)
 - [Shadow Coat Costume from Alec Baldwin's "The Shadow"](shadow-coat.md)

@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/classic-wool-blazer-in-red/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:05Z
+    last_modified: 2026-12-28T05:44:11Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -51,8 +51,8 @@ x-baron-media:
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:44:11Z }
 ---
 
 # Women's Red Blazer in Fresco Wool Blend, Peak Lapels
@@ -71,7 +71,7 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-A women's red blazer jacket in Super 130s fresco, 70% wool and 30% polyester: breathable and crease resistant, with peak lapels, one button and a center vent. Cut to your measurements on a canvas front and checked first in a free cotton test blazer. Super 130s fresco, 70% wool, 30% polyester Peak lapels, single button, center vent Four-button working cuffs, brown horn buttons Slim, standard or relaxed fit Free test blazer in cotton, yours to keep
+A women's red blazer jacket in Super 130s fresco, 70% wool and 30% polyester: breathable and crease resistant, with peak lapels, one button and a center vent. Cut to your measurements on a canvas front and checked first in a free cotton test blazer. Super 130s fresco, 70% wool, 30% polyester Peak lapels, single button, center vent Four-button working cuffs, brown buttons Slim, standard or relaxed fit Free test blazer in cotton, yours to keep
 
 The Blazer
 
@@ -201,7 +201,7 @@ Full Spec
 | Pockets | Chest welt pocket, horizontal hip pockets with flaps, two interior pockets |
 | Back | Center vent |
 | Sleeves | Four-button working cuffs with kissing buttons |
-| Buttons | Brown horn, hand-stitched and reinforced |
+| Buttons | Brown, hand-stitched and reinforced |
 | Fit | Slim, standard or relaxed, then refined on the test blazer |
 | Test blazer | Free, in cotton, yours to keep |
 | Production | 3 to 4 weeks for the test blazer, 3 to 4 weeks for the final blazer |
@@ -248,7 +248,7 @@ A clear, strong red, shown in the photos and in the close-up of the cloth. Scree
 
 ### Can I change the buttons, lapels or pockets?
 
-Yes. Describe the change in the comment box of the measurement form, or email us with the order number. Black buttons instead of brown horn, notch lapels or a second button are all possible.
+Yes. Describe the change in the comment box of the measurement form, or email us with the order number. Black buttons instead of brown, notch lapels or a second button are all possible.
 
 ### Can I order matching trousers or a skirt?
 

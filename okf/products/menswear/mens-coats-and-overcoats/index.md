@@ -73,10 +73,10 @@ Your finished coat ships from Dubai by trackable courier, Your test coat takes 3
 
 ## Products
 
-- [All Purpose Black Wool Topcoat](mens-all-purpose-black-topcoat.md)
-- [Camel Topcoat In Melton Wool](mens-camel-melton-wool-topcoat.md)
+- [Men's Black Wool Topcoat with Velvet Collar](black-wool-topcoat.md)
+- [Men's Camel Topcoat in Melton Wool](camel-topcoat.md)
 - [Men's Custom Made Overcoat in Gray Herringbone British Tweed](mens-light-gray-wool-herringbone-topcoat.md)
-- [Men's Debonair Coat](mens-debonair-coat.md)
+- [Men's Debonair Coat in Melton Wool, Shirt Collar](mens-debonair-coat.md)
 - [Men's Herringbone Car Coat in Wool Blend Tweed](mens-herringbone-wool-car-coat.md)
 - [Sherlock Holmes Coat, 2009 Film Inspired Black Corduroy Frock Coat](sherlock-holmes-frock-coat.md)
 

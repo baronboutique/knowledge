@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-linen-frock-coat-summer-wedding/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-25T05:21:17Z
+    last_modified: 2026-12-27T06:19:06Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -118,8 +118,8 @@ x-baron-media:
       ref: "../../../swatches/pa_collar-trim.md"
       terms: ["black-corduroy-collar-fabric", "black-leather-for-collar", "black-velvet-for-collar", "blue-velvet-collar-fabric", "brown-corduroy-collar-fabric", "brown-leather-for-collar", "brown-velvet-for-collar", "green-velvet-collar-fabric", "light-green-velvet-collar-fabric", "maroon-velvet-collar-fabric", "navy-corduroy-collar-fabric", "navy-velvet-collar-fabric", "oxblood-corduroy-collar-fabric", "red-velvet-collar-fabric", "main-fabric-collar", "tan-corduroy-collar-fabric"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T05:21:17Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:06Z }
 ---
 
 # Men's Linen Frock Coat, Tailored for Summer Weddings

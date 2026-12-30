@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/satin-silk-shirt/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:13Z
+    last_modified: 2026-12-27T06:19:08Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -123,8 +123,8 @@ x-baron-media:
       ref: "../../../swatches/pa_satin-silk-fabric.md"
       terms: ["aqua-green-satin-silk", "baby-blue-satin-silk", "beige-satin-silk", "black-satin-silk", "blood-red-satin-silk", "charcoal-satin-silk", "chocolate-satin-silk", "french-blue-satin-silk", "green-satin-silk", "hot-pink-satin-silk", "navy-satin-silk", "off-white-satin-silk", "olive-green-satin-silk", "orange-brick-satin-silk", "orange-satin-silk", "pink-satin-silk", "red-satin-silk", "royal-purple-satin-silk", "sage-green-satin-silk", "yellow-satin-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:08Z }
 ---
 
 # Men's Satin Silk Shirt in 100% Natural Silk, Custom Made

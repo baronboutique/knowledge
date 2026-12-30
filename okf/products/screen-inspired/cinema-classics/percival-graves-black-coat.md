@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/percival-graves-black-coat/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-15T07:54:46Z
+    last_modified: 2026-12-28T05:46:31Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -41,8 +41,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:29:12Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:29:12Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:46:31Z }
 ---
 
 # Fantastic Beasts Percival Graves Black Coat
@@ -73,7 +73,7 @@ Search for Percival Graves coats and you will find the same thing everywhere: a 
 
 The reason the Graves coat commands a scene is construction. Colleen Atwood built it with structure: a deep shawl collar that sits with weight, wide vented cuffs that move deliberately, princess seams that flare from the back. The silhouette is specific. A fraction off and it reads as a long black coat, not as Graves.
 
-This is a bespoke replica tailored to your measurements in Super 140s worsted wool, the same class of fabric used in high-end suiting, not costume production. The canvas front construction means the coat holds its shape through events, conventions, and daily wear. The white acetate lining flashes correctly when the coat moves. And before we cut the final coat, we send you a free test coat to confirm every measurement first.
+This is a bespoke replica tailored to your measurements in Super 140s worsted wool, the same class of fabric used in high-end suiting, not costume production. The canvas front construction means the coat holds its shape through events, conventions, and daily wear. The white satin lining flashes correctly when the coat moves. And before we cut the final coat, we send you a free test coat to confirm every measurement first.
 
 Super 140s Worsted Wool  
  Canvas Front  
@@ -125,7 +125,7 @@ How It Works
 
 1
 
-**Choose your fabric and lining.** Select your wool color and lining from the product page. Black with white acetate is the screen-accurate combination. Everything else is available if you want the silhouette in another palette.
+**Choose your fabric and lining.** Select your wool color and lining from the product page. Black with white satin is the screen-accurate combination. Everything else is available if you want the silhouette in another palette.
 
 2
 
@@ -156,7 +156,7 @@ Full Spec
 | Available colors | Black (screen-accurate), plus 11 additional wool colors |
 | Front construction | Canvas front |
 | Style | Single-breasted, open front with shawl lapel collar |
-| Lining | White acetate (screen-accurate); 34 lining colors available |
+| Lining | White satin (screen-accurate); 30+ lining colors available |
 | Back | Princess seams with flared skirt; center back vent; belted back detail |
 | Hem | Straight front hem; coat length customizable |
 | Sleeves | Vented wide sleeve cuffs (screen-accurate) |
@@ -211,7 +211,7 @@ Yes, this is specifically what the test coat is for. Graves wears his coat over 
 
 ### Can I get this in a color other than black?
 
-Yes. The coat is available in 12 wool colors including charcoal, navy, grey, tan, blue, brown, white, and others. The lining is available in 34 colors. Black with white acetate is the screen-accurate combination, but the silhouette works in any color. Price does not vary by fabric color or lining choice.
+Yes. The coat is available in 12 wool colors including charcoal, navy, grey, tan, blue, brown, white, and others. The lining is available in 34 colors. Black with white satin is the screen-accurate combination, but the silhouette works in any color. Price does not vary by fabric color or lining choice.
 
 ### Can I specify a custom coat length?
 

@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-silk-suit-in-dupioni-silk/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-21T19:55:46Z
+    last_modified: 2026-12-29T15:18:37Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -75,8 +75,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:29:12Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:29:12Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T15:18:37Z }
 ---
 
 # Men's 100% Dupioni Silk Suit, Custom Made to Your Measurements
@@ -84,7 +84,7 @@ generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:29:12Z }
 **SKU:** 1600023  
 **URL:** https://baronboutique.com/mens-silk-suit-in-dupioni-silk/  
 **Type:** bespoke (made to order)  
-**Price:** USD 699.00 (verify current price on product page)  
+**Price:** USD 719.00 (verify current price on product page)  
 
 Every garment is made to order after the order is confirmed. No pre-made stock.
 
@@ -95,11 +95,23 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Men's silk suits off the rack rarely fit, and cheap ones don't look like silk. Every suit on this page is made to your measurements in 100% dupioni silk, with a wide range of colors and 30+ lining options. Before we cut the silk, we send you a free test suit to try on at home; you confirm the fit, we adjust if needed, then we make your silk suit. Questions about customizing it or about a wedding date? Ask us before you order. From $699. Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch; once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
+Men's silk suits off the rack rarely fit, and cheap ones don't look like silk. Every suit on this page is made to your measurements in 100% dupioni silk, with a wide range of colors and 30+ lining options. Before we cut the silk, we send you a free test suit to try on at home; you confirm the fit, we adjust if needed, then we make your silk suit. Questions about customizing it or about a wedding date? Ask us before you order. From $719. Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch; once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
 
 Made to Your Measurements
 
 ## Men’s Silk Suit in 100% Dupioni, Cut to Your Measurements
+
+At a Glance
+
+| Cloth | 100% dupioni silk (also spelled dupion), not a blend |
+| --- | --- |
+| Colors | Black, white, cream, blue, green, blood red, royal gold, silver and more, all at one price |
+| Jacket | Two buttons, medium notch lapel, single back vent, canvas front |
+| Trousers | Flat front, grip-lined waistband |
+| Wear it to | Weddings, galas, stages and summer evenings |
+| Care | Dry clean only |
+| Price | $719 for the two-piece, $918 with a waistcoat |
+| First step | A free test suit in cotton, before we cut the silk |
 
 Off-the-rack silk suits come in a handful of sizes, and none of them are your body. Close-enough in the shoulders usually means wrong everywhere else. Cheaper silk suits are worse, because a silk suit that doesn’t drape right looks worse than a wool one that doesn’t drape right.
 
@@ -111,7 +123,7 @@ Real Client Order
 
 ## From One of Our Clients
 
-**Photos sent to us by the client.** He chose a magenta dupioni silk, sent us his measurements, and these are the pictures he shared after the suit arrived.
+**Photos sent to us by the client.** He chose a purple dupioni silk, sent us his measurements, and these are the pictures he shared after the suit arrived.
 
 ---
 
@@ -142,7 +154,9 @@ The Fabric
 
 The fabric is 100% dupioni silk. It has a soft natural luster rather than a shiny polyester sheen, which is how you can tell a real silk suit from a cheap one across a room.
 
-Colors include black, ivory, navy, burgundy, bottle green, royal gold and silver; the full range is in the fabric selector, at the same price. The lining comes in 30+ options, so you can go as bold as you like inside.
+Colors include black, white, cream, blue, green, blood red, royal gold and silver; the full range is in the fabric selector, at the same price. The lining comes in 30+ options, so you can go as bold as you like inside.
+
+Two colors also have a page and a cut of their own: the [silver or gray dupioni silk suit](https://baronboutique.com/silver-dupioni-silk-suit/) with wide lapels, and the [black silk suit](https://baronboutique.com/black-dupioni-silk-suit-3-roll-2/) with a 3-roll-2 lapel. For the jacket on its own, see our [men’s silk blazer](https://baronboutique.com/dupioni-silk-blazer/).
 
 Is silk good for a suit? For the right occasions, yes, with honest trade-offs. Dupioni is woven from uneven threads, so it has small slubs and a crisp hand that holds the shape of a jacket well. It wears cool, catches light at an evening event and photographs well.
 
@@ -181,6 +195,8 @@ Construction
 
 Most questions we receive about this suit are about customizing it. Want a ticket pocket, double vent, peak or shawl lapel, or a different button count? Want to add a vest (waistcoat) at an additional charge to make it a three-piece? Write it in the comment box when you send your measurements, or ask us first with the form below the Add to Cart button, and we will confirm before we start.
 
+Silk satin on the lapels turns it into a silk tuxedo. Ask us with the same form for the details and the price.
+
 ---
 
 Who This Is For
@@ -189,7 +205,7 @@ Who This Is For
 
 Grooms
 
-Who want their wedding suit to be what people remember about the photos. Black, ivory, navy and burgundy are our most common wedding choices.
+Who want their wedding suit to be what people remember about the photos. Black, white and cream are the classic wedding choices, and blue, silver or blood red stand out more.
 
 Men with non-standard proportions
 
@@ -245,7 +261,7 @@ Trackable worldwide shipping
 
 DHL, UPS or FedEx with full tracking. Delivery is 5 to 10 days after dispatch.
 
-**Production time:** 3 to 4 weeks for the test suit, 3 to 4 weeks for the final suit **Care:** Dry clean only**Price:** $699 for a two-piece and $898 for a three-piece with waistcoat.
+**Production time:** 3 to 4 weeks for the test suit, 3 to 4 weeks for the final suit **Care:** Dry clean only**Price:** $719 for a two-piece and $918 for a three-piece with waistcoat.
 
 ---
 
@@ -260,7 +276,7 @@ Three realistic options for someone shopping for a silk suit online. Here is how
 | Fit | Standard sizes, rarely right | Made to your measurements |
 | Test suit before silk is cut | No | Yes, free, yours to keep |
 | Silk quality | Often blended or polyester | 100% dupioni silk |
-| Price range (two-piece) | $200 to $500 | From $699 |
+| Price range (two-piece) | $200 to $500 | From $719 |
 | Worldwide delivery | Varies | DHL, UPS, FedEx tracked |
 | Color choices | 5 to 10 typical | A wide range of dupioni colors |
 
@@ -284,7 +300,7 @@ Questions & Answers
 
 ### How much does a custom silk suit cost?
 
-Our dupioni silk suit is $699 for jacket and trousers, and $898 as a three-piece with a waistcoat. The free cotton test suit is included, with no separate fitting fee.
+Our dupioni silk suit is $719 for jacket and trousers, and $918 as a three-piece with a waistcoat. The free cotton test suit is included, with no separate fitting fee.
 
 ### Is this 100% silk or a silk blend?
 

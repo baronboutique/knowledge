@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/james-west-wild-wild-west-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:11Z
+    last_modified: 2026-12-28T06:37:42Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -70,8 +70,8 @@ x-baron-media:
       ref: "../../../swatches/pa_vest-cloth.md"
       terms: ["tcad7-baby-blue-self-stripes", "tcad2-beige-self-stripes", "tcad15-black-grey-stripes", "tcad6-black-self-stripes", "tcad9-purple-black-stripes", "tcad10-red-self-stripes", "tcad1-white-self-stripes"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T06:37:42Z }
 ---
 
 # James West Wild Wild West Suit

@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/bloodborne-hunter-cosplay-coat/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:54:33Z
+    last_modified: 2026-12-27T06:19:36Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -38,8 +38,8 @@ x-baron-media:
       ref: "../../../swatches/pa_twill-cotton-chino-fabric.md"
       terms: ["black-chino-twill-cotton", "blue-chino-twill-cotton", "brown-chino-twill-cotton", "burgundy-chino-twill-cotton", "green-chino-twill-cotton", "grey-chino-twill-cotton", "hunter-green-twill-cotton", "khaki-chino-twill-cotton", "light-grey-chino-twill-cotton", "navy-chino-twill-cotton", "olive-green-chino-twill-cotton", "purple-chino-twill-cotton", "red-chino-twill-cotton", "sky-blue-chino-twill-cotton", "tan-chino-twill-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:36Z }
 ---
 
 # Hunter Coat Bloodborne Cosplay

@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: human:baron-boutique, at: 2026-12-29T10:30:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T15:36:52Z }
 ---
 
 # Wedding Suits
@@ -31,7 +31,7 @@ Not every woman wants a gown, and every woman deserves something that fits. This
 Find your wedding look
 - The Bride’s Suit: For the bride who wears a suit. The [Modern Bride’s Wedding Suit](https://baronboutique.com/womens-tan-wedding-suit/) and the…
 - Tuxedos for the Wedding: Black-tie, done properly. The [Women’s Tuxedo Suit](https://baronboutique.com/iconic-wool-tuxedo/), the [Bespoke Menswear-Inspired Tuxedo](https://baronboutique.com/mens-inspired-tuxedo/), and the soft…
-- Silk & Silk-Blend Suits: Luster for the occasion. The [Wool & Silk Blend Suit](https://baronboutique.com/boutique-tailored-silk-and-wool-suit/) and the iridescent [Dupioni Silk Blazer](https://baronboutique.com/womens-dupioni-silk-jacket/) in 21…
+- Silk & Silk-Blend Suits: Luster for the occasion. The [Wool & Silk Blend Suit](https://baronboutique.com/womens-wool-and-silk-suit/) and the iridescent [Dupioni Silk Blazer](https://baronboutique.com/womens-dupioni-silk-jacket/) in 21 colors, ma…
 - Mother of the Bride & Groom: Elegant, comfortable, unmistakably you. Pair the [Dupioni Silk Blazer](https://baronboutique.com/womens-dupioni-silk-jacket/) with tailored trousers, or choose the…
 - Prefer a Dress?: If a dress is the answer, the [Minimalist Sheath Wedding Dress](https://baronboutique.com/womens-pure-new-wool-sheath-dress/) and more live in the…
 - Build the Whole Look: Coordinate a jacket, trousers, or a skirt in the same cloth. Browse [Women’s Suits & Blazers](https://baronboutique.com/womenswear/suits-blazers-for-women/) to complete the set.
@@ -85,7 +85,7 @@ Every adjustment is applied, then your piece is hand-tailored in your chosen clo
 - [Women's Tuxedo Suit With Shawl Lapel and Satin Stripe Trousers](../../products/womenswear/tuxedos-for-women/iconic-wool-tuxedo.md)
 - [Women's Velvet Tuxedo Jacket With Silk Satin Peak Lapels](../../products/womenswear/tuxedos-for-women/womens-tailored-velvet-tuxedo-jacket.md)
 - [Women's White Pinstripe Double-Breasted Suit in Cream Merino Wool](../../products/womenswear/womens-off-white-pinstripe-double-breasted-suit.md)
-- [Women's Wool and Silk Blend Suit, Three-Button Jacket](../../products/womenswear/wedding-suits-for-women/boutique-tailored-silk-and-wool-suit.md)
+- [Women's Wool and Silk Suit, Three-Button, Custom Made](../../products/womenswear/wedding-suits-for-women/womens-wool-and-silk-suit.md)
 
 **Related terms:** bridal pant suit, women's wedding suits, modern bride suit, courthouse wedding outfit, tailored bridal separates, womens bridal suits, women's evening suits for weddings, wedding suits for women, bridal suit
 

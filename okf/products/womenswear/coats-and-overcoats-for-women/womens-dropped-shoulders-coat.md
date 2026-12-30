@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-dropped-shoulders-coat/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:09Z
+    last_modified: 2026-12-27T06:19:19Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -47,8 +47,8 @@ x-baron-media:
       ref: "../../../swatches/pa_wool-cashmere-fabric.md"
       terms: ["a7-woolcashmereblack", "43-woolcashmerebrown", "a9-woolcashmerecamel", "d2-woolcashmerecharcoal", "c6-woolcashmerecoffeebrown", "79-woolcashmerenavy"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:19Z }
 ---
 
 # Women's Oversized Wool Cashmere Coat, Drop Shoulder

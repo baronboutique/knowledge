@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/2019-joker-burgundy-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-20T03:52:07Z
+    last_modified: 2026-12-27T06:19:08Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -63,8 +63,8 @@ x-baron-media:
       terms: ["black-melton-wool-vest", "burgundy-red-melton-wool-vest", "camel-melton-wool-vest", "charcoal-melton-wool-vest", "gold-yellow-melton-wool-vest", "navy-melton-wool-vest", "purple-melton-wool-vest"]
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:08Z }
 ---
 
 # 2019 Joker Inspired Burgundy Suit, Three-Piece with Gold Waistcoat

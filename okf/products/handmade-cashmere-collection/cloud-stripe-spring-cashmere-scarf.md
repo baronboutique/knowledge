@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/cloud-stripe-spring-cashmere-scarf/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:57:24Z
+    last_modified: 2026-12-27T06:19:00Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -55,8 +55,8 @@ x-baron-media:
       width: 600
       height: 738
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:00Z }
 ---
 
 # Cloud Stripe Spring Cashmere Scarf

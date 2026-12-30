@@ -42,7 +42,7 @@ Your finished silk ships from Dubai by trackable courier, For tailored pieces, y
 **A:** Yes. Dupioni silk is one of the most popular fabrics for formal menswear because its natural texture and soft luster photograph beautifully both indoors and outdoors, which matters enormously in wedding images. Black, ivory, navy, and burgundy are the most common wedding choices among our customers. Because each suit is made to your measurements with a free test suit first, the fit is confirmed before we cut the silk, so a groom or guest gets a photograph-ready suit with no sizing risk.
 
 **Q:** How much does a real silk suit cost compared to off the rack?  
-**A:** A genuine dupioni silk suit here is $699 for two pieces, and the silk-and-wool suit is $799. An off-the-rack “silk” suit typically runs $200 to $500 and is usually polyester or a blend, while a local bespoke tailor charges $2,000 to $5,000 for real silk made to measure. Baron sits deliberately between them: genuine 100% silk, made to your measurements, with a free test suit, at a fraction of local bespoke pricing.
+**A:** A genuine dupioni silk suit here is $719 for two pieces, and the silk-and-wool suit is $799. An off-the-rack “silk” suit typically runs $200 to $500 and is usually polyester or a blend, while a local bespoke tailor charges $2,000 to $5,000 for real silk made to measure. Baron sits deliberately between them: genuine 100% silk, made to your measurements, with a free test suit, at a fraction of local bespoke pricing.
 
 **Q:** Does silk keep you cool or warm?  
 **A:** Both, because natural silk is a protein fiber that regulates temperature. It breathes and feels cool in warm weather, yet it insulates and feels warm against the skin in the cold, which is exactly why a silk shirt or scarf is comfortable across seasons. Polyester satin does neither; it traps heat and builds static. This temperature regulation is one of the clearest practical differences between real silk and the synthetic imitation.
@@ -70,10 +70,10 @@ Your finished silk ships from Dubai by trackable courier, For tailored pieces, y
 
 ## Products
 
-- [2 Button Silk and Wool Suit](2button-silk-and-wool-suit.md)
 - [Men's 100% Dupioni Silk Suit, Custom Made to Your Measurements](mens-silk-suit-in-dupioni-silk.md)
-- [Mens Silk Blazer Dupioni Silk](dupioni-silk-blazer.md)
-- [Raw Silk Blazer, Made to Your Measurements](raw-silk-blazer.md)
+- [Men's Raw Silk Blazer in 100% Silk, Custom Made](raw-silk-blazer.md)
+- [Men's Silk and Wool Suit, Two-Button, Custom Made](mens-silk-and-wool-suit.md)
+- [Men's Silk Blazer in Dupioni Silk, One-Button, Custom Made](dupioni-silk-blazer.md)
 - [Silver Dupioni Silk Suit - Bespoke Single-Breasted Tailored Menswear](silver-dupioni-silk-suit.md)
 - [The Black Dupioni Silk Suit for Men - 3 Button Roll to 2](black-dupioni-silk-suit-3-roll-2.md)
 

@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-08T04:34:46Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-08T04:34:46Z }
+  - { by: human:baron-boutique, at: 2026-12-29T10:30:57Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T19:01:37Z }
 ---
 
 # Real Silk Eventwear
@@ -63,7 +63,7 @@ Your finished silk ships from Dubai by trackable courier, For tailored pieces, y
 **A:** Yes. Dupioni silk is one of the most popular fabrics for formal menswear because its natural texture and soft luster photograph beautifully both indoors and outdoors, which matters enormously in wedding images. Black, ivory, navy, and burgundy are the most common wedding choices among our customers. Because each suit is made to your measurements with a free test suit first, the fit is confirmed before we cut the silk, so a groom or guest gets a photograph-ready suit with no sizing risk.
 
 **Q:** How much does a real silk suit cost compared to off the rack?  
-**A:** A genuine dupioni silk suit here is $699 for two pieces, and the silk-and-wool suit is $799. An off-the-rack “silk” suit typically runs $200 to $500 and is usually polyester or a blend, while a local bespoke tailor charges $2,000 to $5,000 for real silk made to measure. Baron sits deliberately between them: genuine 100% silk, made to your measurements, with a free test suit, at a fraction of local bespoke pricing.
+**A:** A genuine dupioni silk suit here is $719 for two pieces, and the silk-and-wool suit is $799. An off-the-rack “silk” suit typically runs $200 to $500 and is usually polyester or a blend, while a local bespoke tailor charges $2,000 to $5,000 for real silk made to measure. Baron sits deliberately between them: genuine 100% silk, made to your measurements, with a free test suit, at a fraction of local bespoke pricing.
 
 **Q:** Does silk keep you cool or warm?  
 **A:** Both, because natural silk is a protein fiber that regulates temperature. It breathes and feels cool in warm weather, yet it insulates and feels warm against the skin in the cold, which is exactly why a silk shirt or scarf is comfortable across seasons. Polyester satin does neither; it traps heat and builds static. This temperature regulation is one of the clearest practical differences between real silk and the synthetic imitation.
@@ -91,18 +91,18 @@ Your finished silk ships from Dubai by trackable courier, For tailored pieces, y
 
 ## Products
 
-- [2 Button Silk and Wool Suit](../../products/menswear/mens-silk-suits-shirts-ties-scarves/2button-silk-and-wool-suit.md)
 - [Hand Finished Silk Pocket Squares](../../products/menswear/silk-pocket-squares-handmade.md)
 - [Men's 100% Dupioni Silk Suit, Custom Made to Your Measurements](../../products/menswear/mens-silk-suits-shirts-ties-scarves/mens-silk-suit-in-dupioni-silk.md)
 - [Men's Dupioni Silk Trousers](../../products/menswear/mens-dupioni-silk-trousers.md)
 - [Men's Gray Raw Silk Shirt, Short Sleeves, Custom Made](../../products/menswear/shirts/mens-gray-raw-silk-shirt.md)
+- [Men's Raw Silk Blazer in 100% Silk, Custom Made](../../products/menswear/mens-silk-suits-shirts-ties-scarves/raw-silk-blazer.md)
 - [Men's Raw Silk Shirt in 100% Silk, Custom Made](../../products/menswear/shirts/mens-gold-raw-silk-shirt.md)
 - [Men's Satin Silk Shirt in 100% Natural Silk, Custom Made](../../products/menswear/shirts/satin-silk-shirt.md)
+- [Men's Silk and Wool Suit, Two-Button, Custom Made](../../products/menswear/mens-silk-suits-shirts-ties-scarves/mens-silk-and-wool-suit.md)
+- [Men's Silk Blazer in Dupioni Silk, One-Button, Custom Made](../../products/menswear/mens-silk-suits-shirts-ties-scarves/dupioni-silk-blazer.md)
 - [Mens Aviator Silk Neck Scarf 75 Inches Long 100% Satin Silk 60+ Colors](../../products/menswear/mens-aviator-silk-neck-scarf.md)
 - [Mens Satin Silk Neckties Solid Color Handmade](../../products/menswear/mens-silk-neckties-solid-color-handmade.md)
-- [Mens Silk Blazer Dupioni Silk](../../products/menswear/mens-silk-suits-shirts-ties-scarves/dupioni-silk-blazer.md)
 - [Mens Silk Tie & Pocket Square Set Handmade](../../products/menswear/mens-silk-tie-pocket-square-set.md)
-- [Raw Silk Blazer, Made to Your Measurements](../../products/menswear/mens-silk-suits-shirts-ties-scarves/raw-silk-blazer.md)
 - [Silk Nehru Jacket James Bond Dr. No](../../products/screen-inspired/spy-tailoring/dr-no-silk-jacket.md)
 - [Silver Dupioni Silk Suit - Bespoke Single-Breasted Tailored Menswear](../../products/menswear/mens-silk-suits-shirts-ties-scarves/silver-dupioni-silk-suit.md)
 - [The Black Dupioni Silk Suit for Men - 3 Button Roll to 2](../../products/menswear/mens-silk-suits-shirts-ties-scarves/black-dupioni-silk-suit-3-roll-2.md)

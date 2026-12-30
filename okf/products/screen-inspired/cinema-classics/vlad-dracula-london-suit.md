@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/vlad-dracula-london-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:08Z
+    last_modified: 2026-12-28T06:09:33Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -77,8 +77,8 @@ x-baron-media:
       ref: "../../../swatches/pa_dupioni-silk-fabric.md"
       terms: ["aqua-dupioni-silk", "black-dupioni-silk", "blood-red-dupioni-silk", "blue-dupioni-silk", "chocolate-dupioni-silk", "cream-dupioni-silk", "cream-turquoise-dupioni-silk", "crimson-pink-dupioni-silk", "english-khaki-dupioni-silk", "green-dupioni-silk", "light-blue-dupioni-silk", "lime-green-dupioni-silk", "orange-dupioni-silk", "purple-dupioni-silk", "red-dupioni-silk", "royal-gold-dupioni-silk", "royal-pink-dupioni-silk", "sea-green-dupioni-silk", "silver-dupioni-silk", "turquoise-dupioni-silk", "white-dupioni-silk", "yellow-dupioni-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T06:09:33Z }
 ---
 
 # Prince Vlad Dracula London Suit
@@ -118,7 +118,7 @@ Made to your exact measurements. Free test suit in cotton before any wool or sil
  Free Test Suit Included  
  14 Color Options
 
-Available in light grey and 13 additional wool colors. Dupioni silk for the vest and lapels comes in 22 colors — silver dupioni is the default selection. Choose your acetate lining from 34 colors. Price does not change by color selection.
+Available in light grey and 13 additional wool colors. Dupioni silk for the vest and lapels comes in 22 colors — silver dupioni is the default selection. Choose your satin lining from 34 colors. Price does not change by color selection.
 
 ---
 
@@ -164,7 +164,7 @@ How It Works
 
 1
 
-**Choose your wool, silk, and lining colors.** Light grey wool and silver dupioni silk are pre-selected. 14 wool colors, 22 silk colors, and 34 acetate lining colors are available — all at the same price.
+**Choose your wool, silk, and lining colors.** Light grey wool and silver dupioni silk are pre-selected. 14 wool colors, 22 silk colors, and 30+ satin lining colors are available — all at the same price.
 
 2
 
@@ -207,7 +207,7 @@ Full Spec
 | Buttonholes | Hand-finished buttonholes |
 | Armholes | Hand-stitched |
 | Details | Hand pick-stitched throughout |
-| Lining | Grey acetate; 34 lining colors available |
+| Lining | Grey satin; 30+ lining colors available |
 | Seam allowances | Ample, for future alteration |
 
 ### Vest (Waistcoat)
@@ -220,7 +220,7 @@ Full Spec
 | Hem | Straight front hem |
 | Buttons | Handmade cloth-covered buttons, hand-stitched and reinforced |
 | Buttonholes | Hand-finished buttonholes |
-| Lining | Grey acetate interior; fabric-lined back |
+| Lining | Grey satin interior; fabric-lined back |
 | Interior pocket | Single left interior pocket |
 | Seam allowances | Ample, for future alteration |
 
@@ -232,7 +232,7 @@ Full Spec
 | Fly | Zipper fly with hook closure |
 | Pockets | On-seam front pockets; no back pockets |
 | Waistband | Plain waistband; grip-enforced; skirt lining |
-| Lining | Acetate-lined to the front knee |
+| Lining | Lined to the front knee |
 | Hem | Hand-stitched |
 | Seam allowances | Ample, for future alteration |
 

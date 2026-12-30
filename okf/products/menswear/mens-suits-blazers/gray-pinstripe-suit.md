@@ -1,15 +1,15 @@
 ---
 type: Product
 title: "Men's Gray Pinstripe Suit in Merino Wool"
-description: "A men's gray pinstripe suit in merino wool, made to your measurements. Choose your gray, from light gray to charcoal, and your stripe, from a faint pinstripe to a bold rope stripe, in 13 cloths in Sup…"
+description: "A men's gray pinstripe suit in 100% merino wool, made to your measurements. Choose your gray, from light gray to charcoal, and your stripe, from a faint pinstripe to a bold rope stripe."
 resource: https://baronboutique.com/gray-pinstripe-suit/
-tags: [men, suit, wool, gray, pinstripe, workwear, formalwear, bespoke, made-to-order]
+tags: [men, suit, gray, grey, pinstripe, rope-stripe, light-gray, charcoal, merino-wool, two-button, office, wedding-guest, bespoke, made-to-order]
 sources:
   - id: canonical-page
     resource: https://baronboutique.com/gray-pinstripe-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:01Z
+    last_modified: 2026-12-29T13:53:15Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -17,16 +17,16 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2020/07/gray-pinstripe-suit.jpg"
-    alt: "Man wearing a men's light gray pinstripe suit with a single-breasted two-button jacket, white shirt and lavender patterned tie, front view"
+    alt: "Men's light gray pinstripe suit with a two-button jacket, white shirt and lavender patterned tie, front view"
     width: 860
     height: 1318
   gallery:
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/gray-pinstripe-jacket.jpg"
-      alt: "Men's gray pinstripe suit jacket with white pinstripes and notch lapels, worn with a white shirt and patterned tie, front view"
+      alt: "Men's gray pinstripe suit jacket with fine stripes and notch lapels over a white shirt and tie, front view"
       width: 864
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/gray-pinstripe-jacket-back-view.jpg"
-      alt: "Back view of a men's gray pinstripe suit jacket showing two side vents and the vertical stripe running straight down the back"
+      alt: "Men's gray pinstripe suit jacket with two side vents and stripes running straight down, full back view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/08/gray-pinstripe-pants.jpg"
@@ -39,55 +39,35 @@ x-baron-media:
       height: 1318
   description:
     - url: "https://baronboutique.com/wp-content/uploads/2025/10/grey-with-faint-blue-pinstripes-907232.jpg"
-      alt: "Close-up of light gray wool suit cloth with faint blue pinstripes, the cloth of the suit in the photos"
+      alt: "Grey with Faint Blue Pinstripes wool swatch for men's suits, showing the weave and the color, close-up view"
       width: 800
       height: 800
     - url: "https://baronboutique.com/wp-content/uploads/2025/07/light-grey-with-bold-pink-stripes-907301.jpg"
-      alt: "Close-up of gray wool suit cloth with bold pink stripes"
+      alt: "Light Grey with Bold Pink Stripes wool swatch for men's suits, showing the weave and the color, close-up view"
       width: 800
       height: 800
     - url: "https://baronboutique.com/wp-content/uploads/2025/07/grey-with-bold-white-rope-stripes-907282.jpg"
-      alt: "Close-up of mid gray wool suit cloth with bold white rope stripes"
+      alt: "Grey with Bold White Rope Stripes wool swatch for men's suits, showing the weave and the color, close-up view"
       width: 800
       height: 800
     - url: "https://baronboutique.com/wp-content/uploads/2025/07/grey-with-dark-blue-bold-stripes-907302.jpg"
-      alt: "Close-up of mid gray wool suit cloth with bold dark blue stripes"
+      alt: "Grey with Dark Blue Bold Stripes wool swatch for men's suits, showing the weave and the color, close-up view"
       width: 800
       height: 800
     - url: "https://baronboutique.com/wp-content/uploads/2025/10/charcoal-with-red-pinstripe-907233.jpg"
-      alt: "Close-up of charcoal wool suit cloth with fine red pinstripes"
+      alt: "Charcoal with Red Pinstripes wool swatch for men's suits, showing the weave and the color, close-up view"
       width: 800
       height: 800
     - url: "https://baronboutique.com/wp-content/uploads/2025/10/charcoal-with-red-stripes-907236.jpg"
-      alt: "Close-up of dark charcoal wool suit cloth with red stripes"
+      alt: "Charcoal with Red Stripes wool swatch for men's suits, showing the weave and the color, close-up view"
       width: 800
       height: 800
     - url: "https://baronboutique.com/wp-content/uploads/2025/07/charcoal-with-bold-white-rope-stripes-907283.jpg"
-      alt: "Close-up of charcoal wool suit cloth with bold white rope stripes"
-      width: 800
-      height: 800
-    - url: "https://baronboutique.com/wp-content/uploads/2025/10/black-with-red-pinstripes-907235.jpg"
-      alt: "Close-up of black wool suit cloth with fine red pinstripes"
-      width: 800
-      height: 800
-    - url: "https://baronboutique.com/wp-content/uploads/2025/07/black-with-bold-white-rope-stripes-907285.jpg"
-      alt: "Close-up of black wool suit cloth with bold white rope stripes"
-      width: 800
-      height: 800
-    - url: "https://baronboutique.com/wp-content/uploads/2025/07/black-with-red-bold-stripes-907303.jpg"
-      alt: "Close-up of black wool suit cloth with bold red stripes"
+      alt: "Charcoal with Bold White Rope Stripes wool swatch for men's suits, showing the weave and the color, close-up view"
       width: 800
       height: 800
     - url: "https://baronboutique.com/wp-content/uploads/2025/10/navy-with-red-pinstripes-907234.jpg"
-      alt: "Close-up of navy wool suit cloth with fine red pinstripes"
-      width: 800
-      height: 800
-    - url: "https://baronboutique.com/wp-content/uploads/2025/07/blue-with-white-bold-rope-stripes-907284.jpg"
-      alt: "Close-up of blue wool suit cloth with bold white rope stripes"
-      width: 800
-      height: 800
-    - url: "https://baronboutique.com/wp-content/uploads/2025/07/off-white-black-bold-stripes-907300.jpg"
-      alt: "Close-up of off-white wool suit cloth with bold black stripes"
+      alt: "Navy with Red Pinstripes wool swatch for men's suits, showing the weave and the color, close-up view"
       width: 800
       height: 800
   swatches:
@@ -98,8 +78,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:29:12Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:29:12Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T13:53:15Z }
 ---
 
 # Men's Gray Pinstripe Suit in Merino Wool
@@ -118,215 +98,177 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-A men's gray pinstripe suit in merino wool, made to your measurements. Choose your gray, from light gray to charcoal, and your stripe, from a faint pinstripe to a bold rope stripe, in 13 cloths in Super 130s or Super 150s. Canvas-front two-button jacket, flat-front trousers with a turn-up cuff, and a free test suit before your cloth is cut. Jacket only or a matching waistcoat on request through the "Ask a question about this piece" form.
+A men's gray pinstripe suit in 100% merino wool, made to your measurements. Choose your gray, from light gray to charcoal, and your stripe, from a faint pinstripe to a bold rope stripe. Two-button jacket with a canvas front, flat-front trousers with a turn-up cuff. You try on a free test suit in cotton before we cut your cloth, so the stripes fall straight. $739.
 
 Your Gray
 
 ## A Men’s Gray Pinstripe Suit, from Light Gray to Charcoal
 
-“Gray pinstripe suit” covers three very different suits. A light gray with a faint pinstripe is a daytime and warm-weather suit. A mid gray with a clear stripe is the everyday office suit. A charcoal with a bold stripe is the one for evenings, winter and the meetings that matter most. Choose the gray first, then the stripe, and the shirts, ties and shoes that suit it follow from there.
+At a Glance
 
-The suit in the photos is our light grey cloth with faint blue pinstripes, in 9 oz Super 150s merino wool, 100% wool. It is a single-breasted two-button jacket with notch lapels and flat-front trousers with a turn-up cuff, made to your measurements. Before we cut your cloth, we send you a free test suit to try on at home.
-
-Super 130s and 150s Merino Wool  
- 100% Wool  
- 13 Stripe Cloths  
- Canvas Front  
- Free Test Suit  
- Made to Your Measurements
-
----
-
-Light to Charcoal
-
-## Light Gray, Mid Gray or Charcoal Pinstripe: Which One?
-
-The shade decides where the suit works best. The stripe decides how loud it is. A faint pinstripe is quiet and formal; a bold rope stripe is confident and reads from across a room.
-
-| Light gray pinstripe | Daytime, spring and summer, travel, daytime weddings. The lightest and most relaxed of the three, and the easiest to wear with brown shoes. This is the suit in the photos. |
+| Shades | Light gray, mid gray, charcoal |
 | --- | --- |
-| Mid gray striped suit | The office suit that works all year. Formal enough for client meetings, easy enough to wear three days a week. |
-| Charcoal or dark gray pinstripe | Evenings, winter, interviews, board meetings and formal occasions. Closest to navy in formality, and the natural partner for black shoes. |
+| Stripes | From a faint pinstripe to a bold rope stripe |
+| Cloth | 100% merino wool, Super 130s or Super 150s (9 oz) |
+| Jacket | Two buttons, notch lapel, two side vents |
+| Trousers | Flat front with a 1.5-inch turn-up cuff |
+| Price | $739 for the two-piece suit |
+| First step | A free test suit in cotton |
 
-Unsure? A mid gray with a clear pinstripe covers the most occasions. If you already own a navy suit, a light gray pinstripe gives you the widest range between the two.
+One name, three different suits. A light gray pinstripe suit with a faint line is for daytime. A mid gray with a clear stripe goes to the office. A charcoal with a bold stripe is for evenings and for meetings that matter. Decide on the gray first, then on the stripe.
+
+The suit in the photo is light gray with faint blue pinstripes, 9 oz Super 150s merino. The jacket is single-breasted with two buttons, and the trousers have a turn-up cuff.
+
+| Light gray pinstripe | Daytime, spring and summer, travel, daytime weddings. Easy with brown shoes |
+| --- | --- |
+| Mid gray striped suit | Office and client meetings, all year |
+| Charcoal or dark gray pinstripe | Evenings, winter, interviews and board rooms. The natural partner of black shoes |
+
+100% merino wool  
+ Super 130s and 150s  
+ Faint to bold stripes  
+ Canvas front  
+ Free test suit
 
 ---
 
-What to Wear With It
+Free Test Suit
+
+## Straight Stripes Need the Right Shoulders
+
+A stripe is a ruler. On a plain suit a shoulder that is half an inch too wide goes unseen; on a striped one the lines bend and everybody notices without knowing why. This is a good reason to try the suit before the striped wool is cut.
+
+We make your test suit in cotton from the measurements you send, and it is free. You wear it, we look at your photos and ask what we cannot see. Is the shoulder right? The sleeve? Do the trousers sit well when you do? What we change differs from man to man, and often it comes from one measurement that slipped at home.
+
+1
+
+**Choose gray, stripe and lining.** Then measure with our [measuring guide](https://baronboutique.com/mens-measuring-guide/) and write any change in the comment box.
+
+2
+
+**Try the cotton suit.** 3 to 4 weeks to make, 5 to 10 days to reach you after dispatch.
+
+3
+
+**Send photos and notes.** Front, side and back, standing the way you normally stand.
+
+4
+
+**We cut the stripes.** Jacket and trousers come from one length of cloth, 3 to 4 weeks after your yes.
+
+---
+
+What to Wear
 
 ## Gray Pinstripe Suit Combinations: Shirt, Tie and Shoes
 
-Gray is the most forgiving suit color there is: almost every shirt and tie color works with it. The stripe is the one thing to respect. Keep the shirt plain or finely patterned, and pick up the stripe color in your tie.
+Gray takes nearly any color. The stripe is the part to respect. Keep the shirt plain and let the tie repeat the color of the stripe.
 
-| Light gray | Shirt: white, pale blue or pale pink. Tie: navy, burgundy, lavender or a soft pattern. Shoes: brown, tan or dark brown, with a matching belt. |
+| Light gray | White, pale blue or pale pink shirt. Navy, burgundy or lavender tie. Brown or tan shoes |
 | --- | --- |
-| Mid gray | Shirt: white or light blue. Tie: navy, burgundy, forest green or silver. Shoes: dark brown or black, with a matching belt. |
-| Charcoal | Shirt: white, or light blue for daytime. Tie: burgundy, deep red, silver or black. Shoes: black oxfords, with a black belt. |
+| Mid gray | White or light blue shirt. Navy, forest green or silver tie. Dark brown or black shoes |
+| Charcoal | White shirt. Burgundy, deep red or black tie. Black Oxfords and a black belt |
 
-Three rules that keep any combination right:
-
-- Echo the stripe: a blue stripe with a navy tie, a red stripe with a burgundy tie, a pink stripe with a pink or plum tie.
-- Never wear a striped shirt or tie with stripes the same width as the suit stripe; the lines fight each other.
-- Black shoes work with every gray; brown shoes are best with light and mid gray.
+Without a tie, the light gray suit looks good over a fine navy roll neck or a white shirt with one button open. A charcoal stripe without a tie looks unfinished.
 
 ---
 
 The Cloths
 
-## The Gray Stripe Cloths, Up Close
+## Grey Striped Suit Cloths, Up Close
 
-These are close-up photos of the actual cloths. Pick one in the fabric selector above and your jacket and trousers are both cut from it.
+These photos show the cloth itself. Your jacket and trousers are cut from the one you pick, and the selector above holds further stripes in black, blue and off-white.
 
 Grey with Faint Blue Pinstripes
 
-Super 150s, 9 oz. Light gray with a faint pinstripe you notice up close. The suit in the photos, and the quietest stripe here.
+Super 150s, 9 oz. The suit in the photos. The quietest stripe on this page.
 
 Light Grey with Bold Pink Stripes
 
-Super 130s. A warm pink stripe on gray. Pairs well with a pale pink shirt or a plum tie.
+Super 130s. Pale pink shirt or plum tie, spring to fall.
 
 Grey with Bold White Rope Stripes
 
-Super 130s. A rope stripe is made of tiny twisted lines, so it reads bold from a distance and textured up close.
+Super 130s. A grey suit with white stripes that you can see from the door.
 
 Grey with Dark Blue Bold Stripes
 
-Super 130s. Dark stripes on gray: a striped suit that stays serious. Wear it with a navy tie.
+Super 130s. Striped and still serious. Navy tie.
 
 Charcoal with Red Pinstripes
 
-Super 150s. A dark gray pinstripe suit with a fine red line that only shows up close.
+Super 150s. A dark grey pinstripe suit; the red shows only up close.
 
 Charcoal with Red Stripes
 
-Super 150s. A deeper charcoal with a clearer red stripe. A natural match for a burgundy tie.
+Super 150s. Deeper charcoal, clearer red. Burgundy tie.
 
 Charcoal with Bold White Rope Stripes
 
-Super 130s. The classic banker’s stripe: dark charcoal with a bold white rope stripe.
-
-### Other Stripes Available
-
-The same suit can also be made in six other stripe cloths from the selector above.
-
-Black with Red Pinstripes
-
-Super 150s.
-
-Black with Bold White Rope Stripes
-
-Super 130s.
-
-Black with Red Bold Stripes
-
-Super 130s.
+Super 130s. Old-school banking, for large rooms.
 
 Navy with Red Pinstripes
 
-Super 150s.
+Super 150s. If you came for gray and leave with navy.
 
-Blue with White Bold Rope Stripes
+---
 
-Super 130s.
+Stripe Width
 
-Off-White with Black Bold Stripes
+## Faint, Clear or Thick Pinstripe?
 
-Super 130s.
+The width of the stripe changes the suit more than the shade does.
+
+| Faint | Reads as plain gray at ten feet. Interviews, first striped suit, any body type |
+| --- | --- |
+| Clear pinstripe | The business classic. Makes the figure look a little taller |
+| Bold or rope stripe | Confident and dressy. Better with a plain white shirt and little else |
+
+On the back you see how the lines should fall: straight from shoulder to hem, parallel to the center seam, and calm around the vents.
 
 ---
 
 Cloth Care
 
-## Super 130s and 150s Wool: Which Cloth, and How to Look After It
+## Super 130s and 150s Wool: How to Keep It
 
-The Super number describes how fine the wool fibers are: the higher the number, the finer the cloth. The Super 150s cloths, including the light gray in the photos, are 9 oz: light enough for warm weather and air-conditioned offices, and fine enough to hold a crisp stripe and a clean drape. The Super 130s cloths, mostly the bold and rope stripes, are a little more hard-wearing and a good choice if you will wear the suit several days a week. The honest trade-off: the finer the wool, the more it rewards a little care. Treated well, either cloth looks just as sharp in year five as it does the week it arrives.
+The higher the Super number, the finer the fiber. Fine wool drapes well and holds a sharp stripe, and it wants a little more care.
 
-- Rest it a day between wears on a shaped wooden hanger, so the wool recovers its shape.
-- Brush it after wearing, and steam out creases rather than pressing hard.
-- Dry clean only when it needs it, a few times a year at most; frequent cleaning wears fine wool faster than wearing does.
-- If you will wear it several days a week, consider a second pair of trousers, which wear out before the jacket.
+| After wearing | Brush it and hang it on a shaped wooden hanger |
+| --- | --- |
+| Next day | Let it rest. Wool needs about a day to recover |
+| Creases | Steam them. A hard iron leaves shine |
+| Dry cleaning | A few times a year at most |
+| Heavy use | Order a second pair of trousers; they wear out before the jacket |
 
 ---
 
-Construction
+Full Spec
 
-## The Jacket
+## Custom Gray Pinstripe Suit, Specification
 
-| Cloth | 100% merino wool: Super 150s (9 oz) or Super 130s, depending on the cloth |
+| Fabric | 100% merino wool, Super 150s (9 oz) or Super 130s, by cloth |
 | --- | --- |
-| Construction | Canvas front, molds to your body with wear |
-| Silhouette | Single-breasted, two-button closure, cutaway front |
-| Lapel | Medium-width notch, 2.75 to 3.25 inches, with a lapel buttonhole |
-| Stitching | Pick-stitching by hand around collar, lapels and pockets; hand-stitched armholes and shoulder pads |
-| Pockets | Flap hip pockets, chest welt pocket, three interior pockets |
-| Sleeves | Four-button cuffs with kissing buttons |
+| Jacket | Single-breasted, two buttons, cutaway front |
+| Lapel | Medium notch, 2.75 to 3.25 inches, with a buttonhole |
+| Construction | Canvas front, hand-stitched armholes and shoulder pads, pick stitching by hand |
+| Outside pockets | Two flap pockets, one chest welt pocket |
+| Interior pockets | Three |
+| Cuffs | Four kissing buttons |
 | Vents | Two side vents |
-| Lining | Fully lined in acetate, 35 lining options |
-| Buttonholes | Hand-finished |
+| Lining | Fully lined in satin, 30+ lining options |
+| Trousers | Flat front, zip fly, extended round button tab, grip-lined waistband, 1.75-inch belt loops |
+| Trouser pockets | Slanted front pockets, two piped back pockets with buttons |
+| Hem | 1.5-inch turn-up cuff, sewn by hand; plain hem on request |
+| Trouser lining | Lined to the front knee |
 | Buttons | Hand-stitched and reinforced |
+| Buttonholes | Hand-finished buttonholes |
+| Test suit | In cotton, free, yours to keep |
+| Production time | 3 to 4 weeks for the test suit, 3 to 4 weeks for the final suit; delivery 5 to 10 days after dispatch |
+| Care | Dry clean |
+| Price | $739 for jacket and trousers |
 
-### The Trousers
-
-| Front | Flat front, zip fly; double pleats on request |
-| --- | --- |
-| Waistband | Extended round button tab, grip-lined to keep your shirt tucked, skirt waistband lining |
-| Pockets | Slanted front pockets, two piped back pockets with button closure |
-| Belt loops | 1.75 inches |
-| Lining | Acetate-lined to the front knee |
-| Hem | 1.5-inch turn-up cuff, hand-stitched |
-| Buttonholes | Hand-finished |
-
-Want double pleats, a ticket pocket or any other change? Write it in the comment box on the measurement form and we will confirm before we start. Need only the jacket, or a matching waistcoat? Email us, or send your request through the “Ask a question about this piece” form below the Add to Cart button, and we will confirm the price and set up your order. Need only the trousers? Our [gray pinstripe pants](https://baronboutique.com/mens-gray-pinstripe-pants/) are made to your measurements on their own, in the same 13 cloths.
-
----
-
-How Your Order Works
-
-## Free Test Suit Before We Cut Your Cloth
-
-1
-
-Choose your gray and lining
-
-Pick one of the 13 cloths and a lining, enter your measurements on this page, and write any changes in the comment box.
-
-2
-
-We make your test suit
-
-We make a test suit to your measurements and ship it to your door.
-
-3
-
-You check the fit at home
-
-Sit, stand and reach in it, check that the stripes run straight down the jacket and trousers, and send us your notes and the requested photos.
-
-4
-
-We make your final suit
-
-Your notes go into the pattern, and your jacket and trousers are cut from your chosen cloth and shipped worldwide with tracking.
-
-Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
-
-**Price:** $739 for the two-piece suit **Production time:** 3 to 4 weeks for the test suit, 3 to 4 weeks for the final suit **Delivery:** 5 to 10 days after dispatch **Care:** Dry clean only
-
-Not sure how to measure yourself? Our [men’s measuring guide](https://baronboutique.com/mens-measuring-guide/) walks through each measurement, and the [men’s suit fit guide](https://baronboutique.com/mens-suit-fit-guide/) shows how a suit should fit.
-
----
-
-Where We Fit
-
-## Custom vs. Off the Rack
-
-| | Off the Rack | Baron Boutique |
-| --- | --- | --- |
-| Shade and stripe | One gray, one stripe | 13 cloths, light gray to charcoal, faint pinstripe to rope stripe |
-| Stripes | Can twist off line where the fit is off | Cut to your measurements so the stripes run straight |
-| Details | Fixed | Pleats, ticket pocket and other changes on request |
-| Fit check | Returns or paid alterations | Free test suit before your cloth is cut |
-| Cloth | Often polyester blends | 100% merino wool, Super 130s and 150s |
+How close should it fit? The [suit fit guide](https://baronboutique.com/mens-suit-fit-guide/) compares slim, standard and roomier cuts.
 
 ---
 
@@ -342,61 +284,61 @@ Our clients come back because the fit is right and we answer emails. Every garme
 
 ---
 
-Questions & Answers
+Questions and Answers
 
 ## Questions About This Gray Pinstripe Suit
 
 ### What shirt and tie go with a gray pinstripe suit?
 
-A white or light blue shirt works with every shade of gray. For the tie, pick up the stripe color: navy with a blue stripe, burgundy with a red stripe, pink or plum with a pink stripe. Avoid a striped shirt or tie with stripes the same width as the suit stripe.
+Start with a plain shirt, white or light blue. Then take the tie from the stripe: navy with a blue stripe, burgundy with a red one, plum with pink. Stripes on the shirt or tie are fine only when they are clearly wider or narrower than the stripe of the suit. If they match, everything starts to flicker.
+
+### Does a lavender shirt or tie work with a light grey suit?
+
+It does. The suit in the photo is worn with a lavender tie, and cool light gray brings the color out. A lavender shirt works the same way, with a navy or gray tie. Keep one of the two plain, and wear dark brown shoes.
 
 ### What color shoes go with a gray pinstripe suit?
 
-Black shoes work with every gray and are the right choice with charcoal. With light or mid gray, brown, tan or dark brown shoes look relaxed and polished. Match your belt to your shoes.
+Black goes with every gray and is the right choice for charcoal. Brown, from tan to chocolate, looks relaxed with light and mid gray. Match the belt to the shoes, and leave suede for the light shades.
+
+### Are pinstripe suits still in style?
+
+Pin stripe suits, however you spell them, go in and out of fashion. The bold ones come and go, the fine ones never left. A faint stripe on gray reads as a plain suit from across the street and as a considered one across a desk. If you worry about looking like a banker from an old film, stay with a subtle, faint pinstripe suit and skip the matching vest.
 
 ### Should I choose a light gray or a charcoal pinstripe suit?
 
-Light gray is for daytime, warm weather and travel; charcoal is for evenings, winter and formal meetings. A mid gray with a clear stripe covers the most occasions if this is your only striped suit. If you already own navy, a light gray pinstripe adds the most range.
+Light gray for daytime, warm months and travel. Charcoal for evenings, winter and formal meetings. If this will be your only striped suit, take a mid gray with a clear stripe. If you already own navy, light gray gives you the most new combinations.
 
 ### Is a grey striped suit right for the office?
 
-Yes. A grey striped suit is one of the most traditional business suits. A faint pinstripe or dark stripe reads quiet and formal; a bold rope stripe says more, and suits roles where a little presence helps.
+Yes, it was made for the office. A thin or dark stripe is quiet enough for a bank or a court. A bold rope stripe speaks louder, so keep it for days when you lead the meeting.
 
 ### Can I wear a light grey pinstripe suit to a wedding?
 
-Yes, especially a daytime or outdoor wedding. Wear it with a white shirt and a soft-colored tie. For an evening wedding, a charcoal pinstripe is the more formal choice.
+As a guest at a daytime or garden wedding, gladly. White shirt, soft tie, brown shoes. For an evening wedding charcoal is the better pinstripe, and for black tie neither will do.
 
-### What is the difference between a pinstripe and a rope stripe?
+### What is the difference between a pinstripe, a rope stripe and a chalk stripe?
 
-A pinstripe is a single thin, sharp line. A rope stripe is made of tiny twisted lines, so it looks bolder from a distance and textured up close. Both are on this page, from a faint pinstripe to a bold white rope stripe.
+A pinstripe is one thin, sharp line. A rope stripe is built from tiny twisted lines, so it looks bold from afar and textured up close. A chalk stripe is wider and softer at the edges, as if drawn by hand. Pinstripes and rope stripes are on this page; for chalk, see our [navy chalk stripe suit](https://baronboutique.com/navy-chalk-stripe-suit/).
+
+### Can I wear the pinstripe jacket as a blazer with other trousers?
+
+It is harder than people think, because the stripe always says suit. It works with plain charcoal or navy flannels and no tie. The other way round, striped trousers with a plain navy sweater, is easier. If you plan to split the suit, choose the faintest stripe.
 
 ### Super 130s or Super 150s: which should I choose?
 
-Super 150s is finer, lighter and smoother, and rewards a little care: rest it a day between wears, brush it after wearing and dry clean it only when needed. Super 130s is a little more hard-wearing, so it suits a jacket you will wear several days a week. Each cloth above shows its grade.
+The 150s are finer, lighter and smoother, and ask for a day of rest between wears. The 130s take more use, so they suit a jacket you put on several days a week. Each swatch above names its grade.
 
-### Can I wear this suit in warm weather?
+### Can I buy only the jacket, only the trousers, or add a waistcoat?
 
-Yes. The Super 150s cloths are 9 oz, light enough for warm days and air-conditioned offices, and wool breathes better than polyester blends. The light gray cloth with faint blue pinstripes is the coolest-looking choice for summer.
+All three are possible. The trousers have their own page, [gray pinstripe pants](https://baronboutique.com/mens-gray-pinstripe-pants/), in the same cloths. For the jacket alone or a matching waistcoat, ask with the form below the Add to Cart button and we send you the price.
 
-### Can I buy only the jacket, or add a waistcoat?
+### Can you make it double-breasted, pleated or as a tuxedo?
 
-Yes. The gray pinstripe suit jacket can be made on its own, and a matching waistcoat can be added, in any of the 13 cloths. Email us or send your request through the “Ask a question about this piece” form below the Add to Cart button, and we will confirm the price and set up your order.
+Pleats, a ticket pocket and peak lapels are simple changes: write them in the comment box on the measurement form. For a double-breasted front, compare our [double-breasted suit](https://baronboutique.com/mens-double-breasted-suit/) and tell us which stripe you want. Silk satin lapels are possible too, although a stripe with satin is a bold evening choice.
 
-### Can I buy only the gray pinstripe trousers?
+### How much does the suit cost, and when does it arrive?
 
-Yes. Our [gray pinstripe pants](https://baronboutique.com/mens-gray-pinstripe-pants/) are made to your measurements on their own, in the same 13 cloths as this suit.
-
-### Can I have pleated trousers or a ticket pocket?
-
-Yes. The trousers come flat front as standard, and you can ask for double pleats, a ticket pocket or other changes in the comment box on the measurement form. We confirm every change before we start.
-
-### How much does this suit cost?
-
-The two-piece suit is $739 in any of the 13 cloths and 35 linings. The price includes a free test suit, so the fit is confirmed before your cloth is cut.
-
-### How long does it take to receive my suit, and do you ship internationally?
-
-Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Both ship worldwide with tracking, and if you need your suit by a date, order as early as you can.
+$739 for jacket and trousers in any stripe, with the test suit included. The test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Your final suit follows in the same time once you confirm the fit, with tracking wherever you live.
 
 ## Customer Reviews
 
@@ -433,7 +375,7 @@ Excellent Suit I'm very happy with my Baron Boutique suits - they fit perfectly,
 
 - Men › Suits & Blazers
 
-**Related terms:** pinstripe business suit, gray striped suit custom, banker style suit, power suit gray, striped two piece, Devil Wears Prada pinstripe suit, grey pinstripe suit, grey striped suit
+**Related terms:** gray pinstripe suit, grey pinstripe suit, grey striped suit, light grey pinstripe suit, charcoal pinstripe suit, custom pinstripe suit
 
 ## Related
 

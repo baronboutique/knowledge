@@ -1,7 +1,7 @@
 ---
 type: Product
-title: "Men's Navy Blue Peacoat, Slim Fit in Wool-Cashmere"
-description: "Most men's navy peacoats are either cheap and shapeless or rigid and overbuilt. Ours is the third option. Slim-fit, double-breasted, in an 18-ounce wool-cashmere blend, made to your measurements."
+title: "Men's Navy Peacoat, Slim Fit in Wool Cashmere"
+description: "A men's navy peacoat, slim fit and double-breasted, in dense wool cashmere, 80% wool and 20% cashmere."
 resource: https://baronboutique.com/mens-navy-peacoat/
 tags: [men, peacoat, navy, wool-cashmere, double-breasted, slim-fit, winter-coat, overcoat, bespoke, made-to-order]
 sources:
@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-navy-peacoat/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:09Z
+    last_modified: 2026-12-28T21:05:28Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -17,37 +17,37 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2020/08/mens-navy-peacoat.jpg"
-    alt: "Men's navy blue peacoat slim fit in a double-breasted style."
+    alt: "Men's navy peacoat, slim fit and double-breasted in wool cashmere, worn with a roll neck and jeans, front view"
     width: 860
     height: 1318
   gallery:
     - url: "https://baronboutique.com/wp-content/uploads/2020/08/mens-navy-peacoat-full-back-view.jpg"
-      alt: "Men's navy blue peacoat slim fit in a double-breasted style, a full back view."
+      alt: "Men's slim fit navy peacoat in wool cashmere, showing the straight hem and no vent, worn with jeans, back view"
       width: 860
       height: 1318
   description:
     - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Navy.jpg"
-      alt: "Picture of wool-cashmere fabric in navy color."
+      alt: "Navy wool cashmere swatch for a men's peacoat, showing the weave and the color, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Charcoal-Grey.jpg"
-      alt: "Charcoal grey wool-cashmere fabric swatch for men's and women's custom coats, dense 18 oz weave, soft slate tone"
+      alt: "Charcoal wool cashmere swatch for a men's peacoat, showing the weave and the color, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Black.jpg"
-      alt: "Black wool-cashmere fabric swatch for men's and women's custom coats, dense 18 oz weave, deep matte tone"
+      alt: "Black wool cashmere swatch for a men's peacoat, showing the weave and the color, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Camel.jpg"
-      alt: "Camel wool-cashmere fabric swatch for men's and women's custom coat, dense 18 oz weave, warm tan tone"
+      alt: "Camel wool cashmere swatch for a men's peacoat, showing the weave and the color, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Brown.jpg"
-      alt: "Brown wool-cashmere fabric swatch for men's and women's custom coats, dense 18 oz weave, mid-brown tone"
+      alt: "Brown wool cashmere swatch for a men's peacoat, showing the weave and the color, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2020/08/Cashmere-Coffee-Brown.jpg"
-      alt: "Coffee brown wool-cashmere fabric swatch for men's and women's custom coat, dense 18 oz weave, deep espresso tone"
+      alt: "Coffee Brown wool cashmere swatch for a men's peacoat, showing the weave and the color, close-up view"
       width: 400
       height: 400
   swatches:
@@ -59,16 +59,16 @@ x-baron-media:
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T21:05:28Z }
 ---
 
-# Men's Navy Blue Peacoat, Slim Fit in Wool-Cashmere
+# Men's Navy Peacoat, Slim Fit in Wool Cashmere
 
 **SKU:** 1801004  
 **URL:** https://baronboutique.com/mens-navy-peacoat/  
 **Type:** bespoke (made to order)  
-**Price:** USD 599 (verify current price on product page)  
+**Price:** USD 649 (verify current price on product page)  
 
 Every garment is made to order after the order is confirmed. No pre-made stock.
 
@@ -79,182 +79,174 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Most men's navy peacoats are either cheap and shapeless or rigid and overbuilt. Ours is the third option. Slim-fit, double-breasted, in an 18-ounce wool-cashmere blend, made to your measurements. Before we cut the wool, we ship you a free test coat in cotton. You confirm the fit, then we make your peacoat. Six wool-cashmere colors. 33 lining colors. From $599. Worldwide tracked shipping.
+A men's navy peacoat, slim fit and double-breasted, in dense wool cashmere, 80% wool and 20% cashmere. The shoulder, waist and sleeves are cut to your measurements, so it closes without pulling and you can still move. Every custom peacoat starts with a free test peacoat in cotton. You try it on at home, we correct the pattern, then we cut the wool. Navy, charcoal, black, camel or brown, with 30+ lining options. $649.
 
-Slim Fit, Made to Your Measurements
+The Coat
 
-## A navy peacoat that actually fits you
+## A Men’s Navy Peacoat That Fits You, Slim or Roomy
 
-Most navy peacoats fall into two categories. The cheap ones are shapeless rectangles in thin wool blends that lose their shape after one winter. The expensive ones are rigid, broad-shouldered, built for a 1940s frame, with sleeves that swallow your hands.
+At a Glance
 
-This is the third option. Slim-fit, sharp through the chest, clean at the waist, sleeves that end where they should. Made to your measurements in a dense 18-ounce wool-cashmere blend that holds its shape and softens with wear. And before we cut a single inch of wool, we send you a free test coat in cotton to try on at home. You confirm the fit. Then we make your peacoat.
+| Cloth | 80% wool, 20% cashmere, 520 grams per meter |
+| --- | --- |
+| Front | Double-breasted, six buttons, three to close |
+| Fit | Slim as standard; roomier at the same price |
+| Length | Hip length, set by your measurements |
+| Inside | Three pockets, satin lining |
+| Care | Dry clean only |
+| First step | A free test peacoat in cotton |
+
+Try on a navy peacoat in a shop and one of two things happens. It holds your shoulders and hangs like a box around the waist, or it fits the waist and you cannot lift your arms. This men’s navy peacoat is slim fit and double-breasted, and it is made to your measurements, so you do not have to pick which part of you should fit.
+
+The cloth is a dense wool cashmere, 80% wool and 20% cashmere, 520 grams per meter. Before we cut an inch of it, you wear the whole coat in cotton at home. You confirm the fit, then we make your peacoat.
+
+Slim fit  
+ Double-breasted  
+ 80% wool, 20% cashmere  
+ Made to your measurements  
+ Free test peacoat
 
 ---
 
-The Fabric
+Free Test Peacoat
 
-## Why an 18-ounce wool-cashmere blend matters in November
+## Button It, Sit Down, Reach for a Shelf
 
-18 oz Wool-Cashmere  
- Dense Weave  
- Wind-Resistant  
- Holds Its Shape  
- Softens With Wear
+A double-breasted peacoat has two layers of wool over the stomach. If the pattern is wrong by an inch, the front drags to one side and the lower button pulls. In a photo from a shop you would never see it. In your free test peacoat you feel it in a minute.
 
-Most men have owned a peacoat that looked great in the shop and disappointing by January. The reason is almost always the fabric weight. Department-store peacoats run 12 to 14 ounces. They are too thin to block wind and too soft to hold a sharp lapel after a few wears.
+Try it with your thickest sweater. The changes our customers ask for are at the shoulders, the waist, the sleeves and the length. We correct the pattern, there is no charge for it, and the cotton peacoat is yours to keep.
 
-Ours is 18 ounces, woven dense, with a measured cashmere content that gives the surface a soft hand without making it pill. It blocks wind across the chest, holds its silhouette through a wet commute, and develops a quiet sheen over years rather than going flat after a season.
+1
+
+**Choose color and lining.** Add your measurements now with the [measuring guide](https://baronboutique.com/mens-measuring-guide/), or send them after checkout. The [outerwear fit guide](https://baronboutique.com/mens-outwear-fit-guide/) helps you decide between slim and roomy.
+
+2
+
+**Your cotton peacoat arrives.** Your test peacoat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
+
+3
+
+**Email us photos and notes.** Buttoned and open, front and back. We adjust the pattern.
+
+4
+
+**We cut the wool cashmere.** Once you confirm the fit, your final peacoat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
+
+---
+
+Fit and Length
+
+## A Slim Fit Pea Coat, Without the Pulling
+
+Most peacoats for men marked slim fit are the regular coat with less waist. The chest gets tight and the buttons strain. In a tailored pea coat the slimness comes from somewhere else: a narrower shoulder, a higher armhole, a sleeve that follows the arm. The front stays flat.
+
+| Slim, our standard | Shaped at the waist, clean sleeve, room for one sweater |
+| --- | --- |
+| Roomier | More chest and arm for thick knits; same price |
+| Short | A short peacoat to the top of the hip, close to waist length |
+| Hip length | Over the hip, as in the photos. Our standard |
+| Full | Covers the whole seat; the old naval length |
+| Long | To the upper thigh, close to a short overcoat |
+
+A fitted peacoat is not a small one. A slim peacoat for men with broad shoulders needs a wide back and a narrow waist, and only a pattern of your own gives you both. You should be able to cross your arms with all three buttons closed.
+
+---
+
+Wool Cashmere
+
+## Why Wool Cashmere and Not Naval Melton
+
+Sailors needed a coat that stood up by itself, so the cloth was 24 to 32 oz and the cut was wide. That is a fine coat for a deck. It cannot be made slim, because it does not bend.
+
+Our cloth is 80% wool and 20% cashmere, and it weighs 520 grams per meter. The wool gives the shape and stops the wind across the chest. The cashmere makes the surface softer and lets the coat fall close to the body. The trade-off is honest: a slim fit peacoat in this cloth is less of a shield than old naval wool, and much easier to live in.
+
+---
+
+Colors
+
+## Navy Blue First, Then the Others
+
+Every slim fit peacoat here, in navy, charcoal or camel, is cut from the same wool cashmere at the same price. Customers compare the colors for a long time, so here is what we tell them.
+
+Navy
+
+The classic navy blue pea coat. Jeans, gray flannel, brown boots.
+
+Charcoal
+
+For the man whose closet is already blue.
+
+Black
+
+Evenings, black jeans, black shoes.
+
+Camel
+
+The warm one. White knitwear and dark denim.
+
+Brown
+
+Cords, checked shirts, country weekends.
+
+Coffee Brown
+
+Deeper than brown, and easy with black boots.
+
+The lining is your own business. Satin in navy, burgundy or paisley all sit well behind navy wool, and there are 30+ lining options to choose from.
+
+---
+
+How to Wear It
+
+## The Easiest Navy Pea Coat Outfit for Men
+
+A beige roll neck, dark jeans with a turned hem and brown suede boots. That is our coat in the photo, and you probably own most of it.
+
+| Weekend | Roll neck or crew neck, dark jeans, suede boots |
+| --- | --- |
+| Work | Oxford shirt, gray flannel trousers, leather shoes |
+| Evening | Black roll neck, black jeans, collar turned up |
+| Rain and wind | Close all three buttons and lift the collar; it was drawn for that |
 
 ---
 
 Construction
 
-## The Coat
+## How We Build It
 
-| Fabric | 18 oz wool-cashmere blend |
+| Chest | A hand-basted canvas front that takes the shape of your body with wear |
 | --- | --- |
-| Construction | Canvas front molds to your body with wear |
-| Silhouette | Slim-fit, double-breasted |
-| Closure | 6 x 3 button front closure |
-| Lapel | Oversized notch lapel and collar (period-correct peacoat proportions) |
-| Lapel buttonholes | One on each lapel, hand-stitched |
-| Stitching | Top-stitched around collar, lapels, seams and hems |
-| Pockets | Two vertical piped waist pockets, two internal pockets |
-| Shoulder | Hand-stitched shoulder pads for a sharp shoulder line |
-| Armholes | Hand-stitched for free movement |
-| Lining | Fully lined in acetate, 33 colors available |
-| Back | Ventless, straight bottom hem |
-| Sleeves | Plain cuff |
-| Buttonholes | All hand-made |
+| Collar and lapel | Wide, in the proportions of the original peacoat, with a buttonhole on each side |
+| Seams | Topstitched around the collar, lapels, seams and hem |
+| Armholes | Set by hand, so the arm moves without lifting the coat |
+| Pockets | Two vertical pockets at the height of your hands |
+
+Each button is hand-stitched and reinforced, because a double-breasted front works its buttons harder than any other coat. The back has no vent, so a double-breasted peacoat like this one stays closed and clean from behind.
 
 ---
 
-Color & Lining
+Full Spec
 
-## Six wool-cashmere colors. Thirty-three linings.
+## Men’s Navy Peacoat Specification
 
-Navy is the classic. Most of our customers choose it. But the same coat is available in five other wool-cashmere colors, each with the same 18-ounce weight and dense weave.
-
-Wool-Cashmere Navy
-
-The original. Dark, rich, reads black at night and unmistakably navy in daylight.
-
-Wool-Cashmere Charcoal
-
-A grey peacoat for men who already own navy. Softer than black, sharper than mid-grey.
-
-Wool-Cashmere Black
-
-For formal evenings and the city. Pairs as well over a tuxedo as over jeans.
-
-Wool-Cashmere Camel
-
-Warm, luxurious, the color of a Steve McQueen winter. Reads as money without trying.
-
-Wool-Cashmere Brown
-
-Country-house brown. Goes with brown shoes, denim, corduroy. The opposite of corporate.
-
-Wool-Cashmere Coffee Brown
-
-Deeper than brown, lighter than black. The most underrated color in menswear.
-
-Inside, choose from 33 acetate linings, including burgundy, paisley, gold, and navy. The lining is the part nobody else sees but you, every time you take it off.
-
----
-
-The Fit Guarantee
-
-## A free test coat ships before we cut the wool
-
-Buying a $599 wool-cashmere peacoat online without trying it on is a fair thing to be nervous about. We solved that the only honest way: before we cut into wool, we make you a complete cotton version of your coat, ship it to your door, and you try it on at home.
-
-If anything needs adjusting, you tell us. We update the pattern. Then we make your peacoat to the corrected pattern. The cotton test coat is yours to keep.
-
-No off-the-rack peacoat goes through this. It is the single reason our customers stop buying off-the-rack.
-
----
-
-Who This Is For
-
-## Who this peacoat is for
-
-Men with athletic builds
-
-Who find department-store peacoats either too tight in the chest or too loose at the waist. Slim-fit through the chest, sharp at the waist, sleeves to your length.
-
-Men outside standard sizes
-
-Tall, short, broad, narrow, long-sleeved, short-torsoed. The pattern is drawn for your body, not graded from a generic block.
-
-Men replacing a worn-out peacoat
-
-Who have already learned that thin wool peacoats lose their shape in two winters. Ready for the one that lasts a decade.
-
-Men dressing up jeans and a t-shirt
-
-A well-cut peacoat over jeans is one of the highest-leverage outfits in menswear. Ten seconds to put on, looks like effort.
-
----
-
-How Your Order Works
-
-## Six steps from order to final peacoat
-
-1
-
-Choose and submit
-
-Choose your wool-cashmere color and lining, add measurements, mention any special notes on this page. Secure checkout through PayPal. Pay with your PayPal balance or any major credit or debit card through PayPal’s guest checkout, no PayPal account required.
-
-2
-
-We make your test coat
-
-We cut and stitch your test coat in cotton to the measurements you provided and ship it to your door.
-
-3
-
-You confirm the fit
-
-You try it on at home and confirm the fit. Email us the requested pictures and your feedback and comments.
-
-4
-
-We refine the pattern
-
-If anything needs adjusting, we update your pattern.
-
-5
-
-We make your peacoat
-
-We cut and hand-finish your peacoat in 18-ounce wool-cashmere to the corrected pattern. Your final peacoat takes 3 to 4 weeks to make once you confirm the fit.
-
-6
-
-Trackable worldwide shipping
-
-DHL, UPS or FedEx with full tracking. Delivery is 5 to 10 days after dispatch.
-
-**Production time:** 3 to 4 weeks for the test coat, 3 to 4 weeks for the final coat **Care:** Dry clean only
-
----
-
-Where We Fit
-
-## How this compares to other ways of buying a peacoat
-
-Three realistic options for someone shopping for a navy peacoat. Here is how they actually differ.
-
-| | High-street peacoat | Baron Boutique | Heritage brand |
-| --- | --- | --- | --- |
-| Fit | Standard sizes, rarely right | Made to your measurements | Standard sizes, classic boxy cut |
-| Test coat before wool is cut | No | Yes, free, yours to keep | No |
-| Fabric weight | 12 to 14 oz wool blend | 18 oz wool-cashmere | 24 to 32 oz Melton wool |
-| Silhouette | Loose, generic | Slim-fit, hand-basted canvas front | Boxy, military-classic |
-| Price range | $150 to $400 | From $599 | $700 to $1,200 |
-| Worldwide delivery | Varies | DHL, UPS, FedEx tracked | Usually US-only or limited |
+| Fabric | 80% wool, 20% cashmere, 520 grams per meter |
+| --- | --- |
+| Colors | Navy, charcoal, black, camel, brown, coffee brown |
+| Style | Double-breasted, six buttons, three to close |
+| Fit | Slim; roomier fit on request, same price |
+| Lapel | Wide notch lapel and collar, buttonhole on each lapel |
+| Construction | Hand-basted canvas front, hand-stitched shoulder pads and armholes |
+| Outside pockets | Two vertical piped pockets |
+| Interior pockets | Three |
+| Buttons | Hand-stitched and reinforced |
+| Buttonholes | Hand-finished buttonholes |
+| Sleeves | Plain cuffs |
+| Back | No vent, straight hem |
+| Lining | Fully lined in satin, 30+ lining options |
+| Test peacoat | In cotton, free, yours to keep |
+| Production time | 3 to 4 weeks for the test peacoat, 3 to 4 weeks for the final peacoat; delivery 5 to 10 days after dispatch |
+| Care | Dry clean only |
+| Price | $649 in every color |
 
 ---
 
@@ -270,81 +262,65 @@ Our clients come back because the fit is right and we answer emails. Every garme
 
 ---
 
-Questions & Answers
+Questions and Answers
 
-## Frequently asked questions
+## Peacoat Fit, Length and Color Questions
 
-### How much does a custom navy peacoat cost?
+### How should a peacoat fit?
 
-Our wool-cashmere peacoat starts at $599. The free cotton test coat is included in the price, there is no separate fitting fee. The price does not change based on color or lining choice.
+Close, but not tight. The shoulder seam sits at the end of your shoulder, the front closes without pulling, and you can still wear a sweater under it. The usual complaint is tight on the shoulders and upper arms, yet baggy over the stomach. That happens because shop sizes grow in all directions at once. Alterations can fix a waist or a sleeve, not a shoulder. We draft the shoulder, arm and waist separately, so one does not spoil the other.
 
-### Can I have it longer or shorter than a standard peacoat?
+### How long should a peacoat be?
 
-Yes. Peacoat length is a choice, not a fixed rule. The traditional naval cut ends at the hip and reads sharp and military. A few inches longer covers the seat and reads closer to a short overcoat. You specify the length you want on the measurement form, and you will see it on the cotton test coat before we cut any wool, so you can change your mind at no cost.
+Somewhere between the hip and the bottom of the seat. At mid-thigh it turns into a car coat, and much shorter it looks like a jacket that shrank. Ours is hip length as standard. You can ask for a waist length look or for a slim fit peacoat that is longer. Write the number on the measurement form and check it on the cotton coat, which is the quiet advantage of a custom peacoat.
 
-### What is the wool-cashmere blend?
+### Is a peacoat a good idea for a shorter man?
 
-It is a dense 18-ounce blend of wool and cashmere. The wool gives it shape, weight and durability. The cashmere gives it a softer hand and a quiet sheen. The fabric blocks wind and holds its silhouette through years of wear, unlike thinner department-store peacoats.
+Yes, more than a long overcoat is, if the length is right. The trouble with shop peacoats is that a small size is still long, often 31 inches. On a man of 5 feet 6 that reaches the thigh and shortens the leg. Take the hem up to the bottom of the seat and we move the buttons and pockets up with it.
 
-### How long does it take to make?
+### How do I choose the right size for a sharp fit, up or down?
 
-Your test coat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final peacoat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a deadline, contact us and we will tell you honestly whether we can meet it.
+Neither. In a custom peacoat there is no size to choose, because the coat is made from your measurements. What you decide is how close you want it. Slim is our standard cut. A roomier fit costs the same and is the better choice if you wear thick knits. Say so on the form.
 
-### What if the test coat doesn’t fit perfectly?
+### Is this wool cashmere warm enough?
 
-That is exactly what the test coat is for. You try it on, send us pictures and your notes, and we adjust the pattern. There is no extra charge for fit corrections. We only cut the wool-cashmere after you have confirmed the fit on the cotton.
+Yes for most winters, with a sweater under it. A slim fit peacoat holds warm air closer to you than a wide one. Traditional naval cloth is heavier, about 24 to 32 oz, and it is stiffer too, which is why it is cut wide. Ours, at 520 grams per meter, bends with the body, so it can be fitted. If you want a thin peacoat for fall, this is already the lighter kind. For hard frost look at our [wool greatcoat](https://baronboutique.com/mens-wool-greatcoat/).
 
-### Can I order this in a fit other than slim?
+### Navy, charcoal or black: which color should I pick?
 
-Yes. The default cut is slim, but because every coat is made to your measurements, we can adjust the silhouette to a regular or fuller fit. Add a note at checkout and we will confirm before production.
+Navy first. It goes with jeans, gray, brown and white, and it looks right by day and by night. Charcoal is the choice if your closet is mostly blue. Black is the sharpest in the evening and the least friendly with brown shoes.
 
-### Do you ship internationally?
+### Is there anything I should not wear with a navy peacoat?
 
-Yes. We ship worldwide by DHL, UPS or FedEx with full tracking. Delivery is 5 to 10 days after dispatch.
+Navy trousers in a slightly different navy, since the two look like a mistake. Go clearly lighter or use gray. Skip a suit jacket under it as well, because the jacket is longer and shows below the hem. Jeans, cords, flannels, a roll neck or an Oxford shirt all work.
 
-### How do I pay?
+### Peacoat or overcoat: which one first?
 
-Secure checkout through PayPal. You can pay with your PayPal balance or with any major credit or debit card through PayPal’s guest checkout, no PayPal account required.
+If you wear jeans and sweaters, the peacoat. If you wear suits, the overcoat, because a peacoat is too short to cover a jacket. For a coat between the two, see our [men’s car coat](https://baronboutique.com/mens-car-coat/), and for a suit our [navy wool cashmere overcoat](https://baronboutique.com/mens-wool-cashmere-topcoat-in-navy/).
 
-### What colors and linings are available?
+### Is it peacoat or pea coat, and where does the name come from?
 
-Six wool-cashmere outer colors: navy, charcoal, black, camel, brown, and coffee brown. Thirty-three acetate lining colors and patterns, including burgundy, navy, gold, paisley and many more. The full list is in the color and lining selectors on this page.
+Both spellings are correct and mean the same coat, so a men’s navy pea coat and a navy peacoat are one thing. The usual explanation is the Dutch word pij, a coarse wool cloth that sailors wore. The cloth has become finer since then. The collar, the two rows of buttons and the hand pockets have stayed.
 
-### How do I take care of it?
+### Are peacoats out of style?
 
-Dry clean only. With reasonable care, an 18-ounce wool-cashmere peacoat will hold its shape and look for a decade or more. Hang it on a wide wooden hanger between wears, brush it down with a soft clothes brush after wet weather, and dry-clean it once or twice a season.
+No. The shape has hardly changed in more than a hundred years, so it does not date. What dates is the fit. A wide, boxy cut looks like surplus, and careful peacoat tailoring makes the same coat look modern. A plain navy one with dark buttons is the safest version you can own.
 
-## Questions & Answers
+### Can you make it single-breasted, or in royal blue?
 
-**Q:** How much does a custom navy peacoat cost?  
-**A:** Our wool-cashmere peacoat starts at $599. The free cotton test coat is included in the price, there is no separate fitting fee. The price does not change based on color or lining choice.
+Single-breasted, yes, and also with side vents, a chest pocket or a different collar. Put it in the order notes or in the comment box on the measurement form. Royal blue is not among our wool cashmeres. If you want it, please ask with the form below the Add to Cart button, and we tell you what is possible.
 
-**Q:** Can I have it longer or shorter than a standard peacoat?  
-**A:** Yes. Peacoat length is a choice, not a fixed rule. The traditional naval cut ends at the hip and reads sharp and military. A few inches longer covers the seat and reads closer to a short overcoat. You specify the length you want on the measurement form, and you will see it on the cotton test coat before we cut any wool, so you can change your mind at no cost.
+### What does a custom peacoat cost?
 
-**Q:** What is the wool-cashmere blend?  
-**A:** It is a dense 18-ounce blend of wool and cashmere. The wool gives it shape, weight and durability. The cashmere gives it a softer hand and a quiet sheen. The fabric blocks wind and holds its silhouette through years of wear, unlike thinner department-store peacoats.
+$649 for a bespoke peacoat cut to your own pattern, in any of the colors and with any of the linings. The test coat in cotton is included. You can pay with PayPal, or with a credit or debit card without a PayPal account.
 
-**Q:** How long does it take to make?  
-**A:** Your test coat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final peacoat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a deadline, contact us and we will tell you honestly whether we can meet it.
+### How do I look after a wool cashmere peacoat?
 
-**Q:** What if the test coat doesn't fit perfectly?  
-**A:** That is exactly what the test coat is for. You try it on, send us pictures and your notes, and we adjust the pattern. There is no extra charge for fit corrections. We only cut the wool-cashmere after you have confirmed the fit on the cotton.
+Dry clean only, once or twice a season. Dark navy shows lint, so keep a soft brush by the door and use it downward. Hang the coat on a wide hanger with the pockets empty, and let it dry at room temperature after rain.
 
-**Q:** Can I order this in a fit other than slim?  
-**A:** Yes. The default cut is slim, but because every coat is made to your measurements, we can adjust the silhouette to a regular or fuller fit. Add a note at checkout and we will confirm before production.
+### How long will my peacoat take, and can I order it with fast shipping?
 
-**Q:** Do you ship internationally?  
-**A:** Yes. We ship worldwide by DHL, UPS or FedEx with full tracking. Delivery is 5 to 10 days after dispatch.
-
-**Q:** How do I pay?  
-**A:** Secure checkout through PayPal. You can pay with your PayPal balance or with any major credit or debit card through PayPal's guest checkout, no PayPal account required.
-
-**Q:** What colors and linings are available?  
-**A:** Six wool-cashmere outer colors: navy, charcoal, black, camel, brown, and coffee brown. Thirty-three acetate lining colors and patterns, including burgundy, navy, gold, paisley and many more. The full list is in the color and lining selectors on this page.
-
-**Q:** How do I take care of it?  
-**A:** Dry clean only. With reasonable care, an 18-ounce wool-cashmere peacoat will hold its shape and look for a decade or more. Hang it on a wide wooden hanger between wears, brush it down with a soft clothes brush after wet weather, and dry-clean it once or twice a season.
+Shipping is quick, making it is not. Your test peacoat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final peacoat takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a date in mind, ask before you order. Rush dates depend on open workshop slots, and we say honestly if we can meet yours.
 
 ## Categories
 

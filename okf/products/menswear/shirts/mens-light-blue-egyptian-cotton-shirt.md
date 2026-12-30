@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-light-blue-egyptian-cotton-shirt/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:04Z
+    last_modified: 2026-12-27T06:19:35Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -73,8 +73,8 @@ x-baron-media:
       terms: ["black-egyptian-cotton", "blue-egyptian-cotton", "lavender-egyptian-cotton", "light-blue-egyptian-cotton", "light-purple-egyptian-cotton", "pink-egyptian-cotton", "sky-blue-egyptian-cotton", "white-egyptian-cotton"]
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:35Z }
 ---
 
 # Men's Egyptian Cotton Dress Shirt, 220 Thread Count, Custom Made

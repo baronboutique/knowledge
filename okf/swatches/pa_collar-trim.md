@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T19:38:28Z }
 ---
 
 # Collar Trim Fabric Swatches
@@ -42,12 +42,12 @@ Every Collar Trim Fabric option that a published Baron Boutique product offers, 
 - [4th Doctor Beige Frock Coat Tom Baker Inspired](../products/menswear/frock-coats-for-men/fourth-doctor-frock-coat.md)
 - [1989 Joker Inspired Purple Overcoat, Double-Breasted Melton Wool](../products/screen-inspired/1989-joker-purple-overcoat.md)
 - [Allan Quatermain Long Coat League of Extraordinary Gentlemen](../products/menswear/sean-connery-long-coat-from-league-of-extraordinary-gentlemen.md)
-- [All Purpose Black Wool Topcoat](../products/menswear/mens-coats-and-overcoats/mens-all-purpose-black-topcoat.md)
-- [Camel Topcoat In Melton Wool](../products/menswear/mens-coats-and-overcoats/mens-camel-melton-wool-topcoat.md)
 - [Fourth Doctor Horror Of Fang Baker Coat](../products/menswear/frock-coats-for-men/fourth-doctor-baker-coat.md)
 - [James Bond Navy Blue Coat Spectre](../products/menswear/navy-bond-coat-spectre.md)
+- [Men’s Black Wool Topcoat with Velvet Collar](../products/menswear/mens-coats-and-overcoats/black-wool-topcoat.md)
+- [Men’s Camel Topcoat in Melton Wool](../products/menswear/mens-coats-and-overcoats/camel-topcoat.md)
 - [Men’s Linen Frock Coat, Tailored for Summer Weddings](../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
-- [Men’s Navy Topcoat With Velvet Collar](../products/menswear/velvet/mens-navy-flannel-topcoat.md)
+- [Men’s Navy Topcoat with Velvet Collar in Wool Cashmere](../products/menswear/velvet/navy-topcoat-with-velvet-collar.md)
 - [Tristan Thorn Stardust Coat Replica](../products/screen-inspired/cinema-classics/tristan-thorn-stardust-coat-replica.md)
 - [Women’s Leather-Trimmed Sharkskin Blazer, Custom Made](../products/womenswear/suits-blazers-for-women/womens-sharkskin-jacket.md)
 

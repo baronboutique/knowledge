@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-dress-pants-in-sharkskin/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:08Z
+    last_modified: 2026-12-29T18:43:57Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -70,8 +70,8 @@ x-baron-media:
       ref: "../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T18:43:57Z }
 ---
 
 # Men's Sharkskin Dress Pants in Worsted Wool
@@ -159,7 +159,7 @@ What are sharkskin pants? Trousers made from sharkskin cloth: a worsted wool wov
 | Plain worsted | One color; smooth and matte |
 | High-twist wool | Springy, open cloth; crease resistant, no sheen |
 
-Sharkskin was a favorite of mid-century tailoring, when sharp suits with a subtle shine were the height of city style, and it has never quite left. Today the sharkskin pants men buy are mostly worn as dress trousers on their own, and sharkskin trousers in navy or gray are among the most useful odd trousers because their texture keeps them from looking like half a suit. For a full sharkskin outfit, see our **[sharkskin wedding suit](https://baronboutique.com/sharkskin-wedding-suit/)**.
+Sharkskin was a favorite of mid-century tailoring, when sharp suits with a subtle shine were the height of city style, and it has never quite left. Today the sharkskin pants men buy are mostly worn as dress trousers on their own, and sharkskin trousers in navy or gray are among the most useful odd trousers because their texture keeps them from looking like half a suit. For a full sharkskin outfit, see our **[sharkskin wedding suit](https://baronboutique.com/slate-blue-suit/)**.
 
 ---
 

@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T10:00:55Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T10:00:55Z }
 ---
 
 # Fabric Swatches: Silk And Wool Blend
@@ -30,8 +30,8 @@ Every Silk And Wool Blend option that a published Baron Boutique product offers,
 
 ## Offered on
 
-- [2 Button Silk and Wool Suit](../products/menswear/mens-silk-suits-shirts-ties-scarves/2button-silk-and-wool-suit.md)
-- [Women’s Wool and Silk Blend Suit, Three-Button Jacket](../products/womenswear/wedding-suits-for-women/boutique-tailored-silk-and-wool-suit.md)
+- [Men’s Silk and Wool Suit, Two-Button, Custom Made](../products/menswear/mens-silk-suits-shirts-ties-scarves/mens-silk-and-wool-suit.md)
+- [Women’s Wool and Silk Suit, Three-Button, Custom Made](../products/womenswear/wedding-suits-for-women/womens-wool-and-silk-suit.md)
 
 ## Related
 

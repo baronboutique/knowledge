@@ -1,15 +1,15 @@
 ---
 type: Product
-title: "Raw Silk Blazer, Made to Your Measurements"
-description: "Most silk blazers are sold on their shine, which is why they read as eveningwear the moment you put one on."
+title: "Men's Raw Silk Blazer in 100% Silk, Custom Made"
+description: "A men's raw silk blazer for daylight as well as dinner. The silk keeps its natural slub and grain instead of a polished shine, so it wears like a sport coat and needs no tie."
 resource: https://baronboutique.com/raw-silk-blazer/
-tags: [men, blazer, raw-silk, silk, summer, wedding, bespoke, made-to-order]
+tags: [men, blazer, sport-coat, raw-silk, 100-silk, matte, slub, undyed, peak-lapel, satin-silk-lining, day-wedding, smart-casual, bespoke, made-to-order]
 sources:
   - id: canonical-page
     resource: https://baronboutique.com/raw-silk-blazer/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-15T07:54:47Z
+    last_modified: 2026-12-29T17:36:11Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -17,113 +17,97 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-front-view.jpg"
-    alt: "Men's raw silk blazer in unprocessed natural raw silk, side view, peak lapel open showing paisley lining, two-button stance"
+    alt: "Men's raw silk blazer, right half with peak lapel, two front buttons and gray paisley lining, front view"
     width: 860
     height: 1318
   gallery:
     - url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-chest-welt-pocket-pocket-flap-view.jpg"
-      alt: "Men's raw silk blazer in unprocessed natural raw silk, side view, chest welt pocket and horizontal flap hip pocket detail"
+      alt: "Men's raw silk blazer folded to show the peak lapel, chest pocket and flap pocket, left side view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-paisley-lining-view.jpg"
-      alt: "Men's raw silk blazer in unprocessed natural raw silk, interior lining view, full grey paisley acetate lining, three-button cuff"
+      alt: "Inside of a men's raw silk blazer with gray paisley satin lining and three black cuff buttons, interior view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-back-double-vent.jpg"
-      alt: "Men's raw silk blazer in unprocessed natural raw silk, side view, double back vent showing grey paisley lining underneath"
+      alt: "Men's raw silk blazer with the side vent opened over a gray paisley satin lining, side back view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-three-button-peak-lapel-view.jpg"
-      alt: "Men's raw silk blazer in unprocessed natural raw silk, close-up shoulder and lapel view, peak lapel and button stance detail"
+      alt: "Men's raw silk blazer with the lapel turned up, three black front buttons and a flap pocket, close-up view"
       width: 860
       height: 1318
   description:
     - url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-full-front-view.jpg"
-      alt: "Men's raw silk blazer in unprocessed natural raw silk, full front view, three-roll-two button stance, peak lapel, flap hip pockets"
+      alt: "Men's raw silk blazer in undyed cream silk with dark slubs, peak lapels and flap pockets, full front view"
       width: 1318
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/10/off-white-satin-silk.jpg"
-      alt: "Off White satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
-      width: 400
-      height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/beige-satin-silk.jpg"
-      alt: "Beige satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
-      width: 400
-      height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/chocolate-satin-silk.jpg"
-      alt: "Chocolate satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
-      width: 400
-      height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/black-satin-silk.jpg"
-      alt: "Black satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      alt: "Off White satin silk swatch for lining a men's raw silk blazer, showing the smooth weave, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2020/10/charcoal-satin-silk.jpg"
-      alt: "Charcoal satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      alt: "Charcoal satin silk swatch for lining a men's raw silk blazer, showing the smooth weave, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/black-satin-silk.jpg"
+      alt: "Black satin silk swatch for lining a men's raw silk blazer, showing the smooth weave, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2020/10/navy-satin-silk.jpg"
-      alt: "Navy satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      alt: "Navy satin silk swatch for lining a men's raw silk blazer, showing the smooth weave, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2020/10/french-blue-satin-silk.jpg"
-      alt: "French Blue satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
-      width: 400
-      height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/baby-blue-satin-silk.jpg"
-      alt: "Baby Blue satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
-      width: 400
-      height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/aqua-green-satin-silk.jpg"
-      alt: "Aqua Green satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
-      width: 400
-      height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/green-satin-silk.jpg"
-      alt: "Green satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
-      width: 400
-      height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/olive-green-satin-silk.jpg"
-      alt: "Olive Green satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      alt: "French Blue satin silk swatch for lining a men's raw silk blazer, showing the smooth weave, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2020/10/sage-green-satin-silk.jpg"
-      alt: "Sage Green satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      alt: "Sage Green satin silk swatch for lining a men's raw silk blazer, showing the smooth weave, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2020/10/royal-purple-satin-silk.jpg"
-      alt: "Royal Purple satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      alt: "Royal Purple satin silk swatch for lining a men's raw silk blazer, showing the smooth weave, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2020/10/blood-red-satin-silk.jpg"
-      alt: "Blood Red satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+      alt: "Blood Red satin silk swatch for lining a men's raw silk blazer, showing the smooth weave, close-up view"
       width: 400
       height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/red-satin-silk.jpg"
-      alt: "Red satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/unprocessed-raw-silk.jpg"
+      alt: "Unprocessed raw silk swatch for a men's blazer, showing the slubs and the color, close-up view"
       width: 400
       height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/orange-brick-satin-silk.jpg"
-      alt: "Orange Brick satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/natural-raw-silk.jpg"
+      alt: "Natural raw silk swatch for a men's blazer, showing the slubs and the color, close-up view"
       width: 400
       height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/orange-satin-silk.jpg"
-      alt: "Orange satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/grey-raw-silk.jpg"
+      alt: "Grey raw silk swatch for a men's blazer, showing the slubs and the color, close-up view"
       width: 400
       height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/hot-pink-satin-silk.jpg"
-      alt: "Hot Pink satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/steel-grey-raw-silk.jpg"
+      alt: "Steel Grey raw silk swatch for a men's blazer, showing the slubs and the color, close-up view"
       width: 400
       height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-satin-silk.jpg"
-      alt: "Pink satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/gold-raw-silk.jpg"
+      alt: "Gold raw silk swatch for a men's blazer, showing the slubs and the color, close-up view"
       width: 400
       height: 400
-    - url: "https://baronboutique.com/wp-content/uploads/2020/10/yellow-satin-silk.jpg"
-      alt: "Yellow satin silk lining swatch for men's raw silk blazer, lustrous satin weave, natural silk fiber"
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/petrol-blue-raw-silk.jpg"
+      alt: "Petrol Blue raw silk swatch for a men's blazer, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/blood-red-raw-silk.jpg"
+      alt: "Blood Red raw silk swatch for a men's blazer, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/10/pink-hot-raw-silk.jpg"
+      alt: "Hot Pink raw silk swatch for a men's blazer, showing the slubs and the color, close-up view"
       width: 400
       height: 400
     - url: "https://baronboutique.com/wp-content/uploads/2026/08/mens-raw-silk-blazer-full-back-view.jpg"
-      alt: "Men's raw silk blazer in unprocessed natural raw silk, full back view, double vent with satin lining, hand-stitched cuffs"
+      alt: "Men's raw silk blazer in undyed cream silk, back panel turned up over a gray lining, full back view"
       width: 1318
       height: 1318
   swatches:
@@ -134,11 +118,11 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T17:36:11Z }
 ---
 
-# Raw Silk Blazer, Made to Your Measurements
+# Men's Raw Silk Blazer in 100% Silk, Custom Made
 
 **SKU:** 1800013  
 **URL:** https://baronboutique.com/raw-silk-blazer/  
@@ -154,65 +138,83 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Most silk blazers are sold on their shine, which is why they read as eveningwear the moment you put one on. Raw silk is different: it keeps its natural slub and grain instead of being processed to a polished sheen, so it moves between a work meeting and a weekend dinner without looking dressed for either one specifically. This blazer is made to your measurements in 100% raw silk across 14 colors, on a canvas front construction with hand-set armholes. Before we cut your silk, we send a free test blazer to confirm the fit at home.
+A men's raw silk blazer for daylight as well as dinner. The silk keeps its natural slub and grain instead of a polished shine, so it wears like a sport coat and needs no tie. 100% raw silk on a canvas front, lined in satin, or in real satin silk on request at extra cost. A free cotton test blazer comes to you first, then we cut the silk to your measurements. $619.
+
+The Blazer
+
+## A Raw Silk Blazer, Silk in Its Natural Form
+
+At a Glance
+
+| Cloth | 100% raw silk, no blend |
+| --- | --- |
+| Look | Matte, grainy, with slubs you can see and feel |
+| Front | Peak lapel, three buttons rolling to two, flap pockets |
+| Lining | Satin as standard, real satin silk on request at extra cost |
+| Color in the photos | Unprocessed, undyed |
+| Good for | Dinners, day weddings, travel, no tie needed |
+| First step | A free test blazer in cotton |
+| Price | $619 |
+
+Most men’s silk blazers are sold on their shine. Raw silk is different. The thread keeps its sericin, the natural gum of the cocoon, and it keeps its thick and thin places, called slubs. You see the texture across a room and you feel it under your hand. What you do not see is a glare.
+
+That is why a raw silk blazer can go to lunch as well as to dinner. It has the calm of a sport coat and the depth of silk. It is popular with experienced men who love silk in its natural form.
+
+One more thing to check before you buy a silk jacket anywhere: the label. Silk blend jackets mix silk with viscose, polyester, linen or wool, and the label often says nothing about the lining. This shell is pure raw silk. The inside is satin as standard and can be real satin silk at extra cost.
+
+100% raw silk  
+ Peak lapel  
+ Canvas front  
+ Silk lining on request  
+ Free test blazer
 
 ---
 
-Silk You Can See, Silk You Can Feel
+Free Test Blazer
 
-## Most Silk Blend Jackets Put the Silk Where You Look and the Polyester Where You Live
+## Textured Silk Shows a Bad Fit, So We Test in Cotton
 
-Search for a silk jacket and most of what comes back is a blend. Silk blend blazers are typically woven at somewhere between 20 and 55 percent silk, with polyester or viscose making up the rest, and then lined with a synthetic that has no silk in it at all. So the small amount of silk you paid for sits on the outside, where you only ever look at it, and the surface actually touching your back and arms for eight hours is plastic. That is the part that makes a jacket clammy by the afternoon, and it is the part nobody checks before buying.
+People think a rough cloth hides mistakes. It is the other way round. The slubs run in lines across the body, and where the chest pulls, the lines bend. A smooth wool forgives half an inch. Raw silk points at it.
 
-This blazer is built the other way around. The shell is 100% raw silk with nothing blended into it, and the lining can be upgraded to genuine satin silk rather than acetate. Raw silk is silk that has not been degummed, so the yarn keeps its natural sericin and the cloth keeps the slub and grain that come with it. You can see the texture across a room and feel it under your hand, which is the entire reason to buy silk rather than a fabric that photographs like silk.
+This is a bespoke blazer, drafted from your body measurements, and the first one we make for you is cotton. It is free, unlined and yours to keep. On this piece customers usually want two things from us after the test: more comfort in the body, and a jacket of traditional length that covers the seat.
 
-The result wears like a sport coat, not eveningwear. There is no polish to catch a room’s light, so a 100% raw silk blazer does not announce itself the way a satin or dupioni jacket does. It goes over a shirt or a fine knit, it is cut to your measurements on a hand-basted canvas front with hand-set armholes, and before we cut your silk we send a free test blazer so the fit is confirmed at home first.
+1
+
+**Choose and measure.** Pick a raw silk and a lining, then follow the [measuring guide](https://baronboutique.com/mens-measuring-guide/).
+
+2
+
+**Try the cotton blazer.** Your test blazer takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Wear it over the shirt or the knit you have in mind.
+
+3
+
+**Tell us what to change.** Chest, shoulders, sleeve, length. Photos help.
+
+4
+
+**We cut the silk.** When you are happy with the fit, we make the silk one in another 3 to 4 weeks, and it reaches you 5 to 10 days after dispatch.
 
 ---
 
-The Fit Guarantee
+What You Feel
 
-## A Textured Cloth Does Not Forgive a Loose Fit, It Advertises It
+## A Silk Lined Jacket, If You Want One
 
-There is a reasonable assumption that an irregular fabric hides an irregular fit. It does the opposite. The slub and grain in raw silk are meant to read as the character of the cloth, and the moment the chest pulls or the shoulder sits forward, those same irregularities stop looking deliberate and start looking like a jacket that belongs to somebody else. A smooth worsted wool will absorb a half inch of error. Raw silk will not.
+Every blazer is fully lined in satin, with 30+ lining options in the price. The one in the photos has a gray paisley.
 
-Before we cut your 100% raw silk, we build a complete test blazer in cotton to your measurements and ship it to you via trackable courier. You put it on at home, check the shoulders, the chest, the lapel roll and the length, and send us your notes. We correct the pattern before the silk is touched. The test blazer is yours to keep.
+The change customers ask for most is a lining in real satin silk, the cloth of our [satin silk shirts](https://baronboutique.com/satin-silk-shirt/). The sleeve slides over the shirt, and only you know why you are smiling.
 
-**Fabric:** 100% raw silk **Colors:** 14 options **Construction:** Canvas front **Price:** $619
-
----
-
-What Sits Against Your Skin
-
-## You Can Have the Inside of This Jacket in Real Satin Silk
-
-Every blazer here comes fully lined as standard, with 30+ lining options included in the price. That standard lining is acetate, a sound and breathable choice, and the same material most tailored jackets use.
-
-There is a step above it. We can line your 100% raw silk blazer in the same genuine satin silk we use for our [satin silk shirts](https://baronboutique.com/satin-silk-shirt/), so the surface against your back, your shoulders and the inside of your arms is real silk rather than a synthetic. It moves over a shirt without dragging, it regulates temperature across a long evening in a way acetate does not, and it is the detail most men never think to ask for and immediately notice once they have it.
-
-Twenty satin silk lining colors. Scroll to see them all.
+Satin silk for the inside, a few of the colors
 
 Off White
 
-Beige
-
-Chocolate
+Charcoal
 
 Black
-
-Charcoal
 
 Navy
 
 French Blue
-
-Baby Blue
-
-Aqua Green
-
-Green
-
-Olive Green
 
 Sage Green
 
@@ -220,135 +222,113 @@ Royal Purple
 
 Blood Red
 
-Red
+With the undyed silk we like Sage Green or Charcoal. Blood Red inside a Grey blazer is for the man who likes a surprise when the jacket opens.
 
-Orange Brick
+Satin silk lining costs extra. Ask with the form below the Add to Cart button, name the raw silk and the lining color, and we send you the price before you order.
 
-Orange
+---
+
+The Raw Silks
+
+## Raw Silks in Color, and When to Choose Them
+
+Pale colors show the grain most and shine least. In the strong colors light catches the slubs in short streaks, which gives depth and no gloss.
+
+Unprocessed
+
+The blazer in the photos. Unprocessed silk, undyed, with dark flecks.
+
+Natural
+
+Plain off white. Summer weddings, with tan or navy trousers.
+
+Grey
+
+The easy one. Works with black, navy and charcoal.
+
+Steel Grey
+
+Gray with blue in it. Good with dark jeans.
+
+Gold
+
+Warm like sand. Brown shoes, white shirt, evening sun.
+
+Petrol Blue
+
+A strong blue for parties and stages.
+
+Blood Red
+
+Winter dinners, over charcoal trousers.
 
 Hot Pink
 
-Pink
+A pink blazer for men who mean it. Keep everything else plain.
 
-Yellow
-
-Choose a deep tone if you want the lining to disappear into the jacket, or a saturated one so the color only shows when the jacket opens. Pair a black raw silk blazer with blood red, or an Unprocessed shell with sage green, and the jacket carries a second character that only you and the people closest to you ever see.
-
-Satin silk lining is a custom upgrade and is not included in the listed price. Tell us the raw silk color and the satin silk lining color you want when you enquire, and we will quote it for you by email before you commit to anything.
+More colors wait in the selector, and all cost the same. A black raw silk blazer or a navy one is made on request; ask with the form below the Add to Cart button.
 
 ---
 
-Reading the Cloth
+Raw Silk or Dupioni
 
-## Fourteen Raw Silks, and They Do Not All Behave the Same Way
+## Silk Jackets for Men, Compared
 
-Raw silk does not read identically in every color, and it is worth knowing that before you choose. In the neutrals, Natural, Grey, Steel Grey, Brown and Unprocessed, the raw character is at its most visible: a matte, linen-like grain with almost no reflective sheen, closer to a handwoven cloth than to eveningwear silk. The Unprocessed colorway, undyed and left in its natural flecked state, shows this most clearly and is the cloth photographed on this page.
-
-In the saturated colors, Hot Pink, Blood Red, Petrol Blue, Aqua Green, Gold, Yellow, Orange and Red, the retained sericin still catches light, but unevenly, in streaks that follow the slub rather than across a flat plane. That broken light-catch is what keeps a strong color from reading as costume. A processed silk in the same shade reflects evenly and can look theatrical. Raw silk gives the color depth instead of glare.
-
-A black raw silk blazer and a navy raw silk blazer sit in a category of their own. In those two shades the texture does the work and the color stays quiet, so the jacket reads as a well-cut sport coat first and as silk second. If you want the fabric without the announcement, those are the two to ask about.
-
----
-
-Who This Blazer Is For
-
-## Four Men a Silk Blend Blazer Was Never Going to Satisfy
-
-The man who bought a silk blend mens blazer once and could not say what was wrong with it
-
-It looked correct in the photographs and felt like nothing in particular on the body. That is what a 30 percent silk content produces: the price of a compromise and the hand of one. A 100% raw silk blazer has a weight and a grain you can identify with your eyes closed, which is the whole point of buying silk in the first place.
-
-The man who runs warm and has given up on lined jackets
-
-If you have ever taken a jacket off at dinner because the lining had turned clammy, the lining was the problem, not the jacket. Silk regulates temperature in a way synthetics do not. Lining a raw silk blazer in genuine satin silk is the single change that makes a fully lined jacket wearable through a long evening.
-
-The man who wants a silk jacket that does not look like a silk jacket
-
-Polished silks announce themselves from the doorway. A black raw silk blazer or a navy raw silk blazer does not. It reads as a well-made sport coat until somebody is close enough to see the slub, and then it reads as something considerably better than that. It gets noticed by the people standing near you rather than by the whole room at once.
-
-The man dressing for the occasion that has no name
-
-A dinner that is not a business dinner. A gallery opening. Someone’s fortieth. A suit makes you look like you came from work and a knit makes you look like you did not think about it. A raw silk jacket carries enough texture to look deliberate without carrying the formality of eveningwear, which is the exact gap it fills.
-
----
-
-How Your Blazer Is Made
-
-## Six Steps From Your Measurements to Finished Silk
-
-1
-
-**Choose your raw silk color and lining**  
- 14 raw silk colors: Unprocessed, Natural, Grey, Steel Grey, Brown, Gold, Hot Pink, Pink, Blood Red, Red, Orange, Yellow, Petrol Blue and Aqua Green. 30+ lining options included. Ask us about satin silk lining, black raw silk or navy raw silk. Price does not vary by color.
-
-2
-
-**We build your free test blazer**  
- A complete test blazer is built in cotton to your measurements before any raw silk is cut.
-
-3
-
-**You try it on and send your notes**  
- Try it at home. Check the shoulders, chest, lapel roll and length. Return it with your adjustments.
-
-4
-
-**We cut the final 100% raw silk blazer**  
- Every adjustment is applied. The jacket is built on a hand-basted canvas front with hand-stitched shoulder pads, hand-set armholes, and hand-finished buttonholes throughout.
-
-5
-
-**Your blazer ships worldwide**  
- Delivered via trackable courier. The test blazer is yours to keep.
-
-6
-
-**We are here after delivery**  
- If anything needs attention when the blazer arrives, contact us. We answer.
-
----
-
-Full Construction Detail
-
-## Full Spec
-
-| Fabric | 100% raw silk, 14 colors |
+| Raw silk, this blazer | Matte and grainy. Sport coat by day, no tie. $619 |
 | --- | --- |
-| Jacket construction | Canvas front, hand-basted, single-breasted |
-| Closure | Three-roll-two button stance |
-| Lapel | Peak lapel, medium width (2.75 to 3.25 inches) |
-| Buttons | Hand-made black horn buttons, stitched and reinforced by hand |
-| Buttonholes | Hand-finished buttonholes throughout |
-| Stitching | Hand pick-stitching around collar, lapel and pockets |
-| Lapel buttonhole | 1 left lapel buttonhole |
-| Shoulder pads | Hand-stitched |
-| Armholes | Hand-set |
-| Pockets (exterior) | Horizontal hip pockets with flap, chest welt pocket |
-| Interior pockets | Three |
-| Lining (standard) | Fully lined in acetate, 30+ lining options included |
-| Lining (upgrade) | Genuine satin silk, quoted by email |
-| Back | Two side vents |
-| Jacket hem | Rounded front hem |
-| Sleeve cuffs | 3-button working cuff, kissing stance |
-| Care | Dry clean |
-| Measurements | Entered on the product page when you order, or sent after checkout |
-| Price | $619, does not vary by color |
+| Dupioni silk | Crisp, it glows and changes color as you move. Evening. $569 |
+| Silk blends | Often cheaper. Read the label, also for the lining |
+
+If you want to be noticed from the door, look at our [dupioni silk blazer](https://baronboutique.com/dupioni-silk-blazer/). If you want people to notice when they shake your hand, stay here.
 
 ---
 
-Where the Money Actually Goes
+How to Wear It
 
-## 100% Raw Silk Blazer vs. Off the Rack
+## What to Wear with Raw Silk Jackets, Without a Tie
 
-| | Off the Rack | Baron Boutique |
-| --- | --- | --- |
-| Silk content | Most silk blend jackets run 20 to 55 percent silk, with polyester or viscose making up the rest | 100% raw silk shell, nothing blended into it |
-| What touches your skin | Synthetic lining as standard, with no silk option offered | 30+ linings included, with genuine satin silk available as an upgrade |
-| Fit | S/M/L sizing, and a textured cloth shows an imprecise fit rather than hiding it | Cut to your exact measurements so the texture reads as intentional |
-| Front construction | Fused front, which bubbles and collapses after repeated dry cleaning | Hand-basted canvas front that shapes to the body and holds indefinitely |
-| Armholes | Machine-set, identical across every size | Hand-set, for cleaner movement through the shoulder |
-| Fit guarantee | What arrives is what you own | Free test blazer confirms the fit at home before any silk is cut |
-| Color range | 2 or 3 colors standard | 14 raw silk colors at the same price |
+| Dinner | Gray wool trousers, white shirt with an open collar, dark brown shoes |
+| --- | --- |
+| Day wedding | Cream trousers, pale blue shirt, a pocket square in plain linen |
+| Weekend | Dark jeans, fine knit, suede loafers |
+| Gallery or theater | Black trousers and a black roll neck under Grey or Unprocessed |
+
+One piece with this much texture is enough. Leave the shiny tie at home.
+
+---
+
+Construction
+
+## Look Inside and Behind
+
+Behind the front lies a canvas, basted by hand. It carries the peak lapel and lets it roll softly over the top button down to the second. Shoulder pads and armholes are stitched by hand, and small pick stitches run along collar, lapels and pockets.
+
+A double vent, one at each side, keeps the back flat when you sit or put a hand in your pocket. The cuffs open with three working buttons. Inside are three pockets, edged in the same raw silk.
+
+---
+
+Full Spec
+
+## Men’s Raw Silk Blazer, Specification
+
+| Fabric | 100% raw silk |
+| --- | --- |
+| Color in the photos | Unprocessed |
+| Front | Single-breasted, three buttons rolling to two, rounded hem |
+| Lapel | Peak, 2.75 to 3.25 inches, one buttonhole on the left |
+| Construction | Hand-basted canvas front |
+| By hand | Shoulder pads, armholes, pick stitching on collar, lapels and pockets |
+| Outside pockets | Two straight with flaps, one chest welt |
+| Interior pockets | Three |
+| Back | Two side vents |
+| Cuffs | Three working buttons, kissing |
+| Lining | Fully lined in satin, 30+ lining options |
+| Lining on request | Real satin silk at extra cost, price by email |
+| Fit | Slim, standard, relaxed or athletic, see the [suit fit guide](https://baronboutique.com/mens-suit-fit-guide/) |
+| Buttonholes | Hand-finished buttonholes |
+| Buttons | Black, hand-stitched and reinforced |
+| Care | Dry clean only |
+| Price | $619 |
 
 ---
 
@@ -366,51 +346,59 @@ Our clients come back because the fit is right and we answer emails. Every garme
 
 Questions and Answers
 
-## FAQ
+## Raw Silk Blazer Questions
 
 ### Is this a silk blend blazer or 100% silk?
 
-This is 100% raw silk with nothing blended into it. Most silk blend blazers sold today are woven at 20 to 55 percent silk, with polyester or viscose making up the remainder, because blending lowers the cost and makes the cloth easier to cut on a production line. A silk blend mens blazer at 30 percent silk has the price of a compromise and the hand of one. The difference is immediate once you have both in your hands.
+It is 100% raw silk with nothing blended into it. Many silk blend men’s blazers are silk mixed with viscose, polyester, linen or wool, which usually costs less. Read the label for the outside and for the lining. Ours is lined in satin as standard, and in real satin silk if you ask for it.
 
 ### What is raw silk, and how is it different from dupioni?
 
-Raw silk is silk that has not been degummed, so the yarn still contains sericin, the natural protein that binds the cocoon fiber together. That retained sericin gives raw silk a stiffer, slightly grainy hand and a low, uneven light-catch. Dupioni is a processed silk woven from paired-cocoon threads into a crisp weave with a pronounced, even sheen, which is why it is the silk most people associate with formal and bridal wear. Both are genuine silk. The difference is what happens to the yarn before it is woven, and that determines whether the finished cloth shines or textures.
+Raw silk still holds sericin, the natural gum of the cocoon, and its threads are uneven. That gives it a dry, grainy hand and little shine. Dupioni is also pure silk, but it is crisp and it glows. Take raw silk for daylight and [dupioni silk](https://baronboutique.com/dupioni-silk-blazer/) for the evening.
 
-### Can the blazer be lined in real silk instead of acetate?
+### Can the blazer be lined in real silk?
 
-Yes. We can line your 100% raw silk blazer in genuine satin silk, the same cloth we use for our satin silk shirts, so the surface against your skin is silk rather than a synthetic. It moves over a shirt without dragging and holds temperature better across a long evening. Satin silk lining is a custom upgrade above the listed price, so tell us the color you want when you enquire and we will quote it by email before you commit.
+Yes. We can line it in the satin silk we use for our [satin silk shirts](https://baronboutique.com/satin-silk-shirt/), so you have a silk-lined jacket with silk on both sides. It is the change customers ask us for most on this blazer. It costs extra, so ask with the form below the Add to Cart button and name the color. We send you the price before you decide.
 
-### Do you make a black raw silk blazer or a navy raw silk blazer?
+### Do you make a black raw silk blazer or a navy one?
 
-Yes, black and navy raw silk are available on request. In those two shades the texture carries the jacket and the color stays quiet, so it reads as a well-cut sport coat first and as silk second. If you want a silk jacket that does not announce itself as one, black and navy are the two to ask about. Contact us for current availability on those cloths.
+Yes, both on request. They are not in the selector, so ask with the form below the Add to Cart button. In black and navy you see a well-cut jacket first, and the silk only when you come close. For a first men’s silk blazer that is an easy start.
 
-### Is a raw silk jacket the same thing as a silk sport coat?
+### Is a raw silk jacket the same as a silk sport coat?
 
-In practice, yes. Sport coat, blazer and jacket are used interchangeably for this garment, and a raw silk jacket sits closer to the sport coat end of the range because the matte, textured cloth carries no built-in formality. It is not eveningwear and it does not read as a suit jacket separated from its trousers. It works over a shirt or a fine knit, which is what a sport coat is meant to do.
-
-### How long does a raw silk blazer last with regular wear?
-
-A raw silk blazer built on a canvas front and made to measure will hold its shape and texture for 15 to 20 years with proper dry-cleaning. The limiting factor is almost always the front construction: fused interlinings delaminate after repeated cleaning and cause the chest to bubble, while a hand-basted canvas front holds indefinitely. Raw silk itself does not lose its slub or grain with age the way a polished cloth can lose its sheen, so the character that makes the jacket distinctive on day one is still there years later.
-
-### Which measurement matters most for a raw silk blazer?
-
-The chest is the most critical, because raw silk’s stiffer hand shows an imprecise fit more readily than a soft or draping cloth would. A chest that runs even slightly wide creates visible pulling across the slub rather than smoothing out the way a fluid fabric might. You enter all measurements on the product page when you order, or send them after checkout, and before we cut the silk we send a cotton test blazer built to those numbers so the fit is confirmed on your body first.
-
-### Is this made to my measurements or does it come in standard sizes?
-
-Every blazer is made entirely to your measurements. There are no standard sizes and no pre-made stock. The pattern is cut from your numbers, and a free test blazer confirms the fit at home before the raw silk is cut, which matters more for this cloth than most because its texture makes an imprecise fit harder to disguise.
+In daily use, yes. Jacket, blazer and sport coat all mean a coat worn with other trousers. A raw silk jacket is closer to the sport coat, because the cloth has texture and asks for no tie. Men who look for silk sport coats usually mean this kind and not the shiny one.
 
 ### Can I wear a raw silk blazer to a wedding?
 
-Yes, and it suits a daytime or outdoor wedding better than a polished silk does. The matte texture reads as considered rather than formal, so it works for a garden, coastal or summer ceremony where a lustrous jacket would look like eveningwear worn at the wrong hour. For a black-tie evening wedding a tuxedo is still the correct garment. For everything short of that, a 100% raw silk blazer in a neutral or a deep shade sits comfortably within the dress code.
+Yes, above all by day and outdoors. It is less formal than a suit, and the matte surface looks calm in the sun, where a polished silk can glare. Unprocessed or Natural with cream or tan trousers is a summer wedding by itself. For a black tie evening, a tuxedo is still the right choice.
 
-### Who actually makes Baron Boutique garments?
+### Is raw silk warm or cool?
 
-Every garment is made by a tailor whose name and specialization we know. Baron Boutique has operated for over 25 years, and the same core team of tailors has worked together for most of that time. When you email a question about your order, you are communicating with the people who will cut and finish your garment, not a customer service department.
+It sits in the middle. Silk breathes, but this blazer has a canvas and a full lining, so it is a jacket for spring, summer evenings and heated rooms, not for the beach at noon. If you run warm, the satin silk lining is the one to ask for.
 
-### How long does it take to receive a custom made raw silk blazer?
+### Does a raw silk jacket crease or lose its shape?
 
-Your test blazer takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final blazer takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Both ship by trackable courier. For a specific event, contact us before ordering so we can confirm the timeline honestly.
+It creases softly at the elbow, and the grain hides most of it. With the years the cloth relaxes a little and gets softer, but it does not go baggy. Hang it on a wide hanger and steam it lightly. Do not press it hard, or you flatten the slubs.
+
+### What trousers go with it?
+
+Plain ones. Gray wool, cream or tan cotton, navy linen, dark jeans. The blazer brings the pattern, so the rest can rest. Brown shoes suit the undyed silk, black shoes suit Grey and Steel Grey.
+
+### Can I get trousers in the same silk, for a raw silk suit?
+
+Yes, we can cut trousers in the same raw silk. They are not on this page, so ask with the form below the Add to Cart button and we send you the price. Order both together, then the test garment is a whole suit.
+
+### What if I do not know my size?
+
+There are no sizes here. You send body measurements and choose slim, standard, relaxed or athletic. Then the free test blazer in cotton shows whether a number was wrong. The chest and the length matter most, because this silk does not stretch to forgive you.
+
+### How do I clean a raw silk blazer?
+
+Dry clean only, and not too often. Say that it is raw silk when you hand it in. Water can leave marks, so blot a spill with a dry cloth and leave the rest to the cleaner. Between cleanings a soft brush and fresh air are enough.
+
+### What does it cost, and how long does it take?
+
+$619 in every color, with satin lining and the test blazer included. Making takes 6 to 8 weeks in total. The test blazer takes 3 to 4 weeks to make, the silk one another 3 to 4 weeks, and each arrives 5 to 10 days after dispatch.
 
 ## Customer Reviews
 
@@ -424,7 +412,7 @@ fabulous silk sport coat! this was handled so professionally that i reordered ri
 - Men › Real Silk Eventwear
 - Men › Suits & Blazers
 
-**Related terms:** textured silk sport coat, silk odd jacket, wedding guest blazer, silk blazer
+**Related terms:** raw silk blazer, raw silk jacket, silk sport coat, silk lined jacket, black raw silk blazer
 
 ## Related
 

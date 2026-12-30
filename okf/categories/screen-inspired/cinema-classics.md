@@ -15,8 +15,8 @@ sources:
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:27:53Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T19:01:37Z }
 ---
 
 # Cinema Classics
@@ -95,7 +95,7 @@ Your finished garment ships by FedEx, DHL, or UPS with full tracking, Your test 
 
 ## Products
 
-- [1960s Mod Four-Button Suit with Velvet Collar](../../products/menswear/1960s-mod-suit-jacket-velvet-collar.md)
+- [1960s Mod Suit with Velvet Collar, Four-Button, Custom Made](../../products/menswear/1960s-mod-suit-jacket-velvet-collar.md)
 - [1989 Joker Inspired Purple Overcoat, Double-Breasted Melton Wool](../../products/screen-inspired/1989-joker-purple-overcoat.md)
 - [1989 Joker Inspired Purple Tailcoat, Evening Cut with Tails](../../products/screen-inspired/theatrical-villain-tailoring/1989-joker-purple-tailcoat.md)
 - [2008 Joker Inspired Purple Trench Coat in Melton Wool](../../products/screen-inspired/theatrical-villain-tailoring/2008-joker-trench-coat.md)
@@ -110,7 +110,7 @@ Your finished garment ships by FedEx, DHL, or UPS with full tracking, Your test 
 - [Hunter Coat Bloodborne Cosplay](../../products/screen-inspired/cinema-classics/bloodborne-hunter-cosplay-coat.md)
 - [James West Wild Wild West Suit](../../products/screen-inspired/cinema-classics/james-west-wild-wild-west-suit.md)
 - [Men's Long Black Leather Coat in Full-Grain Nappa, 2008 Joker Inspired Cut](../../products/screen-inspired/theatrical-villain-tailoring/mens-long-black-leather-coat.md)
-- [Never The Sinner Suit](../../products/screen-inspired/cinema-classics/never-the-sinner-suit.md)
+- [Never the Sinner Suit, 1920s Belted Suit with Built-In Vest](../../products/screen-inspired/cinema-classics/never-the-sinner-suit.md)
 - [Newt Inspired British Herringbone Tweed Coat](../../products/screen-inspired/newt-inspired-herringbone-tweed-coat.md)
 - [Peter B Parker Green Jacket Spider Man Into The Spider Verse](../../products/screen-inspired/cinema-classics/peter-b-parker-coat-spider-man-into-the-spider-verse.md)
 - [Prince Vlad Dracula London Suit](../../products/screen-inspired/cinema-classics/vlad-dracula-london-suit.md)

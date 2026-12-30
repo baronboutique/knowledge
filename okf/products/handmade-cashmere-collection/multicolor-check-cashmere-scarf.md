@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/multicolor-check-cashmere-scarf/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-21T04:33:58Z
+    last_modified: 2026-12-27T06:19:01Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -51,8 +51,8 @@ x-baron-media:
       width: 800
       height: 800
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-21T05:30:48Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-21T04:33:58Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:01Z }
 ---
 
 # Multicolor Check Cashmere Scarf

@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-skirt-suit-in-stripes/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:05Z
+    last_modified: 2026-12-28T05:43:52Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -51,8 +51,8 @@ x-baron-media:
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:32:04Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:29:12Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:29:12Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:43:52Z }
 ---
 
 # Women's Custom Skirt Suit in Pinstripe Wool
@@ -200,7 +200,7 @@ Full Spec
 | Jacket build | Hand-basted canvas front, front darts, armholes stitched by hand, hand-finished buttonholes, fully lined |
 | Jacket pockets | Single welt hip pockets, two interior pockets |
 | Back and cuffs | Ventless; plain cuffs |
-| Buttons | Brown horn, hand-stitched and reinforced |
+| Buttons | Brown, hand-stitched and reinforced |
 | Skirt | Straight pencil skirt, knee length as standard or any length you enter, no pockets |
 | Skirt finish | Fully lined; 2 inch cotton-lined grip waistband; hidden center back zip; center back slit |
 | Fit | Slim, standard or relaxed, then refined on the test suit |

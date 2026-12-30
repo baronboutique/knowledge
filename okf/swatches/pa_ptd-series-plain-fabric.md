@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T15:36:52Z }
 ---
 
 # Fabric Swatches: PTD Series Plain
@@ -30,7 +30,7 @@ Every PTD Series Plain option that a published Baron Boutique product offers, wi
 
 - [Men’s All Season Wool Dress Pants](../products/menswear/mens-pants/flat-front-all-season-wool-pants.md)
 - [Men’s Essential Black Wool Trousers](../products/menswear/mens-black-wool-trousers.md)
-- [Merino Wool Cashmere Blend Suit](../products/menswear/mens-suits-blazers/merino-wool-cashmere-blend-suit.md)
+- [Men’s Merino Wool Cashmere Blend Suit, Two-Button, Custom Made](../products/menswear/mens-suits-blazers/merino-wool-cashmere-blend-suit.md)
 - [Women’s Bespoke Tuxedo, Menswear-Inspired With Satin Peak Lapels](../products/womenswear/tuxedos-for-women/mens-inspired-tuxedo.md)
 - [Women’s Black Pant Suit in Merino and Cashmere, Two-Button](../products/womenswear/suits-blazers-for-women/womens-essential-black-pant-suit.md)
 - [Women’s Formal Straight Leg Trousers in Wool and Cashmere](../products/womenswear/pants-for-women/womens-menswear-inspired-pants.md)

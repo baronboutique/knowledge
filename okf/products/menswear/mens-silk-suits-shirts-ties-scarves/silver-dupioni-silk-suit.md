@@ -1,15 +1,15 @@
 ---
 type: Product
 title: "Silver Dupioni Silk Suit - Bespoke Single-Breasted Tailored Menswear"
-description: "A bespoke silver dupioni silk suit tailored to your exact measurements, with a free test suit sent before any silk is cut."
+description: "A silver dupioni silk suit that reads as cool steel gray in daylight and luminous silver in the evening. 100% dupioni silk, with wide lapels, roped shoulders and pleated trousers."
 resource: https://baronboutique.com/silver-dupioni-silk-suit/
-tags: [men, suit, silk-suit, dupioni-silk, silk, silver, wedding, formalwear, bespoke, made-to-order]
+tags: [men, suit, dupioni-silk, silver, gray, 5-roll-2, wide-lapel, wedding, groom, evening, bespoke, made-to-order]
 sources:
   - id: canonical-page
     resource: https://baronboutique.com/silver-dupioni-silk-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-15T07:54:42Z
+    last_modified: 2026-12-29T09:31:50Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -17,30 +17,63 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2021/05/mens-fashion-suit-tailored-fit-single-breasted-pure-silver-silk.jpg"
-    alt: "Bespoke silver dupioni silk suit, front view — single-breasted 5-roll-2 button stance with wide portrait lapels, by Baron Boutique"
+    alt: "Men's silver dupioni silk suit jacket, gray in this light, with wide lapels and patch pockets, front view"
     width: 860
     height: 1318
   gallery:
     - url: "https://baronboutique.com/wp-content/uploads/2021/05/mens-fashion-suit-tailored-fit-single-breasted-lapel-view.jpg"
-      alt: "Silver dupioni silk suit lapel detail — wide structured portrait lapels with pick stitching and box-pleated chest patch pocket, Baron Boutique bespoke tailoring"
+      alt: "Wide lapel of a men's silver dupioni silk suit with pick stitching and a box-pleated chest pocket, close-up view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2021/05/mens-fashion-suit-tailored-fit-single-breasted-side-view.jpg"
-      alt: "Bespoke silver dupioni silk suit, side profile — roped shoulders, high double back vents, and boot-cut trouser silhouette, Baron Boutique"
+      alt: "Men's silver silk suit jacket in dupioni with roped shoulders, patch hip pocket and high back vents, side view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2021/05/mens-fashion-suit-tailored-fit-single-breasted-back-view.jpg"
-      alt: "Silver dupioni silk suit back view — high double back vents and full boot-cut trouser break, Baron Boutique bespoke tailored menswear"
+      alt: "Men's gray dupioni silk suit jacket with two high vents and the slubs running across the back, back view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2021/05/mens-fashion-suit-pants-tailored-fit-pure-silver-silk-front-view.jpg"
-      alt: "Bespoke dupioni silk suit trousers, front view — three forward-facing pleats, natural waist fastening, and slight boot-cut, silver silk"
+      alt: "Men's silver dupioni silk suit trousers with three pleats and a buckle side adjuster at the waist, front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2021/05/mens-fashion-suit-pants-tailored-fit-pure-silver-silk-interior-view.jpg"
-      alt: "Silver dupioni silk suit trouser interior detail — acetate lining, suspender buttons, buckle side adjuster, and skirt waistband, Baron Boutique"
+      alt: "Inside of men's silver dupioni silk suit trousers with the lined front, waistband and button tab, interior view"
       width: 860
       height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/silver-dupioni-silk.jpg"
+      alt: "Silver dupioni silk swatch for a men's silver silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/cream-dupioni-silk.jpg"
+      alt: "Cream dupioni silk swatch for a men's silver silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/white-dupioni-silk.jpg"
+      alt: "White dupioni silk swatch for a men's silver silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/english-khaki-dupioni-silk.jpg"
+      alt: "English Khaki dupioni silk swatch for a men's silver silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/blood-red-dupioni-silk.jpg"
+      alt: "Blood Red dupioni silk swatch for a men's silver silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/blue-dupioni-silk.jpg"
+      alt: "Blue dupioni silk swatch for a men's silver silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/cream-turquoise-dupioni-silk.jpg"
+      alt: "Cream Turquoise dupioni silk swatch for a men's silver silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
+    - url: "https://baronboutique.com/wp-content/uploads/2020/09/chocolate-dupioni-silk.jpg"
+      alt: "Chocolate dupioni silk swatch for a men's silver silk suit, showing the slubs and the color, close-up view"
+      width: 400
+      height: 400
   swatches:
     pa_dupioni-silk-fabric:
       ref: "../../../swatches/pa_dupioni-silk-fabric.md"
@@ -49,8 +82,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T10:00:55Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T09:31:50Z }
 ---
 
 # Silver Dupioni Silk Suit - Bespoke Single-Breasted Tailored Menswear
@@ -69,239 +102,185 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-A bespoke silver dupioni silk suit tailored to your exact measurements, with a free test suit sent before any silk is cut. Designed with a 5-roll-2 portrait lapel and sharp roped shoulders, it is available in 22 dupioni silk colors and 34 acetate lining options. The natural horizontal slub of pure dupioni silk reads as cool steel grey in daylight, then shifts to luminous silver under evening lighting—a depth and movement no flat-weave or synthetic silk can replicate. This is the 100% pure dupioni silk silhouette many master tailors choose for themselves.
+A silver dupioni silk suit that reads as cool steel gray in daylight and luminous silver in the evening. 100% dupioni silk, with wide lapels, roped shoulders and pleated trousers. It is made to your measurements. You try a free test suit in cotton at home, we correct the fit with you, and then we cut the silk. $719 for jacket and trousers.
+
+The Suit
+
+## A Silver Dupioni Silk Suit: Gray by Day, Silver at Night
+
+At a Glance
+
+| Cloth | 100% dupioni silk with horizontal slubs |
+| --- | --- |
+| Color | Steel gray in daylight, luminous silver in evening light |
+| Jacket | 5-roll-2 front, wide lapels, patch pockets, high double vents |
+| Trousers | Three pleats, side adjusters, slight boot cut |
+| Made for | Grooms, evening events, stages and cameras |
+| Care | Dry clean only |
+| First step | A free test suit in cotton, before we cut the silk |
+
+Many people look for a gray dupioni silk suit and find a silver one. Often it is the same cloth at two different hours. Outside at noon this silk reads as cool steel gray. In a reception hall, under warm lamps, it shifts to silver.
+
+That is why the suit rarely looks the same in two photographs from one wedding. The change comes from the slubs, small raised threads that run across the cloth and catch the light one by one.
+
+100% dupioni silk  
+ 5-roll-2  
+ Wide lapels  
+ Free test suit  
+ Made to your measurements
 
 ---
 
-Bespoke Dupioni Silk, Made to Your Measurements
+Free Test Suit
 
-## The silk suit that photographs correctly every time
+## Try the Shape in Cotton First
 
-Most silk suits sold online are photographed under controlled studio lighting, on a standard body, in a fused construction. They look exceptional in the image. In person – especially at the event they were bought for – they read flat, shapeless, or worse, like a costume. The problem is not silk. The problem is that the wrong silk, cut wrong, built wrong, cannot survive the gap between a product photo and a wedding venue. Men searching “silver silk suit” and “gray dupioni silk suit” are often looking for the same thing and finding the same disappointment.
+This is a strong shape: wide lapels, roped shoulders, pleated trousers. You should see it on yourself before any silk is cut. So we sew the whole suit in cotton, to your measurements, and send it to you.
 
-This suit is different because the fabric is different. Dupioni silk has a natural horizontal slub woven into every yard. That slub is why the cloth reads as cool steel grey in outdoor daylight and shifts toward luminous silver under the warm directional lighting at a reception hall. It is not a filter trick in a photograph. It is what the fabric does. A 5-roll-2 portrait lapel, canvas front, made to your exact measurements.
+Put it on over the shirt and shoes you plan to wear. Stand, sit, lift an arm, and take photos from the front, side and back. On our dupioni suits the sleeve length and the jacket length are what customers correct most often. Some also swap the patch pockets for slanted ones once they see the jacket on.
 
----
+1
 
-The Guarantee
+**Order and measure.** Choose the silk and the lining, then follow our [measuring guide](https://baronboutique.com/mens-measuring-guide/).
 
-## A free test suit ships before we cut the silk
+2
 
-Commissioning a silk suit online without seeing the fabric in person is a fair thing to be cautious about. We resolved that the only way that actually works: before a single inch of dupioni is cut, we make you a complete test suit in a comparable weight fabric, ship it to your door at no charge, and you try it on at home – over the shirt and shoes you plan to wear.
+**Wear the test suit.** Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. It is unlined, and it is yours to keep.
 
-You send us your fit notes. If anything needs adjusting – the shoulder line, the chest, the trouser break – we refine the pattern. Only once you confirm the fit do we cut the silk. The test suit is yours to keep.
+3
 
-Most online tailors skip this step. With silk, a garment made correctly from the first cut is a different result than one corrected afterward. This is why we do not skip it.
+**Tell us what to change.** We correct the pattern from your photos and notes.
 
-**Test suit cost:** Free **Who keeps it:** You **When silk is cut:** After you confirm fit
+4
+
+**Receive the silk suit.** Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
 
 ---
 
 The Silk
 
-## Why dupioni photographs differently from any other fabric
+## Why Gray Dupioni Silk Changes with the Light
 
-100% Pure Silk  
- Natural Horizontal Slub  
- 22 Colors  
- Light-Responsive  
- Wedding-Grade
+Dupioni starts with two silkworms that spin their cocoons together. The double thread that comes from them is uneven, thick in one place and thin in the next. Woven into cloth, the thick places become slubs. You may also see the name spelled dupion. Raw silk is something else: matte, softer and without this glow.
 
-Dupioni is woven from the reeled thread of two silkworms whose cocoons merge during spinning. The result is a natural horizontal slub – an irregular crosswise texture that cannot be replicated in plain-weave or synthetic silk. It is this slub that gives dupioni its directional light response: the cloth holds light differently at every angle, which is why it does not look the same in two photographs taken at the same event from different positions. In silver, that property is most visible. Restrained and cool in natural daylight. Luminous under the warm light of a ceremony or reception hall.
+On this suit the slubs run from side to side, as you can see on the lapel. Each one is a small ridge with a bright edge and a dark edge. When you turn, the bright edges move. A flat silver cloth cannot do that, and in polyester the shine sits on the whole surface at once.
 
-**A note on slub direction.** Every dupioni suit in the market runs the slub horizontally – the texture crosses the body. Baron has made dupioni suits with the slub running vertically, changing how the cloth drapes and how it catches light. In black dupioni, vertical slub reads as architectural. In silver, horizontal slub reads as luminous. Both are available on commission. [See what vertical slub does in black dupioni.](https://baronboutique.com/black-dupioni-silk-suit-3-roll-2/)
+The slubs can also run up and down, which makes a calmer and longer line. We cut our [black silk suit](https://baronboutique.com/black-dupioni-silk-suit-3-roll-2/) that way. If you want your silver suit cut like that, ask us before you order.
+
+What silk does not forgive: it creases, it marks with water and it has no stretch. It is a suit for days that matter, not for the office.
 
 ---
 
-Colors & Lining
+Colors
 
-## 22 dupioni silks. One suit, built for your event.
+## Silver, and Other Colors for This Cut
 
-The same construction – 5-roll-2 portrait lapel, canvas front, made to your measurements – is available in 22 dupioni silk colors. Silver is the default and the most requested. Below are the colors grouped by how they read in a room.
-
----
-
-For the Ceremony
-
-The formal palette. Colors that belong at a wedding or black-tie event without needing to explain themselves.
+Silver is the color in the photos. The same suit is made in every dupioni silk in the fabric selector, at the same price. These eight are a good place to start.
 
 Silver
 
+Weddings in any season. With a white shirt it looks clean and cool.
+
 Cream
 
+The warm answer to silver, for champagne, blush and garden weddings.
+
+White
+
+For strong sun and open air. The slubs keep it from looking flat.
+
+English Khaki
+
+Quiet and earthy. Wear it with tan shoes.
+
 Blood Red
+
+Red against a white shirt. Made for the evening.
 
 Blue
 
-Silver
+Clear and strong. It needs a plain white shirt and little else.
 
-The default. Cool and restrained in daylight, luminous under event lighting. The color that changes in every photograph from the same day – intentionally. The most searched dupioni color for weddings for a reason.
+Cream Turquoise
 
-Cream
-
-The warm alternative. Where silver reads metallic, cream reads ivory. Pairs with champagne, blush, and botanical wedding palettes. The groom who wants formality without the cool tone chooses this.
-
----
-
-For the Statement
-
-Worn by the person who has already owned a formal suit and wants the room to know the difference.
-
-Royal Gold
-
-Blood Red
-
-Purple
-
-Turquoise
-
-Royal Gold
-
-The one they photograph at the reception. Under warm event lighting, royal gold dupioni is the most luminous cloth in the room. It reads like wealth without announcing itself – the slub does that quietly.
-
-Blood Red
-
-The ceremony statement. Worn at Indian weddings, gala events, and formal occasions where the suit is meant to be remembered. The slub gives it depth that flat red silk never achieves.
-
----
-
-The Quiet Ones
-
-Less obvious. More remembered. The person who wore the khaki dupioni suit is the one guests ask about three years later.
-
-English Khaki
+Pale and fresh, for the beach or a summer party.
 
 Chocolate
 
-White
+Autumn evenings, with a cream shirt and brown shoes.
 
-Sea Green
-
-English Khaki
-
-Country-formal, worn with tan shoes and the confidence of someone who did not need to think twice. The most underrated color in the dupioni range. It ages beautifully and pairs with anything brown, olive, or cream.
-
-White
-
-For events in strong daylight – destination weddings, garden ceremonies, outdoor galas. The slub stops it looking synthetic. White dupioni has texture where white polyester has none.
-
-All 22 dupioni colors are available. The full palette is selectable on this page. Lining is selected separately – see below.
-
-The lining is the part nobody else sees – except you, every time you take the suit off. Choose from 34 acetate options: solid colors from black and burgundy to gold and teal, or patterned linings including paisley in four colorways. If you are unsure, note your preference at checkout and we will advise before cutting.
+Inside, choose from 30+ satin lining options. Grey Satin keeps the jacket calm, and White Paisley Satin gives you something to show when it opens.
 
 ---
 
 Construction
 
-## The Jacket
+## Wide Lapels, Roped Shoulders, Room in the Trousers
 
-| Construction | Canvas front – molds to your body with wear |
+This is a bespoke, single-breasted suit. The front is built on canvas, not glued. Over the years it takes the shape of your chest, and it is what holds the long roll of the lapel. The shoulders are roped, which means the top of the sleeve stands up a little where it meets the shoulder.
+
+The pockets are patches with a box pleat, one on the chest and two with flaps at the hips. At the back two high vents let the jacket fall straight when you put a hand in your pocket.
+
+The trousers sit at the natural waist with three forward pleats, buckle side adjusters and buttons for suspenders. Below the knee they open into a slight boot cut.
+
+Front
+
+Three pleats and a buckle at the side, so you need no belt.
+
+Inside
+
+A grip in the waistband holds your shirt, and the front is lined to the knee.
+
+---
+
+Who It Is For
+
+## Who Should Wear a Silver Silk Suit
+
+Grooms
+
+Your photos run from midday to midnight. This suit changes with them.
+
+People on a stage
+
+Hosts, speakers, musicians. The slubs give a camera something to hold on to.
+
+Anyone tired of navy
+
+It is formal, it is not dark, and few other guests will have one.
+
+Many know the gray dupioni silk suit from Michael Corleone in The Godfather Part II. Ours is a different suit with its own wide lapel, yet the reason to wear one is the same: it is noticed without being loud.
+
+If you prefer a two-button jacket with a medium lapel, see our [men’s dupioni silk suit](https://baronboutique.com/mens-silk-suit-in-dupioni-silk/). It is the simpler cut in the same silk.
+
+---
+
+Full Spec
+
+## Silver Dupioni Silk Suit, Specification
+
+| Fabric | 100% dupioni silk, horizontal slubs, vertical on request |
 | --- | --- |
-| Button stance | 5-roll-2 – lapel rolls naturally to the second button |
-| Lapels | Wide portrait, structured – 3.5 to 4.5 inches |
-| Shoulders | Roped with hand-stitched shoulder pads |
-| Armholes | Hand-stitched |
-| Stitching | Pick stitching at collar, lapels, and front hem |
-| Exterior pockets | Box-pleated chest patch pocket; box-pleated hip patch pockets with flap |
+| Jacket | Single-breasted, tailored to your body measurements |
+| Front | Canvas front |
+| Buttons | 5-roll-2, hand-stitched and reinforced |
+| Lapels | Wide, 3.5 to 4.5 inches |
+| Shoulders | Roped, hand-stitched shoulder pads and armholes |
+| Stitching | Pick stitching on collar, lapels and front hem |
+| Outside pockets | Box-pleated chest patch pocket, two box-pleated hip patch pockets with flaps |
 | Interior pockets | Three |
-| Buttonholes | Hand-finished throughout |
-| Sleeve buttons | 6 working cuff buttons, spaced stance |
-| Buttons | Stitched and reinforced by hand |
-| Vents | High double back vents |
-| Lining | Acetate – 34 options |
-
-## The Trousers
-
-| Cut | Three forward-facing pleats, natural waist fastening |
-| --- | --- |
-| Silhouette | Slight boot-cut below the knee |
-| Lining | Acetate-lined to the front knee |
-| Waistband | Buckle side adjuster, suspender buttons, grip-reinforced interior |
-| Closure | Zipper fly with round extended button tab |
-| Buttonholes | Hand-finished |
-
-Want a different lapel width, a single vent, a three-piece with vest, or a different trouser silhouette? Add the details to the order notes at checkout and we will confirm before we start.
-
----
-
-Who This Is For
-
-## Who this suit is for
-
-Grooms who want the ceremony photographs to hold up twenty years from now
-
-Silver dupioni responds to light differently in every photograph taken at the same event. The outdoor portraits and the reception shots will not look the same suit. They will look better.
-
-Men who ordered a silk suit online and received something disappointing
-
-The problem was not silk. It was a fused front and a standardized cut that fit nobody. Dupioni on a canvas front, made to your measurements, is a different product category entirely.
-
-Men who will be photographed from every angle at a formal event
-
-Speakers, award recipients, panelists, wedding party principals. Dupioni’s slub means no angle is flat. The suit reads as presence on camera without requiring any effort.
-
-Men who want a formal suit that is not navy, black, or charcoal
-
-Silver reads as a deliberate choice. It pairs with any wedding palette, works at any formal occasion, and does not look like a compromise or a departure. It looks considered.
-
-Men who want something a tailor has not made for anyone else on their block
-
-Vertical slub orientation, bespoke lapel widths, three-piece configuration, custom lining. If you have a specific request, write it in the order notes. We will tell you what is possible before we start.
-
----
-
-How to Order
-
-## Six steps from order to your suit
-
-1
-
-**Choose and submit**  
-Select your dupioni silk color (22 options) and acetate lining (34 options). Enter your measurements and any custom requests in the measurement form, on the product page or after checkout. Checkout through PayPal – no PayPal account required, any major card accepted through guest checkout.
-
-2
-
-**We make your test suit**  
-Before the silk is touched, we make a full test suit in a comparable weight fabric to your measurements and ship it to your door at no charge.
-
-3
-
-**You confirm the fit**  
-Try it on at home over the shirt and shoes you plan to wear. Send us your fit notes and photos.
-
-4
-
-**We refine the pattern**  
-If anything needs adjusting, we update the pattern before the silk is cut. No adjustment is too small.
-
-5
-
-**We cut and construct your suit**  
-Canvas front, hand-stitched armholes, hand-finished buttonholes, roped shoulders. Construction takes 3 to 4 weeks once fit is confirmed.
-
-6
-
-**Worldwide delivery**  
-Ships via trackable courier worldwide. You receive tracking from dispatch. Delivery is 5 to 10 days after dispatch.
-
-**Production time:** 3 to 4 weeks for the test suit, 3 to 4 weeks for the final suit **Payment:** PayPal (card accepted, no account needed) **Vest option:** Available at additional charge **Care:** Dry-clean only
-
----
-
-Compare
-
-## Three ways to buy a silk suit
-
-Three realistic options for someone looking for a silk suit for a wedding or formal occasion. Here is how they actually differ.
-
-| Retail Silk Suit | Baron Boutique | Online MTM Tailor |
-| --- | --- | --- |
-| Polyester or flat-weave silk | 100% pure dupioni silk – horizontal or vertical slub | Varies by supplier – often undisclosed |
-| Fused front – degrades over time | Canvas front – molds to your body, does not degrade | Fused or partial canvas – rarely specified |
-| No test garment – you receive what they cut | Free test suit before silk is cut – yours to keep | No test garment – adjustments after delivery |
-| Standard sizing – no body fits a standard | Made to your exact measurements | Made to measurements – no fit confirmation |
-| 3 to 5 colors typical | 22 dupioni silk colors, 34 lining options | Limited selection, varies by stock |
-| Horizontal slub only – if dupioni at all | Horizontal or vertical slub, your choice | Horizontal only |
+| Cuffs | Six working buttons, spaced |
+| Vents | Two high back vents |
+| Buttonholes | Hand-finished buttonholes |
+| Lining | Satin, 30+ lining options |
+| Trousers | Three forward pleats, slight boot cut |
+| Waistband | Buckle side adjusters, suspender buttons, grip inside |
+| Closure | Zip fly with a round extended button tab |
+| Trouser lining | Lined to the front knee, complete lining on request at no additional cost |
+| Test suit | In cotton, free, yours to keep |
+| Production time | 3 to 4 weeks for the test suit, 3 to 4 weeks for the final suit; delivery 5 to 10 days after dispatch |
+| Care | Dry clean only |
+| Price | $719 for jacket and trousers |
 
 ---
 
@@ -317,52 +296,56 @@ Our clients come back because the fit is right and we answer emails. Every garme
 
 ---
 
-Questions & Answers
+Questions and Answers
 
-## Frequently asked questions
+## Gray and Silver Silk Suit Questions
 
-Is a gray dupioni silk suit the same as a silver dupioni silk suit?
+### Is a gray dupioni silk suit the same as a silver one?
 
-Yes. Silver and gray describe the same cloth under different light. In natural daylight, silver dupioni reads as cool steel grey. Under the warm directional lighting at a wedding venue or formal event, the same cloth shifts toward luminous silver. Both search terms describe this product. If you are searching for a gray dupioni silk suit for a wedding, this is it.
+Yes, here it is one cloth. In daylight silver dupioni reads as cool steel gray, and under warm evening light it turns to luminous silver. If you searched for a gray dupioni silk suit, choose Silver in the fabric selector.
 
-What makes dupioni silk look different from other silk?
+### Is a silver silk suit too shiny for a wedding?
 
-Dupioni is woven from the reeled thread of two silkworms whose cocoons merge during spinning. This produces a natural horizontal slub – an irregular crosswise texture – that no flat-weave or synthetic silk can replicate. The slub gives the fabric its directional light response: it reads differently from every angle and under every light source. This is why dupioni photographs with depth that polyester and plain-weave silk cannot produce.
+Dupioni is less shiny than satin, because the slubs break up the light. The jacket glows in some places and stays quiet in others. For a groom that is usually right. As a guest, wear it to an evening wedding, or choose English Khaki, which draws less attention.
 
-What is the difference between horizontal and vertical slub in dupioni?
+### What shirt, tie and shoes go with a gray silk suit?
 
-In a standard dupioni suit, the slub runs horizontally across the body. Light catches it laterally as you move, adding texture that reads as depth from the front. Baron has made dupioni suits with the slub running vertically – the texture falls with the garment instead of across it. The visual effect is elongating and architectural. In black dupioni, vertical slub changes the entire character of the cloth. See the black dupioni 3-roll-2 suit for an example.
+A white shirt first, then a dark silk or knitted tie in navy, burgundy or black. Black shoes make the suit formal, and dark brown makes it softer. If you want color, do what the photos show: a red shirt and a red pocket square, and no tie at all.
 
-What is the 5-roll-2 button stance?
+### What is a 5-roll-2 jacket?
 
-A 5-roll-2 jacket has five buttons on the front placket, but the lapel rolls naturally to the second button. Only the lower two or three buttons are ever fastened. The effect is a longer lapel roll than a standard two-button jacket – the roll point sits higher on the chest, making the silhouette more vertical and more formal. It is the configuration tailors choose for themselves when they want a single-breasted suit that reads as genuinely tailored, not default.
+It has five buttons down the front, and only the last two are there to be used. The canvas inside lets the lapel roll past the upper ones, so you get a long, wide lapel and an open chest. You fasten one button at the waist and leave the lowest one open.
 
-How does the free test suit work?
+### Does dupioni silk wrinkle?
 
-After you place your order and submit your measurements, we make a full test suit in a comparable weight fabric before touching the dupioni. We ship it to you at no charge. You try it on at home, send your fit notes and photos, and we adjust the pattern where needed. Once you confirm the fit, we cut the silk. The test suit is yours to keep. We only cut the dupioni when the pattern is confirmed.
+Yes, more than wool. After a long dinner you will see lines at the elbows and behind the knees, and the crisp cloth keeps them until you steam it. The three pleats help here, since the trousers have room when you sit down.
 
-Can I change the lapel width, add a vest, or request a custom detail?
+### Can I have a narrower lapel, one vent or slanted pockets?
 
-Yes. The default is a wide portrait lapel at 3.5 to 4.5 inches, high double back vents, and a two-piece configuration. A narrower lapel, a single vent, a vest to make it a three-piece, or a different trouser silhouette are all available. Add your requests in the order notes at checkout and we will confirm before production begins.
+Yes to all three. The wide lapel, patch pockets and high double vents are our standard for this suit, and many customers change something. Write it in the comment box on the measurement form, send it with the form on this page, or email it with your order number.
 
-Is this suit appropriate for a wedding?
+### Can the silver suit be made as a tuxedo?
 
-Yes. Dupioni silk is a formal fabric. Silver is the most requested dupioni color for weddings – it photographs under both natural and event lighting without looking flat, it pairs with any palette from botanical to minimalist, and the 5-roll-2 construction places it at the formal end of single-breasted tailoring. Order with the full 6-week lead time when buying for a specific event date.
+Yes. We add silk satin to the lapels and a satin stripe to the trousers, and the dupioni itself stays silver. Please ask with the form below the Add to Cart button, and we agree the details and the price with you.
 
-How long does it take?
+### What does the suit cost, and is the test suit included?
 
-Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. We ship worldwide via trackable courier and provide tracking from dispatch. If you have a firm event date, contact us before ordering and we will confirm whether the timeline is achievable.
+$719 for jacket and trousers in any color, with the test suit included. A vest to make it a three-piece is an additional charge, and we tell you the price before we start.
 
-How do I care for a dupioni silk suit?
+### How long before the wedding should I order?
 
-Dry-clean only. Do not spot-clean with water – dupioni marks easily from direct moisture contact. Hang on a wide suit hanger between wears and allow it to breathe. The natural slub hides minor surface creases better than plain-weave silk does. Store in a breathable garment bag between seasons. With proper care, a dupioni silk suit holds its structure and character for many years.
+Allow 6 to 8 weeks in total, and order as early as you can. Send us the wedding date with your order, so we can tell you early if the time is short.
+
+### How do I look after dupioni silk?
+
+Dry clean only. Keep water away from it, because a drop can leave a ring, and do not try to clean a spot yourself. Between wears hang it on a wide hanger and let it breathe for a day.
 
 ## Categories
 
 - Men › Real Silk Eventwear
 - Men › Suits & Blazers
 
-**Related terms:** grey raw silk suit, silver groom suit, shantung suit men, light grey silk two piece, dupioni silk single-breasted suit, silver silk suit for men
+**Related terms:** gray dupioni silk suit, silver silk suit, grey silk suit, groom silk suit, wedding suit, custom made silk suit
 
 ## Related
 

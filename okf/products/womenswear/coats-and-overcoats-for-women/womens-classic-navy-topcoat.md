@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-classic-navy-topcoat/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:08Z
+    last_modified: 2026-12-28T05:45:37Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -28,8 +28,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:45:37Z }
 ---
 
 # Women's Navy Wool Cashmere Coat, Tailored Single-Breasted
@@ -48,7 +48,7 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-A women's navy wool cashmere coat for every morning of every winter: knee length, single-breasted and cut to your measurements in 95% wool and 5% cashmere with a canvas front. Navy outlasts black, the blend outlasts pure cashmere, and a free test coat in cotton settles the fit first. 95% wool, 5% cashmere, navy by default Three-button front, notch lapels, chest pocket Knee length; slim, standard or relaxed fit Satin lining in your color, black horn buttons Free test coat in cotton, yours to keep
+A women's navy wool cashmere coat for every morning of every winter: knee length, single-breasted and cut to your measurements in 95% wool and 5% cashmere with a canvas front. Navy outlasts black, the blend outlasts pure cashmere, and a free test coat in cotton settles the fit first. 95% wool, 5% cashmere, navy by default Three-button front, notch lapels, chest pocket Knee length; slim, standard or relaxed fit Satin lining in your color, black buttons Free test coat in cotton, yours to keep
 
 The Coat
 
@@ -147,7 +147,7 @@ Full Spec
 | Construction | Canvas front, minimal shoulder pads, hand-stitched armholes, hand-finished buttonholes |
 | Pockets | Chest welt pocket, hip pockets with flaps, two interior pockets |
 | Cuffs | Three-button vented cuffs |
-| Buttons | Black horn, hand-stitched and reinforced |
+| Buttons | Black, hand-stitched and reinforced |
 | Back | Center vent |
 | Length | Knee length; any length on request |
 | Fit | Slim, standard or relaxed, set in the test coat |

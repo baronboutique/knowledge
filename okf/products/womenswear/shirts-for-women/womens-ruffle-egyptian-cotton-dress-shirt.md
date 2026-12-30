@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-ruffle-egyptian-cotton-dress-shirt/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:07Z
+    last_modified: 2026-12-28T06:47:48Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -63,8 +63,8 @@ x-baron-media:
       ref: "../../../swatches/pa_egyptian-cotton-fabric.md"
       terms: ["black-egyptian-cotton", "blue-egyptian-cotton", "lavender-egyptian-cotton", "light-blue-egyptian-cotton", "light-purple-egyptian-cotton", "pink-egyptian-cotton", "sky-blue-egyptian-cotton", "white-egyptian-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T06:47:48Z }
 ---
 
 # Women's White Ruffle Collar Shirt in Egyptian Cotton
@@ -232,7 +232,7 @@ Full Spec
 | Sleeves | One-piece long sleeves, wrist placket |
 | Cuff | Single-button notched cuff with ruffle |
 | Yoke | None |
-| Pockets | None; add one with the customizer |
+| Pockets | None as standard; one can be added on request |
 | Seams | Flat-felled |
 | Hem | Curved shirttail hem |
 | Buttons | Matching, hand-stitched; machine-made buttonholes |
@@ -290,7 +290,7 @@ Iron the ruffle while it is slightly damp, working from the stitched edge out to
 
 ### Does it have a chest pocket?
 
-No, to keep the front clean; you can add one with the free customizer.
+No, to keep the front clean. If you would like one, write it in the order notes at checkout, send it through the product contact form below the Add to Cart button, or email it to us with your order number.
 
 ### How do I care for it?
 

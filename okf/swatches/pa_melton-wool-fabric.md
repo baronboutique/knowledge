@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T19:38:28Z }
 ---
 
 # Fabric Swatches: Melton Wool Fabric
@@ -41,12 +41,12 @@ Every Melton Wool Fabric option that a published Baron Boutique product offers, 
 - [1989 Joker Inspired Purple Overcoat, Double-Breasted Melton Wool](../products/screen-inspired/1989-joker-purple-overcoat.md)
 - [2008 Joker Inspired Purple Trench Coat in Melton Wool](../products/screen-inspired/theatrical-villain-tailoring/2008-joker-trench-coat.md)
 - [2019 Joker Inspired Burgundy Suit, Three-Piece with Gold Waistcoat](../products/screen-inspired/theatrical-villain-tailoring/2019-joker-burgundy-suit.md)
-- [All Purpose Black Wool Topcoat](../products/menswear/mens-coats-and-overcoats/mens-all-purpose-black-topcoat.md)
-- [Camel Topcoat In Melton Wool](../products/menswear/mens-coats-and-overcoats/mens-camel-melton-wool-topcoat.md)
 - [Fourth Doctor Horror Of Fang Baker Coat](../products/menswear/frock-coats-for-men/fourth-doctor-baker-coat.md)
 - [James Bond Skyfall Peacoat](../products/screen-inspired/spy-tailoring/james-bond-navy-peacoat-from-skyfall.md)
-- [Long Melton Wool Greatcoat, Belted and Made to Your Length](../products/menswear/mens-double-breasted-peacoat.md)
-- [Men’s Debonair Coat](../products/menswear/mens-coats-and-overcoats/mens-debonair-coat.md)
+- [Men’s Black Wool Topcoat with Velvet Collar](../products/menswear/mens-coats-and-overcoats/black-wool-topcoat.md)
+- [Men’s Camel Topcoat in Melton Wool](../products/menswear/mens-coats-and-overcoats/camel-topcoat.md)
+- [Men’s Debonair Coat in Melton Wool, Shirt Collar](../products/menswear/mens-coats-and-overcoats/mens-debonair-coat.md)
+- [Men’s Melton Wool Greatcoat with Half-Belted Back, Made to Your Length](../products/menswear/mens-wool-greatcoat.md)
 - [Women’s Cobalt Blue Wool Coat](../products/womenswear/coats-and-overcoats-for-women/womens-cobalt-blue-wool-coat.md)
 - [Women’s Winter Dress Coat in Melton Wool](../products/womenswear/coats-and-overcoats-for-women/womens-wool-dress-coat.md)
 - [Women’s Wool Pea Coat, Double-Breasted](../products/womenswear/coats-and-overcoats-for-women/womens-pea-coat.md)

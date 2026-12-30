@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-tailored-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:09Z
+    last_modified: 2026-12-28T05:43:59Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -51,8 +51,8 @@ x-baron-media:
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:32:04Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:29:12Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:29:12Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:43:59Z }
 ---
 
 # Women's Business Suit, Tailor Made in Super 160s Wool
@@ -203,7 +203,7 @@ Full Spec
 | Jacket build | Hand-basted canvas front, front darts, armholes hand-stitched, hand-finished buttonholes, fully lined |
 | Pockets | Chest welt pocket, hip pockets with flaps, ticket pocket with flap, two interior pockets |
 | Back and cuffs | Side vents; four working buttons per sleeve, kissing |
-| Buttons | Black horn, hand-stitched and reinforced |
+| Buttons | Black, hand-stitched and reinforced |
 | Trousers | Tapered leg, flat front, zip fly, hook closure, slanted front pockets, plain back, belt loops |
 | Trouser finish | Lined at the front to the knee (to the hem if wool irritates); cotton-faced grip waistband; 3 inch blind hem sewn by hand |
 | Fit | Slim, standard or relaxed, then corrected on the test suit |

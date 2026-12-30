@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-work-suit-in-sharkskin/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:05Z
+    last_modified: 2026-12-29T06:49:13Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -50,8 +50,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T10:00:55Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T06:49:13Z }
 ---
 
 # Women's Sharkskin Suit for Work, Single-Button Jacket
@@ -171,7 +171,7 @@ The Cut
 | Four-button working cuffs | Real buttonholes at the sleeve, sewn once your sleeve length is confirmed on the test suit. |
 | Tapered trousers | Flat front, slanted pockets, a plain back with no back pockets, and a leg that narrows toward the ankle. |
 
-For a softer weave with a similar sheen see our **[women’s wool and silk suit](https://baronboutique.com/boutique-tailored-silk-and-wool-suit/)**, and for a black suit with a little cashmere our **[women’s black pant suit](https://baronboutique.com/womens-essential-black-pant-suit/)**.
+For a softer weave with a similar sheen see our **[women’s wool and silk suit](https://baronboutique.com/womens-wool-and-silk-suit/)**, and for a black suit with a little cashmere our **[women’s black pant suit](https://baronboutique.com/womens-essential-black-pant-suit/)**.
 
 ---
 
@@ -198,7 +198,7 @@ Full Spec
 | Jacket construction | Hand-basted canvas front, front darts, armholes stitched by hand, hand-finished buttonholes |
 | Pockets | Horizontal hip pockets with flaps, chest welt pocket, two interior pockets |
 | Back and sleeves | Center back vent; four-button working cuffs with kissing buttons |
-| Buttons | Black horn, hand-stitched and reinforced |
+| Buttons | Black, hand-stitched and reinforced |
 | Trousers | Tapered, flat front, zip fly, button waistband, slanted front pockets, plain back, 1.75 inch belt loops |
 | Trouser details | Grip waistband lined in cotton inside; front lined to the knee, extended to the hem on request; 3 inch blind hem finished by hand |
 | Fit | Slim, standard or relaxed, then adjusted on the test suit |

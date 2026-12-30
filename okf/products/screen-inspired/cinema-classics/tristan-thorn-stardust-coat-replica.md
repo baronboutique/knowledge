@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/tristan-thorn-stardust-coat-replica/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:57:03Z
+    last_modified: 2026-12-27T06:19:05Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -61,8 +61,8 @@ x-baron-media:
       ref: "../../../swatches/pa_collar-trim.md"
       terms: ["black-corduroy-collar-fabric", "black-leather-for-collar", "black-velvet-for-collar", "blue-velvet-collar-fabric", "brown-corduroy-collar-fabric", "brown-leather-for-collar", "brown-velvet-for-collar", "green-velvet-collar-fabric", "lavender-velvet-for-collar", "light-green-velvet-collar-fabric", "maroon-velvet-collar-fabric", "navy-corduroy-collar-fabric", "navy-velvet-collar-fabric", "oxblood-corduroy-collar-fabric", "red-velvet-collar-fabric", "main-fabric-collar", "tan-corduroy-collar-fabric"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:05Z }
 ---
 
 # Tristan Thorn Stardust Coat Replica

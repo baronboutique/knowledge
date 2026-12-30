@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-glen-plaid-cashmere-scarf-tan-white/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:15Z
+    last_modified: 2026-12-27T06:18:57Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -52,8 +52,8 @@ x-baron-media:
       height: 826
 verified:
   - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:18:57Z }
 ---
 
 # Men's Glen Plaid Cashmere Scarf – Tan & White Houndstooth

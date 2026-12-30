@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-mohair-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-20T03:52:13Z
+    last_modified: 2026-12-29T06:49:11Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -75,8 +75,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:29:12Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:29:12Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T10:00:55Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T06:49:11Z }
 ---
 
 # Women's Mohair Suit in Mohair and Wool, Two-Button
@@ -224,7 +224,7 @@ Two back pockets; the seat is one of the points checked on the test suit.
 | Piped hip pockets with flaps, chest welt pocket | Traditional suit pockets that stay flat in a crisp cloth. |
 | Straight-leg trousers | A long, clean line that falls straight from the hip, with belt loops and two back pockets. |
 
-Want only a mohair blazer, or a mohair suit jacket over different trousers? Ask through the Ask a question about this piece form. For a softer cloth with a similar sheen, see our **[women’s wool and silk suit](https://baronboutique.com/boutique-tailored-silk-and-wool-suit/)**; for the lightest suit for heat, our **[women’s tropical wool pantsuit](https://baronboutique.com/womens-performance-tropical-wool-pantsuit/)**.
+Want only a mohair blazer, or a mohair suit jacket over different trousers? Ask through the Ask a question about this piece form. For a softer cloth with a similar sheen, see our **[women’s wool and silk suit](https://baronboutique.com/womens-wool-and-silk-suit/)**; for the lightest suit for heat, our **[women’s tropical wool pantsuit](https://baronboutique.com/womens-performance-tropical-wool-pantsuit/)**.
 
 ---
 

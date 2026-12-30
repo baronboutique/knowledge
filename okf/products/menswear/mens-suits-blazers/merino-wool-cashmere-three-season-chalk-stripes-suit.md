@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/merino-wool-cashmere-three-season-chalk-stripes-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:54:15Z
+    last_modified: 2026-12-28T05:42:40Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -45,8 +45,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:42:40Z }
 ---
 
 # Men's Chalk Stripe Suit, Custom Made in Super 120s Merino Wool-Cashmere
@@ -101,7 +101,7 @@ Available in five chalk stripe colorways: Light Grey, Grey, Dark Grey, Navy, and
 | Lapel buttonhole | 1 working left lapel buttonhole |
 | Pockets | Horizontal hip piped pockets with flap, chest welt pocket, ticket pocket |
 | Interior pockets | Four |
-| Lining | Fully lined in acetate, 34 colors available |
+| Lining | Fully lined in satin, 30+ colors available |
 | Shoulder | Hand-stitched shoulder pads for a sharp shoulder line |
 | Armholes | Hand-stitched |
 | Vents | Two side vents |
@@ -120,7 +120,7 @@ Available in five chalk stripe colorways: Light Grey, Grey, Dark Grey, Navy, and
 | Front pockets | Slanted side seam pockets |
 | Back pockets | Two piped pockets with button-through fastening |
 | Belt loops | 1.75-inch tall loops on waistband |
-| Lining | Acetate-lined to the front knee |
+| Lining | Lined to the front knee |
 | Waistband lining | Full skirt lining for clean, comfortable drape |
 | Waistband interior | Grip-reinforced for secure tuck-ins |
 | Buttonholes | All handmade |
@@ -152,7 +152,7 @@ You already own two or three plain suits. You want one that does something diffe
 
 ### Choose Your Stripe and Lining
 
-Select from five chalk stripe colorways – Light Grey, Grey, Dark Grey, Navy, and Black. Choose your acetate lining color from 34 options. Add your measurements and silhouette preference directly on this page. No emails, no appointments.
+Select from five chalk stripe colorways – Light Grey, Grey, Dark Grey, Navy, and Black. Choose your satin lining color from 34 options. Add your measurements and silhouette preference directly on this page. No emails, no appointments.
 
 2
 
@@ -195,9 +195,9 @@ Your finished suit ships via a trackable courier to the USA, UK, Canada, Austral
 | Construction | Canvas front – shapes to your body | Fused front – stiff, loses shape |
 | Sizing risk | Zero – free test suit confirms fit first | Returns, alterations at your cost |
 | Buttonholes | All handmade | Machine-worked |
-| Buttons | Black horn, hand-reinforced | Resin or plastic |
+| Buttons | Black, hand-reinforced | Resin or plastic |
 | Ticket pocket | Standard inclusion | Extra cost or not available |
-| Lining choice | 34 acetate colors, your pick | One lining, take it or leave it |
+| Lining choice | 30+ satin colors, your pick | One lining, take it or leave it |
 | Silhouette | Your choice – slim to relaxed | One cut per size range |
 
 ## Free Test Suit – Why We Do It and Why It Matters

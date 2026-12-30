@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-dark-blue-linen-cotton-shirt/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:05Z
+    last_modified: 2026-12-27T06:19:34Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -75,8 +75,8 @@ x-baron-media:
       ref: "../../../swatches/pa_linen-cotton-blend-fabric.md"
       terms: ["black-linen-cotton", "brown-linen-cotton", "dark-blue-linen-cotton", "gold-linen-cotton", "light-khaki-linen-cotton", "lilac-linen-cotton", "lime-linen-cotton", "off-white-linen-cotton", "stone-grey-linen-cotton", "turquoise-linen-cotton", "white-linen-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:34Z }
 ---
 
 # Men's Linen-Cotton Shirt, Short Sleeves, Custom Made

@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T10:00:55Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T10:00:55Z }
 ---
 
 # Fabric Swatches: Dupioni Silk Fabric
@@ -44,9 +44,9 @@ Every Dupioni Silk Fabric option that a published Baron Boutique product offers,
 
 ## Offered on
 
-- [Mens Silk Blazer Dupioni Silk](../products/menswear/mens-silk-suits-shirts-ties-scarves/dupioni-silk-blazer.md)
 - [Men’s 100% Dupioni Silk Suit, Custom Made to Your Measurements](../products/menswear/mens-silk-suits-shirts-ties-scarves/mens-silk-suit-in-dupioni-silk.md)
 - [Men’s Dupioni Silk Trousers](../products/menswear/mens-dupioni-silk-trousers.md)
+- [Men’s Silk Blazer in Dupioni Silk, One-Button, Custom Made](../products/menswear/mens-silk-suits-shirts-ties-scarves/dupioni-silk-blazer.md)
 - [Prince Vlad Dracula London Suit](../products/screen-inspired/cinema-classics/vlad-dracula-london-suit.md)
 - [Silver Dupioni Silk Suit – Bespoke Single-Breasted Tailored Menswear](../products/menswear/mens-silk-suits-shirts-ties-scarves/silver-dupioni-silk-suit.md)
 - [The Black Dupioni Silk Suit for Men – 3 Button Roll to 2](../products/menswear/mens-silk-suits-shirts-ties-scarves/black-dupioni-silk-suit-3-roll-2.md)

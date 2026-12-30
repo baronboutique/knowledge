@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-sharkskin-jacket/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:05Z
+    last_modified: 2026-12-28T05:44:07Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -58,8 +58,8 @@ x-baron-media:
       terms: ["black-leather-for-collar", "black-velvet-for-collar", "brown-leather-for-collar", "brown-velvet-for-collar"]
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:44:07Z }
 ---
 
 # Women's Leather-Trimmed Sharkskin Blazer, Custom Made
@@ -211,7 +211,7 @@ Full Spec
 | Construction | Hand-basted canvas front, darted front, hand-stitched armholes, hand-finished buttonholes, fully lined |
 | Pockets | Chest welt pocket, piped hip pockets with flaps, two interior pockets |
 | Back and cuffs | Center vent; plain cuffs |
-| Buttons | Brown horn, hand-stitched and reinforced |
+| Buttons | Brown, hand-stitched and reinforced |
 | Fit | Slim, standard or relaxed, then refined on the test blazer |
 | Test blazer | Free, in cotton, yours to keep |
 | Production | 3 to 4 weeks for the test blazer, 3 to 4 weeks for the final blazer |

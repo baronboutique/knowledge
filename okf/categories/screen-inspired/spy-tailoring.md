@@ -15,8 +15,8 @@ sources:
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T19:38:28Z }
 ---
 
 # Spy Tailoring
@@ -89,7 +89,7 @@ Try on the test garment and note anything that needs adjusting — jacket length
 - [James Bond No Time To Die Beige Corduroy Suit](../../products/screen-inspired/spy-tailoring/no-time-to-die-beige-corduroy-suit-james-bond.md)
 - [James Bond Skyfall Grey Suit](../../products/screen-inspired/spy-tailoring/james-bond-gray-sharkskin-suit-skyfall.md)
 - [James Bond Skyfall Peacoat](../../products/screen-inspired/spy-tailoring/james-bond-navy-peacoat-from-skyfall.md)
-- [Mens Fitted Peacoat Black Quantum Of Solace Ending](../../products/menswear/quantum-of-solace-peacoat.md)
+- [Men's Black Fitted Peacoat with High Collar in Wool Cashmere](../../products/menswear/black-fitted-peacoat.md)
 - [Silk Nehru Jacket James Bond Dr. No](../../products/screen-inspired/spy-tailoring/dr-no-silk-jacket.md)
 
 **Related terms:** James Bond suits, 007 style clothing, Daniel Craig suit replica, Bond coat, spy movie outfits, james bond linen suit, james bond suit, james bond outfits, james bond replica clothing, james bond replica jacket

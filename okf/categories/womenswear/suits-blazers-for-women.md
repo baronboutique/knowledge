@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-10-21T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-21T03:00:04Z }
+  - { by: human:baron-boutique, at: 2026-12-29T10:30:40Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T10:00:55Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T10:00:55Z }
 ---
 
 # Suits & Blazers
@@ -99,7 +99,7 @@ Every adjustment is applied, then your suit is cut and hand-tailored in your cho
 - [Women's Unlined Linen Duster Coat](../../products/womenswear/linen-dress-jacket-with-notch-collar.md)
 - [Women's Velvet Tuxedo Jacket With Silk Satin Peak Lapels](../../products/womenswear/tuxedos-for-women/womens-tailored-velvet-tuxedo-jacket.md)
 - [Women's White Pinstripe Double-Breasted Suit in Cream Merino Wool](../../products/womenswear/womens-off-white-pinstripe-double-breasted-suit.md)
-- [Women's Wool and Silk Blend Suit, Three-Button Jacket](../../products/womenswear/wedding-suits-for-women/boutique-tailored-silk-and-wool-suit.md)
+- [Women's Wool and Silk Suit, Three-Button, Custom Made](../../products/womenswear/wedding-suits-for-women/womens-wool-and-silk-suit.md)
 
 **Related terms:** women's custom suits, made to measure suit for women, ladies business suits, tailored pant suits, interview suit women, custom sport coats for women, custom blazer for women, womens tailored suits, mohair suit, female tailored suits
 

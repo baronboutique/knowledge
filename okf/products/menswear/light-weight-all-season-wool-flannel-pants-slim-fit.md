@@ -1,7 +1,7 @@
 ---
 type: Product
 title: "Men's Slim Flannel Dress Pants in Burgundy Wool Flannel"
-description: "Men's flannel dress pants cut to your measurements in 10 oz Super 120s wool flannel, shown in burgundy: soft, warm and made for evenings."
+description: "Men's flannel dress pants cut to your measurements in 10 to 12 oz Super 120s wool flannel, shown in burgundy: soft, warm and made for evenings."
 resource: https://baronboutique.com/light-weight-all-season-wool-flannel-pants-slim-fit/
 tags: [men, pants, flannel, wool, slim-fit, all-season, workwear, bespoke, made-to-order]
 sources:
@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/light-weight-all-season-wool-flannel-pants-slim-fit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:09Z
+    last_modified: 2026-12-29T15:20:28Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -74,8 +74,8 @@ x-baron-media:
       ref: "../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T15:20:28Z }
 ---
 
 # Men's Slim Flannel Dress Pants in Burgundy Wool Flannel
@@ -94,7 +94,7 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Men's flannel dress pants cut to your measurements in 10 oz Super 120s wool flannel, shown in burgundy: soft, warm and made for evenings. Slim cut, flat front, buckle side adjusters instead of belt loops, hook closure, slanted pockets, piped back pockets and a front lined to the knee in satin. Your first pair is a free test trouser in cotton.
+Men's flannel dress pants cut to your measurements in 10 to 12 oz Super 120s wool flannel, shown in burgundy: soft, warm and made for evenings. Slim cut, flat front, buckle side adjusters instead of belt loops, hook closure, slanted pockets, piped back pockets and a front lined to the knee in satin. Your first pair is a free test trouser in cotton.
 
 The Trouser
 
@@ -102,7 +102,7 @@ The Trouser
 
 At a Glance
 
-| Cloth | 10 oz Super 120s wool flannel, softly brushed |
+| Cloth | 10 to 12 oz Super 120s wool flannel, softly brushed |
 | --- | --- |
 | Color | Burgundy in the photos; nine more flannel colors, from red to light grey |
 | Cut | Slim, flat front, leg-lengthening |
@@ -110,14 +110,14 @@ At a Glance
 | Care | Machine washable; dry clean recommended |
 | First step | A free cotton test trouser to set the beltless waist |
 
-Men’s flannel dress pants do not have to be gray. In burgundy, flannel becomes a statement trouser for dinners, holiday parties and evening events: rich in color, soft in texture and still unmistakably tailored. These are cut to your measurements in a 10 oz Super 120s wool flannel, slim through the leg, with a flat front, slanted pockets and buckle side adjusters in place of belt loops.
+Men’s flannel dress pants do not have to be gray. In burgundy, flannel becomes a statement trouser for dinners, holiday parties and evening events: rich in color, soft in texture and still unmistakably tailored. These are cut to your measurements in a 10 to 12 oz Super 120s wool flannel, slim through the leg, with a flat front, slanted pockets and buckle side adjusters in place of belt loops.
 
 Flannel is brushed after weaving, which lifts a soft nap on the surface. On burgundy that nap gives the color depth, so it glows rather than shines. The waistband closes with a hook and has a grip inside to hold your shirt, the front of each leg is lined to the knee in satin from the selector, and the piped back pockets button through.
 
 Burgundy is shown in the photos. The same flannel comes in red, camel, chocolate brown, blue (a navy), black, charcoal, dark grey, grey and light grey, for anyone who wants the slim, beltless cut in a quieter color.
 
 Burgundy flannel  
- 10 oz Super 120s wool flannel  
+ 10 to 12 oz Super 120s wool flannel  
  Slim cut  
  Buckle side adjusters  
  Free test trouser
@@ -193,7 +193,7 @@ The cut is slim and leg-lengthening, and the waistband has no belt loops. Buckle
 | Hook closure | A flat hook and bar at the waistband |
 | Piped back pockets | Buttoned through so they lie flat |
 
-Slim flannel works because this cloth is lighter than traditional flannel: at 10 oz it drapes closer to the leg without bulk. A heavier flannel would look puffy in a slim cut.
+Slim flannel works because this cloth is lighter than traditional flannel: at 10 to 12 oz it drapes closer to the leg without bulk. A heavier flannel would look puffy in a slim cut.
 
 ---
 
@@ -201,7 +201,7 @@ Fabrics
 
 ## Super 120s Flannel in Ten Colors
 
-All ten colors are the same 10 oz Super 120s wool flannel: lighter than traditional flannel, warm enough for autumn and winter, and fine enough for a slim cut.
+All ten colors are the same 10 to 12 oz Super 120s wool flannel: lighter than traditional flannel, warm enough for autumn and winter, and fine enough for a slim cut.
 
 Burgundy
 
@@ -253,7 +253,7 @@ Full Spec
 
 | Name | Men’s Slim Flannel Dress Pants in Burgundy Wool Flannel |
 | --- | --- |
-| Cloth | Super 120s, 100% wool flannel, 10 oz |
+| Cloth | Super 120s, 100% wool flannel, 10 to 12 oz |
 | Colors | Burgundy in the photos; other flannel colors in the selector |
 | Cut | Slim, leg-lengthening; flat front; straighter on request |
 | Closure | Zip fly with hook closure |
@@ -306,13 +306,13 @@ Black shoes are the safest and most formal; dark brown works for daytime. Avoid 
 
 ### Does flannel work in a slim fit?
 
-Lighter flannel does. At 10 oz this cloth drapes close to the leg without bulk, so a slim cut stays neat. Heavy traditional flannels are better in a straighter cut.
+Lighter flannel does. At 10 to 12 oz this cloth drapes close to the leg without bulk, so a slim cut stays neat. Heavy traditional flannels are better in a straighter cut.
 
 ### Why side adjusters instead of belt loops?
 
 Side adjusters keep the waistband clean and uninterrupted under a jacket, which suits a slim, dressy trouser. They fine-tune the fit by a small amount, so the waist itself is set from your measurements and confirmed with the test trouser.
 
-### Is 10 oz flannel too warm?
+### Is 10 to 12 oz flannel too warm?
 
 It is a cool-weather cloth, comfortable from autumn to spring and in heated rooms. In summer heat a tropical wool or linen trouser is more comfortable.
 

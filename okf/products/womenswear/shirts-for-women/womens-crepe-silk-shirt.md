@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-crepe-silk-shirt/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:07Z
+    last_modified: 2026-12-27T06:19:27Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -95,8 +95,8 @@ x-baron-media:
       ref: "../../../swatches/pa_crepe-silk-fabric.md"
       terms: ["aqua-crepe-silk", "beetroot-crepe-silk", "black-crepe-silk", "buttercup-crepe-silk", "dark-blue-crepe-silk", "dark-grey-crepe-silk", "lavender-crepe-silk", "light-grey-crepe-silk", "lime-crepe-silk", "mandarin-red-crepe-silk", "orange-crepe-silk", "red-crepe-silk", "rose-crepe-silk", "royal-blue-crepe-silk", "sage-crepe-silk", "white-crepe-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:27Z }
 ---
 
 # Women's Crepe Silk Shirt With Chest Pockets

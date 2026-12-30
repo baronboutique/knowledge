@@ -15,8 +15,8 @@ sources:
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T19:38:28Z }
 ---
 
 # Frock Coats
@@ -96,12 +96,12 @@ Your finished frock coat ships from Dubai by trackable courier, Your test coat t
 - [Eleventh Doctor's "Snowmen" Frock Coat](../../products/screen-inspired/eleventh-doctor-snowmen-frock-coat-replica.md)
 - [Fourth Doctor Horror Of Fang Baker Coat](../../products/menswear/frock-coats-for-men/fourth-doctor-baker-coat.md)
 - [Fourth Doctor Tom Baker's Wine Velvet Frock Coat](../../products/screen-inspired/4th-doctor-tom-baker-wine-velvet-frockcoat.md)
-- [Green Velvet Frock Coat](../../products/menswear/green-velvet-frock-coat.md)
+- [Men's Blue Frock Coat with Contrast Piping](../../products/menswear/blue-frock-coat.md)
+- [Men's Green Velvet Frock Coat, Double Breasted with Peak Lapels](../../products/menswear/green-velvet-frock-coat.md)
 - [Men's Linen Frock Coat, Tailored for Summer Weddings](../../products/menswear/frock-coats-for-men/mens-linen-frock-coat-summer-wedding.md)
-- [Men's Wool Flared Zip Tailcoat](../../products/menswear/frock-coats-for-men/mens-wool-flared-zip-tailcoat.md)
-- [Pirate Frock Coat in Velvet, Custom Made](../../products/menswear/frock-coats-for-men/pirate-frock-coat.md)
+- [Men's Wool Tailcoat with Gold Zip and Flared Back](../../products/menswear/frock-coats-for-men/mens-wool-flared-zip-tailcoat.md)
+- [Pirate Frock Coat in Velvet with Gold Buttons, Custom Made](../../products/menswear/frock-coats-for-men/pirate-frock-coat.md)
 - [Sherlock Holmes Coat, 2009 Film Inspired Black Corduroy Frock Coat](../../products/menswear/mens-coats-and-overcoats/sherlock-holmes-frock-coat.md)
-- [Time Lord Frock Coat (Oxford Blue)](../../products/menswear/time-lord-frock-coat-oxford-blue.md)
 - [Western Frock Coat in Wool, Custom Made](../../products/menswear/mens-frock-coat.md)
 
 **Related terms:** Victorian frock coat, men's long dress coat, steampunk coat, gothic wedding coat, custom frock coat, mens frock coat, modern frock coat, modern frock coat mens, mens frock coat uk, frock coat suit, frock coat, frock coat mens, frock coats, mens frock jacket

@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-iconic-wool-pants/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:06Z
+    last_modified: 2026-12-28T05:44:50Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -86,8 +86,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:44:50Z }
 ---
 
 # Women's Slim Tailored Bootcut Trousers in Super 140s Wool
@@ -201,7 +201,7 @@ The Wool
 
 The cloth is a 9 oz Super 140s worsted wool, 100% wool, in a plain weave. It is light enough for heated offices and most of the year, and the fine yarn drapes smoothly, which is what lets the opening below the knee fall cleanly instead of standing out stiffly.
 
-The front of each leg is lined in acetate to just below the knee, so the trousers slide over tights and the knees keep their shape. Choose the lining color in the selector above. If wool makes your skin itch, ask for the lining to run all the way to the hem, at no extra cost.
+The front of each leg is lined in satin to just below the knee, so the trousers slide over tights and the knees keep their shape. Choose the lining color in the selector above. If wool makes your skin itch, ask for the lining to run all the way to the hem, at no extra cost.
 
 ---
 
@@ -275,7 +275,7 @@ Full Spec
 | Front | Flat front, zip fly with hook closure |
 | Waistband | 1.5-inch waistband with five 1.75-inch belt loops, grip-lined to keep tops tucked in, waistband lining |
 | Pockets | Two slanted front pockets, two single-welt back pockets |
-| Lining | Acetate, front lined to the knee, choice of lining color; fully lined or unlined on request |
+| Lining | Satin, front lined to the knee, choice of lining color; fully lined or unlined on request |
 | Length | Set to the heel height you tell us, checked on the test pair |
 | Buttonholes | Hand-finished |
 | Buttons | Hand-stitched and reinforced |
@@ -321,7 +321,7 @@ A slim bootcut balances the hips with a slightly wider hem and, worn long over a
 
 ### What are these bootcut trousers made of?
 
-A 9 oz Super 140s worsted wool, 100% wool, with the front of each leg lined in acetate to just below the knee.
+A 9 oz Super 140s worsted wool, 100% wool, with the front of each leg lined in satin to just below the knee.
 
 ### Are these trousers lined?
 

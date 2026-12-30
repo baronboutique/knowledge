@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-pink-oxford-cotton-shirt/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:07Z
+    last_modified: 2026-12-27T06:19:27Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -30,8 +30,8 @@ x-baron-media:
       ref: "../../../swatches/pa_oxford-cotton-fabric.md"
       terms: ["butter-oxford-cotton", "cornflower-oxford-cotton", "indigo-oxford-cotton", "light-blue-oxford-cotton", "light-brown-oxford-cotton", "pink-oxford-cotton", "white-and-burgundy-stripe-oxford-cotton", "white-and-crimson-stripe-oxford-cotton", "white-and-purple-stripe-oxford-cotton", "white-and-sky-blue-stripe-oxford-cotton", "white-oxford-cotton"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:29:12Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:29:12Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:27Z }
 ---
 
 # Women's Pink Oxford Shirt, Button-Down Collar in Oxford Cotton

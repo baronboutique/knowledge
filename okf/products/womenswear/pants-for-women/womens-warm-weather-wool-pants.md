@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/womens-warm-weather-wool-pants/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:06Z
+    last_modified: 2026-12-28T05:44:56Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -33,8 +33,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:44:56Z }
 ---
 
 # Women's Dress Pants with Back Pockets in Mohair Wool
@@ -146,7 +146,7 @@ The Mohair Wool
 
 The cloth is an 8oz Super 140s mohair wool blend in a plain weave. It is light and open, so air moves through it, which makes these a comfortable choice for warm offices, summer commutes and travel. Mohair is a springy fiber, so the trousers shake out creases from sitting better than most wool, and it gives the cloth a faint natural sheen.
 
-The front of the trousers is lined in acetate to the knee, so the leg drapes smoothly and slides over the skin. If wool irritates your skin, we can extend the lining all the way to the hem on request.
+The front of the trousers is lined in satin to the knee, so the leg drapes smoothly and slides over the skin. If wool irritates your skin, we can extend the lining all the way to the hem on request.
 
 Want a finer wool for year-round wear, with your choice of lining? See our [lined wool trousers](https://baronboutique.com/womens-seasonless-pure-new-wool-pants/). For a slimmer, ankle-length line in open-weave fresco wool, see our [tapered dress pants](https://baronboutique.com/womens-fresco-wool-pants-for-all-season/).
 
@@ -165,7 +165,7 @@ Full Spec
 | Fly | Zip fly |
 | Front pockets | Slanted |
 | Back pockets | Two real single-welt pockets; flap or buttoned on request |
-| Lining | Acetate-lined to the front knee; fully lined or unlined on request |
+| Lining | Lined to the front knee; fully lined or unlined on request |
 | Hem | 3-inch hand-stitched blind hem |
 | Seam allowances | Ample, for future alteration |
 | Care | Machine wash cold on a gentle wool cycle and hang to dry, or dry clean |

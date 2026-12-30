@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-gold-raw-silk-shirt/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:05Z
+    last_modified: 2026-12-27T06:19:35Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -91,8 +91,8 @@ x-baron-media:
       ref: "../../../swatches/pa_raw-silk-fabric.md"
       terms: ["aqua-green-raw-silk", "blood-red-raw-silk", "brown-raw-silk", "gold-raw-silk", "grey-raw-silk", "hot-pink-raw-silk", "natural-raw-silk", "orange-raw-silk", "petrol-blue-raw-silk", "pink-raw-silk", "red-raw-silk", "steel-grey-raw-silk", "unprocessed-raw-silk", "yellow-raw-silk"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:35Z }
 ---
 
 # Men's Raw Silk Shirt in 100% Silk, Custom Made

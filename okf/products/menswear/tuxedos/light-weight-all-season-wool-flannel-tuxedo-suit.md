@@ -1,7 +1,7 @@
 ---
 type: Product
 title: "Men's Burgundy Flannel Tuxedo with Silk Satin Shawl Collar"
-description: "A flannel tuxedo for fall and winter evenings: burgundy Super 120s wool, 10 oz, with a shawl collar in black silk satin, one covered button and trousers that need no belt."
+description: "A flannel tuxedo for fall and winter evenings: burgundy Super 120s wool, 10 to 12 oz, with a shawl collar in black silk satin, one covered button and trousers that need no belt."
 resource: https://baronboutique.com/light-weight-all-season-wool-flannel-tuxedo-suit/
 tags: [men, tuxedo, dinner-jacket, burgundy, flannel, wool, shawl-collar, canvas-front, wedding, bespoke, made-to-order]
 sources:
@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/light-weight-all-season-wool-flannel-tuxedo-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-25T09:43:10Z
+    last_modified: 2026-12-29T15:18:18Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -70,8 +70,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-26T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T09:43:10Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T15:18:18Z }
 ---
 
 # Men's Burgundy Flannel Tuxedo with Silk Satin Shawl Collar
@@ -90,7 +90,7 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-A flannel tuxedo for fall and winter evenings: burgundy Super 120s wool, 10 oz, with a shawl collar in black silk satin, one covered button and trousers that need no belt. The cloth is matte, so the satin does the shining. Cut from your body measurements over a canvas front. Try it in cotton first, for free, and change what you like: peak lapel, black trousers or a softer shoulder. $789.
+A flannel tuxedo for fall and winter evenings: burgundy Super 120s wool, 10 to 12 oz, with a shawl collar in black silk satin, one covered button and trousers that need no belt. The cloth is matte, so the satin does the shining. Cut from your body measurements over a canvas front. Try it in cotton first, for free, and change what you like: peak lapel, black trousers or a softer shoulder. $789.
 
 The Tuxedo
 
@@ -98,7 +98,7 @@ The Tuxedo
 
 At a Glance
 
-| Cloth | Super 120s wool flannel, 10 oz, 100% wool |
+| Cloth | Super 120s wool flannel, 10 to 12 oz, 100% wool |
 | --- | --- |
 | Collar | Shawl, faced in black silk satin; peak at no extra cost |
 | Jacket | One covered button, two side vents, flap hip pockets |
@@ -223,7 +223,7 @@ Full Spec
 
 ## Specification
 
-| Fabric | Super 120s wool flannel, 100% wool, 10 oz |
+| Fabric | Super 120s wool flannel, 100% wool, 10 to 12 oz |
 | --- | --- |
 | Construction | Canvas front, hand-basted; hand-stitched armholes and shoulder pads |
 | Fastening | One button, single-breasted |
@@ -282,7 +282,7 @@ People search for both, and shops mix the names. Maroon is a brown red. Burgundy
 
 ### Will I be too hot in flannel?
 
-In a heated ballroom in December, no. Outdoors in July, yes. The cloth is 10 oz, a middle weight for flannel, and we would use it from fall to early spring. For summer, look at the [peak lapel tuxedo](https://baronboutique.com/peak-lapel-tuxedo/) in 8 oz tropical wool.
+In a heated ballroom in December, no. Outdoors in July, yes. The cloth is 10 to 12 oz, a middle weight for flannel, and we would use it from fall to early spring. For summer, look at the [peak lapel tuxedo](https://baronboutique.com/peak-lapel-tuxedo/) in 8 oz tropical wool.
 
 ### What are good tuxedo colors for a fall or winter wedding?
 

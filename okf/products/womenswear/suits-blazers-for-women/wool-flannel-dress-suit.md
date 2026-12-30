@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/wool-flannel-dress-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:05Z
+    last_modified: 2026-12-28T05:43:38Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -54,8 +54,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T05:43:38Z }
 ---
 
 # Women's Suit Dress in Wool Flannel, Jacket and Sheath Dress
@@ -186,7 +186,7 @@ Full Spec
 | --- | --- |
 | Jacket | Single-breasted, two buttons, notch lapels 2.5 to 3 inches, no outside pockets, closed rounded front hem |
 | Jacket construction | Canvas front basted by hand, light hand-stitched shoulder pads, front darts, armholes stitched by hand, hand-finished buttonholes |
-| Jacket details | Two interior pockets, center vent, four-button vented cuffs, black horn buttons, hand-stitched and reinforced |
+| Jacket details | Two interior pockets, center vent, four-button vented cuffs, black buttons, hand-stitched and reinforced |
 | Dress | Sleeveless sheath, V neckline at the front, boat neck at the back, darted front and back, hidden back zip, center back slit |
 | Lining | Jacket and dress fully lined |
 | Fit | Slim, standard or relaxed, then refined on the test suit |

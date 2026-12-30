@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/james-bond-casino-royale-3pcs-pinstripe-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:10Z
+    last_modified: 2026-12-28T18:56:52Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -53,8 +53,8 @@ x-baron-media:
       ref: "../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T18:56:52Z }
 ---
 
 # James Bond Casino Royale Final Scene Inspired 3 Piece Suit
@@ -81,7 +81,7 @@ This is more than a suit; it’s a statement. The suit of Bond’s rebirth from 
 
 #### A Suit of Lethal Precision
 
-A hand-basted full canvas front and structured, padded shoulders create a powerful silhouette. The jacket features a classic 3-button front and 4-button working cuffs, while the 6-button waistcoat and cuffed, flat-front trousers complete the authentic look. Available in 13 colors, it layers perfectly under a [sharp peacoat](https://baronboutique.com/quantum-of-solace-peacoat/).
+A hand-basted full canvas front and structured, padded shoulders create a powerful silhouette. The jacket features a classic 3-button front and 4-button working cuffs, while the 6-button waistcoat and cuffed, flat-front trousers complete the authentic look. Available in 13 colors, it layers perfectly under a [sharp peacoat](https://baronboutique.com/black-fitted-peacoat/).
 
 #### A Fit as Precise as the Man Himself
 

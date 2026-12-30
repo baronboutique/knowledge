@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/james-bond-navy-peacoat-from-skyfall/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:55:38Z
+    last_modified: 2026-12-28T06:37:09Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -59,8 +59,8 @@ x-baron-media:
       ref: "../../../swatches/pa_melton-wool-fabric.md"
       terms: ["aubergine-melton-wool", "black-melton-wool", "burgundy-red-melton-wool", "camel-melton-wool", "charcoal-melton-wool", "cobalt-melton-wool", "dark-grey-melton-wool", "gold-yellow-melton-wool", "grey-melton-wool", "light-brown-melton-wool", "light-grey-melton-wool", "navy-melton-wool", "purple-melton-wool", "13-teal", "turquoise-melton-wool"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T06:37:09Z }
 ---
 
 # James Bond Skyfall Peacoat

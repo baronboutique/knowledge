@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/two-face-silk-neckties-handmade/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-10-06T18:56:52Z
+    last_modified: 2026-12-27T06:19:07Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -37,8 +37,8 @@ x-baron-media:
       ref: "../../swatches/pa_face2-right-satin-silk-col.md"
       terms: ["aqua-satin-silk-two-face-neckties-right", "baby-blue-satin-silk-two-face-neckties-right", "beige-satin-silk-two-face-neckties-right", "black-satin-silk-two-face-neckties-right", "bloodred-satin-silk-two-face-neckties-right", "charcoal-satin-silk-two-face-neckties-right", "chocolate-satin-silk-two-face-neckties-right", "french-blue-satin-silk-two-face-neckties-right", "green-satin-silk-two-face-neckties-right", "hot-pink-satin-silk-two-face-neckties-right", "navy-satin-silk-two-face-neckties-right", "off-white-satin-silk-two-face-neckties-right", "olive-green-satin-silk-two-face-neckties-right", "orange-brick-satin-silk-two-face-neckties-right", "orange-satin-silk-two-face-neckties-right", "pink-satin-silk-two-face-neckties-right", "red-satin-silk-two-face-neckties-right", "royal-purple-satin-silk-two-face-neckties-right", "sage-green-satin-silk-two-face-neckties-right", "silver-satin-silk-two-face-neckties-right", "yellow-satin-silk-two-face-neckties-right"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-20T10:05:23Z }
-generated: { by: baron-ai-knowledge-manager/1.27.4, at: 2026-12-20T10:05:23Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:07Z }
 ---
 
 # Two Face Silk Neckties Handmade

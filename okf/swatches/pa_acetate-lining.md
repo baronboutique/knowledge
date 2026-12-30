@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-26T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-26T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T15:36:52Z }
 ---
 
 # Lining Swatches: Lining Fabric
@@ -60,15 +60,15 @@ Every Lining Fabric option that a published Baron Boutique product offers, with 
 212 published products offer these options. The first 10 by name:
 
 - [1st Doctor Black Dress Coat](../products/screen-inspired/doctor-collection/first-doctor-who-coat.md)
-- [2 Button Silk and Wool Suit](../products/menswear/mens-silk-suits-shirts-ties-scarves/2button-silk-and-wool-suit.md)
-- [2 Button Solid Navy Wool Suit](../products/menswear/mens-suits-blazers/2-button-solid-navy-wool-suit.md)
 - [3rd Doctor Green Jacket Velvet](../products/menswear/velvet/third-doctor-green-velvet-smoking-jacket.md)
 - [4th Doctor Beige Frock Coat Tom Baker Inspired](../products/menswear/frock-coats-for-men/fourth-doctor-frock-coat.md)
 - [4th Doctor Jacket Rust/Oxblood Corduroy Tom Baker Cosplay](../products/screen-inspired/doctor-collection/fourth-doctor-12th-season-corduroy-coat.md)
 - [5th Doctor Cosplay Beige Frock Coat](../products/screen-inspired/5th-doctor-red-piping-frock-coat.md)
-- [6 Button Double Breasted Suit, Custom Made in Super 120s Wool](../products/menswear/mens-suits-blazers/mens-double-breasted-suit.md)
 - [7th Doctor Who Jacket](../products/screen-inspired/doctor-collection/7th-doctor-who-jacket.md)
 - [11th Doctor Inspired White Tuxedo Jacket, Double-Breasted](../products/screen-inspired/doctor-collection/11th-doctor-tuxedo-jacket.md)
+- [12th Doctor Black Velvet Frock Coat Peter Capaldi Cosplay](../products/menswear/12th-doctor-black-velvet-frock-coat.md)
+- [12th Doctor Blue Coat with Red Lining](../products/menswear/12th-doctor-wool-coat.md)
+- [12th Doctor Maroon Red Velvet Coat](../products/menswear/12th-doctor-burgundy-velvet-coat.md)
 
 ## Related
 

@@ -15,8 +15,8 @@ sources:
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-20T07:03:17Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-26T03:00:05Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-26T03:00:05Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T19:38:28Z }
 ---
 
 # Doctor Collection
@@ -112,7 +112,7 @@ Your finished garment ships by FedEx, DHL, or UPS with full tracking, Your test 
 - [Eleventh Doctor's "Snowmen" Frock Coat](../../products/screen-inspired/eleventh-doctor-snowmen-frock-coat-replica.md)
 - [Fourth Doctor Horror Of Fang Baker Coat](../../products/menswear/frock-coats-for-men/fourth-doctor-baker-coat.md)
 - [Fourth Doctor Tom Baker's Wine Velvet Frock Coat](../../products/screen-inspired/4th-doctor-tom-baker-wine-velvet-frockcoat.md)
-- [Sacha Dhawan Master Coat Doctor Series 12](../../products/screen-inspired/doctor-collection/sacha-dhawan-master-coat.md)
+- [Master Inspired Burgundy Wool Coat, Custom Made](../../products/screen-inspired/doctor-collection/master-inspired-burgundy-coat.md)
 - [Second Doctor Coat Black](../../products/screen-inspired/doctor-collection/second-doctor-black-coat.md)
 - [Smith Shetland Tweed Blazer,  W. Bill 100% Pure New Wool](../../products/screen-inspired/smith-shetland-tweed-blazer-jacket.md)
 - [Tenth Doctor Inspired Blue and Red Pinstripe Suit, Custom Made](../../products/screen-inspired/doctor-collection/10th-doctor-blue-suit.md)

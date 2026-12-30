@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/smith-shetland-tweed-blazer-jacket/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:15Z
+    last_modified: 2026-12-28T21:05:28Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -64,8 +64,8 @@ x-baron-media:
       width: 713
       height: 826
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:28:02Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:28:02Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T03:00:05Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T21:05:28Z }
 ---
 
 # Smith Shetland Tweed Blazer, W. Bill 100% Pure New Wool
@@ -146,8 +146,8 @@ Construction
 | Elbow patches | Oval leather elbow patches, set as worn in the later jackets |
 | Pockets | Two flap front pockets, breast welt pocket, three internal pockets |
 | Vent | Single center back vent, as on screen |
-| Lining | Acetate, choice of lining colors available |
-| Buttons | Hand-finished horn-look buttons, stitched and reinforced by hand |
+| Lining | Satin, choice of lining colors available |
+| Buttons | Hand-stitched and reinforced |
 
 Want a different button count, no elbow patches, peak lapel, double vent, or a custom lining color? Add it to the order notes at checkout. We will confirm before we cut the cloth.
 
@@ -262,7 +262,7 @@ Smith wore it across his run in a long-running British science-fiction televisio
 
 ### Is the fabric real wool or a polyester blend?
 
-100% pure new wool. The cloth is W. Bill Shetland tweed by Harrisons of Edinburgh, woven in Britain, 390gsm. No polyester. No acrylic. No “tweed-look” blend. The lining is acetate.
+100% pure new wool. The cloth is W. Bill Shetland tweed by Harrisons of Edinburgh, woven in Britain, 390gsm. No polyester. No acrylic. No “tweed-look” blend. The lining is satin.
 
 ### How long does the blazer take to make?
 
@@ -297,7 +297,7 @@ Absolutely. Real W. Bill Shetland tweed reads as a heritage sport coat first and
 **A:** Smith wore it across his run in a long-running British science-fiction television role between 2010 and 2013. It is his second tweed in the role, the warmer and lighter Shetland weave that replaced his earlier darker Donegal jacket and became his signature on-screen look.
 
 **Q:** Is the fabric real wool or a polyester blend?  
-**A:** 100% pure new wool. The cloth is W. Bill Shetland tweed by Harrisons of Edinburgh, woven in Britain, 390gsm. No polyester. No acrylic. No "tweed-look" blend. The lining is acetate.
+**A:** 100% pure new wool. The cloth is W. Bill Shetland tweed by Harrisons of Edinburgh, woven in Britain, 390gsm. No polyester. No acrylic. No "tweed-look" blend. The lining is satin.
 
 **Q:** How long does the blazer take to make?  
 **A:** Usually, 3 to 4 weeks for the test blazer and additional 3 to 4 weeks for the final blazer. The cotton test jacket step adds a little time at the start, but prevents the much bigger delay (and disappointment) of a fit problem at the end.

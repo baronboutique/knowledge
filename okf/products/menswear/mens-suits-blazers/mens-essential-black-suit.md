@@ -1,15 +1,15 @@
 ---
 type: Product
-title: "Men's Black Suit in Super 130s Worsted Wool"
-description: "Black is the hardest color to wear in a suit that does not fit. There are no patterns, no texture, no detail to draw the eye away from a pulling chest or a sleeve that is half an inch too long."
+title: "Men's Black Suit in Super 130s Worsted Wool, Custom Made"
+description: "A men's black worsted wool suit for the many days that ask for one: evening weddings, funerals, concerts, dinners. Black shows every mistake in the fit, so the fit comes first."
 resource: https://baronboutique.com/mens-essential-black-suit/
-tags: [men, suit, wool, black, formalwear, workwear, bespoke, made-to-order]
+tags: [men, suit, wool, worsted, super-130s, black, two-button, notch-lapel, funeral, wedding-guest, evening, bespoke, made-to-order]
 sources:
   - id: canonical-page
     resource: https://baronboutique.com/mens-essential-black-suit/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-11-30T05:40:02Z
+    last_modified: 2026-12-29T19:01:06Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -17,22 +17,51 @@ sources:
 x-baron-media:
   primary:
     url: "https://baronboutique.com/wp-content/uploads/2020/07/black-suit-for-men.jpg"
-    alt: "Men's black Super 130s worsted wool suit, two-button single-breasted with notch lapels and piped hip pockets, full front view"
+    alt: "Men's full black suit in worsted wool with two buttons, gray shirt, striped tie and black shoes, full front view"
     width: 860
     height: 1318
   gallery:
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/black-suit-for-men-top-view.jpg"
-      alt: "Men's black worsted wool suit jacket front close-up, two-button low-stance closure and medium notch lapel with handpick stitching visible"
+      alt: "Men's black suit top with low two-button stance, notch lapels, flap pockets and white pocket square, front view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/black-suit-for-men-back-view.jpg"
-      alt: "Men's black worsted wool suit full back view, two side vents and clean plain-weave drape"
+      alt: "Back of a men's black worsted wool suit with jacket and trousers, showing the shoulders and sleeves, full back view"
       width: 860
       height: 1318
     - url: "https://baronboutique.com/wp-content/uploads/2020/07/black-suit-for-men-pants-front-view.jpg"
-      alt: "Men's black worsted wool suit trousers front view, flat front cut with belt loops and slanted pockets"
+      alt: "Men's black worsted wool suit trousers with a flat front, belt loops and an extended waistband tab, front view"
       width: 860
       height: 1318
+  description:
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/GFSC.130.202-black.jpg"
+      alt: "Black Super 130s worsted wool swatch for a men's suit, showing the weave and the color, close-up view"
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/GFSC.130.450-navy.jpg"
+      alt: "Navy Super 130s worsted wool swatch for a men's suit, showing the weave and the color, close-up view"
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/GFSC.130.415-charcoal.jpg"
+      alt: "Charcoal Super 130s worsted wool swatch for a men's suit, showing the weave and the color, close-up view"
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/GFSC.130.410-dark-grey.jpg"
+      alt: "Dark Grey Super 130s worsted wool swatch for a men's suit, showing the weave and the color, close-up view"
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/GFSC.130.214-ink-blue.jpg"
+      alt: "Ink Blue Super 130s worsted wool swatch for a men's suit, showing the weave and the color, close-up view"
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/GFSC.130.164-navy-micro-check.jpg"
+      alt: "Navy Micro Check Super 130s worsted wool swatch for a men's suit, showing the weave and the color, close-up view"
+      width: 600
+      height: 600
+    - url: "https://baronboutique.com/wp-content/uploads/2026/05/GFSC.130.181-grey-herringbone.jpg"
+      alt: "Grey Herringbone Super 130s worsted wool swatch for a men's suit, showing the weave and the color, close-up view"
+      width: 600
+      height: 600
   swatches:
     pa_super-130s-wool-fabric:
       ref: "../../../swatches/pa_super-130s-wool-fabric.md"
@@ -41,11 +70,11 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "light-sea-blue-lining", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-25T08:29:12Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-25T08:29:12Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
+generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T19:01:06Z }
 ---
 
-# Men's Black Suit in Super 130s Worsted Wool
+# Men's Black Suit in Super 130s Worsted Wool, Custom Made
 
 **SKU:** 1600001  
 **URL:** https://baronboutique.com/mens-essential-black-suit/  
@@ -61,140 +90,195 @@ Every garment is made to order after the order is confirmed. No pre-made stock.
 
 ## Short Description
 
-Black is the hardest color to wear in a suit that does not fit. There are no patterns, no texture, no detail to draw the eye away from a pulling chest or a sleeve that is half an inch too long. It all reads directly against the plain surface. This suit is built to your measurements in Super 130s worsted wool on a canvas front construction. We send you a free test suit before we cut the final cloth.
+A men's black worsted wool suit for the many days that ask for one: evening weddings, funerals, concerts, dinners. Black shows every mistake in the fit, so the fit comes first. Super 130s wool, matte, 8 to 9 oz, on a canvas front. You try a free cotton test suit at home, then we cut the wool to your measurements. Jacket and trousers $739.
 
-## The Black Suit: Most Men Own One. Very Few Own One That Actually Fits.
+The Suit
 
-The black suit is the most purchased and least fitted garment in most men’s wardrobes. It gets bought for a specific occasion, worn, and put back in the bag. The sleeves are a little long, the chest is slightly wide, the trousers break at the wrong point. It looks fine from a distance. Standing next to a man whose suit was cut for his body, it looks like what it is. Most men do not know they have this problem until they see the photograph.
+## A Black Worsted Wool Suit That Does Many Jobs
 
-This suit is built in Super 130s plain-weave worsted wool on a canvas front construction, to your measurements. Two-button low-stance closure. Medium notch lapels at 2.75 to 3.25 inches. Piped hip pockets with flap. Chest welt pocket. Two side vents. Four-button kissing sleeve cuff. The trousers are flat-front with belt loops, slanted front pockets, and a hand-stitched hem. Twenty fabric colors, 35 lining colors. Before we cut the final cloth, we send you a free test suit, so the fit is confirmed before we touch the wool.
+At a Glance
 
-Black is the hardest color to make work in a cheap fabric. A polyester-wool blend catches artificial light and reads as slightly shiny. Super 130s plain-weave worsted wool absorbs light evenly and holds the depth of the black through a full day of wear. The difference between a black suit that looks expensive and one that does not is almost always the cloth.
+| Cloth | 100% worsted wool, Super 130s, plain weave |
+| --- | --- |
+| Weight | 8 to 9 oz |
+| Color in the photos | Black |
+| Jacket | Two buttons with a low stance, notch lapel, two side vents |
+| Trousers | Included, flat front |
+| Good for | Evenings, weddings, funerals, concerts, work in black |
+| First step | A free test suit in cotton |
+| Price | $739 |
 
-Super 130s plain worsted wool  
- Full canvas front  
- 20 fabric colors, 35 lining colors  
- Free test suit included  
- Made to your measurements
+A simple black suit hides nothing. There is no stripe and no check to lead the eye away, so a tight chest or a long sleeve is the first thing people see. That is the bad news. The good news is that a black suit that fits looks better than its price.
 
----
+We make this black suit for men who need one suit for many days. A wedding in the evening, a funeral, a concert, a dinner with the boss. You take the same suit from the closet for all of them.
 
----
-
-## Free Test Suit: Confirmed Fit Before We Cut the Wool
-
-A black suit with a fit problem has no place to hide. There are no patterns, no textures, no decorative details to draw the eye away from a pulling chest or a shoulder that sits forward. Every fit error reads directly against the plain surface of the cloth. This is true of black more than almost any other color.
-
-Before we cut your suit in Super 130s worsted wool, we build a complete test suit in cotton to your measurements and ship it to you via trackable courier. You try on the jacket and trousers. You check the shoulder line, chest fit, jacket length, and trouser break. You send us your notes. We correct every note in the pattern before we cut the final cloth. The test suit is yours to keep.
-
-This is the suit you reach for whenever the occasion demands it. The fit needs to be right every time. We confirm it before the final suit exists.
-
----
-
-## Who This Suit Is For
-
-The Man Who Has Been Getting By With the Wrong Black Suit
-
-You own a black suit. It fits well enough and you wear it to the occasions that require it. You have never had one built to your body because you assumed the price or the process was prohibitive. This suit starts at $739 and includes a free test garment shipped to you before the final wool is cut. The process is simpler than you expect. The fit is better than anything you have worn before.
-
-The Man Who Needs One Suit That Works for Everything
-
-Funerals. Job interviews. Weddings where you are not in the wedding party. Formal dinners. The black suit in Super 130s worsted wool with full canvas front is the one garment that works at every one of these occasions without requiring thought. You do not need a wardrobe of suits. You need one built correctly, to your body, in the right cloth. This is it.
-
-The Man Who Does Not Know His Black Suit Looks Cheap
-
-Most off-the-rack black suits are blended with polyester to reduce cost and make the fabric more wrinkle-resistant. The trade-off is that polyester catches light and the black reads as slightly shiny under artificial lighting. Most men never notice this about their own suit. They notice it in photographs, standing next to someone whose suit holds its depth. Super 130s plain worsted wool does not do this. The color stays true from the morning to the end of the evening.
-
-The Man Who Has Been Meaning to Get a Proper Suit Made
-
-You have thought about this for a while. You know a made-to-measure suit would be better but the process seems complicated and the price seems high. The process here is six steps and fully remote. The price starts at $739, which is less than a department store suit that fits poorly and is made from inferior cloth. The difference is that this one is yours.
-
-Custom made to your measurements and Super 130s worsted wool make this suit appropriate for regular wear, not just occasional use. It is built to be the suit you reach for, not the suit you save.
+Black worsted wool  
+ Super 130s  
+ 8 to 9 oz  
+ Canvas front  
+ Free test suit
 
 ---
 
-## How Your Black Suit Is Made
+When to Wear Black
+
+## Black Suits for Men: Where They Work and Where They Do Not
+
+Style writers like to warn against black suits. They are half right. Here is how we see it.
+
+| Funeral | Yes. White shirt, black tie |
+| --- | --- |
+| Wedding in the evening | Yes, as a guest. White shirt, dark silk tie. For more formality, see our [dark grey three-piece](https://baronboutique.com/dark-grey-three-piece-suit/) |
+| Wedding at noon in a garden | Better a lighter suit |
+| Concert, stage, hotel, restaurant | Yes, black is the uniform |
+| Office every day | Possible, but gray and navy are easier. The same suit comes in Dark Grey and Navy |
+| Black tie | No. That needs a tuxedo, for example our [peak lapel tuxedo](https://baronboutique.com/peak-lapel-tuxedo/) |
+
+---
+
+Front, Back and Top
+
+## The Full Black Suit: Suit Top, Back and Trousers
+
+The suit top first. Two buttons, set low, and a notch lapel that runs down to the upper one. The pockets have flaps, and there is a welt pocket for a white square. Close the upper button only.
+
+Now the back of the suit. Two side vents, a clean center seam and nothing else. Behind you in a church they see only this. If the cloth folds below the collar or pulls between the shoulders, the back is not cut for you, and in black it shows from the last row.
+
+The black tailored trousers are plain in front, with belt loops and an extended tab at the waistband. Worn together, jacket and trousers make a full black suit. Worn apart, the trousers go with any shirt in your closet.
+
+---
+
+Free Test Suit
+
+## Try the Suit in Cotton Before We Cut Black Wool
+
+Black shows that something is wrong, but not always where. On plain cotton you can follow every fold to its cause. So your first suit is a complete test suit in cotton, jacket and trousers, sewn from the measurements you give us. There is no charge for it, there is no lining in it, and nobody asks for it back.
 
 1
 
-**Choose your fabric color and lining**  
- Black is the default. 19 additional worsted wool colors are available at the same price: Charcoal, Navy, Gray, Blue and more. Thirty-five lining colors available. Enter your choice on the product page along with your measurements. No emails, no back-and-forth.
+**Give us your measurements.** The [measuring guide](https://baronboutique.com/mens-measuring-guide/) explains each one. Ask somebody to hold the tape.
 
 2
 
-**We build your free test suit**  
- A complete test suit in cotton, jacket and trousers in the full pattern, is built to your measurements and shipped via trackable courier.
+**Wear the cotton suit.** We need 3 to 4 weeks to make it, then it travels for 5 to 10 days. Cross your arms, sit, reach for your phone.
 
 3
 
-**You try it and send us your notes**  
- Check the shoulder line, chest fit, jacket length, and trouser break. Most customers send two to four notes. No detail is too small.
+**Tell us what bothers you.** Two or three photos and a few words are enough.
 
 4
 
-**We build your final suit**  
- Your adjustments are applied to the pattern. The Super 130s worsted wool is cut on a canvas front construction, hand-stitched armholes and shoulder pads, hand-finished buttonholes, acetate lining, hand-stitched trouser hem.
+**Get the black one.** Your black worsted wool suit needs 3 to 4 weeks from your yes and arrives 5 to 10 days after dispatch.
 
-5
-
-**Your suit ships worldwide**  
- The finished suit ships via trackable courier. The test suit is already yours, no return needed.
-
-6
-
-**We answer if anything needs attention**  
- We are reachable by email and we reply. Our customers come back because the fit is right and we answer emails. Every suit is made by a tailor whose name we know.
-
-**Starting price:** $739 **Production time:** 3 to 4 weeks for the test suit, 3 to 4 weeks for the final suit **Care:** Dry clean only
+Customers often ask for more comfort across shoulders, back and chest. You wear this suit on long days, and nobody should count the hours until he can take it off.
 
 ---
 
-## Full Specification
+The Cloth
 
-| Fabric | Super 130s 100% plain worsted wool, 20 colors available |
+## A Super 130s Wool Suit, Matte and Plain
+
+Good black is matte. The wool here is a Super 130s worsted in a plain weave, 100% wool, and it takes the light in and does not throw it back. A cloth with polyester does the opposite. Under the lamps of a restaurant it shines, and photos show it even more.
+
+The weight is 8 to 9 oz. You can wear it in most months, with a coat over it in winter. A finer wool such as our [Super 160s suit](https://baronboutique.com/super-160s-wool-suit/) feels softer, but it is a suit for special days. This one is made for regular wear.
+
+---
+
+Buttons and Length
+
+## Low Buttons, a Shorter Jacket, Trousers to the Ankle
+
+A black suit has no decoration, so its lines do all the talking. These are the lines customers ask us to change after the test suit:
+
+| Button stance | Low, so the lapel looks longer and the chest deeper. The most frequent request |
 | --- | --- |
-| Default color | Black |
-| Additional colors | Charcoal, Navy, Gray, Blue |
-| Jacket construction | Canvas front |
-| Fastening | Two-button, low stance, single-breasted |
-| Lapels | Medium notch lapels, 2.75 to 3.25 inches |
-| Lapel buttonhole | 1 left lapel buttonhole |
-| Handpick stitching | Around collar, lapels, and pockets |
-| Pockets | Chest welt pocket, horizontal hip pockets with flap |
-| Vents | Two side vents |
-| Hem | Rounded jacket front hem |
-| Sleeve cuffs | 4-button kissing sleeve cuff |
+| Jacket length | Shorter than the traditional one, for a younger look |
+| Trousers | To the ankle, without a fold on the shoe |
+| Shoulder, back and chest | Comfortable, never tight |
+
+You do not have to follow them. If you want one suit for the next ten years, keep the jacket long enough to cover most of the seat. Short jackets come and go.
+
+---
+
+Colors
+
+## Not Only a Black Suit
+
+All of them are the same Super 130s wool at the same price.
+
+Black
+
+The suit in the photos.
+
+Navy
+
+If you have no dark suit yet, think about this one too.
+
+Charcoal
+
+For men who find black too severe. A customer calls it a great neutral color.
+
+Dark Grey
+
+For the office, five days a week.
+
+Ink Blue
+
+Brighter than navy, for spring and brown shoes.
+
+Navy Micro Check
+
+Looks plain from afar and has life when you stand close.
+
+Grey Herringbone
+
+The pattern looks good in autumn and winter, with a good pair of boots.
+
+More colors are in the selector, and the satin lining comes in 30+ lining options. Black lining is quiet. A burgundy one is a small joke that only you know. For another color or cloth, ask with the form below the Add to Cart button.
+
+---
+
+Keep It Black
+
+## How to Keep a Black Suit Black
+
+| Dust | A soft brush after every wearing. Black shows all of it |
+| --- | --- |
+| Shine | Steam only. A hot iron directly on the wool makes it glossy |
+| Fading | Hang it in the closet, not at a sunny window |
+| Cleaning | Dry clean, jacket and trousers together, so both stay the same black |
+| Shape | A wide hanger, empty pockets |
+
+---
+
+Full Spec
+
+## Men’s Black Suit, Specification
+
+| Fabric | 100% worsted wool, Super 130s, plain weave, 8 to 9 oz |
+| --- | --- |
+| Color in the photos | Black |
+| Jacket | Single-breasted, two buttons, low stance, rounded front |
+| Lapel | Notch, 2.75 to 3.25 inches, one buttonhole on the left |
+| Construction | Hand-basted canvas front |
+| By hand | Shoulder pads, armholes, trouser hem, pick stitching on collar, lapels and pockets |
+| Outside pockets | Two straight with flaps, one chest welt |
 | Interior pockets | Three |
-| Lining | Full acetate lining, 35 colors available |
-| Armholes | Hand-stitched |
-| Shoulder pads | Hand-stitched |
-| Buttons | Buttons, stitched and reinforced by hand |
+| Vents | Two side vents |
+| Cuffs | Four kissing buttons |
+| Lining | Fully lined in satin, 30+ lining options |
+| Trousers | Flat front, zip fly, extended square tab with hook, 1.75 inch belt loops, grip inside the waistband |
+| Trouser pockets | Slanted at the front, two piped back pockets with buttons |
+| Trouser lining | Lined to the front knee, complete lining at no additional cost |
+| Fit | Slim, standard, relaxed or athletic, see the [suit fit guide](https://baronboutique.com/mens-suit-fit-guide/) |
 | Buttonholes | Hand-finished buttonholes |
-| Trouser front | Flat front |
-| Trouser fly | Zipper fly with extended square hook tab closure |
-| Trouser waistband | 1.75-inch belt loops, grip-enforced waistband for tuck-in |
-| Trouser pockets | Slanted front pockets, two back pockets with piped opening and button closure |
-| Trouser lining | Acetate-lined to the front knee |
-| Trouser hem | Hand-stitched |
+| Buttons | Hand-stitched and reinforced |
 | Care | Dry clean only |
+| Price | $739 for jacket and trousers |
 
 ---
 
----
-
-## Bespoke vs. Off the Rack
-
-| | Off the Rack | Baron Boutique |
-| --- | --- | --- |
-| Fit | S / M / L. A plain black suit with a fit problem has no pattern or texture to draw the eye away from it. | Built to your measurements. Free test suit confirms fit before final cloth is cut. |
-| Fabric | Polyester-wool blends catch artificial light and read as slightly shiny. The black loses its depth by mid-evening. | Super 130s plain worsted wool holds its depth in all lighting. The color stays true. |
-| Construction | Fused front. Adhesive breaks down with dry cleaning. Jacket front bubbles and cannot be corrected. | Canvas front construction, hand-basted. Molds to the wearer, holds its shape permanently. |
-| Fit guarantee | None. What you ordered is what arrives. | Free test suit ships before the final suit is cut. Fit confirmed before we touch the wool. |
-| Buttonholes | Machine-cut | Hand-finished buttonholes |
-| Longevity | Fused front fails. Polyester pills. A cheap black suit needs replacing in 2 to 3 years of regular wear. | Super 130s worsted wool with full canvas. Built to last a decade of regular wear with proper care. |
-| Colors | Black is standard but other colors in the same cut are rarely available in the same store. | 20 worsted wool colors and 35 lining colors at the same price |
-
----
+About Baron
 
 ## About Baron Boutique
 
@@ -206,43 +290,57 @@ Our clients come back because the fit is right and we answer emails. Every garme
 
 ---
 
-## Questions About the Black Suit
+Questions and Answers
 
-### Why does Super 130s worsted wool look better than cheaper black suit fabrics?
+## Black Suit Questions
 
-Most off-the-rack black suits are blended with polyester to reduce cost and add wrinkle resistance. Polyester reflects light differently from wool and the blended fabric reads as slightly shiny under artificial lighting. The black color appears less deep. Super 130s plain worsted wool absorbs light evenly across the surface and holds the depth of the black in all lighting conditions, including the mixed artificial light of indoor events and the flash of a camera. The difference is most visible in photographs. A man in Super 130s plain worsted wool and a man in a polyester-wool blend look different in the same photograph. Most men do not realize they are the man in the cheaper suit until they see the image.
+### When is a black suit the right choice?
 
-### What is a full canvas front and why does it matter for a black suit?
+For funerals, evening weddings, concerts, dinners and work where black is the uniform, such as hotels, music and stage. For a sunny morning wedding or a job in a bank, dark gray or navy is friendlier. If you go out more in the evening than by day, black is a good first suit.
 
-A fused front jacket uses adhesive to bond the facing to the outer fabric. It holds its shape when new. Over dry cleaning cycles, the adhesive breaks down and the jacket front bubbles. For a black suit specifically, any surface irregularity is immediately visible against the plain, uninterrupted surface of the cloth. A full canvas front uses a layer of horsehair canvas floating between the outer fabric and the lining. It does not bubble, molds to the wearer’s chest over time, and holds its clean flat front indefinitely. For a suit you intend to wear regularly for years, full canvas is not a luxury addition. It is the correct construction.
+### Can I wear a black suit to a wedding?
+
+Yes, as a guest at most weddings from the afternoon on. By day, take away some of its weight with a pale blue or gray shirt and a tie with color. If the invitation says black tie, wear a [peak lapel tuxedo](https://baronboutique.com/peak-lapel-tuxedo/) instead.
+
+### What is a worsted wool suit?
+
+A suit from wool that is combed before it is spun. Short hairs go out, long ones lie side by side, and the yarn becomes smooth and strong. A worsted wool suit therefore has a clean surface, keeps its crease and does not look fuzzy. For black that matters, because fuzz catches dust and light.
+
+### Is a Super 130s wool suit good for regular wear?
+
+Yes. Super 130s is fine enough to feel soft, and its fiber is still thicker than in a Super 160s, so it takes more use. At 8 to 9 oz it goes through most of the year. Give it a day of rest between wearings and it keeps its shape.
+
+### Why do some black suits look shiny?
+
+Mostly because of polyester in the cloth, or because a hot iron pressed the wool flat. This one is 100% wool with a matte plain weave. Steam it, never iron it directly, and hang it up after wearing. The seat and the elbows will thank you.
+
+### What is the top of a suit called?
+
+The jacket. People also say suit top, coat or suit jacket. It is not a blazer, because a blazer is made to be worn with other trousers. The top of this suit has two buttons with a low stance, notch lapels and flap pockets.
+
+### What does a low button stance do?
+
+The buttons sit lower, so the opening gets deeper and the lapel looks longer. It makes the chest look strong. It is the change customers ask for most on this suit. If your legs are short, keep it moderate, because a low button makes them look shorter.
+
+### Can I get an all black look with this suit?
+
+Yes. For a completely black outfit take a black shirt, black shoes and no tie. Use a shirt with some texture, so the pieces do not melt into one dark shape. For a funeral, choose a white shirt and a black tie.
+
+### Does this Super 130s wool suit come in other colors?
+
+Yes. Black is the one in the photos. The same Super 130s wool comes in navy, charcoal, grays, blues, checks and a herringbone in the selector, at the same price. One customer bought it in two colors.
 
 ### How does the free test suit work?
 
-You enter your measurements on the product page when you order, or send them after checkout through the link we email you. We build a complete test suit in cotton to your measurements, jacket and trousers, and ship it to you via trackable courier. You try it on and check the shoulder line, chest fit, jacket length, and trouser break. You send us your adjustment notes. We correct every note in the pattern before cutting the Super 130s worsted wool. The test suit is yours to keep. For a black suit with no pattern or texture to absorb a fit error, this step is the reason the final suit looks correct.
+You send your measurements and we sew the whole suit in cotton, jacket and trousers. Wear it at home, look at shoulders, back and length, and write to us what you would change. Then we cut the wool. The cotton suit is free and stays with you.
 
-### What occasions is a black suit appropriate for?
+### What does a custom black wool suit cost?
 
-A black suit in Super 130s worsted wool is appropriate for funerals and memorial services, formal business occasions, job interviews, weddings where you are a guest rather than part of the wedding party, formal dinners, award ceremonies, and evening events with a smart-formal or business-formal dress code. It is not appropriate for black tie, where a tuxedo is required. For most men, a well-fitted black suit in quality wool is the single most versatile formal garment in the wardrobe.
+This black worsted wool suit is $739 for jacket and trousers, with the test suit included. Every color costs the same. A vest is made at additional cost. Compare it with a suit from a store plus the tailor who has to correct it.
 
-### What colors are available?
+### How soon can I have it?
 
-Twenty Super 130s worsted wool colors: Black (default), Charcoal, Navy, Gray, Blue, and more. All at the same price. Thirty-five lining colors are available. Black with a black lining is the clean, understated choice. Black with a burgundy, gold, or paisley lining is popular for those who want a personal detail visible only when the jacket is open.
-
-### How long does the process take?
-
-Your test suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. Once you confirm the fit, your final suit takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. If you have a specific event date, tell us when you order and we will confirm honestly whether we can meet it.
-
-### Do you ship internationally?
-
-Yes. Both the test suit and the final suit ship worldwide via trackable courier. Delivery times vary by destination. We ship to every country we are aware of buyers ordering from.
-
-### Can I add a ticket pocket or other custom details?
-
-Yes. Additional customization options including ticket pockets, alternative pocket styles, and extended trouser lining are available as part of the bespoke service. Note your requirements in the comment box of the measurement form, or contact us before ordering and we will confirm what is available.
-
-### Is this suit appropriate for a wedding?
-
-As a guest, yes. A black suit in quality worsted wool is appropriate for most wedding dress codes short of black tie. As a groom, a black suit works for civil ceremonies, intimate weddings, and settings where the couple has specified smart-formal rather than black tie. If you are considering a black suit for your own wedding, the canvas front construction and Super 130s wool make it a garment you will be able to wear again at future formal occasions rather than a one-event piece.
+The cotton suit takes 3 to 4 weeks to make, and the black one takes 3 to 4 weeks after your yes. So the making is 6 to 8 weeks in total, and each parcel needs 5 to 10 days after dispatch. For a funeral this week we cannot help, and we say so. Order a black suit before you need it.
 
 ## Customer Reviews
 
@@ -261,7 +359,7 @@ I bought two suits Really beautiful and great quality suit. The slim fit was per
 
 - Men › Suits & Blazers
 
-**Related terms:** black business suit, funeral suit, interview suit black, all purpose black suit, custom black two piece, men's super 130s worsted wool suit
+**Related terms:** black worsted wool suit, black suit for men, Super 130s wool suit, full black suit, black wool suit
 
 ## Related
 
