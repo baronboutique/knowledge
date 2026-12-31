@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T19:38:28Z }
+  - { by: human:baron-boutique, at: 2026-12-30T14:06:13Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T14:05:20Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T14:05:20Z }
 ---
 
 # House of Velvet
@@ -101,9 +101,9 @@ Your finished velvet piece ships from Dubai by trackable courier, Your test garm
 - [Men's Burgundy Velvet Dinner Jacket with Black Silk Satin Peak Lapels](../../products/menswear/dinner-jackets/burgundy-velvet-dinner-jacket.md)
 - [Men's Green Velvet Frock Coat, Double Breasted with Peak Lapels](../../products/menswear/green-velvet-frock-coat.md)
 - [Men's Navy Topcoat with Velvet Collar in Wool Cashmere](../../products/menswear/velvet/navy-topcoat-with-velvet-collar.md)
+- [Men's Velvet Groomsmen Blazer with Shawl Collar, Custom Made](../../products/menswear/velvet-groomsmen-blazer.md)
 - [Men's Velvet Smoking Jacket in Burgundy with Braid and Frogs](../../products/menswear/dinner-jackets/mens-velvet-smoking-jacket.md)
 - [Pirate Frock Coat in Velvet with Gold Buttons, Custom Made](../../products/menswear/frock-coats-for-men/pirate-frock-coat.md)
-- [Velvet Groomsmen Blazer – Handmade for Weddings](../../products/menswear/velvet-groomsmen-blazer-handmade-weddings.md)
 
 **Related terms:** men's velvet jacket, custom velvet blazer, velvet smoking jacket, velvet dinner jacket for men, velvet jacket
 

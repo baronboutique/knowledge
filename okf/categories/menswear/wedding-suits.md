@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T19:01:37Z }
+  - { by: human:baron-boutique, at: 2026-12-30T14:06:13Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T14:05:20Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T14:05:20Z }
 ---
 
 # Wedding Suits
@@ -98,9 +98,9 @@ Before any final cloth is cut, we build a test suit in a low-cost fabric to your
 - [Men's Navy Herringbone Tuxedo with Black Satin Peak Lapels](../../products/menswear/tuxedos/navy-herringbone-tuxedo.md)
 - [Men's One Button Tuxedo with Silk Satin Notch Lapel](../../products/menswear/tuxedos/one-button-tuxedo.md)
 - [Men's Slate Blue Suit in Sharkskin Wool, Custom Made](../../products/menswear/wedding-suits/slate-blue-suit.md)
+- [Men's Velvet Groomsmen Blazer with Shawl Collar, Custom Made](../../products/menswear/velvet-groomsmen-blazer.md)
 - [Men's Wedding Suit with Cape in Fresco Wool, Tunic and Trousers](../../products/menswear/destination-wedding-suits/wedding-suit-with-cape.md)
 - [Pirate Frock Coat in Velvet with Gold Buttons, Custom Made](../../products/menswear/frock-coats-for-men/pirate-frock-coat.md)
-- [Velvet Groomsmen Blazer – Handmade for Weddings](../../products/menswear/velvet-groomsmen-blazer-handmade-weddings.md)
 - [Western Frock Coat in Wool, Custom Made](../../products/menswear/mens-frock-coat.md)
 
 **Related terms:** custom wedding suit for men, made to measure wedding suit, wedding suit with cape, mens wedding cape, wedding tuxedo with cape, mens wedding suit with cape, wedding cape men, tailored wedding suits, suits with capes, wedding costume for men, mens suit with cape, suit cape, tuxedo with cape, suits with capes for men, groom suit with cape, suit with cape, suit with a cape, suit with cape men, groomsmen suits, custom wedding suits

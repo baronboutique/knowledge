@@ -62,7 +62,7 @@ x-baron-media:
       ref: "../../../swatches/pa_vest-cloth.md"
       terms: ["black-melton-wool-vest", "burgundy-red-melton-wool-vest", "camel-melton-wool-vest", "charcoal-melton-wool-vest", "gold-yellow-melton-wool-vest", "navy-melton-wool-vest", "purple-melton-wool-vest"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
+  - { by: human:baron-boutique, at: 2026-12-30T14:06:13Z }
   - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
 generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:08Z }
 ---

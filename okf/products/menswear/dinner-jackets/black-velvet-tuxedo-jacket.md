@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/black-velvet-tuxedo-jacket/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-27T06:19:31Z
+    last_modified: 2026-12-30T06:17:10Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -75,8 +75,8 @@ x-baron-media:
       ref: "../../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:31Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T14:05:20Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:17:10Z }
 ---
 
 # Men's Black Velvet Tuxedo Jacket with Silk Satin Shawl Collar
@@ -195,7 +195,7 @@ For the Groom
 
 Grooms look for velvet when they want to wear black and still be recognized in the photographs. If the groomsmen wear plain black wool, one velvet jacket is enough to show who is getting married. A white shirt and a white flower do the rest.
 
-For groomsmen in velvet as well, look at the [burgundy velvet dinner jacket](https://baronboutique.com/burgundy-velvet-dinner-jacket/) or our [velvet groomsmen blazers](https://baronboutique.com/velvet-groomsmen-blazer-handmade-weddings/). A groom in black beside groomsmen in burgundy is a combination that works in winter.
+For groomsmen in velvet as well, look at the [burgundy velvet dinner jacket](https://baronboutique.com/burgundy-velvet-dinner-jacket/) or our [velvet groomsmen blazers](https://baronboutique.com/velvet-groomsmen-blazer/). A groom in black beside groomsmen in burgundy is a combination that works in winter.
 
 ---
 

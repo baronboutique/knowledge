@@ -9,15 +9,15 @@ sources:
     resource: https://baronboutique.com/privacy-policy/
     title: "Privacy Policy"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-30T06:11:23Z
+    last_modified: 2026-12-30T11:36:16Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
-generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:11:23Z }
+  - { by: human:baron-boutique, at: 2026-12-30T14:06:13Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T14:05:20Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T11:36:16Z }
 ---
 
 Customer's privacy is very important to us. To better protect your privacy, we provide this privacy policy explaining our online information practices.
@@ -48,6 +48,8 @@ We do not sell your personal information to third parties.
 ## Third-Party Services
 
 We use trusted third-party services to operate our business, including payment processing, website hosting and AI services. For example, payments are securely processed through PayPal. These providers handle your information according to their own privacy policies.
+
+We use Microsoft Clarity to record how visitors use our website, including conversations with the AI assistant.
 
 ## Our AI shopping assistant (“Ask the tailor”)
 

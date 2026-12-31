@@ -61,7 +61,7 @@ x-baron-media:
       ref: "../../../swatches/pa_collar-trim.md"
       terms: ["black-corduroy-collar-fabric", "black-velvet-for-collar", "blue-velvet-collar-fabric", "brown-corduroy-collar-fabric", "brown-velvet-for-collar", "green-velvet-collar-fabric", "lavender-velvet-for-collar", "light-green-velvet-collar-fabric", "maroon-velvet-collar-fabric", "navy-corduroy-collar-fabric", "navy-velvet-collar-fabric", "oxblood-corduroy-collar-fabric", "red-velvet-collar-fabric", "main-fabric-collar", "tan-corduroy-collar-fabric"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: human:baron-boutique, at: 2026-12-30T14:06:13Z }
   - { by: process:baron-catalog-watch, at: 2026-12-28T19:38:28Z }
 generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-28T19:26:22Z }
 ---

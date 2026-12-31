@@ -67,7 +67,7 @@ x-baron-media:
       width: 600
       height: 904
 verified:
-  - { by: human:baron-boutique, at: 2026-12-20T10:18:41Z }
+  - { by: human:baron-boutique, at: 2026-12-30T14:06:13Z }
   - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
 generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:18:59Z }
 ---

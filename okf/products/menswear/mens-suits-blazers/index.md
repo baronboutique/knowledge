@@ -88,10 +88,10 @@ Your finished suit ships from Dubai by trackable courier, Your test suit takes 3
 - [Men's Navy Worsted Wool Suit, Two-Button, Custom Made](navy-worsted-wool-suit.md)
 - [Men's Pink Blazer in Super 140s Wool, Custom Made](mens-pink-blazer.md)
 - [Men's Super 160s Wool Suit in Pure New Wool, Custom Made](super-160s-wool-suit.md)
+- [Men's Tropical Wool Suit in Super 140s, 8 oz, Custom Made](2-button-tropical-wool-suit.md)
 - [Men's Unstructured Suit in Chino Cotton, Unlined, Custom Made](cotton-suit-unstructured.md)
+- [Men's Vintage Sharkskin Suit in Super 120s Wool, Custom Made](vintage-sharkskin-suit.md)
 - [The Collateral Suit, Single-Button Light Grey Worsted Wool](collateral-suit-grey-worsted-wool.md)
-- [Tropical Wool Suit](2-button-tropical-wool-suit.md)
-- [Vintage Sharkskin Suit](versatile-all-purpose-suit-in-vintage-sharkskin.md)
 
 ## Related
 

@@ -38,6 +38,7 @@ All products made to order. Every bespoke order includes a complimentary cotton 
 - [Men's Slim Flannel Dress Pants in Burgundy Wool Flannel](light-weight-all-season-wool-flannel-pants-slim-fit.md)
 - [Men's Tailored Linen Pants in Dark Blue](tailored-fit-dark-blue-linen-pants.md)
 - [Men's Tan Wool Dress Pants in Super 130s Merino](tailored-fit-tan-wool-pants-in-merino-wool.md)
+- [Men's Velvet Groomsmen Blazer with Shawl Collar, Custom Made](velvet-groomsmen-blazer.md)
 - [Men's Wedding Pants in Super 160s Wool](mens-pure-new-wool-wedding-pants.md)
 - [Men's Wool Coat with Epaulettes in Flannel](mens-wool-coat-with-epaulettes.md)
 - [Mens 100% Cashmere Scarf 22×72 Inches Long Soft Non-Irritating 80+ Colors](mens-100-cashmere-scarf-soft-non-irritating.md)
@@ -47,7 +48,6 @@ All products made to order. Every bespoke order includes a complimentary cotton 
 - [Mens Silk Tie & Pocket Square Set Handmade](mens-silk-tie-pocket-square-set.md)
 - [Navy Wool Cashmere Dress Overcoat, Cut to Wear Over a Suit](mens-wool-cashmere-topcoat-in-navy.md)
 - [Two Face Silk Neckties Handmade](two-face-silk-neckties-handmade.md)
-- [Velvet Groomsmen Blazer – Handmade for Weddings](velvet-groomsmen-blazer-handmade-weddings.md)
 - [Western Frock Coat in Wool, Custom Made](mens-frock-coat.md)
 - [House of Velvet](velvet/index.md) — 2 products
 - [Frock Coats](frock-coats-for-men/index.md) — 5 products

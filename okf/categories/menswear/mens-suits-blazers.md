@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-29T09:58:50Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-30T06:14:55Z }
-generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:14:55Z }
+  - { by: human:baron-boutique, at: 2026-12-30T14:06:13Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T14:05:20Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T14:05:20Z }
 ---
 
 # Suits & Blazers
@@ -131,9 +131,12 @@ Your finished suit ships from Dubai by trackable courier, Your test suit takes 3
 - [Men's Silk Blazer in Dupioni Silk, One-Button, Custom Made](../../products/menswear/mens-silk-suits-shirts-ties-scarves/dupioni-silk-blazer.md)
 - [Men's Slate Blue Suit in Sharkskin Wool, Custom Made](../../products/menswear/wedding-suits/slate-blue-suit.md)
 - [Men's Super 160s Wool Suit in Pure New Wool, Custom Made](../../products/menswear/mens-suits-blazers/super-160s-wool-suit.md)
+- [Men's Tropical Wool Suit in Super 140s, 8 oz, Custom Made](../../products/menswear/mens-suits-blazers/2-button-tropical-wool-suit.md)
 - [Men's Unlined Linen Jacket, Unstructured With Bound Seams](../../products/menswear/grooms-linen-suits-for-wedding/mens-unlined-linen-jacket.md)
 - [Men's Unstructured Suit in Chino Cotton, Unlined, Custom Made](../../products/menswear/mens-suits-blazers/cotton-suit-unstructured.md)
+- [Men's Velvet Groomsmen Blazer with Shawl Collar, Custom Made](../../products/menswear/velvet-groomsmen-blazer.md)
 - [Men's Velvet Smoking Jacket in Burgundy with Braid and Frogs](../../products/menswear/dinner-jackets/mens-velvet-smoking-jacket.md)
+- [Men's Vintage Sharkskin Suit in Super 120s Wool, Custom Made](../../products/menswear/mens-suits-blazers/vintage-sharkskin-suit.md)
 - [Men's White Shawl Collar Dinner Jacket in Tropical Wool](../../products/menswear/dinner-jackets/white-shawl-collar-dinner-jacket.md)
 - [Never the Sinner Suit, 1920s Belted Suit with Built-In Vest](../../products/screen-inspired/cinema-classics/never-the-sinner-suit.md)
 - [Silk Nehru Jacket James Bond Dr. No](../../products/screen-inspired/spy-tailoring/dr-no-silk-jacket.md)
@@ -141,9 +144,6 @@ Your finished suit ships from Dubai by trackable courier, Your test suit takes 3
 - [Smith Shetland Tweed Blazer,  W. Bill 100% Pure New Wool](../../products/screen-inspired/smith-shetland-tweed-blazer-jacket.md)
 - [The Black Dupioni Silk Suit for Men - 3 Button Roll to 2](../../products/menswear/mens-silk-suits-shirts-ties-scarves/black-dupioni-silk-suit-3-roll-2.md)
 - [The Collateral Suit, Single-Button Light Grey Worsted Wool](../../products/menswear/mens-suits-blazers/collateral-suit-grey-worsted-wool.md)
-- [Tropical Wool Suit](../../products/menswear/mens-suits-blazers/2-button-tropical-wool-suit.md)
-- [Velvet Groomsmen Blazer – Handmade for Weddings](../../products/menswear/velvet-groomsmen-blazer-handmade-weddings.md)
-- [Vintage Sharkskin Suit](../../products/menswear/mens-suits-blazers/versatile-all-purpose-suit-in-vintage-sharkskin.md)
 - [White Linen Suit With Vest, Three-Piece, Custom Made for Men](../../products/menswear/grooms-linen-suits-for-wedding/white-linen-suit-with-vest.md)
 
 **Related terms:** custom suits for men, made to measure suit online, tailor made blazer, men's suit shop online, bespoke business suits, silk suits for men, tropical wool suit, mohair suit

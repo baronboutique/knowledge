@@ -14,9 +14,9 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-29T10:00:55Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T10:00:55Z }
+  - { by: human:baron-boutique, at: 2026-12-30T14:06:13Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T14:05:20Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T14:05:20Z }
 ---
 
 # Men
@@ -137,6 +137,7 @@ Every adjustment is applied, then your piece is cut and hand-finished by the sam
 - [Men's Slim Flannel Dress Pants in Burgundy Wool Flannel](../products/menswear/light-weight-all-season-wool-flannel-pants-slim-fit.md)
 - [Men's Tailored Linen Pants in Dark Blue](../products/menswear/tailored-fit-dark-blue-linen-pants.md)
 - [Men's Tan Wool Dress Pants in Super 130s Merino](../products/menswear/tailored-fit-tan-wool-pants-in-merino-wool.md)
+- [Men's Velvet Groomsmen Blazer with Shawl Collar, Custom Made](../products/menswear/velvet-groomsmen-blazer.md)
 - [Men's Wedding Pants in Super 160s Wool](../products/menswear/mens-pure-new-wool-wedding-pants.md)
 - [Men's Wool Coat with Epaulettes in Flannel](../products/menswear/mens-wool-coat-with-epaulettes.md)
 - [Mens 100% Cashmere Scarf 22×72 Inches Long Soft Non-Irritating 80+ Colors](../products/menswear/mens-100-cashmere-scarf-soft-non-irritating.md)
@@ -146,7 +147,6 @@ Every adjustment is applied, then your piece is cut and hand-finished by the sam
 - [Mens Silk Tie & Pocket Square Set Handmade](../products/menswear/mens-silk-tie-pocket-square-set.md)
 - [Navy Wool Cashmere Dress Overcoat, Cut to Wear Over a Suit](../products/menswear/mens-wool-cashmere-topcoat-in-navy.md)
 - [Two Face Silk Neckties Handmade](../products/menswear/two-face-silk-neckties-handmade.md)
-- [Velvet Groomsmen Blazer – Handmade for Weddings](../products/menswear/velvet-groomsmen-blazer-handmade-weddings.md)
 - [Western Frock Coat in Wool, Custom Made](../products/menswear/mens-frock-coat.md)
 
 **Related terms:** custom clothing for men, men's bespoke tailor online, made to measure menswear, tailor made suits for men, men's custom formal wear

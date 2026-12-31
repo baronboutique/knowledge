@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-unlined-linen-jacket/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-27T06:19:16Z
+    last_modified: 2026-12-30T06:16:04Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -67,8 +67,8 @@ x-baron-media:
       ref: "../../../swatches/pa_linen-fabric.md"
       terms: ["black-linen", "blue-linen", "brown-linen", "burgundy-linen", "charcoal-linen", "cornflower-linen", "dark-blue-linen", "grey-linen", "herringbone-natural-linen", "khaki-linen", "lavender-linen", "light-blue-linen", "natural-linen", "off-white-linen", "pink-linen", "soft-tan-linen", "turquoise-linen", "white-linen"]
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:16Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T14:05:20Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:16:04Z }
 ---
 
 # Men's Unlined Linen Jacket, Unstructured With Bound Seams
@@ -118,21 +118,21 @@ Free Test Jacket
 
 ## Soft Shoulders Need a Test Jacket Most
 
-In a normal jacket, padding covers small mistakes at the shoulder. Here there is none. If your left shoulder is lower than the right, and on most people one is, a soft jacket shows it as a fold under the collar. We want to see that in cotton.
+Linen without lining and padding is light, but it hides nothing. If the shoulder is not right, you see it from across the garden.
 
-Stand naturally in the photos and do not straighten up for us. If the shoulders differ, we correct the pattern for it. The usual requests that come back with the photos are a welt pocket on the chest where the patch was, and buttons set slightly lower. The jacket is already cut with more room than a wool one, so leave it easy.
+On most people one shoulder sits lower than the other. A tape measure misses that, and cotton shows it. So before we cut the linen, we sew your jacket once in plain cotton, from your own pattern, soft and unlined like the real one. You pay nothing for it and you keep it.
 
-1
+Stand as you do in a kitchen, talking to somebody. Wear a T-shirt first, then a shirt, and check these six places.
 
-**Choose the linen.** Add your measurements here or after checkout.
+| Shoulders | Look at the hem in a photo from the front. If one side hangs lower, or a fold runs from the neck down to that armhole, the shoulder on that side is lower. We cut that side for it, and the fold goes away |
+| --- | --- |
+| Room | Hug a big pillow. If the back or the armholes pull, tell us. If it only feels a bit roomy, leave it. We cut linen with more space than wool, because it creases first where it is tight |
+| Sleeves | Without a lining they hold on to your shirt. If the shirt cuff travels up your arm when you put the jacket on, we make the sleeve a little wider. Then let your arms hang. Some cuff should show. If not, tell us how much shorter the sleeve should be |
+| Chest pocket | The patch is the relaxed version. Many customers change it to a welt, the flat kind you see on a suit. Hold a sheet of paper over the patch and look in the mirror |
+| Buttons | The other usual wish is a button that sits slightly lower, so that more of the shirt shows. Close the jacket, mark your spot with a safety pin and take a photo |
+| Hip pockets | Put your hands in, as you will all summer. If you have to lift your elbows, the pockets sit too high, and we set them lower |
 
-2
-
-**Wear the cotton one.** It takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch. It is yours to keep.
-
-3
-
-**Get your jacket.** Once you confirm the fit, your final jacket takes 3 to 4 weeks to make and arrives 5 to 10 days after dispatch.
+Write to us in the order of the list, and leave out what is fine. Add photos from the front, the side and the back. Do not worry about the collar and lapels. They are left unfinished on the test jacket. We correct your pattern, and nobody touches the linen before you say that the cotton one feels like yours.
 
 ---
 

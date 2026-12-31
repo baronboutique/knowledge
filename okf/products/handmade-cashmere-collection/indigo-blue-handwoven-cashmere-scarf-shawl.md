@@ -55,7 +55,7 @@ x-baron-media:
       ref: "../../swatches/pa_available-colors.md"
       terms: ["indigo-blue-colno-70dd"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
+  - { by: human:baron-boutique, at: 2026-12-30T14:06:13Z }
   - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
 generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:19:03Z }
 ---

@@ -9,8 +9,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-12-29T19:01:37Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T19:01:37Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T14:05:20Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T14:05:20Z }
 ---
 
 # Fabric Swatches: Sharkskin Wool Fabric
@@ -34,8 +34,8 @@ Every Sharkskin Wool Fabric option that a published Baron Boutique product offer
 - [Men’s Navy Wool Dress Trousers in a Sharkskin Weave](../products/menswear/mens-pants/new-generation-navy-wool-pants.md)
 - [Men’s Sharkskin Dress Pants in Worsted Wool](../products/menswear/mens-dress-pants-in-sharkskin.md)
 - [Men’s Slate Blue Suit in Sharkskin Wool, Custom Made](../products/menswear/wedding-suits/slate-blue-suit.md)
+- [Men’s Vintage Sharkskin Suit in Super 120s Wool, Custom Made](../products/menswear/mens-suits-blazers/vintage-sharkskin-suit.md)
 - [The Heist Suit, Grey Sharkskin Single-Button Peak Lapel](../products/screen-inspired/cinema-classics/grey-sharkskin-heist-suit.md)
-- [Vintage Sharkskin Suit](../products/menswear/mens-suits-blazers/versatile-all-purpose-suit-in-vintage-sharkskin.md)
 - [Women’s Asymmetrical Hem Zipper Dress in Sharkskin Wool](../products/womenswear/dresses-for-women/womens-asymmetrical-shift-dress-in-sharksksin.md)
 - [Women’s High-Waisted Pencil Skirt in Sharkskin Wool, Custom Made](../products/womenswear/skirts-for-women/womens-work-skirt-in-sharkskin.md)
 - [Women’s Leather-Trimmed Sharkskin Blazer, Custom Made](../products/womenswear/suits-blazers-for-women/womens-sharkskin-jacket.md)

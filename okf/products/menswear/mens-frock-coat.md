@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/mens-frock-coat/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-29T15:18:28Z
+    last_modified: 2026-12-30T06:17:07Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -66,9 +66,9 @@ x-baron-media:
       ref: "../../swatches/pa_acetate-lining.md"
       terms: ["a9-aubergine", "b8-beige", "black-paisley-lining", "89-black", "9e-blue", "6d-brown", "burgundy-paisley-lining", "12-burgundy", "f2-cornflowerblue", "87-darkgray", "ca-duskypink", "d2-frenchblue", "gold-paisley-lining", "47-gold", "d0-green", "25-gray", "6b-maroon", "navy-blue-paisley-lining", "43-navy", "off-white-paisley-lining-tc321", "18-offwhite", "af-olive", "1a-orange", "plum", "ea-purple", "fa-red", "royal-pink-paisley-lining", "23-seablue", "silver-paisley-lining", "ee-smokegray", "7a-tan", "b3-teal", "white-paisley-lining", "42-white"]
 verified:
-  - { by: human:baron-boutique, at: 2026-12-25T08:28:40Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-29T15:36:52Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-29T15:18:28Z }
+  - { by: human:baron-boutique, at: 2026-12-30T14:06:13Z }
+  - { by: process:baron-catalog-watch, at: 2026-12-30T14:05:20Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-30T06:17:07Z }
 ---
 
 # Western Frock Coat in Wool, Custom Made
@@ -224,7 +224,7 @@ Everyone does not need the same clothes, only the same evening. These go well ne
 
 | Summer or outdoors | The [linen frock coat](https://baronboutique.com/mens-linen-frock-coat-summer-wedding/), the same idea in a light cloth |
 | --- | --- |
-| Groomsmen | A [velvet blazer](https://baronboutique.com/velvet-groomsmen-blazer-handmade-weddings/) for each, in one color |
+| Groomsmen | A [velvet blazer](https://baronboutique.com/velvet-groomsmen-blazer/) for each, in one color |
 | A groom with a bigger entrance | The [wedding suit with cape](https://baronboutique.com/wedding-suit-with-cape/) |
 | A theatrical ceremony | The [pirate frock coat](https://baronboutique.com/pirate-frock-coat/) with gold buttons |
 
