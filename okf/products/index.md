@@ -106,7 +106,7 @@ All products are made to order by human tailors after an order is confirmed. No 
 - [Orange Rust Ombre Tie-Dye Cashmere Scarf – Hand-Finished in Twill](handmade-cashmere-collection/orange-rust-ombre-tie-dye-cashmere-scarf.md)
 - [Pastel Pink Handwoven Cashmere Scarf Shawl](handmade-cashmere-collection/pastel-pink-handwoven-cashmere-scarf-shawl.md)
 - [Red Houndstooth Cashmere Scarf – Hand-Finished in Diamond Weave](handmade-cashmere-collection/red-houndstooth-cashmere-scarf.md)
-- [Royal Blue Essential Wrap in Diamond Weave Cashmere](handmade-cashmere-collection/royal-blue-essential-wrap-in-diamond-weave-cashmere.md)
+- [Royal Blue Essential Wrap in Twill Weave Cashmere](handmade-cashmere-collection/royal-blue-essential-wrap-in-twill-weave-cashmere.md)
 - [Solar and Lunar Print Cashmere Loom Scarf](handmade-cashmere-collection/solar-lunar-print-cashmere-loom-scarf.md)
 - [The Sunflower-Embroidered Baby Blue Cashmere Wrap](handmade-cashmere-collection/baby-blue-sunflower-embroidered-cashmere-shawl.md)
 - [Willow Green Handwoven Cashmere Scarf Shawl](handmade-cashmere-collection/willow-green-handwoven-cashmere-scarf-shawl.md)

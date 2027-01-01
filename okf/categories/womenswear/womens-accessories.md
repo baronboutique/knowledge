@@ -15,8 +15,8 @@ sources:
     author: team:baron-boutique-tailoring
 verified:
   - { by: human:baron-boutique, at: 2026-12-08T20:37:01Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-07T10:50:57Z }
-generated: { by: baron-ai-knowledge-manager/1.25.2, at: 2026-12-07T10:50:57Z }
+  - { by: process:baron-catalog-watch, at: 2027-01-01T03:00:06Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2027-01-01T03:00:06Z }
 ---
 
 # Accessories
@@ -101,7 +101,7 @@ Your accessory ships by FedEx, DHL, or UPS with full tracking, gift-ready. Made-
 - [Orange Rust Ombre Tie-Dye Cashmere Scarf – Hand-Finished in Twill](../../products/handmade-cashmere-collection/orange-rust-ombre-tie-dye-cashmere-scarf.md)
 - [Pastel Pink Handwoven Cashmere Scarf Shawl](../../products/handmade-cashmere-collection/pastel-pink-handwoven-cashmere-scarf-shawl.md)
 - [Red Houndstooth Cashmere Scarf – Hand-Finished in Diamond Weave](../../products/handmade-cashmere-collection/red-houndstooth-cashmere-scarf.md)
-- [Royal Blue Essential Wrap in Diamond Weave Cashmere](../../products/handmade-cashmere-collection/royal-blue-essential-wrap-in-diamond-weave-cashmere.md)
+- [Royal Blue Essential Wrap in Twill Weave Cashmere](../../products/handmade-cashmere-collection/royal-blue-essential-wrap-in-twill-weave-cashmere.md)
 - [Solar and Lunar Print Cashmere Loom Scarf](../../products/handmade-cashmere-collection/solar-lunar-print-cashmere-loom-scarf.md)
 - [The Sunflower-Embroidered Baby Blue Cashmere Wrap](../../products/handmade-cashmere-collection/baby-blue-sunflower-embroidered-cashmere-shawl.md)
 - [Two Face Silk Neckties Handmade](../../products/menswear/two-face-silk-neckties-handmade.md)

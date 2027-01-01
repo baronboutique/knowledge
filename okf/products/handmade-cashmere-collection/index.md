@@ -27,7 +27,7 @@ All products made to order. Every bespoke order includes a complimentary cotton 
 - [Orange Rust Ombre Tie-Dye Cashmere Scarf – Hand-Finished in Twill](orange-rust-ombre-tie-dye-cashmere-scarf.md)
 - [Pastel Pink Handwoven Cashmere Scarf Shawl](pastel-pink-handwoven-cashmere-scarf-shawl.md)
 - [Red Houndstooth Cashmere Scarf – Hand-Finished in Diamond Weave](red-houndstooth-cashmere-scarf.md)
-- [Royal Blue Essential Wrap in Diamond Weave Cashmere](royal-blue-essential-wrap-in-diamond-weave-cashmere.md)
+- [Royal Blue Essential Wrap in Twill Weave Cashmere](royal-blue-essential-wrap-in-twill-weave-cashmere.md)
 - [Solar and Lunar Print Cashmere Loom Scarf](solar-lunar-print-cashmere-loom-scarf.md)
 - [The Sunflower-Embroidered Baby Blue Cashmere Wrap](baby-blue-sunflower-embroidered-cashmere-shawl.md)
 - [Willow Green Handwoven Cashmere Scarf Shawl](willow-green-handwoven-cashmere-scarf-shawl.md)

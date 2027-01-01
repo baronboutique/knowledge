@@ -14,8 +14,8 @@ sources:
     title: "Baron Boutique live catalog"
     author: team:baron-boutique-tailoring
 verified:
-  - { by: process:baron-catalog-watch, at: 2026-10-13T21:24:41Z }
-generated: { by: baron-ai-knowledge-manager/1.24.0, at: 2026-10-13T21:24:41Z }
+  - { by: process:baron-catalog-watch, at: 2027-01-01T03:00:06Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2027-01-01T03:00:06Z }
 ---
 
 # Handwoven Cashmere Scarves & Shawls
@@ -83,7 +83,7 @@ The selvedge is left as a natural live edge rather than cut and overlocked, and 
 - [Light Teal Green Handwoven Cashmere Scarf Shawl](../../products/handmade-cashmere-collection/light-teal-green-handwoven-cashmere-scarf-shawl.md)
 - [Off-White Cashmere Scarf – Hand-Finished in Pearl Weave](../../products/handmade-cashmere-collection/off-white-cashmere-scarf-pearl-weave.md)
 - [Pastel Pink Handwoven Cashmere Scarf Shawl](../../products/handmade-cashmere-collection/pastel-pink-handwoven-cashmere-scarf-shawl.md)
-- [Royal Blue Essential Wrap in Diamond Weave Cashmere](../../products/handmade-cashmere-collection/royal-blue-essential-wrap-in-diamond-weave-cashmere.md)
+- [Royal Blue Essential Wrap in Twill Weave Cashmere](../../products/handmade-cashmere-collection/royal-blue-essential-wrap-in-twill-weave-cashmere.md)
 - [Willow Green Handwoven Cashmere Scarf Shawl](../../products/handmade-cashmere-collection/willow-green-handwoven-cashmere-scarf-shawl.md)
 
 **Related terms:** solid color pashmina, handwoven cashmere shawl Nepal, Grade A cashmere scarf, handloomed cashmere wrap

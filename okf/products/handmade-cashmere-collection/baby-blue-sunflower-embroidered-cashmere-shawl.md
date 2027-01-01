@@ -9,7 +9,7 @@ sources:
     resource: https://baronboutique.com/baby-blue-sunflower-embroidered-cashmere-shawl/
     title: "Product page"
     author: team:baron-boutique-tailoring
-    last_modified: 2026-12-27T06:18:59Z
+    last_modified: 2026-12-31T09:31:30Z
   - id: baron-catalog
     resource: all products, categories, and pages in the baronboutique.com store
     title: "Baron Boutique live catalog"
@@ -67,9 +67,9 @@ x-baron-media:
       width: 600
       height: 904
 verified:
-  - { by: human:baron-boutique, at: 2026-12-30T14:06:13Z }
-  - { by: process:baron-catalog-watch, at: 2026-12-28T03:00:04Z }
-generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:18:59Z }
+  - { by: human:baron-boutique, at: 2026-12-31T09:31:30Z }
+  - { by: process:baron-catalog-watch, at: 2027-01-01T03:00:06Z }
+generated: { by: baron-ai-knowledge-manager/1.29.1, at: 2026-12-31T09:31:30Z }
 ---
 
 # The Sunflower-Embroidered Baby Blue Cashmere Wrap
@@ -77,7 +77,7 @@ generated: { by: baron-ai-knowledge-manager/1.28.0, at: 2026-12-27T06:18:59Z }
 **SKU:** CAA1001020  
 **URL:** https://baronboutique.com/baby-blue-sunflower-embroidered-cashmere-shawl/  
 **Type:** cashmere (made to order)  
-**Price:** USD 299 (verify current price on product page)  
+**Price:** USD 399 (verify current price on product page)  
 
 Every garment is made to order after the order is confirmed. No pre-made stock.
 
